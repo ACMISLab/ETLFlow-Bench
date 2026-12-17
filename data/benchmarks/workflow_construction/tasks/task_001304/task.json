@@ -1,0 +1,99 @@
+{
+  "task_id": "task_001304",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "TEXT"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 177,
+        "sha256": "aa7dc97f4b9384dd5333ca3604422a863ae3f74067bbf73181611a308c15000a"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8a6bd2ff5cfd74345d15c789be1aac0584d95eaea6cae3fde55b16401f1010d4"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8510cd2385cd983e2eaad8511f3b46d6a4eeb052cfd250ff36bcde252b51a987"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Cricket batter name, without leading or trailing whitespace; repeated total-runs observations are retained. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "total_runs",
+          "type": "INT",
+          "description": "Reported total runs for the batter, in runs."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Reported batter runs, in runs; each distinct batter-and-runs observation is included once."
+        },
+        {
+          "name": "total_runs_2",
+          "type": "INT",
+          "description": "Additional reported total runs for the batter, in runs; each distinct batter-and-total observation is included once."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "a26afac44d2e6f5b937f4d3a30a2aa0f052e2017d1fd97bc17602904b38cc25c"
+      }
+    }
+  ]
+}

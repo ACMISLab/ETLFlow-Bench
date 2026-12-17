@@ -1,0 +1,169 @@
+{
+  "task_id": "task_006881",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "TEXT"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 19,
+        "sha256": "a44c0dbe15f3cd04d70bae902c261e153ffaec6e01c5bc76551c66e95146ec1e"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "7abf9386c20624cbd938a036940e001b88559651f8d2788d66b40c8580812d46"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)",
+          "description": "农场人口与经营统计指标名称，指标标签注明相应单位；保留重复观察。"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积 2 至不足 10 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积 10 至不足 20 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积 20 至不足 30 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "Age Range: Under 50",
+          "type": "DOUBLE",
+          "description": "该统计指标在农业利用面积30至不足50公顷农场中的数值；字段名称不表示年龄分组。"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积 50 至不足 100 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积不少于 100 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE",
+          "description": "丘陵农场对应的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE",
+          "description": "所有农场面积规模合计的统计值。"
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(13)",
+          "description": "配对统计标签的业务名称，固定为Size (UAA-ha)。"
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(29)",
+          "description": "配对农场统计指标的名称；仅包含非空名称，同一10至不足20公顷最大值与2至不足10公顷合计值组合保留一个代表指标。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "77dce36c2a30446ea6b290e46540cc671c9ce2dc337d0acde413e6493851cf77"
+      }
+    }
+  ]
+}

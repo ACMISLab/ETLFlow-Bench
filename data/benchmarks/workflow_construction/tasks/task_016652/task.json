@@ -1,0 +1,91 @@
+{
+  "task_id": "task_016652",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Index",
+          "type": "INT"
+        },
+        {
+          "name": "1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "5",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "6",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "7",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "8",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "9",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "11",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "12",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 195,
+        "sha256": "cec4f8a5b9ddfeb9c6448695113b42f1e2a0eeea8b0139ce1e9de6a0cc8b8c38"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "10",
+          "type": "INT",
+          "description": "指标6相同的观察中指标10非空值的记录数；仅纳入指标4小于0.71的完整观察，同一完整属性组合仅计一次，缺失指标10不计入，不同指标6组的相同结果分别保留。"
+        },
+        {
+          "name": "5",
+          "type": "DOUBLE",
+          "description": "指标6相同的观察中非空指标5值的算术平均数；仅纳入指标4小于0.71的完整观察，同一完整属性组合仅计一次，保留小数，指标6缺失的观察作为独立类别。 均值为符合该统计口径的非空观测值之和除以对应观测数。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "c6f04245a5bfbe24e6610653cf575f6330ee640fb110b4c3d8d7eaa2aa24bf5f"
+      }
+    }
+  ]
+}

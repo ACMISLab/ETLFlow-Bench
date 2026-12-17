@@ -1,0 +1,61 @@
+{
+  "task_id": "task_018989",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)",
+          "description": "作品卷册编号。"
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(14)",
+          "description": "Release attribute designation: Release Date or Season/Box Set; each volume has a separate observation for each attribute, with repeated observations retained."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(18)",
+          "description": "Text of the designated release date or season/box-set attribute for the volume."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "90a7a38ca1808b6d0428d1ab09a463d704e71e57785b5cb09c544bd46983b592"
+      }
+    }
+  ],
+  "preserve_mysql_varchar": true
+}

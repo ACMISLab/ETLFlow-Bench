@@ -1,0 +1,73 @@
+{
+  "task_id": "task_001309",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "TEXT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 21,
+        "sha256": "07566e90cdb9d963252f71b5b4c5eb0eb657a045989c9b83778f90af880fd325"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "e2eaa8e0bd130153fe41830b620045e6e5c16c2b8eded7904452534aa604fa32"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Name of the data attribute whose missing values are being counted; each record reports field-level missingness. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Number of missing entries associated with the named field. Invalid count records are excluded."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "Additional missing-value count associated with the named field."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "affcc3386ec8114bd2f775d868fbfb2f1fc3ca77da0f1813d6eaefa7321f68ed"
+      }
+    }
+  ]
+}

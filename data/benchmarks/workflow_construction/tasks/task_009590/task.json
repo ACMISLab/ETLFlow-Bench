@@ -1,0 +1,269 @@
+{
+  "task_id": "task_009590",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "line 1",
+          "type": "VARCHAR(62)"
+        },
+        {
+          "name": "line 2",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "zip postcode",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "state province county",
+          "type": "VARCHAR(13)"
+        },
+        {
+          "name": "country",
+          "type": "TEXT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "978dd81c9ad17fa3e8a9bd959275e1b4a9b4835530ac6d3c57acd583ccda63af"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "person address id",
+          "type": "INT"
+        },
+        {
+          "name": "person id",
+          "type": "INT"
+        },
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "date from",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "date to",
+          "type": "VARCHAR(19)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 8,
+        "sha256": "ff0264b7effe86ab1b891f95842f2ba862e64a73eb006db1386dc9dbc1001d4b"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "line 1",
+          "type": "VARCHAR(62)"
+        },
+        {
+          "name": "line 2",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "zip postcode",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "state province county",
+          "type": "VARCHAR(13)"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "1845bb57159ad2e5b3a3b6f95aaead9df1282ae718762cc2506025a6c443e7d9"
+      }
+    },
+    {
+      "table_id": "source_04",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "person address id",
+          "type": "INT"
+        },
+        {
+          "name": "person id",
+          "type": "INT"
+        },
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "date from",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "date to",
+          "type": "VARCHAR(19)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_04.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 8,
+        "sha256": "ff0264b7effe86ab1b891f95842f2ba862e64a73eb006db1386dc9dbc1001d4b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "address id",
+          "type": "INT",
+          "description": "Identifier assigned to an address."
+        },
+        {
+          "name": "line 1",
+          "type": "VARCHAR(62)",
+          "description": "Primary street-address line."
+        },
+        {
+          "name": "line 2",
+          "type": "VARCHAR(9)",
+          "description": "Secondary street-address line."
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(20)",
+          "description": "City of the address."
+        },
+        {
+          "name": "zip postcode",
+          "type": "VARCHAR(3)",
+          "description": "ZIP or postal code for the address."
+        },
+        {
+          "name": "state province county",
+          "type": "VARCHAR(13)",
+          "description": "State, province, or county associated with the address."
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(3)",
+          "description": "Country code for the address; USA is required."
+        },
+        {
+          "name": "person address id",
+          "type": "DOUBLE",
+          "description": "Identifier for a person-address association."
+        },
+        {
+          "name": "person id",
+          "type": "DOUBLE",
+          "description": "Identifier assigned to a person."
+        },
+        {
+          "name": "date from",
+          "type": "VARCHAR(19)",
+          "description": "Non-null start timestamp of the person-address association, in YYYY-MM-DD HH:MM:SS format."
+        },
+        {
+          "name": "date to",
+          "type": "VARCHAR(19)",
+          "description": "End timestamp of the person-address association, in YYYY-MM-DD HH:MM:SS format."
+        },
+        {
+          "name": "address id_2",
+          "type": "INT",
+          "description": "Identifier assigned to an address."
+        },
+        {
+          "name": "line 1_2",
+          "type": "VARCHAR(45)",
+          "description": "Individual comma-delimited component of the primary street-address text, with surrounding whitespace preserved; each component has a separate observation."
+        },
+        {
+          "name": "line 2_2",
+          "type": "VARCHAR(9)",
+          "description": "Secondary street-address line for the associated address."
+        },
+        {
+          "name": "city_2",
+          "type": "VARCHAR(17)",
+          "description": "City of the associated address; observations with both a null city and null postal code are excluded."
+        },
+        {
+          "name": "zip postcode_2",
+          "type": "VARCHAR(3)",
+          "description": "ZIP or postal code for the address."
+        },
+        {
+          "name": "state province county_2",
+          "type": "VARCHAR(11)",
+          "description": "State, province, or county associated with the address."
+        },
+        {
+          "name": "country_2",
+          "type": "VARCHAR(3)",
+          "description": "Country code for the address."
+        },
+        {
+          "name": "person address id_2",
+          "type": "INT",
+          "description": "Identifier for the associated person-address relationship."
+        },
+        {
+          "name": "person id_2",
+          "type": "INT",
+          "description": "Identifier assigned to a person."
+        },
+        {
+          "name": "date to_2",
+          "type": "VARCHAR(19)",
+          "description": "End timestamp of the associated person-address relationship, in YYYY-MM-DD HH:MM:SS format."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "88c87619ca92ce6331cefe370eed624e71a9c7fd980df122f4fd1630e12c5a88"
+      }
+    }
+  ]
+}

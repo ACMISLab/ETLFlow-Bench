@@ -1,0 +1,1055 @@
+{
+  "task_id": "task_009405",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 52,
+        "sha256": "878d36f574c7ac430be61662f82540b50ddf3b924c0b2806af63577dd8c990d4"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 52,
+        "sha256": "878d36f574c7ac430be61662f82540b50ddf3b924c0b2806af63577dd8c990d4"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 52,
+        "sha256": "0efb2e140c673494cbb78e5d41827cc231d22037af9782c19e11dce802937aca"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)",
+          "description": "Geographic area name. All income observations and summaries in the row concern this same reporting area."
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2020; in USD."
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2020; in USD."
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2019; in USD."
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2019; in USD."
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2018; in USD."
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2018; in USD."
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2017; in USD."
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2017; in USD."
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2016; in USD."
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2016; in USD."
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2015; in USD."
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2015; in USD."
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2014; in USD."
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2014; in USD."
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2013; in USD."
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2013; in USD."
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2012; in USD."
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2012; in USD."
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2011; in USD."
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2011; in USD."
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2010; in USD."
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2010; in USD."
+        },
+        {
+          "name": "2009 Median Earnings",
+          "type": "INT",
+          "description": "Median household income for the geographic area in 2009; in USD."
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2009; in USD."
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2008; in USD."
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2008; in USD."
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2007; in USD."
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2007; in USD."
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2006; in USD."
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2006; in USD."
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2005; in USD."
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2005; in USD."
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2004; in USD."
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2004; in USD."
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2003; in USD."
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2003; in USD."
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2002; in USD."
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2002; in USD."
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2001; in USD."
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2001; in USD."
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2000; in USD."
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2000; in USD."
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT",
+          "description": "Lowest reported median household income for the geographic area in 1999; in USD."
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 1999; in USD."
+        },
+        {
+          "name": "State_2",
+          "type": "VARCHAR(20)",
+          "description": "Geographic area name. This designates the same income reporting area as State."
+        },
+        {
+          "name": "Standard error_2009_2",
+          "type": "INT",
+          "description": "Total of the reported standard errors for the geographic area in 2009; in USD."
+        },
+        {
+          "name": "State_3",
+          "type": "VARCHAR(20)",
+          "description": "Geographic area name. This designates the same income reporting area as State."
+        },
+        {
+          "name": "Median income_2020_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2020; in USD."
+        },
+        {
+          "name": "Standard error_2020_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2020; in USD."
+        },
+        {
+          "name": "Median income_2019_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2019; in USD."
+        },
+        {
+          "name": "Standard error_2019_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2019; in USD."
+        },
+        {
+          "name": "Median income_2018_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2018; in USD."
+        },
+        {
+          "name": "Standard error_2018_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2018; in USD."
+        },
+        {
+          "name": "Median income_2017_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2017; in USD."
+        },
+        {
+          "name": "Standard error_2017_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2017; in USD."
+        },
+        {
+          "name": "Median income_2016_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2016; in USD."
+        },
+        {
+          "name": "Standard error_2016_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2016; in USD."
+        },
+        {
+          "name": "Median income_2015_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2015; in USD."
+        },
+        {
+          "name": "Standard error_2015_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2015; in USD."
+        },
+        {
+          "name": "Median income_2014_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2014; in USD."
+        },
+        {
+          "name": "Standard error_2014_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2014; in USD."
+        },
+        {
+          "name": "Median income_2013_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2013. Records require a reported value for this measure; in USD."
+        },
+        {
+          "name": "Standard error_2013_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2013; in USD."
+        },
+        {
+          "name": "Median income_2012_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2012; in USD."
+        },
+        {
+          "name": "Standard error_2012_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2012; in USD."
+        },
+        {
+          "name": "Median income_2011_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2011; in USD."
+        },
+        {
+          "name": "Standard error_2011_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2011; in USD."
+        },
+        {
+          "name": "Median income_2010_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2010; in USD."
+        },
+        {
+          "name": "Standard error_2010_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2010; in USD."
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2009; in USD."
+        },
+        {
+          "name": "Standard error_2009_3",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2009; in USD."
+        },
+        {
+          "name": "Median income_2008_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2008; in USD."
+        },
+        {
+          "name": "Standard error_2008_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2008; in USD."
+        },
+        {
+          "name": "Median income_2007_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2007; in USD."
+        },
+        {
+          "name": "Standard error_2007_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2007; in USD."
+        },
+        {
+          "name": "Median income_2006_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2006; in USD."
+        },
+        {
+          "name": "Standard error_2006_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2006; in USD."
+        },
+        {
+          "name": "Median income_2005_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2005; in USD."
+        },
+        {
+          "name": "Standard error_2005_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2005; in USD."
+        },
+        {
+          "name": "Median income_2004_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2004; in USD."
+        },
+        {
+          "name": "Standard error_2004_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2004; in USD."
+        },
+        {
+          "name": "Median income_2003_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2003; in USD."
+        },
+        {
+          "name": "Standard error_2003_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2003; in USD."
+        },
+        {
+          "name": "Median income_2002_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2002; in USD."
+        },
+        {
+          "name": "Standard error_2002_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2002; in USD."
+        },
+        {
+          "name": "Median income_2001_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2001; in USD."
+        },
+        {
+          "name": "Standard error_2001_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2001; in USD."
+        },
+        {
+          "name": "Median income_2000_2",
+          "type": "INT",
+          "description": "median household income for the geographic area in 2000; in USD."
+        },
+        {
+          "name": "Standard error_2000_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 2000; in USD."
+        },
+        {
+          "name": "Standard error_1999_2",
+          "type": "INT",
+          "description": "Standard error associated with the geographic area's median household income in 1999; in USD."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Consecutive observation number starting at 1 in ascending Median income_2020 order; tied income observations receive separate numbers."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "6928cd02380660a5326e429f1a2d4ee8a00f685bcced811dfb7581760abe47a7"
+      }
+    }
+  ]
+}

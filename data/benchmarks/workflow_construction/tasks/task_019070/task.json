@@ -1,0 +1,78 @@
+{
+  "task_id": "task_019070",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Time",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Date",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Room",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Room_Capacity",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Module",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Registered_Students",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "3e87aaf953e820fb297ed5bb53faa3e5067ed2ea8966d4f11a3e817a9abbdde4"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "variable",
+          "type": "VARCHAR(13)",
+          "description": "教室指标名称：Room表示非空教室编号数值的平均值，Room_Capacity表示教室容量最小值。"
+        },
+        {
+          "name": "Date",
+          "type": "INT",
+          "description": "日期属性口径下、该行教室指标对应的汇总值；容量缺失或无效按0计、有限容量舍去小数，平均值不计入缺失编号且结果舍去小数，未有有效平均值时保留空值。"
+        },
+        {
+          "name": "Module",
+          "type": "INT",
+          "description": "模块属性口径下、该行教室指标对应的汇总值；容量缺失或无效按0计、有限容量舍去小数，平均值不计入缺失编号且结果舍去小数，未有有效平均值时保留空值。"
+        },
+        {
+          "name": "Registered_Students",
+          "type": "INT",
+          "description": "注册人数属性口径下、该行教室指标对应的汇总值；容量缺失或无效按0计、有限容量舍去小数，平均值不计入缺失编号且结果舍去小数，未有有效平均值时保留空值。"
+        },
+        {
+          "name": "Time",
+          "type": "INT",
+          "description": "时间属性口径下、该行教室指标对应的汇总值；容量缺失或无效按0计、有限容量舍去小数，平均值不计入缺失编号且结果舍去小数，未有有效平均值时保留空值。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "b4a31cc0b54bf742d23ea9839ea8e3506057f51a9f1fddb0b09be3083e6a6dcb"
+      }
+    }
+  ]
+}

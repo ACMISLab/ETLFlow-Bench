@@ -1,0 +1,65 @@
+{
+  "task_id": "task_023049",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "no of balls",
+          "type": "INT"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "c8cd5e96ed8ed6c97b27c050b87006e5482222215dc8e9ea1eac1bf6f2ded70b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Batter name for a reported batting observation; repeated qualifying observations are retained."
+        },
+        {
+          "name": "no of balls",
+          "type": "INT",
+          "description": "Number of balls faced by the batter."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Runs scored by the batter."
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE",
+          "description": "Reported batting strike rate, in batter runs per 100 balls faced; only nonmissing values unequal to 172.093023255814 qualify."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "9566898de0277876544e5b2ef706e68461de16f1920e4def7ed64b566b807728"
+      }
+    }
+  ]
+}

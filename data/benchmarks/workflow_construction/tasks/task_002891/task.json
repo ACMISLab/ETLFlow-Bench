@@ -1,0 +1,140 @@
+{
+  "task_id": "task_002891",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "ssn",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(16)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "d77472cc69fb4f12495b39ed012e734feefc02f719092c6b41ba72c15ce1c77d"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "scientist",
+          "type": "INT"
+        },
+        {
+          "name": "project",
+          "type": "VARCHAR(4)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "7b1d7df73e5cfbd0eab87ae962c4241af37202fb18c6cbe50ae751db8d08f80a"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "ssn",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(16)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "d77472cc69fb4f12495b39ed012e734feefc02f719092c6b41ba72c15ce1c77d"
+      }
+    },
+    {
+      "table_id": "source_04",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "scientist",
+          "type": "INT"
+        },
+        {
+          "name": "project",
+          "type": "VARCHAR(4)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_04.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "7b1d7df73e5cfbd0eab87ae962c4241af37202fb18c6cbe50ae751db8d08f80a"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "ssn",
+          "type": "INT",
+          "description": "Social Security number associated with a person."
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(16)",
+          "description": "Name of a person."
+        },
+        {
+          "name": "scientist",
+          "type": "INT",
+          "description": "Identifier for a scientist."
+        },
+        {
+          "name": "project",
+          "type": "VARCHAR(4)",
+          "description": "Identifier or code for a project."
+        },
+        {
+          "name": "ssn_2",
+          "type": "INT",
+          "description": "Social Security number associated with a person."
+        },
+        {
+          "name": "name_2",
+          "type": "VARCHAR(16)",
+          "description": "Name of a person."
+        },
+        {
+          "name": "project_2",
+          "type": "VARCHAR(4)",
+          "description": "Identifier or code for a project."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Person classification: selected for the exact case-sensitive name Michael Rogers, otherwise other."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "0e06d5d39481a755627c0f9e84bead5101dff57bb67a3662e65ef03c92e43a37"
+      }
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "task_id": "task_007529",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "customer names",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 47,
+        "sha256": "1f253887b7af74835da36bf9d57960f77de08b5a4ae6bae25c970723e4d9c020"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "_Customer ID",
+          "type": "INT"
+        },
+        {
+          "name": "Order Number",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Sales Channel",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Warehouse Code",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "Procured Date",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "Order Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Delivery Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Currency Code",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "_Sales Team ID",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 28,
+        "sha256": "e3f2187a57fd8985a188af94460f92bb6d12263458d2acccc8bd5dcbf405e785"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "customer names",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 47,
+        "sha256": "531e99c9d0001cdd8a5c9687dc90a20483c3132fa740fba6fc48c12b2b3e2871"
+      }
+    },
+    {
+      "table_id": "source_04",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "_Customer ID",
+          "type": "INT"
+        },
+        {
+          "name": "Order Number",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Sales Channel",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Warehouse Code",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "Procured Date",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "Order Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Delivery Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Currency Code",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "_Sales Team ID",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_04.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 28,
+        "sha256": "9b3eaa56e9489aa9b9269141a03e8a2e076f95bbbf1d30f480328113a3ec7d5c"
+      }
+    },
+    {
+      "table_id": "source_05",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "customer names",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_05.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 47,
+        "sha256": "531e99c9d0001cdd8a5c9687dc90a20483c3132fa740fba6fc48c12b2b3e2871"
+      }
+    },
+    {
+      "table_id": "source_06",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "_Customer ID",
+          "type": "INT"
+        },
+        {
+          "name": "Order Number",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Sales Channel",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Warehouse Code",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "Procured Date",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "Order Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Delivery Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Currency Code",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "_Sales Team ID",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_06.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 28,
+        "sha256": "9b3eaa56e9489aa9b9269141a03e8a2e076f95bbbf1d30f480328113a3ec7d5c"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT",
+          "description": "Customer identifier."
+        },
+        {
+          "name": "customer names",
+          "type": "VARCHAR(15)",
+          "description": "Customer name."
+        },
+        {
+          "name": "_Customer ID",
+          "type": "DOUBLE",
+          "description": "Business customer identifier for the order."
+        },
+        {
+          "name": "Order Number",
+          "type": "VARCHAR(11)",
+          "description": "Order number."
+        },
+        {
+          "name": "Sales Channel",
+          "type": "VARCHAR(11)",
+          "description": "Order sales channel. This attribute or summary concerns the business-observation role identified by Order Number."
+        },
+        {
+          "name": "Warehouse Code",
+          "type": "VARCHAR(12)",
+          "description": "Warehouse code for the order. This attribute or summary concerns the business-observation role identified by Order Number."
+        },
+        {
+          "name": "Procured Date",
+          "type": "VARCHAR(8)",
+          "description": "Procurement date, in M/D/YY format. This attribute or summary concerns the business-observation role identified by Order Number."
+        },
+        {
+          "name": "Order Date",
+          "type": "VARCHAR(7)",
+          "description": "Order date, in M/D/YY format. This attribute or summary concerns the business-observation role identified by Order Number."
+        },
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)",
+          "description": "Shipping date, in M/D/YY format; must be non-null."
+        },
+        {
+          "name": "Delivery Date",
+          "type": "VARCHAR(7)",
+          "description": "Delivery date, in M/D/YY format. This attribute or summary concerns the business-observation role identified by Order Number."
+        },
+        {
+          "name": "Currency Code",
+          "type": "VARCHAR(3)",
+          "description": "Currency code for the order. This attribute or summary concerns the business-observation role identified by Order Number."
+        },
+        {
+          "name": "_Sales Team ID",
+          "type": "DOUBLE",
+          "description": "Sales-team identifier associated with the order. This attribute or summary concerns the business-observation role identified by Order Number."
+        },
+        {
+          "name": "USD",
+          "type": "INT",
+          "description": "Maximum sales-team identifier among USD-denominated orders for the shipping date; orders with both an absent procurement date and null sales-team identifier are outside this summary."
+        },
+        {
+          "name": "customer id_2",
+          "type": "INT",
+          "description": "Customer identifier."
+        },
+        {
+          "name": "customer names_2",
+          "type": "VARCHAR(15)",
+          "description": "Customer name."
+        },
+        {
+          "name": "_Customer ID_2",
+          "type": "DOUBLE",
+          "description": "Business customer identifier for the order."
+        },
+        {
+          "name": "Order Number_2",
+          "type": "VARCHAR(11)",
+          "description": "Order number."
+        },
+        {
+          "name": "Sales Channel_2",
+          "type": "VARCHAR(11)",
+          "description": "Order sales channel. This attribute or summary concerns the business-observation role identified by Order Number_2."
+        },
+        {
+          "name": "Warehouse Code_2",
+          "type": "VARCHAR(12)",
+          "description": "Warehouse code for the order. This attribute or summary concerns the business-observation role identified by Order Number_2."
+        },
+        {
+          "name": "Procured Date_2",
+          "type": "VARCHAR(8)",
+          "description": "Procurement date, in M/D/YY format. This attribute or summary concerns the business-observation role identified by Order Number_2."
+        },
+        {
+          "name": "Order Date_2",
+          "type": "VARCHAR(7)",
+          "description": "Order date, in M/D/YY format. This attribute or summary concerns the business-observation role identified by Order Number_2."
+        },
+        {
+          "name": "Delivery Date_2",
+          "type": "VARCHAR(7)",
+          "description": "Delivery date, in M/D/YY format. This attribute or summary concerns the business-observation role identified by Order Number_2."
+        },
+        {
+          "name": "Currency Code_2",
+          "type": "VARCHAR(3)",
+          "description": "Currency code for the order. This attribute or summary concerns the business-observation role identified by Order Number_2."
+        },
+        {
+          "name": "_Sales Team ID_2",
+          "type": "DOUBLE",
+          "description": "Sales-team identifier associated with the order. This attribute or summary concerns the business-observation role identified by Order Number_2."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Customer identifier category: low for identifiers from 4 inclusive to 7 exclusive, and other otherwise."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "76191bb51e3a6bdb6d0021f78eded279c481ba3b73387ea1e3eb0543acba779c"
+      }
+    }
+  ]
+}

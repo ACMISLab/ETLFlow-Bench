@@ -1,0 +1,84 @@
+{
+  "task_id": "task_013162",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "template type code",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "template type description",
+          "type": "VARCHAR(13)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "3fc43d26467db63d6e81d6b7906007318ef557e7f5f2f307783bb7923d9a9143"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "template id",
+          "type": "INT"
+        },
+        {
+          "name": "version number",
+          "type": "INT"
+        },
+        {
+          "name": "template type code",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "date effective from",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "date effective to",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "template details",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "ed484d82f670b72773650b520f6cc634beceb0f572e093936b98fe8857b78c84"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "version number",
+          "type": "INT",
+          "description": "Highest reported version number for the template type; must be non-null."
+        },
+        {
+          "name": "template type description",
+          "type": "VARCHAR(13)",
+          "description": "Non-null human-readable template-type description; one summary per description."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "d6ad67febc568b1450debb28fc0ceaa6c00696ae9f17055debf8bea279c4f2dd"
+      }
+    }
+  ]
+}

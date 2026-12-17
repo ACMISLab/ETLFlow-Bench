@@ -1,0 +1,100 @@
+{
+  "task_id": "task_019872",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "customer names",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 47,
+        "sha256": "531e99c9d0001cdd8a5c9687dc90a20483c3132fa740fba6fc48c12b2b3e2871"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "_Customer ID",
+          "type": "INT"
+        },
+        {
+          "name": "Order Number",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Sales Channel",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Warehouse Code",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "Procured Date",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "Order Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Delivery Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Currency Code",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "_Sales Team ID",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 28,
+        "sha256": "9b3eaa56e9489aa9b9269141a03e8a2e076f95bbbf1d30f480328113a3ec7d5c"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)",
+          "description": "非空货物发运日期，格式为M/D/YY；每个日期一行，统计范围限客户标识不大于48的完整去重订单观察。"
+        },
+        {
+          "name": "USD",
+          "type": "INT",
+          "description": "该发运日期内美元计价订单所涉及销售团队标识的最大数值；只纳入存在有效美元计价团队标识的日期，缺失标识不参与最大值。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "0ca21258e37075b34033d7e73074c3412e8c2d929054f3b87a3049fdee870f1f"
+      }
+    }
+  ]
+}

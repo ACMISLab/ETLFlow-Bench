@@ -1,0 +1,894 @@
+{
+  "node": [
+    {
+      "node_id": "input_ab52991a_0",
+      "node_name": "input_ab52991a_0",
+      "operation_id": "mongodbinput",
+      "operation_name": "MongoDbInput",
+      "params": {
+        "connection": "parrot_wc_v2_mongodb",
+        "collection": "full_source_09030_0",
+        "json_query": "{}",
+        "output_json": false,
+        "query_is_pipeline": false,
+        "execute_for_each_row": false,
+        "fields_name": "",
+        "json_field_name": "json",
+        "mongo_fields": {
+          "mongo_field": [
+            {
+              "field_name": "DATE",
+              "field_path": "field_00000",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "SPY",
+              "field_path": "field_00001",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "JPM",
+              "field_path": "field_00002",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "AAPL",
+              "field_path": "field_00003",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "GLD",
+              "field_path": "field_00004",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "IBM",
+              "field_path": "field_00005",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "TWTR",
+              "field_path": "field_00006",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "NFLX",
+              "field_path": "field_00007",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "stringcut",
+      "operation_name": "StringCut",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "in_stream_name": "DATE",
+              "out_stream_name": "__pbf_cut_72f8381c",
+              "cut_from": "18",
+              "cut_to": "10000"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_cut_72f8381c",
+              "rename": "DATE",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SPY",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "JPM",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "AAPL",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "GLD",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "IBM",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "TWTR",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "NFLX",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "SPY",
+              "rename": "SPY",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "JPM",
+              "rename": "JPM",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "AAPL",
+              "rename": "AAPL",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "GLD",
+              "rename": "GLD",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "IBM",
+              "rename": "IBM",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "TWTR",
+              "rename": "TWTR",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "NFLX",
+              "rename": "NFLX",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_7231137b_0",
+      "node_name": "input_7231137b_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"DATE\", CAST(CASE WHEN CAST(\"SPY\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"SPY\" AS TEXT) || '.0' ELSE CAST(\"SPY\" AS TEXT) END AS NUMERIC) AS \"SPY\", CAST(CASE WHEN CAST(\"JPM\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"JPM\" AS TEXT) || '.0' ELSE CAST(\"JPM\" AS TEXT) END AS NUMERIC) AS \"JPM\", CAST(CASE WHEN CAST(\"AAPL\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"AAPL\" AS TEXT) || '.0' ELSE CAST(\"AAPL\" AS TEXT) END AS NUMERIC) AS \"AAPL\", CAST(CASE WHEN CAST(\"GLD\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"GLD\" AS TEXT) || '.0' ELSE CAST(\"GLD\" AS TEXT) END AS NUMERIC) AS \"GLD\", CAST(CASE WHEN CAST(\"IBM\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"IBM\" AS TEXT) || '.0' ELSE CAST(\"IBM\" AS TEXT) END AS NUMERIC) AS \"IBM\", CAST(CASE WHEN CAST(\"TWTR\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"TWTR\" AS TEXT) || '.0' ELSE CAST(\"TWTR\" AS TEXT) END AS NUMERIC) AS \"TWTR\", CAST(CASE WHEN CAST(\"NFLX\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"NFLX\" AS TEXT) || '.0' ELSE CAST(\"NFLX\" AS TEXT) END AS NUMERIC) AS \"NFLX\" FROM \"full_source_09030_1\""
+      }
+    },
+    {
+      "node_id": "branch_ab52991a_0",
+      "node_name": "branch_ab52991a_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "GLD",
+            "function": "<>",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Number",
+              "text": "111.51",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_ab52991a_1",
+      "node_name": "branch_ab52991a_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  int spyIdx = getInputRowMeta().indexOfValue(\"SPY\");\n  int dateIdx = getInputRowMeta().indexOfValue(\"DATE\");\n  Object spyVal = r[spyIdx];\n  Object dateVal = r[dateIdx];\n  boolean spyMissing = (spyVal == null) || (spyVal instanceof String && ((String) spyVal).isEmpty());\n  boolean dateMissing = (dateVal == null) || (dateVal instanceof String && ((String) dateVal).isEmpty());\n  if (!(spyMissing && dateMissing)) {\n    putRow(data.outputRowMeta, r);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_ab52991a_2",
+      "node_name": "branch_ab52991a_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [
+            {
+              "name": "IBM",
+              "rename": "International Business Machines",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_ab52991a_3",
+      "node_name": "branch_ab52991a_3",
+      "operation_id": "normaliser",
+      "operation_name": "Normaliser",
+      "params": {
+        "typefield": "variable",
+        "fields": {
+          "field": [
+            {
+              "name": "NFLX",
+              "value": "NFLX",
+              "norm": "value"
+            },
+            {
+              "name": "JPM",
+              "value": "JPM",
+              "norm": "value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_ab52991a_4",
+      "node_name": "branch_ab52991a_4",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "SPY",
+            "function": "<>",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Number",
+              "text": "109.1",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_ab52991a_5",
+      "node_name": "branch_ab52991a_5",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.Map cache = new java.util.LinkedHashMap();\nprivate java.util.List order = new java.util.ArrayList();\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    for (int i = 0; i < order.size(); i++) {\n      Object key = order.get(i);\n      Object[] saved = (Object[]) cache.get(key);\n      putRow(data.outputRowMeta, saved);\n    }\n    setOutputDone();\n    return false;\n  }\n  java.util.List keyList = new java.util.ArrayList();\n  for (int i = 0; i < r.length; i++) {\n    keyList.add(r[i]);\n  }\n  String key = keyList.toString();\n  if (!cache.containsKey(key)) {\n    order.add(key);\n  }\n  cache.put(key, r);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_7231137b_0",
+      "node_name": "branch_7231137b_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "NFLX",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "SPY",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "DATE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SPY",
+              "rename": "__pbf_r1_67d045e7",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "JPM",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "AAPL",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "GLD",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "IBM",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "TWTR",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "NFLX",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_1",
+      "node_name": "left_key_type_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"SPY\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_left_1\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_left_1",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "left_key_type_1_nonnull",
+      "node_name": "left_key_type_1_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_left_1",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_1",
+      "node_name": "right_key_type_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"__pbf_r1_67d045e7\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_right_1\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_right_1",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "right_key_type_1_nonnull",
+      "node_name": "right_key_type_1_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_right_1",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_1"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_1"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "SPY",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "DATE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "JPM",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "AAPL",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "GLD",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "IBM",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "TWTR",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "NFLX",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "SPY",
+              "rename": "`SPY`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "`variable`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "`value`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "DATE",
+              "rename": "`DATE`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "JPM",
+              "rename": "`JPM`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "AAPL",
+              "rename": "`AAPL`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "GLD",
+              "rename": "`GLD`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "IBM",
+              "rename": "`IBM`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "TWTR",
+              "rename": "`TWTR`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "NFLX",
+              "rename": "`NFLX`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_09030"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_ab52991a_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_ab52991a_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_ab52991a_0",
+      "target_node_id": "branch_ab52991a_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_ab52991a_1",
+      "target_node_id": "branch_ab52991a_2"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_ab52991a_2",
+      "target_node_id": "branch_ab52991a_3"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_ab52991a_3",
+      "target_node_id": "branch_ab52991a_4"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_ab52991a_4",
+      "target_node_id": "branch_ab52991a_5"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "input_7231137b_0",
+      "target_node_id": "branch_7231137b_0"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_7231137b_0",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "branch_ab52991a_5",
+      "target_node_id": "left_key_type_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "left_key_type_1",
+      "target_node_id": "left_key_type_1_nonnull"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_key_type_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "right_key_type_1",
+      "target_node_id": "right_key_type_1_nonnull"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "left_key_type_1_nonnull",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "right_key_type_1_nonnull",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "project_1",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

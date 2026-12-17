@@ -1,0 +1,1385 @@
+{
+  "node": [
+    {
+      "node_id": "input_c590d307_0",
+      "node_name": "input_c590d307_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_01.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "State",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2020",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2020",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2019",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2019",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2018",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2018",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2017",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2017",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2016",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2016",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2015",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2015",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2014",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2014",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2013",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2013",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2012",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2012",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2011",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2011",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2010",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2010",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2009",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2009",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2008",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2008",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2007",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2007",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2006",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2006",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2005",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2005",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2004",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2004",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2003",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2003",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2002",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2002",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2001",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2001",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2000",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2000",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_1999",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_1999",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_cba9cfbe_0",
+      "node_name": "input_cba9cfbe_0",
+      "operation_id": "mongodbinput",
+      "operation_name": "MongoDbInput",
+      "params": {
+        "connection": "parrot_wc_v2_mongodb",
+        "collection": "full_source_03931_1",
+        "json_query": "[{\"$addFields\": {\"field_00001\": {\"$convert\": {\"input\": \"$field_00001\", \"to\": \"string\", \"onNull\": null}}, \"field_00002\": {\"$convert\": {\"input\": \"$field_00002\", \"to\": \"string\", \"onNull\": null}}, \"field_00003\": {\"$convert\": {\"input\": \"$field_00003\", \"to\": \"string\", \"onNull\": null}}, \"field_00004\": {\"$convert\": {\"input\": \"$field_00004\", \"to\": \"string\", \"onNull\": null}}, \"field_00005\": {\"$convert\": {\"input\": \"$field_00005\", \"to\": \"string\", \"onNull\": null}}, \"field_00006\": {\"$convert\": {\"input\": \"$field_00006\", \"to\": \"string\", \"onNull\": null}}, \"field_00007\": {\"$convert\": {\"input\": \"$field_00007\", \"to\": \"string\", \"onNull\": null}}, \"field_00008\": {\"$convert\": {\"input\": \"$field_00008\", \"to\": \"string\", \"onNull\": null}}, \"field_00009\": {\"$convert\": {\"input\": \"$field_00009\", \"to\": \"string\", \"onNull\": null}}, \"field_00010\": {\"$convert\": {\"input\": \"$field_00010\", \"to\": \"string\", \"onNull\": null}}, \"field_00011\": {\"$convert\": {\"input\": \"$field_00011\", \"to\": \"string\", \"onNull\": null}}, \"field_00012\": {\"$convert\": {\"input\": \"$field_00012\", \"to\": \"string\", \"onNull\": null}}, \"field_00013\": {\"$convert\": {\"input\": \"$field_00013\", \"to\": \"string\", \"onNull\": null}}, \"field_00014\": {\"$convert\": {\"input\": \"$field_00014\", \"to\": \"string\", \"onNull\": null}}, \"field_00015\": {\"$convert\": {\"input\": \"$field_00015\", \"to\": \"string\", \"onNull\": null}}, \"field_00016\": {\"$convert\": {\"input\": \"$field_00016\", \"to\": \"string\", \"onNull\": null}}, \"field_00017\": {\"$convert\": {\"input\": \"$field_00017\", \"to\": \"string\", \"onNull\": null}}, \"field_00018\": {\"$convert\": {\"input\": \"$field_00018\", \"to\": \"string\", \"onNull\": null}}, \"field_00019\": {\"$convert\": {\"input\": \"$field_00019\", \"to\": \"string\", \"onNull\": null}}, \"field_00020\": {\"$convert\": {\"input\": \"$field_00020\", \"to\": \"string\", \"onNull\": null}}, \"field_00021\": {\"$convert\": {\"input\": \"$field_00021\", \"to\": \"string\", \"onNull\": null}}, \"field_00022\": {\"$convert\": {\"input\": \"$field_00022\", \"to\": \"string\", \"onNull\": null}}, \"field_00023\": {\"$convert\": {\"input\": \"$field_00023\", \"to\": \"string\", \"onNull\": null}}, \"field_00024\": {\"$convert\": {\"input\": \"$field_00024\", \"to\": \"string\", \"onNull\": null}}, \"field_00025\": {\"$convert\": {\"input\": \"$field_00025\", \"to\": \"string\", \"onNull\": null}}, \"field_00026\": {\"$convert\": {\"input\": \"$field_00026\", \"to\": \"string\", \"onNull\": null}}, \"field_00027\": {\"$convert\": {\"input\": \"$field_00027\", \"to\": \"string\", \"onNull\": null}}, \"field_00028\": {\"$convert\": {\"input\": \"$field_00028\", \"to\": \"string\", \"onNull\": null}}, \"field_00029\": {\"$convert\": {\"input\": \"$field_00029\", \"to\": \"string\", \"onNull\": null}}, \"field_00030\": {\"$convert\": {\"input\": \"$field_00030\", \"to\": \"string\", \"onNull\": null}}, \"field_00031\": {\"$convert\": {\"input\": \"$field_00031\", \"to\": \"string\", \"onNull\": null}}, \"field_00032\": {\"$convert\": {\"input\": \"$field_00032\", \"to\": \"string\", \"onNull\": null}}, \"field_00033\": {\"$convert\": {\"input\": \"$field_00033\", \"to\": \"string\", \"onNull\": null}}, \"field_00034\": {\"$convert\": {\"input\": \"$field_00034\", \"to\": \"string\", \"onNull\": null}}, \"field_00035\": {\"$convert\": {\"input\": \"$field_00035\", \"to\": \"string\", \"onNull\": null}}, \"field_00036\": {\"$convert\": {\"input\": \"$field_00036\", \"to\": \"string\", \"onNull\": null}}, \"field_00037\": {\"$convert\": {\"input\": \"$field_00037\", \"to\": \"string\", \"onNull\": null}}, \"field_00038\": {\"$convert\": {\"input\": \"$field_00038\", \"to\": \"string\", \"onNull\": null}}, \"field_00039\": {\"$convert\": {\"input\": \"$field_00039\", \"to\": \"string\", \"onNull\": null}}, \"field_00040\": {\"$convert\": {\"input\": \"$field_00040\", \"to\": \"string\", \"onNull\": null}}, \"field_00041\": {\"$convert\": {\"input\": \"$field_00041\", \"to\": \"string\", \"onNull\": null}}, \"field_00042\": {\"$convert\": {\"input\": \"$field_00042\", \"to\": \"string\", \"onNull\": null}}, \"field_00043\": {\"$convert\": {\"input\": \"$field_00043\", \"to\": \"string\", \"onNull\": null}}, \"field_00044\": {\"$convert\": {\"input\": \"$field_00044\", \"to\": \"string\", \"onNull\": null}}}}]",
+        "output_json": false,
+        "query_is_pipeline": true,
+        "execute_for_each_row": false,
+        "fields_name": "",
+        "json_field_name": "json",
+        "mongo_fields": {
+          "mongo_field": [
+            {
+              "field_name": "State",
+              "field_path": "field_00000",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2020",
+              "field_path": "field_00001",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2020",
+              "field_path": "field_00002",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2019",
+              "field_path": "field_00003",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2019",
+              "field_path": "field_00004",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2018",
+              "field_path": "field_00005",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2018",
+              "field_path": "field_00006",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2017",
+              "field_path": "field_00007",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2017",
+              "field_path": "field_00008",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2016",
+              "field_path": "field_00009",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2016",
+              "field_path": "field_00010",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2015",
+              "field_path": "field_00011",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2015",
+              "field_path": "field_00012",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2014",
+              "field_path": "field_00013",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2014",
+              "field_path": "field_00014",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2013",
+              "field_path": "field_00015",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2013",
+              "field_path": "field_00016",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2012",
+              "field_path": "field_00017",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2012",
+              "field_path": "field_00018",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2011",
+              "field_path": "field_00019",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2011",
+              "field_path": "field_00020",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2010",
+              "field_path": "field_00021",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2010",
+              "field_path": "field_00022",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2009",
+              "field_path": "field_00023",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2009",
+              "field_path": "field_00024",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2008",
+              "field_path": "field_00025",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2008",
+              "field_path": "field_00026",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2007",
+              "field_path": "field_00027",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2007",
+              "field_path": "field_00028",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2006",
+              "field_path": "field_00029",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2006",
+              "field_path": "field_00030",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2005",
+              "field_path": "field_00031",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2005",
+              "field_path": "field_00032",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2004",
+              "field_path": "field_00033",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2004",
+              "field_path": "field_00034",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2003",
+              "field_path": "field_00035",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2003",
+              "field_path": "field_00036",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2002",
+              "field_path": "field_00037",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2002",
+              "field_path": "field_00038",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2001",
+              "field_path": "field_00039",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2001",
+              "field_path": "field_00040",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_2000",
+              "field_path": "field_00041",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_2000",
+              "field_path": "field_00042",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Median income_1999",
+              "field_path": "field_00043",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "Standard error_1999",
+              "field_path": "field_00044",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c590d307_0",
+      "node_name": "branch_c590d307_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  int idx1 = getInputRowMeta().indexOfValue(\"Standard error_2007\");\n  int idx2 = getInputRowMeta().indexOfValue(\"Median income_1999\");\n  boolean null1 = idx1 < 0 || r[idx1] == null;\n  boolean null2 = idx2 < 0 || r[idx2] == null;\n  if (!(null1 && null2)) {\n    putRow(data.outputRowMeta, r);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_c590d307_1",
+      "node_name": "branch_c590d307_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  String[] stubs = new String[]{\"Median\", \"Standard\", \"Standard error\", \"Median income\"};\n  String[] suffixes = new String[]{\"2020\",\"2019\",\"2018\",\"2017\",\"2016\",\"2015\",\"2014\",\"2013\",\"2012\",\"2011\",\"2010\",\"2009\",\"2008\",\"2007\",\"2006\",\"2005\",\"2004\",\"2003\",\"2002\",\"2001\",\"2000\",\"1999\"};\n  int stateIdx = getInputRowMeta().indexOfValue(\"State\");\n  Object stateVal = r[stateIdx];\n  for (int s = 0; s < suffixes.length; s++) {\n    String suffix = suffixes[s];\n    Object[] out = new Object[6];\n    out[0] = stateVal;\n    out[1] = Long.valueOf(suffix);\n    for (int k = 0; k < stubs.length; k++) {\n      String colName = stubs[k] + \"_\" + suffix;\n      int idx = getInputRowMeta().indexOfValue(colName);\n      out[2 + k] = (idx >= 0) ? r[idx] : null;\n    }\n    putRow(data.outputRowMeta, out);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "State",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "var",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Median",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Standard",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Standard error",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Median income",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_c590d307_2",
+      "node_name": "branch_c590d307_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "var",
+            "function": "<=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "2014",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_c590d307_3",
+      "node_name": "branch_c590d307_3",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.Map cache = new java.util.HashMap();\nprivate java.util.List order = new java.util.ArrayList();\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    for (int i = 0; i < order.size(); i++) {\n      Object key = order.get(i);\n      Object[] saved = (Object[]) cache.get(key);\n      putRow(data.outputRowMeta, saved);\n    }\n    setOutputDone();\n    return false;\n  }\n  int stateIdx = getInputRowMeta().indexOfValue(\"State\");\n  int incomeIdx = getInputRowMeta().indexOfValue(\"Median income\");\n  Object stateVal = r[stateIdx];\n  Object incomeVal = r[incomeIdx];\n  String key = (stateVal == null ? \"\" : stateVal.toString()) + \"\\u0001\" + (incomeVal == null ? \"\" : incomeVal.toString());\n  if (!cache.containsKey(key)) {\n    order.add(key);\n  }\n  cache.put(key, r.clone());\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_c590d307_4",
+      "node_name": "branch_c590d307_4",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "var",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "Median income",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_cba9cfbe_0",
+      "node_name": "branch_cba9cfbe_0",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "State"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "Standard error_2000",
+              "subject": "Standard error_2000",
+              "type": "COUNT_ALL"
+            },
+            {
+              "aggregate": "Median income_2004",
+              "subject": "Median income_2004",
+              "type": "MAX"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_cba9cfbe_1",
+      "node_name": "branch_cba9cfbe_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Standard error_2000",
+              "ascending": false,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "Median income_2004",
+              "ascending": false,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_cba9cfbe_2",
+      "node_name": "branch_cba9cfbe_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.Set seen = new java.util.HashSet();\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  int idx = getInputRowMeta().indexOfValue(\"Median income_2004\");\n  Object val = r[idx];\n  String key = (val == null ? \"\" : val.toString());\n  if (!seen.contains(key)) {\n    seen.add(key);\n    putRow(data.outputRowMeta, r);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "__pbf_r1_8791dfac",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "State",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_8791dfac",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "State"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_8791dfac"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "validator",
+      "operation_name": "Validator",
+      "params": {
+        "error_target": "enhancement_aux_error",
+        "validatorList": [
+          {
+            "validation_name": "目标字段格式校验",
+            "validator_field": "State",
+            "error_code": "ETL_FORMAT",
+            "error_description": "字段不满足目标格式",
+            "data_type_verified": false,
+            "data_type": "String",
+            "conversion_mask": null,
+            "decimal_symbol": null,
+            "grouping_symbol": null,
+            "null_allowed": false,
+            "only_null_allowed": false,
+            "only_numeric_allowed": false,
+            "max_length": "",
+            "min_length": "",
+            "max_value": null,
+            "min_value": null,
+            "start_string": null,
+            "end_string": null,
+            "start_string_not_allowed": null,
+            "end_string_not_allowed": null,
+            "regular_expression": "^West\\ Virginia$",
+            "regular_expression_not_allowed": null,
+            "is_sourcing_values": false,
+            "sourcing_transform": "",
+            "sourcing_field": null
+          }
+        ]
+      }
+    },
+    {
+      "node_id": "enhancement_aux_error",
+      "node_name": "enhancement_aux_error",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "State",
+            "function": ">",
+            "operator": "-",
+            "rightvalue": "State",
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "`State`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "`var`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median",
+              "rename": "`Median`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard",
+              "rename": "`Standard`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error",
+              "rename": "`Standard error`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income",
+              "rename": "`Median income`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "`Standard error_2000`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "`Median income_2004`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_03931"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_c590d307_0",
+      "target_node_id": "branch_c590d307_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "branch_c590d307_0",
+      "target_node_id": "branch_c590d307_1"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "branch_c590d307_1",
+      "target_node_id": "branch_c590d307_2"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_c590d307_2",
+      "target_node_id": "branch_c590d307_3"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_c590d307_3",
+      "target_node_id": "branch_c590d307_4"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "input_cba9cfbe_0",
+      "target_node_id": "branch_cba9cfbe_0"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_cba9cfbe_0",
+      "target_node_id": "branch_cba9cfbe_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_cba9cfbe_1",
+      "target_node_id": "branch_cba9cfbe_2"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_cba9cfbe_2",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_c590d307_4",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "project_1",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_aux_error"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "enhancement_aux_error",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "task_id": "task_017373",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 67,
+        "sha256": "be0900802fc4016457a59584f8d7519e05c72eae195ba6c2f364a19d514bc622"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Price",
+          "type": "DOUBLE",
+          "description": "Reported item price below 2.17, restricted to the ten lowest-price item observations."
+        },
+        {
+          "name": "Product",
+          "type": "VARCHAR(19)",
+          "description": "Reported item name for the eligible requirement observation."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(17)",
+          "description": "Item attribute represented by value: Quantity Required or Initiative."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(12)",
+          "description": "Text of the required quantity or project name identified by the attribute category."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "b4e5a0b4b00fcffa3a2b6eb4be573d6f05acf27252b3e4d81cbf3df5120dc712"
+      }
+    }
+  ]
+}

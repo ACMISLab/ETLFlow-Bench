@@ -1,0 +1,47 @@
+{
+  "task_id": "task_013501",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "22b4c1c96b04f4c211e1d28a4c992e851a9c1590f3407b992e10af285571c479"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(18)",
+          "description": "Name of a data field. All completeness reports and summaries in the row assess this same data attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Reported number of missing values for the attribute, restricted to exactly 65."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "dabbfd2d8e2cbc354d598da7b182db53f4117aea2125c56e1de7639a0a9ab2c9"
+      }
+    }
+  ]
+}

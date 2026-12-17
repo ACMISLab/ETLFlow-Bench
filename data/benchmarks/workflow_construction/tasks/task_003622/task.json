@@ -1,0 +1,211 @@
+{
+  "task_id": "task_003622",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 102,
+        "sha256": "43cc369e3dc71de2c96a56aa03c1187ff6d2a8e7a18b4ee074d4f5e424ff7b7f"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 102,
+        "sha256": "a023e1d36708f38c6948dd36070085ef9028208f0113cc6e09f7db68515a4fc8"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 102,
+        "sha256": "a023e1d36708f38c6948dd36070085ef9028208f0113cc6e09f7db68515a4fc8"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)",
+          "description": "Ballot proposition identifier for a committee-position observation and proposition-level summaries; only observations whose opposing-proposition-identifier sum is missing or empty qualify, and repeated committee observations are retained."
+        },
+        {
+          "name": "OPPOSE",
+          "type": "DOUBLE",
+          "description": "Sum of CalAccess proposition identifier numbers across observations opposing the proposition; an absent opposition position has a null summary. The proposition scope is ocd_prop_id."
+        },
+        {
+          "name": "SUPPORT",
+          "type": "DOUBLE",
+          "description": "Sum of CalAccess proposition identifier numbers across observations supporting the proposition; an absent support position has a null summary. The proposition scope is ocd_prop_id."
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT",
+          "description": "Proposition identifier in CalAccess records."
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT",
+          "description": "Proposition identifier in CCDC records."
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)",
+          "description": "Name of the ballot proposition."
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT",
+          "description": "Committee identifier in CCDC records."
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT",
+          "description": "Committee identifier in CalAccess records."
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)",
+          "description": "Name of the committee."
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)",
+          "description": "Committee position on the proposition."
+        },
+        {
+          "name": "OPPOSE_2",
+          "type": "DOUBLE",
+          "description": "Arithmetic mean of CalAccess committee identifier numbers across observations opposing the proposition; an absent opposition position has a null summary. The proposition scope is ocd_prop_id. The mean equals the sum of eligible non-null identifier numbers divided by their observation count."
+        },
+        {
+          "name": "SUPPORT_2",
+          "type": "DOUBLE",
+          "description": "Arithmetic mean of CalAccess committee identifier numbers across observations supporting the proposition; an absent support position has a null summary. The proposition scope is ocd_prop_id. The mean equals the sum of eligible non-null identifier numbers divided by their observation count."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "19f8cd5dfad753b2d44ceb79fbcb2f9276fb726c2f5e43b0b51bce7918687b68"
+      }
+    }
+  ]
+}

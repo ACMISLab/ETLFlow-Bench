@@ -1,0 +1,73 @@
+{
+  "task_id": "task_002769",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "6104fd672921ffd6280408371ff5df3734dde27e14d0c4730058fdf0bf73deb5"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "ced9e72df6bc431656fb9d9b0cca14951b5c83db0c5c1cd50117e295f27f118e"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Attribute name for a completeness assessment; only company_permalink is in scope, and both the name and individual missing count must be non-null. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Count of missing observations associated with a field."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "DOUBLE",
+          "description": "Average missing-observation count associated with a field."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "8e02418e71cb8a7e28b9501c02ddb6b26bb5b6cea370ddf3c4e04bbb5deea046"
+      }
+    }
+  ]
+}

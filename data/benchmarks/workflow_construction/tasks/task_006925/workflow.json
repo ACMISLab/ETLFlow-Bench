@@ -1,0 +1,1107 @@
+{
+  "node": [
+    {
+      "node_id": "input_92eb1dc0_0",
+      "node_name": "input_92eb1dc0_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"__pbf_a47ac7cf62\", CAST(CASE WHEN CAST(\"2 -\n< 10\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"2 -\n< 10\" AS TEXT) || '.0' ELSE CAST(\"2 -\n< 10\" AS TEXT) END AS NUMERIC) AS \"2 -\n< 10\", CAST(CASE WHEN CAST(\"10 -\n< 20\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"10 -\n< 20\" AS TEXT) || '.0' ELSE CAST(\"10 -\n< 20\" AS TEXT) END AS NUMERIC) AS \"10 -\n< 20\", CAST(CASE WHEN CAST(\"20 -\n< 30\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"20 -\n< 30\" AS TEXT) || '.0' ELSE CAST(\"20 -\n< 30\" AS TEXT) END AS NUMERIC) AS \"20 -\n< 30\", CAST(CASE WHEN CAST(\"30 -\n< 50\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"30 -\n< 50\" AS TEXT) || '.0' ELSE CAST(\"30 -\n< 50\" AS TEXT) END AS NUMERIC) AS \"30 -\n< 50\", CAST(CASE WHEN CAST(\"50 -\n< 100\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"50 -\n< 100\" AS TEXT) || '.0' ELSE CAST(\"50 -\n< 100\" AS TEXT) END AS NUMERIC) AS \"50 -\n< 100\", CAST(CASE WHEN CAST(\">= 100\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\">= 100\" AS TEXT) || '.0' ELSE CAST(\">= 100\" AS TEXT) END AS NUMERIC) AS \">= 100\", CAST(CASE WHEN CAST(\"Hill Farms\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"Hill Farms\" AS TEXT) || '.0' ELSE CAST(\"Hill Farms\" AS TEXT) END AS NUMERIC) AS \"Hill Farms\", CAST(CASE WHEN CAST(\"All Sizes\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"All Sizes\" AS TEXT) || '.0' ELSE CAST(\"All Sizes\" AS TEXT) END AS NUMERIC) AS \"All Sizes\" FROM \"full_source_06925_0\""
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_a47ac7cf62",
+              "rename": "Size (UAA-ha)",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "2 -\n< 10",
+              "rename": "2 -\n< 10",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "10 -\n< 20",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "20 -\n< 30",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "30 -\n< 50",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "50 -\n< 100",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": ">= 100",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "Hill Farms",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "All Sizes",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_95347e82_0",
+      "node_name": "input_95347e82_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_02.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Size (UAA-ha)']",
+              "repeat": false
+            },
+            {
+              "name": "2 -\n< 10",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['2 -\n< 10']",
+              "repeat": false
+            },
+            {
+              "name": "10 -\n< 20",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['10 -\n< 20']",
+              "repeat": false
+            },
+            {
+              "name": "20 -\n< 30",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['20 -\n< 30']",
+              "repeat": false
+            },
+            {
+              "name": "30 -\n< 50",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['30 -\n< 50']",
+              "repeat": false
+            },
+            {
+              "name": "50 -\n< 100",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['50 -\n< 100']",
+              "repeat": false
+            },
+            {
+              "name": ">= 100",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['>= 100']",
+              "repeat": false
+            },
+            {
+              "name": "Hill Farms",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['Hill Farms']",
+              "repeat": false
+            },
+            {
+              "name": "All Sizes",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['All Sizes']",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_0",
+      "node_name": "branch_92eb1dc0_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Size (UAA-ha)",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_1",
+      "node_name": "branch_92eb1dc0_1",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "2 -\n< 10",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_2",
+      "node_name": "branch_92eb1dc0_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "10 -\n< 20",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_3",
+      "node_name": "branch_92eb1dc0_3",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "20 -\n< 30",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_4",
+      "node_name": "branch_92eb1dc0_4",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "30 -\n< 50",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_5",
+      "node_name": "branch_92eb1dc0_5",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "50 -\n< 100",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_6",
+      "node_name": "branch_92eb1dc0_6",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": ">= 100",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_7",
+      "node_name": "branch_92eb1dc0_7",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Hill Farms",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_8",
+      "node_name": "branch_92eb1dc0_8",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "All Sizes",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_95347e82_0",
+      "node_name": "branch_95347e82_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Size (UAA-ha)",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_95347e82_1",
+      "node_name": "branch_95347e82_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_95347e82_2",
+      "node_name": "branch_95347e82_2",
+      "operation_id": "groupby",
+      "operation_name": "GroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "Size (UAA-ha)"
+            }
+          ]
+        },
+        "all_rows": false,
+        "fields": {
+          "field": [
+            {
+              "aggregate": "10 -\n< 20",
+              "subject": "10 -\n< 20",
+              "type": "MIN"
+            },
+            {
+              "aggregate": ">= 100",
+              "subject": ">= 100",
+              "type": "SUM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_95347e82_3",
+      "node_name": "branch_95347e82_3",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  int sumIndex = data.outputRowMeta.indexOfValue(\">= 100\");\n  if (sumIndex >= 0 && out[sumIndex] == null) {\n    int type = data.outputRowMeta.getValueMeta(sumIndex).getType();\n    if (type == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER) {\n      out[sumIndex] = java.math.BigDecimal.ZERO;\n    } else if (type == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER) {\n      out[sumIndex] = Long.valueOf(0L);\n    } else if (type == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER) {\n      out[sumIndex] = Double.valueOf(0.0d);\n    }\n  }\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_95347e82_4",
+      "node_name": "branch_95347e82_4",
+      "operation_id": "normaliser",
+      "operation_name": "Normaliser",
+      "params": {
+        "typefield": "variable",
+        "fields": {
+          "field": [
+            {
+              "name": ">= 100",
+              "value": ">= 100",
+              "norm": "value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_95347e82_5",
+      "node_name": "branch_95347e82_5",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "value",
+            "function": "<>",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "0.1",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_95347e82_6",
+      "node_name": "branch_95347e82_6",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.Map cache = new java.util.LinkedHashMap();\nprivate java.util.List order = new java.util.ArrayList();\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    for (int i = 0; i < order.size(); i++) {\n      Object key = order.get(i);\n      Object[] saved = (Object[]) cache.get(key);\n      putRow(data.outputRowMeta, saved);\n    }\n    setOutputDone();\n    return false;\n  }\n  java.util.List keyParts = new java.util.ArrayList();\n  for (int i = 0; i < r.length; i++) {\n    keyParts.add(r[i]);\n  }\n  String key = keyParts.toString();\n  if (!cache.containsKey(key)) {\n    order.add(key);\n  }\n  cache.put(key, java.util.Arrays.copyOf(r, data.outputRowMeta.size()));\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "__pbf_r1_92445164",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_92445164",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "Size (UAA-ha)"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_92445164"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "`Size (UAA-ha)`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10",
+              "rename": "`2 -\n< 10`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "`10 -\n< 20`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "`20 -\n< 30`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "`30 -\n< 50`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "`50 -\n< 100`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "`>= 100`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "`Hill Farms`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "`All Sizes`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "`variable`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "`value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_06925"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_92eb1dc0_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_92eb1dc0_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_92eb1dc0_0",
+      "target_node_id": "branch_92eb1dc0_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_92eb1dc0_1",
+      "target_node_id": "branch_92eb1dc0_2"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_92eb1dc0_2",
+      "target_node_id": "branch_92eb1dc0_3"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_92eb1dc0_3",
+      "target_node_id": "branch_92eb1dc0_4"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_92eb1dc0_4",
+      "target_node_id": "branch_92eb1dc0_5"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_92eb1dc0_5",
+      "target_node_id": "branch_92eb1dc0_6"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_92eb1dc0_6",
+      "target_node_id": "branch_92eb1dc0_7"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "branch_92eb1dc0_7",
+      "target_node_id": "branch_92eb1dc0_8"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "input_95347e82_0",
+      "target_node_id": "branch_95347e82_0"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "branch_95347e82_0",
+      "target_node_id": "branch_95347e82_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "branch_95347e82_1",
+      "target_node_id": "branch_95347e82_2"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "branch_95347e82_2",
+      "target_node_id": "branch_95347e82_3"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "branch_95347e82_3",
+      "target_node_id": "branch_95347e82_4"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "branch_95347e82_4",
+      "target_node_id": "branch_95347e82_5"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "branch_95347e82_5",
+      "target_node_id": "branch_95347e82_6"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "branch_95347e82_6",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "branch_92eb1dc0_8",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "project_1",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e26",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

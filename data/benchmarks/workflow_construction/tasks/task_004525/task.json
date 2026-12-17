@@ -1,0 +1,382 @@
+{
+  "task_id": "task_004525",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "county id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "population",
+          "type": "INT"
+        },
+        {
+          "name": "police officers",
+          "type": "INT"
+        },
+        {
+          "name": "residents per officer",
+          "type": "INT"
+        },
+        {
+          "name": "case burden",
+          "type": "INT"
+        },
+        {
+          "name": "crime rate",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "police force",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "location",
+          "type": "VARCHAR(5)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 6,
+        "sha256": "79e1f33f8f4123f4547c3a98b4377040f6b86fa18ae7785688b0b861e6198fcb"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "INT"
+        },
+        {
+          "name": "county id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "white",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "black",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "amerindian",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "asian",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "multiracial",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "hispanic",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 17,
+        "sha256": "6f3a70c340c8c8febd697f7c346005ced990cfb4ddb1c97614cc266e7e250952"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "county id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "population",
+          "type": "INT"
+        },
+        {
+          "name": "police officers",
+          "type": "INT"
+        },
+        {
+          "name": "residents per officer",
+          "type": "INT"
+        },
+        {
+          "name": "case burden",
+          "type": "INT"
+        },
+        {
+          "name": "crime rate",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "police force",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "location",
+          "type": "VARCHAR(5)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 6,
+        "sha256": "79e1f33f8f4123f4547c3a98b4377040f6b86fa18ae7785688b0b861e6198fcb"
+      }
+    },
+    {
+      "table_id": "source_04",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "INT"
+        },
+        {
+          "name": "county id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "white",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "black",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "amerindian",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "asian",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "multiracial",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "hispanic",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_04.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 17,
+        "sha256": "6f3a70c340c8c8febd697f7c346005ced990cfb4ddb1c97614cc266e7e250952"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "county id",
+          "type": "INT",
+          "description": "Identifier assigned to a county."
+        },
+        {
+          "name": "name_left",
+          "type": "VARCHAR(15)",
+          "description": "Name of the county."
+        },
+        {
+          "name": "population",
+          "type": "INT",
+          "description": "Population of the county."
+        },
+        {
+          "name": "police officers",
+          "type": "INT",
+          "description": "Number of police officers serving the county."
+        },
+        {
+          "name": "residents per officer",
+          "type": "INT",
+          "description": "Number of county residents per police officer."
+        },
+        {
+          "name": "case burden",
+          "type": "INT",
+          "description": "Case burden recorded for the county."
+        },
+        {
+          "name": "crime rate",
+          "type": "DOUBLE",
+          "description": "Crime rate recorded for the county."
+        },
+        {
+          "name": "police force",
+          "type": "VARCHAR(28)",
+          "description": "Name of the police force serving the county."
+        },
+        {
+          "name": "location",
+          "type": "VARCHAR(5)",
+          "description": "Geographic region associated with the county."
+        },
+        {
+          "name": "city id",
+          "type": "INT",
+          "description": "Identifier assigned to a city."
+        },
+        {
+          "name": "name_right",
+          "type": "VARCHAR(12)",
+          "description": "Name of the city."
+        },
+        {
+          "name": "white",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as White."
+        },
+        {
+          "name": "black",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as Black."
+        },
+        {
+          "name": "amerindian",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as American Indian."
+        },
+        {
+          "name": "asian",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as Asian."
+        },
+        {
+          "name": "multiracial",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as multiracial."
+        },
+        {
+          "name": "hispanic",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as Hispanic."
+        },
+        {
+          "name": "county id_2",
+          "type": "INT",
+          "description": "Identifier assigned to a county."
+        },
+        {
+          "name": "name_left_2",
+          "type": "VARCHAR(15)",
+          "description": "Name of the county."
+        },
+        {
+          "name": "population_2",
+          "type": "INT",
+          "description": "Population of the county."
+        },
+        {
+          "name": "police officers_2",
+          "type": "INT",
+          "description": "Number of police officers serving the county."
+        },
+        {
+          "name": "residents per officer_2",
+          "type": "INT",
+          "description": "Number of county residents per police officer."
+        },
+        {
+          "name": "case burden_2",
+          "type": "INT",
+          "description": "Case burden recorded for the county."
+        },
+        {
+          "name": "crime rate_2",
+          "type": "DOUBLE",
+          "description": "Crime rate recorded for the county."
+        },
+        {
+          "name": "police force_2",
+          "type": "VARCHAR(28)",
+          "description": "Name of the police force serving the county."
+        },
+        {
+          "name": "location_2",
+          "type": "VARCHAR(5)",
+          "description": "Geographic region associated with the county."
+        },
+        {
+          "name": "name_right_2",
+          "type": "VARCHAR(12)",
+          "description": "Name of the city."
+        },
+        {
+          "name": "white_2",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as White."
+        },
+        {
+          "name": "black_2",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as Black."
+        },
+        {
+          "name": "amerindian_2",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as American Indian."
+        },
+        {
+          "name": "asian_2",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as Asian."
+        },
+        {
+          "name": "multiracial_2",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as multiracial."
+        },
+        {
+          "name": "hispanic_2",
+          "type": "DOUBLE",
+          "description": "Percentage of the city's population identified as Hispanic."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "City identifier in the following observation when observations are ordered by city identifier ascending; null for the final observation."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "cacc6d4336ef03291620b37e210441246313f7101d731d44a26ff47c8842f3b8"
+      }
+    }
+  ]
+}

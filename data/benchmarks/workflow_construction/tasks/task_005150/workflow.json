@@ -1,0 +1,1042 @@
+{
+  "node": [
+    {
+      "node_id": "input_62964946_0",
+      "node_name": "input_62964946_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_05150_0`"
+      }
+    },
+    {
+      "node_id": "input_e80e6814_0",
+      "node_name": "input_e80e6814_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"ocd_prop_id\", \"calaccess_prop_id\", \"ccdc_prop_id\", \"prop_name\", \"ccdc_committee_id\", \"calaccess_committee_id\", \"committee_name\", \"committee_position\" FROM \"full_source_05150_1\" ORDER BY array_position(ARRAY[382,383,384,385,386,387,388,389,390,391,392,396,393,394,395,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483]::bigint[], \"ccdc_committee_id\"::bigint)"
+      }
+    },
+    {
+      "node_id": "input_5745cd34_0",
+      "node_name": "input_5745cd34_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_03.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "calaccess_prop_id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "ccdc_prop_id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "prop_name",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "ccdc_committee_id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "calaccess_committee_id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "committee_name",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "committee_position",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_62964946_0",
+      "node_name": "branch_62964946_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "calaccess_committee_id",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_62964946_1",
+      "node_name": "branch_62964946_1",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "ocd_prop_id"
+            },
+            {
+              "name": "committee_position"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "calaccess_committee_id",
+              "subject": "calaccess_committee_id",
+              "type": "AVERAGE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_62964946_2",
+      "node_name": "branch_62964946_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_62964946_3",
+      "node_name": "branch_62964946_3",
+      "operation_id": "denormaliser",
+      "operation_name": "Denormaliser",
+      "params": {
+        "key_field": "committee_position",
+        "group": {
+          "field": [
+            {
+              "name": "ocd_prop_id"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "target_name": "OPPOSE",
+              "key_value": "OPPOSE",
+              "field_name": "calaccess_committee_id",
+              "target_type": "Number",
+              "target_format": null,
+              "target_length": -1,
+              "target_precision": -1,
+              "target_decimal_symbol": null,
+              "target_grouping_symbol": null,
+              "target_currency_symbol": null,
+              "target_null_string": null,
+              "target_aggregation_type": "-"
+            },
+            {
+              "target_name": "SUPPORT",
+              "key_value": "SUPPORT",
+              "field_name": "calaccess_committee_id",
+              "target_type": "Number",
+              "target_format": null,
+              "target_length": -1,
+              "target_precision": -1,
+              "target_decimal_symbol": null,
+              "target_grouping_symbol": null,
+              "target_currency_symbol": null,
+              "target_null_string": null,
+              "target_aggregation_type": "-"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_62964946_4",
+      "node_name": "branch_62964946_4",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OPPOSE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SUPPORT",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_e80e6814_0",
+      "node_name": "branch_e80e6814_0",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "ocd_prop_id"
+            },
+            {
+              "name": "committee_position"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "calaccess_committee_id",
+              "subject": "calaccess_committee_id",
+              "type": "MAX"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_e80e6814_1",
+      "node_name": "branch_e80e6814_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_e80e6814_2",
+      "node_name": "branch_e80e6814_2",
+      "operation_id": "denormaliser",
+      "operation_name": "Denormaliser",
+      "params": {
+        "key_field": "committee_position",
+        "group": {
+          "field": [
+            {
+              "name": "ocd_prop_id"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "target_name": "OPPOSE",
+              "key_value": "OPPOSE",
+              "field_name": "calaccess_committee_id",
+              "target_type": "Integer",
+              "target_format": null,
+              "target_length": -1,
+              "target_precision": -1,
+              "target_decimal_symbol": null,
+              "target_grouping_symbol": null,
+              "target_currency_symbol": null,
+              "target_null_string": null,
+              "target_aggregation_type": "-"
+            },
+            {
+              "target_name": "SUPPORT",
+              "key_value": "SUPPORT",
+              "field_name": "calaccess_committee_id",
+              "target_type": "Integer",
+              "target_format": null,
+              "target_length": -1,
+              "target_precision": -1,
+              "target_decimal_symbol": null,
+              "target_grouping_symbol": null,
+              "target_currency_symbol": null,
+              "target_null_string": null,
+              "target_aggregation_type": "-"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_e80e6814_3",
+      "node_name": "branch_e80e6814_3",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "OPPOSE",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_e80e6814_4",
+      "node_name": "branch_e80e6814_4",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OPPOSE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SUPPORT",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_5745cd34_0",
+      "node_name": "branch_5745cd34_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "ccdc_committee_id",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "calaccess_committee_id",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "rename": "__pbf_r1_084e9856",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OPPOSE",
+              "rename": "__pbf_r1_22bc904b",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SUPPORT",
+              "rename": "__pbf_r1_c273917f",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_084e9856",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "ocd_prop_id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_084e9856"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OPPOSE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SUPPORT",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_22bc904b",
+              "rename": "OPPOSE_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_c273917f",
+              "rename": "SUPPORT_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "rename": "__pbf_r2_ff0c568a",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "calaccess_prop_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "ccdc_prop_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "prop_name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "ccdc_committee_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "calaccess_committee_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "committee_name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "committee_position",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r2_ff0c568a",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            "ocd_prop_id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r2_ff0c568a"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OPPOSE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SUPPORT",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OPPOSE_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SUPPORT_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "calaccess_prop_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "ccdc_prop_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "prop_name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "ccdc_committee_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "calaccess_committee_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "committee_name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "committee_position",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "concatfields",
+      "operation_name": "ConcatFields",
+      "params": {
+        "ConcatFields": {
+          "targetFieldName": "etl_derived_value",
+          "targetFieldLength": -1
+        },
+        "separator": "|",
+        "enclosure": "",
+        "fields": {
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": null,
+              "trim_type": "none"
+            },
+            {
+              "name": "prop_name",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": null,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ocd_prop_id",
+              "rename": "`ocd_prop_id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OPPOSE",
+              "rename": "`OPPOSE`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SUPPORT",
+              "rename": "`SUPPORT`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OPPOSE_2",
+              "rename": "`OPPOSE_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SUPPORT_2",
+              "rename": "`SUPPORT_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "calaccess_prop_id",
+              "rename": "`calaccess_prop_id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "ccdc_prop_id",
+              "rename": "`ccdc_prop_id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "prop_name",
+              "rename": "`prop_name`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "ccdc_committee_id",
+              "rename": "`ccdc_committee_id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "calaccess_committee_id",
+              "rename": "`calaccess_committee_id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "committee_name",
+              "rename": "`committee_name`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "committee_position",
+              "rename": "`committee_position`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_05150"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_62964946_0",
+      "target_node_id": "branch_62964946_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "branch_62964946_0",
+      "target_node_id": "branch_62964946_1"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "branch_62964946_1",
+      "target_node_id": "branch_62964946_2"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_62964946_2",
+      "target_node_id": "branch_62964946_3"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_62964946_3",
+      "target_node_id": "branch_62964946_4"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "input_e80e6814_0",
+      "target_node_id": "branch_e80e6814_0"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_e80e6814_0",
+      "target_node_id": "branch_e80e6814_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_e80e6814_1",
+      "target_node_id": "branch_e80e6814_2"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_e80e6814_2",
+      "target_node_id": "branch_e80e6814_3"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_e80e6814_3",
+      "target_node_id": "branch_e80e6814_4"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "input_5745cd34_0",
+      "target_node_id": "branch_5745cd34_0"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "branch_e80e6814_4",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "branch_62964946_4",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "branch_5745cd34_0",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "project_1",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "project_2",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e26",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

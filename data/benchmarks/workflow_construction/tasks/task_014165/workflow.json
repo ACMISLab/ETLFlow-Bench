@@ -1,0 +1,152 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "test",
+        "sql": "SELECT * FROM `source_20000190_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "movie_title",
+              "rename": "film name",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fb_like_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fb_like_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fb_like_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "film name",
+              "rename": "`film name`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_1",
+              "rename": "`actor_1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_2",
+              "rename": "`actor_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_3",
+              "rename": "`actor_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fb_like_1",
+              "rename": "`fb_like_1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fb_like_2",
+              "rename": "`fb_like_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fb_like_3",
+              "rename": "`fb_like_3`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "test",
+        "schema": "",
+        "table": "target_20000190"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "source_node_id": "branch_original_0",
+      "target_node_id": "chain_project",
+      "edge_id": "e1"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e2"
+    }
+  ]
+}

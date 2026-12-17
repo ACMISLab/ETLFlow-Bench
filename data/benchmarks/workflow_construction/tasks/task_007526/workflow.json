@@ -1,0 +1,801 @@
+{
+  "node": [
+    {
+      "node_id": "input_a4d1980e_0",
+      "node_name": "input_a4d1980e_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_01.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "Volume",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Volume",
+              "repeat": false
+            },
+            {
+              "name": "Release Date",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Release Date']",
+              "repeat": false
+            },
+            {
+              "name": "Season/Box Set",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Season/Box Set']",
+              "repeat": false
+            },
+            {
+              "name": "Episodes",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Episodes",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_d7087c66_0",
+      "node_name": "input_d7087c66_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_07526_1`"
+      }
+    },
+    {
+      "node_id": "input_38915a60_0",
+      "node_name": "input_38915a60_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"Volume\", \"Release Date\", \"Season/Box Set\", \"Episodes\" FROM \"full_source_07526_2\""
+      }
+    },
+    {
+      "node_id": "branch_a4d1980e_0",
+      "node_name": "branch_a4d1980e_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Release Date",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_a4d1980e_1",
+      "node_name": "branch_a4d1980e_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Release Date",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_a4d1980e_2",
+      "node_name": "branch_a4d1980e_2",
+      "operation_id": "groupby",
+      "operation_name": "GroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "Release Date"
+            }
+          ]
+        },
+        "all_rows": false,
+        "fields": {
+          "field": [
+            {
+              "aggregate": "Season/Box Set",
+              "subject": "Season/Box Set",
+              "type": "COUNT_ALL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_d7087c66_0",
+      "node_name": "branch_d7087c66_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Episodes",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_38915a60_0",
+      "node_name": "branch_38915a60_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Volume",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Release Date",
+              "rename": "Launch Date",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Season/Box Set",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Episodes",
+              "rename": "Installments",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Volume",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Release Date",
+              "rename": "__pbf_r1_8fb48b3a",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Season/Box Set",
+              "rename": "__pbf_r1_5d4494c3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Episodes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Release Date",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_8fb48b3a",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "Release Date"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_8fb48b3a"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Release Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Season/Box Set",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Volume",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_5d4494c3",
+              "rename": "Season/Box Set_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Episodes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Volume",
+              "rename": "__pbf_r2_8b8484d7",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Launch Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Season/Box Set",
+              "rename": "__pbf_r2_331530fd",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Installments",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_nonnull_2",
+      "node_name": "left_nonnull_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Volume",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "right_nonnull_2",
+      "node_name": "right_nonnull_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__pbf_r2_8b8484d7",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Volume",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r2_8b8484d7",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            "Volume"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r2_8b8484d7"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Release Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Season/Box Set",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Volume",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Season/Box Set_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Episodes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Launch Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_331530fd",
+              "rename": "Season/Box Set_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Installments",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "concatfields",
+      "operation_name": "ConcatFields",
+      "params": {
+        "ConcatFields": {
+          "targetFieldName": "etl_derived_value",
+          "targetFieldLength": -1
+        },
+        "separator": "|",
+        "enclosure": "",
+        "fields": {
+          "field": [
+            {
+              "name": "Release Date",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": null,
+              "trim_type": "none"
+            },
+            {
+              "name": "Volume",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": null,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Release Date",
+              "rename": "`Release Date`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Season/Box Set",
+              "rename": "`Season/Box Set`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Volume",
+              "rename": "`Volume`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Season/Box Set_2",
+              "rename": "`Season/Box Set_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Episodes",
+              "rename": "`Episodes`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Launch Date",
+              "rename": "`Launch Date`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Season/Box Set_3",
+              "rename": "`Season/Box Set_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Installments",
+              "rename": "`Installments`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_07526"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_a4d1980e_0",
+      "target_node_id": "branch_a4d1980e_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "branch_a4d1980e_0",
+      "target_node_id": "branch_a4d1980e_1"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "branch_a4d1980e_1",
+      "target_node_id": "branch_a4d1980e_2"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "input_d7087c66_0",
+      "target_node_id": "branch_d7087c66_0"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "input_38915a60_0",
+      "target_node_id": "branch_38915a60_0"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_d7087c66_0",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_a4d1980e_2",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "branch_38915a60_0",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "project_1",
+      "target_node_id": "left_nonnull_2"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_nonnull_2"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "left_nonnull_2",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "right_nonnull_2",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "project_2",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

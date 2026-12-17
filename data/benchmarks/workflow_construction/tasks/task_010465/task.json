@@ -1,0 +1,97 @@
+{
+  "task_id": "task_010465",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "company id",
+          "type": "INT"
+        },
+        {
+          "name": "company type",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "company name",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "company address",
+          "type": "VARCHAR(30)"
+        },
+        {
+          "name": "other company details",
+          "type": "VARCHAR(21)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "abcfb2bf4a3fd9803eb115634ed768971443887ebf1ba2515c6fef3fc8fd0b43"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "maintenance contract id",
+          "type": "INT"
+        },
+        {
+          "name": "maintenance contract company id",
+          "type": "INT"
+        },
+        {
+          "name": "contract start date",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "contract end date",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "other contract details",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "e86920c81cb3f64dae139926053b248c731534b2d7cc4a67bacc3b5850adcaf7"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "other company details",
+          "type": "VARCHAR(12)",
+          "description": "Non-null company-detail category identifying the maintenance-contract summary; only categories whose minimum company identifier is 14 qualify."
+        },
+        {
+          "name": "maintenance contract company id",
+          "type": "INT",
+          "description": "Minimum company identifier associated with the detail category."
+        },
+        {
+          "name": "maintenance contract id",
+          "type": "INT",
+          "description": "Number of non-null maintenance-contract identifiers in the company-detail category; each comma-delimited company-name component counts as a separate observation."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "897e001ac0e05d5720c899f2ec126171ece7f195adc882ca9f209383f6d08311"
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "task_023657",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "DATE",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "SPY",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "JPM",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "AAPL",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "GLD",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "IBM",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "TWTR",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "NFLX",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 10,
+        "sha256": "a1b630b3edddc634a8587d66be6e38532585f203fc90d821264b902e68c9ef4b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "DATE",
+          "type": "VARCHAR(8)",
+          "description": "Non-null market-observation date, formatted as M/D/YYYY."
+        },
+        {
+          "name": "SPY",
+          "type": "DOUBLE",
+          "description": "Minimum reported SPY price for the date, in U.S. dollars; only date-level minima exactly equal to 108.27 qualify, with identical date-and-price summaries represented once."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "1d0201329ad0514aca5feeb1c77ff4af88a1eae08fc649be020de8518610c37d"
+      }
+    }
+  ]
+}

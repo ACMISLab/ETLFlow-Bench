@@ -1,0 +1,128 @@
+{
+  "task_id": "task_015859",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "74bb99bdfa91c569efa18e49c6170eab224c8f80e231d8001e0d9bf0f49d25b3"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "fifteen",
+          "type": "INT",
+          "description": "Prime at position 15 within a block of consecutive prime numbers; the two smallest distinct eligible position-15 primes at or above 257 are included."
+        },
+        {
+          "name": "parameter",
+          "type": "INT",
+          "description": "Prime-position label represented by amount, fixed by definition as 4."
+        },
+        {
+          "name": "amount",
+          "type": "INT",
+          "description": "Prime at position 4 within the same block of consecutive prime numbers."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "a1de472513aeec4f2850793c215a345e7668a6d6acebeb5f76ceb9cefc0196b8"
+      }
+    }
+  ]
+}

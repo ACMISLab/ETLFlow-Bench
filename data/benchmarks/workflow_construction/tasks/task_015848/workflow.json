@@ -1,0 +1,599 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot",
+        "sql": "SELECT * FROM `source_220002751_0`"
+      }
+    },
+    {
+      "node_id": "input_1",
+      "node_name": "input_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot",
+        "sql": "SELECT * FROM `source_220002751_1`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "staff id",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [
+            {
+              "name": "staff id",
+              "rename": "__staff_id_right",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__staff_id_right",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "RIGHT OUTER",
+        "transform1": "branch_original_0",
+        "transform2": "branch_original_2",
+        "keys_1": {
+          "key": [
+            "staff id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__staff_id_right"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_4",
+      "node_name": "branch_original_4",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__staff_id_right",
+              "rename": "staff id",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gender",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "first name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "last name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "email address",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "phone number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "complaint id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "product id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "complaint outcome code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "complaint status code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "complaint type code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date complaint raised",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date complaint closed",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_5",
+      "node_name": "branch_original_5",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "complaint status code"
+            },
+            {
+              "name": "complaint outcome code"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "complaint id",
+              "subject": "complaint id",
+              "type": "MIN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_6",
+      "node_name": "branch_original_6",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "complaint status code",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "complaint outcome code",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_7",
+      "node_name": "branch_original_7",
+      "operation_id": "denormaliser",
+      "operation_name": "Denormaliser",
+      "params": {
+        "key_field": "complaint outcome code",
+        "group": {
+          "field": [
+            {
+              "name": "complaint status code"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "target_name": "OK",
+              "key_value": "OK",
+              "field_name": "complaint id",
+              "target_type": "Integer",
+              "target_format": null,
+              "target_length": -1,
+              "target_precision": -1,
+              "target_decimal_symbol": null,
+              "target_grouping_symbol": null,
+              "target_currency_symbol": null,
+              "target_null_string": null,
+              "target_aggregation_type": "-"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_8",
+      "node_name": "branch_original_8",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "OK",
+            "function": ">",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "2",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_9",
+      "node_name": "branch_original_9",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import java.util.LinkedHashMap;\nimport java.util.Map;\nimport org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    for (Object v : cache.values()) {\n      Object[] saved = (Object[]) v;\n      parrotEmitTypedRow(saved);\n    }\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n  }\n  java.util.List key = new java.util.ArrayList();\n  for (int i = 0; i < r.length; i++) {\n    key.add(r[i]);\n  }\n  cache.remove(key);\n  cache.put(key, (Object[]) r.clone());\n  return true;\n}\n\nprivate java.util.LinkedHashMap cache = new java.util.LinkedHashMap();\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_original_10",
+      "node_name": "branch_original_10",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__parrot_null_rank_13_0",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "OK",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "__parrot_null_rank_13_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "complaint status code",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_11",
+      "node_name": "branch_original_11",
+      "operation_id": "samples",
+      "operation_name": "SampleRows",
+      "params": {
+        "linesrange": "1",
+        "linenumfield": ""
+      }
+    },
+    {
+      "node_id": "parrot_pivot_nonempty_12",
+      "node_name": "parrot_pivot_nonempty_12",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  String[] names = new String[] {\"OK\"};\n  boolean keep = false;\n  for (int i = 0; i < names.length; i++) {\n    int index = getInputRowMeta().indexOfValue(names[i]);\n    if (index < 0) throw new org.apache.hop.core.exception.HopException(\"Missing pivot value field \" + names[i]);\n    if (r[index] != null) keep = true;\n  }\n  if (keep) parrotEmitTypedRow(r);\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "parrot_sort_nulls_13",
+      "node_name": "parrot_sort_nulls_13",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "clear_result_fields": false,
+        "fields": {
+          "field": [
+            {
+              "field_name": "__parrot_null_rank_13_0",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "__parrot_null_rank_13_1",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r=getRow();\n  if (r==null) { setOutputDone(); return false; }\n  Object[] out=java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  String[] keys=new String[] {\"OK\",\"complaint status code\"};\n  String[] ranks=new String[] {\"__parrot_null_rank_13_0\",\"__parrot_null_rank_13_1\"};\n  for (int i=0;i<keys.length;i++) {\n    int key=getInputRowMeta().indexOfValue(keys[i]);\n    int rank=data.outputRowMeta.indexOfValue(ranks[i]);\n    if (key<0 || rank<0) throw new org.apache.hop.core.exception.HopException(\"Missing original sort field\");\n    out[rank]=Long.valueOf(r[key]==null ? 1 : 0);\n  }\n  parrotEmitTypedRow(out);\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sort_nulls_remove_14",
+      "node_name": "parrot_sort_nulls_remove_14",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "complaint status code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OK",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "complaint status code",
+              "rename": "`complaint status code`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "OK",
+              "rename": "`OK`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot",
+        "schema": "",
+        "table": "target_220002751"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "input_1",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "edge_id": "e4",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "edge_id": "e5",
+      "source_node_id": "branch_original_3",
+      "target_node_id": "branch_original_4"
+    },
+    {
+      "edge_id": "e6",
+      "source_node_id": "branch_original_4",
+      "target_node_id": "branch_original_5"
+    },
+    {
+      "edge_id": "e7",
+      "source_node_id": "branch_original_5",
+      "target_node_id": "branch_original_6"
+    },
+    {
+      "edge_id": "e8",
+      "source_node_id": "branch_original_6",
+      "target_node_id": "branch_original_7"
+    },
+    {
+      "edge_id": "e9",
+      "source_node_id": "parrot_pivot_nonempty_12",
+      "target_node_id": "branch_original_8"
+    },
+    {
+      "edge_id": "e10",
+      "source_node_id": "branch_original_8",
+      "target_node_id": "branch_original_9"
+    },
+    {
+      "edge_id": "e11",
+      "source_node_id": "parrot_sort_nulls_13",
+      "target_node_id": "branch_original_10"
+    },
+    {
+      "edge_id": "e12",
+      "source_node_id": "parrot_sort_nulls_remove_14",
+      "target_node_id": "branch_original_11"
+    },
+    {
+      "source_node_id": "branch_original_7",
+      "target_node_id": "parrot_pivot_nonempty_12",
+      "edge_id": "e13"
+    },
+    {
+      "source_node_id": "branch_original_9",
+      "target_node_id": "parrot_sort_nulls_13",
+      "edge_id": "e14"
+    },
+    {
+      "source_node_id": "branch_original_10",
+      "target_node_id": "parrot_sort_nulls_remove_14",
+      "edge_id": "e15"
+    },
+    {
+      "source_node_id": "branch_original_11",
+      "target_node_id": "chain_project",
+      "edge_id": "e16"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e17"
+    }
+  ]
+}

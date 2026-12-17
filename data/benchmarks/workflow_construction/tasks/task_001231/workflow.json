@@ -1,0 +1,412 @@
+{
+  "node": [
+    {
+      "node_id": "input_ef77b731_0",
+      "node_name": "input_ef77b731_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_01.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "country",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "cpi",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_4f6388b6_0",
+      "node_name": "input_4f6388b6_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"country\", CAST(CASE WHEN CAST(\"cpi\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"cpi\" AS TEXT) || '.0' ELSE CAST(\"cpi\" AS TEXT) END AS NUMERIC) AS \"cpi\" FROM \"full_source_01231_1\""
+      }
+    },
+    {
+      "node_id": "branch_ef77b731_0",
+      "node_name": "branch_ef77b731_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "cpi",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_4f6388b6_0",
+      "node_name": "branch_4f6388b6_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_type": "TRANSFORM_CLASS",
+              "class_name": "Processor",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  boolean allNull = true;\n  for (int i = 0; i < r.length; i++) {\n    if (r[i] != null) { allNull = false; break; }\n  }\n  if (!allNull) {\n    putRow(data.outputRowMeta, r);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "country",
+              "rename": "__pbf_r1_ed8f5f1e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "cpi",
+              "rename": "__pbf_r1_92b0c69f",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "country",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_ed8f5f1e",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "country"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_ed8f5f1e"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "country",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "cpi",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_92b0c69f",
+              "rename": "cpi_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "switchcase",
+      "operation_name": "SwitchCase",
+      "params": {
+        "fieldname": "country",
+        "case_value_type": "String",
+        "default_target_transform": "enhancement_aux_false",
+        "cases": {
+          "case": [
+            {
+              "value": "Uruguay ",
+              "target_transform": "enhancement_aux_true"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_aux_true",
+      "node_name": "enhancement_aux_true",
+      "operation_id": "constant",
+      "operation_name": "Constant",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "etl_derived_value",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": "selected",
+              "set_empty_string": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_aux_false",
+      "node_name": "enhancement_aux_false",
+      "operation_id": "constant",
+      "operation_name": "Constant",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "etl_derived_value",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": "other",
+              "set_empty_string": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_aux_union",
+      "node_name": "enhancement_aux_union",
+      "operation_id": "append",
+      "operation_name": "Append",
+      "params": {
+        "head_name": "enhancement_aux_true",
+        "tail_name": "enhancement_aux_false"
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "country",
+              "rename": "`country`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "cpi",
+              "rename": "`cpi`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "cpi_2",
+              "rename": "`cpi_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_01231"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_ef77b731_0",
+      "target_node_id": "branch_ef77b731_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "input_4f6388b6_0",
+      "target_node_id": "branch_4f6388b6_0"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "branch_4f6388b6_0",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_ef77b731_0",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "project_1",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_aux_true"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_aux_false"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "enhancement_aux_true",
+      "target_node_id": "enhancement_aux_union"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "enhancement_aux_false",
+      "target_node_id": "enhancement_aux_union"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "enhancement_aux_union",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

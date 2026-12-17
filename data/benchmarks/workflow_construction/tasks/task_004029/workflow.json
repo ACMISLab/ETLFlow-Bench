@@ -1,0 +1,683 @@
+{
+  "node": [
+    {
+      "node_id": "input_5e61138b_0",
+      "node_name": "input_5e61138b_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"Statistics\", \"JAN\", \"OCT\", \"NOV\", \"DEC\", \"FEB\", \"MAR\", \"APR\", \"MAY\", \"JUN\", \"JUL\", \"AUG\", \"SEP\" FROM \"full_source_04029_0\""
+      }
+    },
+    {
+      "node_id": "input_f30022b3_0",
+      "node_name": "input_f30022b3_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_04029_1`"
+      }
+    },
+    {
+      "node_id": "branch_5e61138b_0",
+      "node_name": "branch_5e61138b_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.List rows = new java.util.ArrayList();\nprivate String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate boolean initialized = false;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    if (!initialized) { setOutputDone(); return false; }\n    int nMonths = inputFieldNames.length - 1;\n    for (int m = 0; m < nMonths; m++) {\n      Object[] out = new Object[6];\n      out[0] = inputFieldNames[m + 1];\n      for (int s = 0; s < rows.size(); s++) {\n        Object[] saved = (Object[]) rows.get(s);\n        out[s + 1] = saved[m + 1];\n      }\n      putRow(data.outputRowMeta, out);\n    }\n    setOutputDone();\n    return false;\n  }\n  if (!initialized) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n    initialized = true;\n  }\n  rows.add(java.util.Arrays.copyOf(r, r.length));\n  return true;\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "Statistics",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain (mm)",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain days",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Day Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Night Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Sunshine hours",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_5e61138b_1",
+      "node_name": "branch_5e61138b_1",
+      "operation_id": "normaliser",
+      "operation_name": "Normaliser",
+      "params": {
+        "typefield": "variable",
+        "fields": {
+          "field": [
+            {
+              "name": "Rain days",
+              "value": "Rain days",
+              "norm": "value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_5e61138b_2",
+      "node_name": "branch_5e61138b_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "variable",
+              "rename": "",
+              "type": "String",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_5e61138b_3",
+      "node_name": "branch_5e61138b_3",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "value",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_f30022b3_0",
+      "node_name": "branch_f30022b3_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.List rows = new java.util.ArrayList();\nprivate String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate boolean initialized = false;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    if (!initialized) { setOutputDone(); return false; }\n    int nMonths = inputFieldNames.length - 1;\n    for (int m = 0; m < nMonths; m++) {\n      Object[] out = new Object[6];\n      out[0] = inputFieldNames[m + 1];\n      for (int s = 0; s < rows.size(); s++) {\n        Object[] saved = (Object[]) rows.get(s);\n        out[s + 1] = saved[m + 1];\n      }\n      putRow(data.outputRowMeta, out);\n    }\n    setOutputDone();\n    return false;\n  }\n  if (!initialized) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n    initialized = true;\n  }\n  rows.add(java.util.Arrays.copyOf(r, r.length));\n  return true;\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "Statistics",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain (mm)",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain days",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Day Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Night Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Sunshine hours",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Statistics",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "__pbf_r1_21711f15",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp",
+              "rename": "__pbf_r1_108453b1",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_1",
+      "node_name": "left_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Night Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "__etl_numeric_left_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_left_1",
+              "rename": "__etl_numeric_left_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_1",
+      "node_name": "right_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Statistics",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_21711f15",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_108453b1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_21711f15",
+              "rename": "__etl_numeric_right_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_right_1",
+              "rename": "__etl_numeric_right_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_1"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_1"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Night Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Statistics",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_108453b1",
+              "rename": "Night Temp_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "calculator",
+      "operation_name": "Calculator",
+      "params": {
+        "calculation": [
+          {
+            "field_name": "etl_derived_value",
+            "calc_type": "A + B",
+            "field_a": "Night Temp",
+            "field_b": "Night Temp",
+            "field_c": null,
+            "value_type": "Integer",
+            "value_length": -1,
+            "value_precision": -1,
+            "remove": false,
+            "conversion_mask": null,
+            "decimal_symbol": null,
+            "grouping_symbol": null,
+            "currency_symbol": null
+          }
+        ]
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Night Temp",
+              "rename": "`Night Temp`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "`Rain (mm)`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "`variable`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "`value`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Statistics",
+              "rename": "`Statistics`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days",
+              "rename": "`Rain days`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "`Day Temp`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp_2",
+              "rename": "`Night Temp_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours",
+              "rename": "`Sunshine hours`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_04029"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_5e61138b_0",
+      "target_node_id": "branch_5e61138b_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "branch_5e61138b_0",
+      "target_node_id": "branch_5e61138b_1"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "branch_5e61138b_1",
+      "target_node_id": "branch_5e61138b_2"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_5e61138b_2",
+      "target_node_id": "branch_5e61138b_3"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "input_f30022b3_0",
+      "target_node_id": "branch_f30022b3_0"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_f30022b3_0",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_5e61138b_3",
+      "target_node_id": "left_key_type_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_key_type_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "left_key_type_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "right_key_type_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "project_1",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

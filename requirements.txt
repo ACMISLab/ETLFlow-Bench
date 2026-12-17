@@ -1,0 +1,14 @@
+# Model and local execution clients
+openai>=1.68
+requests>=2.31
+urllib3>=2
+sqlglot>=30
+
+# Native data sources
+PyMySQL>=1.1
+psycopg[binary]>=3.1
+pymongo>=4
+
+# Experiment figures
+matplotlib>=3.10
+numpy>=1.26

@@ -1,0 +1,204 @@
+{
+  "task_id": "task_005830",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "movie_title",
+          "type": "VARCHAR(86)"
+        },
+        {
+          "name": "actor_1",
+          "type": "TEXT"
+        },
+        {
+          "name": "actor_2",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "actor_3",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "actor_facebook_likes_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "actor_facebook_likes_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "actor_facebook_likes_3",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 4916,
+        "sha256": "e833691271b127ae79c05dd29ea07609ae3e0f286f59f3217d4585bb92b42f0b"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "movie_title",
+          "type": "VARCHAR(86)"
+        },
+        {
+          "name": "actor_1",
+          "type": "VARCHAR(27)"
+        },
+        {
+          "name": "actor_2",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "actor_3",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "fb_like_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "fb_like_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "fb_like_3",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 4916,
+        "sha256": "0ece02ff04310450e37f5a17f43b3b4a150aa45101c1333f743c45f9928c4880"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "movie_title",
+          "type": "VARCHAR(86)"
+        },
+        {
+          "name": "actor_1",
+          "type": "VARCHAR(27)"
+        },
+        {
+          "name": "actor_2",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "actor_3",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "actor_facebook_likes_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "actor_facebook_likes_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "actor_facebook_likes_3",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 4916,
+        "sha256": "ce3768005b5d2fd2d323c4137ee87d53fd5b37ff6b8498b0256b94844b383275"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "movie_title",
+          "type": "VARCHAR(86)",
+          "description": "Movie title identifying the cast profile; identical complete cast profiles are represented once, and observations with both a missing title and missing actor-attribute value are excluded. Every cast profile and cast-attribute observation in the row concerns this movie."
+        },
+        {
+          "name": "var",
+          "type": "VARCHAR(16)",
+          "description": "Actor-attribute designation: a cast position for a name observation or facebook_likes followed by an underscore and cast position for a popularity observation."
+        },
+        {
+          "name": "actor",
+          "type": "VARCHAR(29)",
+          "description": "Actor name for a cast-position designation, or the actor's Facebook like count for a popularity designation, expressed as text; may be null for a separate popularity observation."
+        },
+        {
+          "name": "actor_facebook_likes",
+          "type": "DOUBLE",
+          "description": "Facebook like count for a popularity observation at the designated cast position; null for other actor-attribute observations."
+        },
+        {
+          "name": "var_2",
+          "type": "INT",
+          "description": "Cast position of the associated actor-name observation; only positions below 2 qualify."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(5)",
+          "description": "Business attribute label actor, indicating that the associated value is an actor name."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(27)",
+          "description": "Actor name for the associated movie and qualifying cast position."
+        },
+        {
+          "name": "actor_1",
+          "type": "VARCHAR(27)",
+          "description": "Actor listed in cast position 1."
+        },
+        {
+          "name": "actor_2",
+          "type": "VARCHAR(28)",
+          "description": "Actor listed in cast position 2."
+        },
+        {
+          "name": "actor_3",
+          "type": "VARCHAR(29)",
+          "description": "Actor listed in cast position 3."
+        },
+        {
+          "name": "actor_facebook_likes_1",
+          "type": "DOUBLE",
+          "description": "Facebook like count associated with the actor listed in cast position 1. This like-count role is for the cast member identified by actor_1."
+        },
+        {
+          "name": "actor_facebook_likes_2",
+          "type": "DOUBLE",
+          "description": "Facebook like count associated with the actor listed in cast position 2. This like-count role is for the cast member identified by actor_2."
+        },
+        {
+          "name": "actor_facebook_likes_3",
+          "type": "DOUBLE",
+          "description": "Facebook like count associated with the actor listed in cast position 3. This like-count role is for the cast member identified by actor_3."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "c03287914fd41e69000c777019d7db686ebee526928aa56a769dc426bd69bfc1"
+      }
+    }
+  ]
+}

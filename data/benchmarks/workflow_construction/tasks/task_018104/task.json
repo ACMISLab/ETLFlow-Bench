@@ -1,0 +1,224 @@
+{
+  "task_id": "task_018104",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 52,
+        "sha256": "878d36f574c7ac430be61662f82540b50ddf3b924c0b2806af63577dd8c990d4"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(12)",
+          "description": "非空州或地区名称；每个地区一行。范围为2020年标准误合计最高的十个地区中、2017年收入中位数最大值不超过67375的地区；标准误合计并列时州或地区名称升序者优先。"
+        },
+        {
+          "name": "Average earnings in 2017",
+          "type": "INT",
+          "description": "该州或地区2017年已报告收入中位数的最大值，须不超过67375；并非均值；单位为美元。"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT",
+          "description": "该州或地区2020年已报告标准误数值的合计；重复观察分别计入，全部缺失时为0；单位为美元。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "7e2cce44d6fab5a6d487f58bb58ed54c112004a459e297b1d873130be4957cab"
+      }
+    }
+  ]
+}

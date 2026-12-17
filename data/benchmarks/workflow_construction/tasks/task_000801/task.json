@@ -1,0 +1,78 @@
+{
+  "task_id": "task_000801",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 177,
+        "sha256": "93f306efa15103b54ef7437fc44142825c5220875c1218f94b8bb2daee40b5f3"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "eb04a9a5cee6bec9eb96f548aef3492615a4510816f80effa73bb5b7777fdf33"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Batter credited with the batting record. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "total_runs",
+          "type": "INT",
+          "description": "Runs credited to the batter in the match or innings."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Number of non-null batting-run observations recorded for the batter. Each qualifying non-null measure observation contributes one, including an observation whose reported value is zero."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Number of characters in batsman."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "952c13438a88db604e854f6463f89b919bcd4b57095508511fe3a7c31381f936"
+      }
+    }
+  ]
+}

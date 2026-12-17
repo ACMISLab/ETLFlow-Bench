@@ -1,0 +1,129 @@
+{
+  "task_id": "task_014849",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "74bb99bdfa91c569efa18e49c6170eab224c8f80e231d8001e0d9bf0f49d25b3"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "20",
+          "type": "INT",
+          "description": "Number of non-null position-20 observations within the ordinal range."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(10)",
+          "description": "Measure designation: 12 for the maximum position-12 value, or Unnamed: 0 for its ordinal-range label."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(8)",
+          "description": "Maximum position-12 value or ordinal-range label according to the measure designation, represented as text; missing numeric values are excluded from the maximum."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "6873fd070ed8c4a96bbbdd5192f00897b9e9b43b189774ec07c90096b048a3a0"
+      }
+    }
+  ],
+  "preserve_mysql_varchar": true
+}

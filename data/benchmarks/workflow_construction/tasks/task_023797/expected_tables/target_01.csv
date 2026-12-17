@@ -1,0 +1,937 @@
+State,var,Median income,Median,Standard,Standard error
+Alabama,1999,56496,,,1853
+Alaska,1999,80099,,,3469
+Arizona,1999,57655,,,1766
+Arkansas,1999,46258,,,1599
+California,1999,67994,,,1096
+Colorado,1999,75082,,,2311
+Connecticut,1999,78847,,,3578
+Delaware,1999,72668,,,3555
+District of Columbia,1999,60266,,,2492
+Florida,1999,55841,,,977
+Georgia,1999,61442,,,2112
+Hawaii,1999,69358,,,2855
+Idaho,1999,55793,,,2202
+Illinois,1999,72204,,,1602
+Indiana,1999,63645,,,2679
+Iowa,1999,64050,,,1761
+Kansas,1999,58205,,,3238
+Kentucky,1999,52579,,,2313
+Louisiana,1999,50890,,,1939
+Maine,1999,60565,,,2056
+Maryland,1999,81360,,,3455
+Massachusetts,1999,68580,,,3153
+Michigan,1999,71828,,,1599
+Minnesota,1999,73307,,,2380
+Mississippi,1999,50616,,,2194
+Missouri,1999,64494,,,1856
+Montana,1999,48372,,,1505
+Nebraska,1999,60197,,,2129
+Nevada,1999,64615,,,2749
+New Hampshire,1999,71775,,,3042
+New Jersey,1999,77509,,,2190
+New Mexico,1999,50765,,,2721
+New York,1999,62321,,,1370
+North Carolina,1999,58059,,,1496
+North Dakota,1999,50904,,,2155
+Ohio,1999,61542,,,1541
+Oklahoma,1999,50935,,,2324
+Oregon,1999,63303,,,1951
+Pennsylvania,1999,58844,,,1778
+Rhode Island,1999,66576,,,3086
+South Carolina,1999,56825,,,2693
+South Dakota,1999,55837,,,1471
+Tennessee,1999,56918,,,2042
+Texas,1999,60294,,,1590
+United States,1999,63423,,,296
+Utah,1999,71767,,,2517
+Vermont,1999,64807,,,2193
+Virginia,1999,71211,,,2758
+Washington,1999,70868,,,3242
+West Virginia,1999,45658,,,1791
+Wisconsin,1999,71170,,,2927
+Wyoming,1999,58050,,,2003
+Alabama,2000,53395,,,1616
+Alaska,2000,79657,,,1747
+Arizona,2000,59966,,,1824
+Arkansas,2000,44763,,,1164
+California,2000,70566,,,1034
+Colorado,2000,72713,,,1865
+Connecticut,2000,75625,,,2045
+Delaware,2000,75916,,,2273
+District of Columbia,2000,62135,,,1616
+Florida,2000,58568,,,1120
+Georgia,2000,63158,,,1253
+Hawaii,2000,77696,,,1798
+Idaho,2000,56692,,,1797
+Illinois,2000,69433,,,1456
+Indiana,2000,61596,,,1023
+Iowa,2000,61786,,,1222
+Kansas,2000,61889,,,1761
+Kentucky,2000,54663,,,1278
+Louisiana,2000,46302,,,1248
+Maine,2000,56172,,,1286
+Maryland,2000,82201,,,2110
+Massachusetts,2000,70472,,,2045
+Michigan,2000,68601,,,1651
+Minnesota,2000,81773,,,2567
+Mississippi,2000,51699,,,2041
+Missouri,2000,67975,,,1789
+Montana,2000,49405,,,1509
+Nebraska,2000,62930,,,1534
+Nevada,2000,68972,,,1524
+New Hampshire,2000,76762,,,1874
+New Jersey,2000,75976,,,1494
+New Mexico,2000,52896,,,1881
+New York,2000,61414,,,876
+North Carolina,2000,57756,,,1215
+North Dakota,2000,54257,,,1605
+Ohio,2000,64757,,,1103
+Oklahoma,2000,48885,,,1069
+Oregon,2000,64059,,,1411
+Pennsylvania,2000,63573,,,1061
+Rhode Island,2000,63604,,,1534
+South Carolina,2000,56630,,,1412
+South Dakota,2000,54979,,,1036
+Tennessee,2000,51393,,,1402
+Texas,2000,58196,,,1183
+United States,2000,63292,,,199
+Utah,2000,71673,,,1569
+Vermont,2000,59681,,,1388
+Virginia,2000,71090,,,1605
+Washington,2000,64099,,,1825
+West Virginia,2000,44332,,,972
+Wisconsin,2000,67962,,,1435
+Wyoming,2000,59733,,,1592
+Alabama,2001,51530,,,1474
+Alaska,2001,84071,,,2949
+Arizona,2001,62587,,,2112
+Arkansas,2001,48861,,,1677
+California,2001,69267,,,1065
+Colorado,2001,72396,,,1744
+Connecticut,2001,78185,,,1817
+Delaware,2001,72696,,,2151
+District of Columbia,2001,60337,,,1499
+Florida,2001,53378,,,611
+Georgia,2001,62399,,,1573
+Hawaii,2001,69526,,,1841
+Idaho,2001,56046,,,1416
+Illinois,2001,67668,,,1288
+Indiana,2001,59179,,,1389
+Iowa,2001,60054,,,1661
+Kansas,2001,60697,,,1634
+Kentucky,2001,56333,,,1479
+Louisiana,2001,48836,,,1751
+Maine,2001,53658,,,1395
+Maryland,2001,78453,,,2421
+Massachusetts,2001,76581,,,2225
+Michigan,2001,66020,,,1272
+Minnesota,2001,77209,,,1662
+Mississippi,2001,44204,,,1738
+Missouri,2001,60586,,,1765
+Montana,2001,47084,,,1080
+Nebraska,2001,63916,,,1636
+Nevada,2001,66542,,,1656
+New Hampshire,2001,75230,,,1054
+New Jersey,2001,75875,,,1367
+New Mexico,2001,48546,,,1814
+New York,2001,61722,,,879
+North Carolina,2001,55930,,,1394
+North Dakota,2001,52458,,,1178
+Ohio,2001,61240,,,969
+Oklahoma,2001,52188,,,1011
+Oregon,2001,60489,,,1102
+Pennsylvania,2001,63752,,,1060
+Rhode Island,2001,67011,,,1681
+South Carolina,2001,55306,,,1499
+South Dakota,2001,58141,,,1255
+Tennessee,2001,52443,,,1159
+Texas,2001,59884,,,750
+United States,2001,61889,,,189
+Utah,2001,69384,,,2346
+Vermont,2001,59787,,,1384
+Virginia,2001,73633,,,1682
+Washington,2001,62273,,,1853
+West Virginia,2001,43488,,,988
+Wisconsin,2001,66459,,,1646
+Wyoming,2001,58212,,,1709
+Alabama,2002,54255,,,1532
+Alaska,2002,76145,,,1548
+Arizona,2002,57330,,,1447
+Arkansas,2002,46729,,,1123
+California,2002,68444,,,1105
+Colorado,2002,69681,,,2112
+Connecticut,2002,77029,,,1977
+Delaware,2002,71637,,,2431
+District of Columbia,2002,56372,,,1436
+Florida,2002,54863,,,1195
+Georgia,2002,61954,,,1597
+Hawaii,2002,68251,,,1978
+Idaho,2002,54417,,,1617
+Illinois,2002,61624,,,1235
+Indiana,2002,59225,,,1079
+Iowa,2002,59227,,,1662
+Kansas,2002,61493,,,1511
+Kentucky,2002,53042,,,1261
+Louisiana,2002,49068,,,1815
+Maine,2002,53173,,,1221
+Maryland,2002,81387,,,2210
+Massachusetts,2002,71933,,,1664
+Michigan,2002,61631,,,1609
+Minnesota,2002,78811,,,1726
+Mississippi,2002,44558,,,1105
+Missouri,2002,61719,,,1550
+Montana,2002,50262,,,1749
+Nebraska,2002,61748,,,1498
+Nevada,2002,64867,,,1675
+New Hampshire,2002,79820,,,1860
+New Jersey,2002,78733,,,2316
+New Mexico,2002,51159,,,1531
+New York,2002,60550,,,837
+North Carolina,2002,52686,,,1033
+North Dakota,2002,52231,,,1189
+Ohio,2002,61586,,,1121
+Oklahoma,2002,52603,,,884
+Oregon,2002,60314,,,1234
+Pennsylvania,2002,61318,,,1147
+Rhode Island,2002,61201,,,1262
+South Carolina,2002,54557,,,1766
+South Dakota,2002,54645,,,1375
+Tennessee,2002,53429,,,1603
+Texas,2002,57929,,,812
+United States,2002,61190,,,201
+Utah,2002,69056,,,1654
+Vermont,2002,62041,,,1198
+Virginia,2002,71610,,,1861
+Washington,2002,65192,,,1391
+West Virginia,2002,42361,,,1009
+Wisconsin,2002,66231,,,1365
+Wyoming,2002,57372,,,1408
+Alabama,2003,52560,,,2229
+Alaska,2003,73132,,,1384
+Arizona,2003,58077,,,2006
+Arkansas,2003,45149,,,1095
+California,2003,69553,,,1155
+Colorado,2003,70456,,,1634
+Connecticut,2003,77545,,,2202
+Delaware,2003,69156,,,1944
+District of Columbia,2003,63548,,,2001
+Florida,2003,54982,,,1071
+Georgia,2003,59872,,,1381
+Hawaii,2003,73128,,,1879
+Idaho,2003,59779,,,1385
+Illinois,2003,63702,,,1512
+Indiana,2003,59853,,,1353
+Iowa,2003,58385,,,1247
+Kansas,2003,62403,,,1871
+Kentucky,2003,52110,,,1209
+Louisiana,2003,47272,,,1556
+Maine,2003,52359,,,1333
+Maryland,2003,73805,,,1725
+Massachusetts,2003,71888,,,1344
+Michigan,2003,63517,,,1340
+Minnesota,2003,74523,,,1732
+Mississippi,2003,46173,,,1570
+Missouri,2003,61740,,,1234
+Montana,2003,48120,,,1505
+Nebraska,2003,62039,,,1843
+Nevada,2003,63746,,,2192
+New Hampshire,2003,78394,,,1840
+New Jersey,2003,79069,,,1443
+New Mexico,2003,49526,,,1611
+New York,2003,60366,,,1230
+North Carolina,2003,52593,,,1328
+North Dakota,2003,57011,,,1202
+Ohio,2003,61398,,,1312
+Oklahoma,2003,50651,,,1102
+Oregon,2003,58743,,,1361
+Pennsylvania,2003,60570,,,1098
+Rhode Island,2003,63079,,,1762
+South Carolina,2003,54286,,,1582
+South Dakota,2003,55758,,,1416
+Tennessee,2003,52938,,,1666
+Texas,2003,55404,,,1075
+United States,2003,61113,,,265
+Utah,2003,69518,,,1273
+Vermont,2003,61033,,,1378
+Virginia,2003,77288,,,2205
+Washington,2003,67025,,,1968
+West Virginia,2003,46222,,,1401
+Wisconsin,2003,65277,,,1380
+Wyoming,2003,60037,,,1411
+Alabama,2004,50317,,,1790
+Alaska,2004,75640,,,2845
+Arizona,2004,60231,,,1570
+Arkansas,2004,48057,,,1365
+California,2004,67616,,,907
+Colorado,2004,69902,,,2184
+Connecticut,2004,75691,,,2264
+Delaware,2004,66005,,,1952
+District of Columbia,2004,59688,,,2561
+Florida,2004,55683,,,868
+Georgia,2004,56299,,,849
+Hawaii,2004,77259,,,2322
+Idaho,2004,60934,,,1905
+Illinois,2004,63296,,,1131
+Indiana,2004,58147,,,1581
+Iowa,2004,59606,,,2089
+Kansas,2004,56412,,,2403
+Kentucky,2004,48917,,,1673
+Louisiana,2004,50042,,,1708
+Maine,2004,56773,,,1680
+Maryland,2004,78442,,,2324
+Massachusetts,2004,71458,,,2290
+Michigan,2004,58047,,,1179
+Minnesota,2004,77070,,,1470
+Mississippi,2004,47743,,,1555
+Missouri,2004,57883,,,1474
+Montana,2004,46645,,,974
+Nebraska,2004,60149,,,1830
+Nevada,2004,64844,,,1898
+New Hampshire,2004,78046,,,1819
+New Jersey,2004,75931,,,1762
+New Mexico,2004,54346,,,2176
+New York,2004,61334,,,1088
+North Carolina,2004,55275,,,1115
+North Dakota,2004,53876,,,1718
+Ohio,2004,59144,,,1342
+Oklahoma,2004,54418,,,1541
+Oregon,2004,56313,,,1444
+Pennsylvania,2004,60588,,,1427
+Rhode Island,2004,65848,,,2709
+South Carolina,2004,53150,,,1403
+South Dakota,2004,56468,,,1367
+Tennessee,2004,52299,,,1452
+Texas,2004,56867,,,754
+United States,2004,60901,,,269
+Utah,2004,69881,,,1273
+Vermont,2004,65016,,,1745
+Virginia,2004,70252,,,1533
+Washington,2004,68578,,,1467
+West Virginia,2004,45844,,,1611
+Wisconsin,2004,62822,,,1837
+Wyoming,2004,62362,,,1574
+Alabama,2005,49361,,,1614
+Alaska,2005,74262,,,1768
+Arizona,2005,60116,,,1689
+Arkansas,2005,48707,,,1739
+California,2005,68766,,,611
+Colorado,2005,67031,,,1710
+Connecticut,2005,75516,,,2170
+Delaware,2005,68075,,,1430
+District of Columbia,2005,59782,,,2879
+Florida,2005,57120,,,1076
+Georgia,2005,61021,,,1113
+Hawaii,2005,79171,,,1610
+Idaho,2005,58696,,,1666
+Illinois,2005,64306,,,1310
+Indiana,2005,56385,,,1462
+Iowa,2005,61784,,,1779
+Kansas,2005,55841,,,1309
+Kentucky,2005,48761,,,1193
+Louisiana,2005,49475,,,1723
+Maine,2005,58360,,,1904
+Maryland,2005,80401,,,1962
+Massachusetts,2005,74429,,,2331
+Michigan,2005,61031,,,1216
+Minnesota,2005,72035,,,1653
+Mississippi,2005,43681,,,1717
+Missouri,2005,57115,,,1314
+Montana,2005,49577,,,1543
+Nebraska,2005,63675,,,1923
+Nevada,2005,64055,,,2232
+New Hampshire,2005,75714,,,2692
+New Jersey,2005,84196,,,2999
+New Mexico,2005,51748,,,2259
+New York,2005,62682,,,1099
+North Carolina,2005,55879,,,1281
+North Dakota,2005,56060,,,1622
+Ohio,2005,58732,,,1390
+Oklahoma,2005,50018,,,1925
+Oregon,2005,58673,,,1848
+Pennsylvania,2005,61518,,,990
+Rhode Island,2005,65749,,,1935
+South Carolina,2005,53453,,,1600
+South Dakota,2005,57334,,,1819
+Tennessee,2005,52358,,,1582
+Texas,2005,55037,,,558
+United States,2005,61553,,,206
+Utah,2005,72829,,,1731
+Vermont,2005,67370,,,1739
+Virginia,2005,68977,,,1574
+Washington,2005,67293,,,1388
+West Virginia,2005,48424,,,1430
+Wisconsin,2005,59326,,,1565
+Wyoming,2005,59416,,,2004
+Alabama,2006,48843,,,1305
+Alaska,2006,72608,,,1924
+Arizona,2006,60046,,,1604
+Arkansas,2006,47691,,,987
+California,2006,71194,,,894
+Colorado,2006,71680,,,1961
+Connecticut,2006,80312,,,2782
+Delaware,2006,67486,,,2226
+District of Columbia,2006,62388,,,2161
+Florida,2006,58784,,,810
+Georgia,2006,63504,,,1557
+Hawaii,2006,77823,,,2022
+Idaho,2006,59475,,,1689
+Illinois,2006,62638,,,1502
+Indiana,2006,58437,,,1591
+Iowa,2006,61937,,,1919
+Kansas,2006,58624,,,1611
+Kentucky,2006,50816,,,1353
+Louisiana,2006,46959,,,1834
+Maine,2006,58740,,,2313
+Maryland,2006,81939,,,2060
+Massachusetts,2006,71208,,,2676
+Michigan,2006,62607,,,1243
+Minnesota,2006,72342,,,1568
+Mississippi,2006,44700,,,2037
+Missouri,2006,57372,,,1804
+Montana,2006,52901,,,897
+Nebraska,2006,61961,,,1918
+Nevada,2006,67285,,,1611
+New Hampshire,2006,79753,,,1903
+New Jersey,2006,87590,,,2547
+New Mexico,2006,51515,,,1618
+New York,2006,62060,,,1273
+North Carolina,2006,51217,,,1049
+North Dakota,2006,52826,,,1808
+Ohio,2006,59072,,,815
+Oklahoma,2006,49983,,,2055
+Oregon,2006,60605,,,1797
+Pennsylvania,2006,62388,,,1118
+Rhode Island,2006,69157,,,2346
+South Carolina,2006,50986,,,1734
+South Dakota,2006,58463,,,2112
+Tennessee,2006,52371,,,972
+Texas,2006,55735,,,1066
+United States,2006,62033,,,266
+Utah,2006,70305,,,2151
+Vermont,2006,66898,,,1629
+Virginia,2006,73510,,,2049
+Washington,2006,70427,,,1601
+West Virginia,2006,49444,,,1562
+Wisconsin,2006,66526,,,1475
+Wyoming,2006,60540,,,1934
+Alabama,2007,52827,,,1777
+Alaska,2007,78834,,,1981
+Arizona,2007,59089,,,1946
+Arkansas,2007,51054,,,1687
+California,2007,69750,,,773
+Colorado,2007,76517,,,1269
+Connecticut,2007,80271,,,2564
+Delaware,2007,68317,,,2702
+District of Columbia,2007,63554,,,1373
+Florida,2007,57310,,,713
+Georgia,2007,60873,,,1349
+Hawaii,2007,80122,,,2659
+Idaho,2007,61553,,,1616
+Illinois,2007,65710,,,1189
+Indiana,2007,59386,,,1571
+Iowa,2007,61207,,,1816
+Kansas,2007,60693,,,2259
+Kentucky,2007,49373,,,1516
+Louisiana,2007,51702,,,1173
+Maine,2007,59938,,,1750
+Maryland,2007,82134,,,2079
+Massachusetts,2007,73165,,,2792
+Michigan,2007,61785,,,999
+Minnesota,2007,72658,,,2363
+Mississippi,2007,46654,,,1190
+Missouri,2007,57574,,,1382
+Montana,2007,54633,,,2126
+Nebraska,2007,61540,,,1726
+Nevada,2007,67652,,,1619
+New Hampshire,2007,84570,,,2310
+New Jersey,2007,75724,,,1825
+New Mexico,2007,55511,,,1845
+New York,2007,61252,,,1149
+North Carolina,2007,54456,,,1342
+North Dakota,2007,59076,,,1602
+Ohio,2007,61446,,,1358
+Oklahoma,2007,54084,,,1818
+Oregon,2007,62869,,,1698
+Pennsylvania,2007,60618,,,1166
+Rhode Island,2007,67843,,,2314
+South Carolina,2007,55332,,,1944
+South Dakota,2007,58091,,,1126
+Tennessee,2007,51555,,,1397
+Texas,2007,57634,,,876
+United States,2007,62865,,,175
+Utah,2007,66990,,,1524
+Vermont,2007,59308,,,1750
+Virginia,2007,74039,,,1708
+Washington,2007,72686,,,2173
+West Virginia,2007,52676,,,1238
+Wisconsin,2007,64172,,,1302
+Wyoming,2007,61002,,,1706
+Alabama,2008,53602,,,1999
+Alaska,2008,77119,,,2774
+Arizona,2008,56540,,,1356
+Arkansas,2008,47708,,,1439
+California,2008,68712,,,999
+Colorado,2008,73448,,,2287
+Connecticut,2008,77954,,,3255
+Delaware,2008,61105,,,1673
+District of Columbia,2008,66996,,,2125
+Florida,2008,54061,,,1034
+Georgia,2008,55712,,,1403
+Hawaii,2008,74144,,,1785
+Idaho,2008,57150,,,2026
+Illinois,2008,64181,,,1597
+Indiana,2008,56065,,,1428
+Iowa,2008,60430,,,1558
+Kansas,2008,57701,,,1699
+Kentucky,2008,49591,,,979
+Louisiana,2008,47681,,,1791
+Maine,2008,56918,,,1731
+Maryland,2008,76784,,,2132
+Massachusetts,2008,72697,,,2017
+Michigan,2008,60004,,,1391
+Minnesota,2008,66195,,,1720
+Mississippi,2008,43924,,,1000
+Missouri,2008,55484,,,1381
+Montana,2008,51702,,,2126
+Nebraska,2008,61137,,,1511
+Nevada,2008,65977,,,3203
+New Hampshire,2008,79754,,,3861
+New Jersey,2008,78706,,,2768
+New Mexico,2008,50741,,,1664
+New York,2008,60815,,,822
+North Carolina,2008,51739,,,1020
+North Dakota,2008,59815,,,1432
+Ohio,2008,56564,,,1022
+Oklahoma,2008,55572,,,1122
+Oregon,2008,62341,,,1656
+Pennsylvania,2008,61949,,,710
+Rhode Island,2008,64165,,,2891
+South Carolina,2008,50805,,,1351
+South Dakota,2008,62188,,,1199
+Tennessee,2008,47848,,,1459
+Texas,2008,56029,,,812
+United States,2008,60624,,,165
+Utah,2008,75369,,,1839
+Vermont,2008,61110,,,1183
+Virginia,2008,74703,,,1744
+Washington,2008,68251,,,2436
+West Virginia,2008,45790,,,1692
+Wisconsin,2008,61705,,,1027
+Wyoming,2008,64281,,,1901
+Alabama,2009,48351,,,1093
+Alaska,2009,74503,,,2118
+Arizona,2009,55316,,,1501
+Arkansas,2009,44189,,,1099
+California,2009,67888,,,749
+Colorado,2009,67641,,,1929
+Connecticut,2009,78430,,,2791
+Delaware,2009,63026,,,2154
+District of Columbia,2009,64268,,,2525
+Florida,2009,55186,,,854
+Georgia,2009,52415,,,1519
+Hawaii,2009,67301,,,2447
+Idaho,2009,56573,,,1529
+Illinois,2009,63940,,,1138
+Indiana,2009,53582,,,1312
+Iowa,2009,61342,,,1856
+Kansas,2009,54080,,,2162
+Kentucky,2009,51597,,,1588
+Louisiana,2009,54946,,,2193
+Maine,2009,57448,,,2103
+Maryland,2009,77626,,,2025
+Massachusetts,2009,71805,,,2115
+Michigan,2009,55625,,,1213
+Minnesota,2009,67835,,,1496
+Mississippi,2009,42423,,,1577
+Missouri,2009,58981,,,1929
+Montana,2009,48904,,,1212
+Nebraska,2009,59980,,,2004
+Nevada,2009,62204,,,1327
+New Hampshire,2009,77559,,,2245
+New Jersey,2009,78341,,,2321
+New Mexico,2009,52659,,,1807
+New York,2009,60731,,,724
+North Carolina,2009,50681,,,697
+North Dakota,2009,60560,,,2102
+Ohio,2009,55486,,,757
+Oklahoma,2009,55484,,,1377
+Oregon,2009,59379,,,1988
+Pennsylvania,2009,58259,,,1133
+Rhode Island,2009,62446,,,1749
+South Carolina,2009,49707,,,1346
+South Dakota,2009,55422,,,1559
+Tennessee,2009,49001,,,1195
+Texas,2009,57416,,,899
+United States,2009,60200,,,258
+Utah,2009,70738,,,1921
+Vermont,2009,63273,,,1739
+Virginia,2009,73169,,,1443
+Washington,2009,73038,,,1450
+West Virginia,2009,48968,,,1104
+Wisconsin,2009,61966,,,975
+Wyoming,2009,63457,,,2577
+Alabama,2010,48701,,,2851
+Alaska,2010,68825,,,2844
+Arizona,2010,55795,,,2650
+Arkansas,2010,45909,,,2932
+California,2010,64584,,,1406
+Colorado,2010,71663,,,2952
+Connecticut,2010,78522,,,2493
+Delaware,2010,65692,,,2683
+District of Columbia,2010,67731,,,3965
+Florida,2010,52428,,,1837
+Georgia,2010,52489,,,2168
+Hawaii,2010,70837,,,3249
+Idaho,2010,55978,,,2224
+Illinois,2010,60354,,,1754
+Indiana,2010,54894,,,3061
+Iowa,2010,58317,,,1597
+Kansas,2010,54793,,,2161
+Kentucky,2010,48904,,,3359
+Louisiana,2010,46758,,,3864
+Maine,2010,57027,,,2007
+Maryland,2010,76384,,,2733
+Massachusetts,2010,72497,,,2609
+Michigan,2010,55057,,,2067
+Minnesota,2010,62250,,,1911
+Mississippi,2010,45401,,,3367
+Missouri,2010,54511,,,2566
+Montana,2010,49113,,,2197
+Nebraska,2010,62467,,,2095
+Nevada,2010,60916,,,2287
+New Hampshire,2010,79277,,,1964
+New Jersey,2010,74917,,,2907
+New Mexico,2010,53699,,,3588
+New York,2010,59228,,,1570
+North Carolina,2010,52147,,,2288
+North Dakota,2010,60685,,,2750
+Ohio,2010,54593,,,1776
+Oklahoma,2010,51282,,,2466
+Oregon,2010,60204,,,1791
+Pennsylvania,2010,57482,,,1794
+Rhode Island,2010,61419,,,2058
+South Carolina,2010,49611,,,1737
+South Dakota,2010,53958,,,2433
+Tennessee,2010,45914,,,1496
+Texas,2010,56235,,,1379
+United States,2010,58627,,,387
+Utah,2010,67461,,,2334
+Vermont,2010,66541,,,2673
+Virginia,2010,71822,,,2338
+Washington,2010,66821,,,2451
+West Virginia,2010,50894,,,2996
+Wisconsin,2010,59906,,,1707
+Wyoming,2010,62107,,,2595
+Alabama,2011,49123,,,2331
+Alaska,2011,66241,,,4279
+Arizona,2011,56080,,,2796
+Arkansas,2011,47638,,,2133
+California,2011,61554,,,1589
+Colorado,2011,67623,,,2945
+Connecticut,2011,75450,,,3476
+Delaware,2011,63045,,,2013
+District of Columbia,2011,63727,,,2433
+Florida,2011,52024,,,1313
+Georgia,2011,53025,,,2864
+Hawaii,2011,68105,,,2919
+Idaho,2011,54739,,,4023
+Illinois,2011,58405,,,1585
+Indiana,2011,51263,,,2663
+Iowa,2011,57923,,,2277
+Kansas,2011,53226,,,2249
+Kentucky,2011,45970,,,2130
+Louisiana,2011,46895,,,2225
+Maine,2011,57316,,,2287
+Maryland,2011,79442,,,2451
+Massachusetts,2011,73025,,,3721
+Michigan,2011,56377,,,2127
+Minnesota,2011,66690,,,2745
+Mississippi,2011,47393,,,2729
+Missouri,2011,52796,,,2488
+Montana,2011,46456,,,2348
+Nebraska,2011,64148,,,3106
+Nevada,2011,54260,,,3078
+New Hampshire,2011,75986,,,1905
+New Jersey,2011,71901,,,3493
+New Mexico,2011,48422,,,2484
+New York,2011,58404,,,1160
+North Carolina,2011,52141,,,1799
+North Dakota,2011,65007,,,3414
+Ohio,2011,51497,,,1384
+Oklahoma,2011,55888,,,2762
+Oregon,2011,59430,,,1854
+Pennsylvania,2011,57566,,,1954
+Rhode Island,2011,56555,,,2633
+South Carolina,2011,46233,,,1963
+South Dakota,2011,54467,,,2476
+Tennessee,2011,48765,,,2948
+Texas,2011,56571,,,1330
+United States,2011,57732,,,290
+Utah,2011,64006,,,1913
+Vermont,2011,59818,,,2315
+Virginia,2011,72222,,,2045
+Washington,2011,65571,,,2287
+West Virginia,2011,48237,,,2037
+Wisconsin,2011,60044,,,2384
+Wyoming,2011,62871,,,2626
+Alabama,2012,49092,,,2856
+Alaska,2012,71889,,,3207
+Arizona,2012,53135,,,3300
+Arkansas,2012,44070,,,3176
+California,2012,64403,,,1398
+Colorado,2012,64668,,,3059
+Connecticut,2012,72566,,,3222
+Delaware,2012,55313,,,2232
+District of Columbia,2012,73694,,,4146
+Florida,2012,52036,,,1254
+Georgia,2012,54352,,,1699
+Hawaii,2012,63548,,,2547
+Idaho,2012,54127,,,3584
+Illinois,2012,58437,,,1500
+Indiana,2012,52135,,,2018
+Iowa,2012,60362,,,2415
+Kansas,2012,56477,,,2047
+Kentucky,2012,46406,,,2146
+Louisiana,2012,44146,,,1820
+Maine,2012,55523,,,2538
+Maryland,2012,81137,,,2091
+Massachusetts,2012,71898,,,4262
+Michigan,2012,56491,,,1711
+Minnesota,2012,69796,,,1512
+Mississippi,2012,41385,,,1746
+Missouri,2012,56208,,,2306
+Montana,2012,50926,,,2897
+Nebraska,2012,58954,,,3048
+Nevada,2012,53462,,,2861
+New Hampshire,2012,76600,,,2512
+New Jersey,2012,75327,,,2214
+New Mexico,2012,49047,,,2561
+New York,2012,53854,,,1790
+North Carolina,2012,46933,,,1462
+North Dakota,2012,62987,,,2398
+Ohio,2012,50121,,,1946
+Oklahoma,2012,54675,,,3186
+Oregon,2012,58479,,,2632
+Pennsylvania,2012,58625,,,1587
+Rhode Island,2012,63324,,,2893
+South Carolina,2012,50150,,,2436
+South Dakota,2012,55813,,,1926
+Tennessee,2012,48562,,,2719
+Texas,2012,58649,,,1073
+United States,2012,57623,,,236
+Utah,2012,65895,,,3325
+Vermont,2012,62779,,,3422
+Virginia,2012,73001,,,2446
+Washington,2012,70239,,,2540
+West Virginia,2012,49192,,,3133
+Wisconsin,2012,59952,,,1930
+Wyoming,2012,64959,,,3185
+Alabama,2013,52667,,,6134
+Alaska,2013,80661,,,6061
+Arizona,2013,58556,,,4858
+Arkansas,2013,43825,,,2673
+California,2013,67663,,,2016
+Colorado,2013,75586,,,4596
+Connecticut,2013,77120,,,3604
+Delaware,2013,60203,,,4842
+District of Columbia,2013,66843,,,6154
+Florida,2013,54016,,,3133
+Georgia,2013,52302,,,4715
+Hawaii,2013,71493,,,4361
+Idaho,2013,53943,,,6104
+Illinois,2013,60031,,,3658
+Indiana,2013,55043,,,5017
+Iowa,2013,66953,,,6827
+Kansas,2013,53223,,,5004
+Kentucky,2013,49950,,,4367
+Louisiana,2013,51671,,,2830
+Maine,2013,61167,,,4299
+Maryland,2013,77189,,,3306
+Massachusetts,2013,69594,,,5902
+Michigan,2013,62959,,,1766
+Minnesota,2013,71592,,,4443
+Mississippi,2013,35992,,,3038
+Missouri,2013,51535,,,4601
+Montana,2013,48082,,,6618
+Nebraska,2013,64134,,,4693
+Nevada,2013,57704,,,3537
+New Hampshire,2013,76907,,,4415
+New Jersey,2013,70958,,,4968
+New Mexico,2013,44704,,,4906
+New York,2013,55612,,,2523
+North Carolina,2013,51573,,,3310
+North Dakota,2013,65836,,,3841
+Ohio,2013,56482,,,2725
+Oklahoma,2013,51378,,,3831
+Oregon,2013,54536,,,3213
+Pennsylvania,2013,61388,,,3268
+Rhode Island,2013,62687,,,4287
+South Carolina,2013,48485,,,2658
+South Dakota,2013,59448,,,3247
+Tennessee,2013,48260,,,3823
+Texas,2013,57215,,,1514
+United States,2013,59640,,,728
+Utah,2013,67945,,,1728
+Vermont,2013,72915,,,4466
+Virginia,2013,73354,,,3050
+Washington,2013,71145,,,3769
+West Virginia,2013,47935,,,3844
+Wisconsin,2013,57571,,,2926
+Wyoming,2013,75061,,,4439
+Alabama,2014,46272,,,1673
+Alaska,2014,74017,,,3451
+Arizona,2014,53906,,,2522
+Arkansas,2014,49165,,,2786
+California,2014,66201,,,978
+Colorado,2014,66696,,,2642
+Connecticut,2014,76788,,,2917
+Delaware,2014,62955,,,3251
+District of Columbia,2014,74726,,,4818
+Florida,2014,50498,,,1040
+Georgia,2014,54236,,,2199
+Hawaii,2014,77951,,,2929
+Idaho,2014,58486,,,2815
+Illinois,2014,60103,,,1778
+Indiana,2014,52600,,,2127
+Iowa,2014,63271,,,3749
+Kansas,2014,58492,,,3133
+Kentucky,2014,46828,,,1729
+Louisiana,2014,46412,,,2038
+Maine,2014,56594,,,2376
+Maryland,2014,83359,,,4676
+Massachusetts,2014,69116,,,2913
+Michigan,2014,56917,,,1312
+Minnesota,2014,73596,,,3510
+Mississippi,2014,38876,,,1416
+Missouri,2014,61979,,,3316
+Montana,2014,55929,,,1946
+Nebraska,2014,62242,,,2467
+Nevada,2014,54586,,,2009
+New Hampshire,2014,80330,,,3560
+New Jersey,2014,71406,,,2947
+New Mexico,2014,51096,,,3625
+New York,2014,59440,,,1949
+North Carolina,2014,51203,,,1872
+North Dakota,2014,66466,,,3434
+Ohio,2014,54333,,,1525
+Oklahoma,2014,51657,,,3037
+Oregon,2014,64436,,,3281
+Pennsylvania,2014,60385,,,2480
+Rhode Island,2014,64171,,,4379
+South Carolina,2014,49173,,,2456
+South Dakota,2014,58064,,,3877
+Tennessee,2014,47845,,,2546
+Texas,2014,58964,,,1471
+United States,2014,58725,,,429
+Utah,2014,69370,,,3536
+Vermont,2014,66442,,,3391
+Virginia,2014,72404,,,3224
+Washington,2014,64647,,,2402
+West Virginia,2014,43288,,,2402
+Wisconsin,2014,63566,,,2357
+Wyoming,2014,60950,,,2210
+Alabama,2015,48629,,,3736
+Alaska,2015,82066,,,3808
+Arizona,2015,57085,,,2194
+Arkansas,2015,46760,,,1718
+California,2015,69527,,,1869
+Colorado,2015,72761,,,4023
+Connecticut,2015,79637,,,4861
+Delaware,2015,63103,,,3706
+District of Columbia,2015,76558,,,3126
+Florida,2015,53345,,,1524
+Georgia,2015,55468,,,1531
+Hawaii,2015,70486,,,3103
+Idaho,2015,56403,,,1377
+Illinois,2015,66006,,,2184
+Indiana,2015,56795,,,1838
+Iowa,2015,66489,,,3578
+Kansas,2015,59944,,,4076
+Kentucky,2015,46311,,,2479
+Louisiana,2015,50173,,,2338
+Maine,2015,55455,,,2108
+Maryland,2015,80407,,,2941
+Massachusetts,2015,74143,,,3048
+Michigan,2015,59221,,,2191
+Minnesota,2015,75093,,,3347
+Mississippi,2015,43743,,,1170
+Missouri,2015,64676,,,2848
+Montana,2015,56153,,,3209
+Nebraska,2015,66072,,,3209
+Nevada,2015,56823,,,2482
+New Hampshire,2015,82681,,,3845
+New Jersey,2015,74685,,,3422
+New Mexico,2015,49296,,,3152
+New York,2015,63375,,,2409
+North Carolina,2015,55500,,,1467
+North Dakota,2015,62730,,,3532
+Ohio,2015,58235,,,2138
+Oklahoma,2015,51435,,,2116
+Oregon,2015,66466,,,2594
+Pennsylvania,2015,65980,,,2433
+Rhode Island,2015,60858,,,3548
+South Carolina,2015,50652,,,2476
+South Dakota,2015,60163,,,2845
+Tennessee,2015,51712,,,1866
+Texas,2015,61701,,,1408
+United States,2015,61748,,,351
+Utah,2015,72392,,,2690
+Vermont,2015,65002,,,2865
+Virginia,2015,67178,,,2665
+Washington,2015,73468,,,3554
+West Virginia,2015,46789,,,3422
+Wisconsin,2015,60556,,,1625
+Wyoming,2015,66565,,,2211
+Alabama,2016,50936,,,2482
+Alaska,2016,81680,,,4407
+Arizona,2016,61592,,,2126
+Arkansas,2016,49518,,,2335
+California,2016,71879,,,1160
+Colorado,2016,76117,,,4449
+Connecticut,2016,81895,,,3672
+Delaware,2016,62612,,,3227
+District of Columbia,2016,76566,,,2949
+Florida,2016,55202,,,901
+Georgia,2016,57738,,,1811
+Hawaii,2016,77807,,,2707
+Idaho,2016,61014,,,1360
+Illinois,2016,66215,,,1900
+Indiana,2016,60507,,,3103
+Iowa,2016,63743,,,2679
+Kansas,2016,61279,,,3525
+Kentucky,2016,48938,,,2163
+Louisiana,2016,45515,,,1291
+Maine,2016,54857,,,3609
+Maryland,2016,79562,,,2795
+Massachusetts,2016,77951,,,3140
+Michigan,2016,61582,,,2058
+Minnesota,2016,75742,,,4363
+Mississippi,2016,44332,,,1322
+Missouri,2016,59344,,,1854
+Montana,2016,61565,,,3107
+Nebraska,2016,64045,,,2889
+Nevada,2016,59791,,,2305
+New Hampshire,2016,82259,,,3142
+New Jersey,2016,73854,,,3093
+New Mexico,2016,52262,,,3194
+New York,2016,66270,,,1516
+North Carolina,2016,57993,,,1757
+North Dakota,2016,64918,,,2470
+Ohio,2016,58232,,,2043
+Oklahoma,2016,54950,,,1782
+Oregon,2016,63787,,,2828
+Pennsylvania,2016,65776,,,2196
+Rhode Island,2016,66368,,,3050
+South Carolina,2016,58610,,,3401
+South Dakota,2016,61969,,,3317
+Tennessee,2016,55383,,,1496
+Texas,2016,62720,,,1518
+United States,2016,63683,,,470
+Utah,2016,72789,,,2413
+Vermont,2016,65623,,,1471
+Virginia,2016,71678,,,2628
+Washington,2016,75841,,,2257
+West Virginia,2016,47843,,,2151
+Wisconsin,2016,64522,,,1990
+Wyoming,2016,62378,,,3368

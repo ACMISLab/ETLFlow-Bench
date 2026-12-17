@@ -1,0 +1,96 @@
+{
+  "task_id": "task_001489",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "eb04a9a5cee6bec9eb96f548aef3492615a4510816f80effa73bb5b7777fdf33"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "no of balls",
+          "type": "INT"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "c8cd5e96ed8ed6c97b27c050b87006e5482222215dc8e9ea1eac1bf6f2ded70b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Name of the batter whose cricket batting statistics are reported. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "runs scored by batsman",
+          "type": "INT",
+          "description": "Number of non-null batting-run observations recorded for the batter. Each qualifying non-null measure observation contributes one, including an observation whose reported value is zero."
+        },
+        {
+          "name": "total balls",
+          "type": "INT",
+          "description": "Total number of balls faced by the batter in the reported batting record."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Runs credited directly to the batter in the reported batting record."
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE",
+          "description": "Batting strike rate: 100 times the batter's runs divided by balls faced, expressed as runs per 100 balls."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BOOLEAN",
+          "description": "Indicates whether the batter name contains an ASCII digit."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "45ad5e2624b079b26d68c03168232feaf0bcdecee04cab0cb79ee67bdfbd6ea7"
+      }
+    }
+  ]
+}

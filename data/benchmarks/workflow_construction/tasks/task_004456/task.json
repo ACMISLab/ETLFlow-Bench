@@ -1,0 +1,122 @@
+{
+  "task_id": "task_004456",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "eb04a9a5cee6bec9eb96f548aef3492615a4510816f80effa73bb5b7777fdf33"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "no of balls",
+          "type": "INT"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "c8cd5e96ed8ed6c97b27c050b87006e5482222215dc8e9ea1eac1bf6f2ded70b"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8510cd2385cd983e2eaad8511f3b46d6a4eeb052cfd250ff36bcde252b51a987"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Batter name identifying a batting-performance observation and its summaries; repeated batting-performance observations are retained. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Number of reported batting-run values for the batter; missing values do not contribute."
+        },
+        {
+          "name": "total balls",
+          "type": "INT",
+          "description": "Number of balls associated with the batting record."
+        },
+        {
+          "name": "batsman_runs_2",
+          "type": "INT",
+          "description": "Batting-run value associated with the batsman."
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE",
+          "description": "Reported batting strike rate, expressed as runs per 100 balls faced."
+        },
+        {
+          "name": "total_runs",
+          "type": "INT",
+          "description": "Reported total runs for the batter; each distinct batter-and-total-runs observation is represented once."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Character count of the displayed batter name, including spaces and punctuation."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "43e03e04190e722c27dc13ddd48de87ca6c5281ff1d1afece92c0b24083e9e0a"
+      }
+    }
+  ]
+}

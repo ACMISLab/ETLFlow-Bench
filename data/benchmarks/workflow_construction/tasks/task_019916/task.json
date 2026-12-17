@@ -1,0 +1,87 @@
+{
+  "task_id": "task_019916",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT"
+        },
+        {
+          "name": "genre_name",
+          "type": "VARCHAR(12)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "b3bb37d8a8b402f2de45611a0a3de56134caafb1c1b220443afc36cb4fd565f1"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT"
+        },
+        {
+          "name": "genre id",
+          "type": "INT"
+        },
+        {
+          "name": "game name",
+          "type": "VARCHAR(66)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "67fe77859fd7db4e200bb8e63c21d8b9f675122ea8c3189d77ff91a305e2513c"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "id_left",
+          "type": "INT",
+          "description": "Identifier of the game-genre classification record."
+        },
+        {
+          "name": "genre_name",
+          "type": "VARCHAR(12)",
+          "description": "游戏类型名称。"
+        },
+        {
+          "name": "id_right",
+          "type": "INT",
+          "description": "Identifier of the game associated with the genre classification."
+        },
+        {
+          "name": "genre id",
+          "type": "INT",
+          "description": "游戏类型标识。"
+        },
+        {
+          "name": "game name",
+          "type": "VARCHAR(66)",
+          "description": "游戏名称。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "39d1f2d9f7b0c6e2575c430b88d4738d0ace0ef98ad24b0e38c46f84d74dc8fb"
+      }
+    }
+  ]
+}

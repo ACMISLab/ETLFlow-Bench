@@ -1,0 +1,59 @@
+{
+  "task_id": "task_018954",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "No.",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "Title",
+          "type": "VARCHAR(33)"
+        },
+        {
+          "name": "Written by",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Storyboard by",
+          "type": "VARCHAR(154)"
+        },
+        {
+          "name": "Original air date",
+          "type": "VARCHAR(17)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 3,
+        "sha256": "74e15552f886d3de2d05bfd63e8dabb9912f3bb1de5b62c49b1c7a0c72490c81"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Created by storyboard artist",
+          "type": "VARCHAR(29)",
+          "description": "Individual storyboard-artist name; eligible credited artist groups have exactly one non-null air-date observation, and name whitespace is preserved."
+        },
+        {
+          "name": "First broadcast date",
+          "type": "INT",
+          "description": "Number of eligible artist-group observations attributed to the individual storyboard artist."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "7ee8cd82d500aae0bd7f71d8161839fb5475e5d8cc05955cb6da67fc16d2b449"
+      }
+    }
+  ]
+}

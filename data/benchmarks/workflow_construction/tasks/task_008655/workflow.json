@@ -1,0 +1,1464 @@
+{
+  "node": [
+    {
+      "node_id": "input_2857caef_0",
+      "node_name": "input_2857caef_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_08655_0`"
+      }
+    },
+    {
+      "node_id": "input_f30022b3_0",
+      "node_name": "input_f30022b3_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_02.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "Statistics",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Statistics",
+              "repeat": false
+            },
+            {
+              "name": "JAN",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.JAN",
+              "repeat": false
+            },
+            {
+              "name": "OCT",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.OCT",
+              "repeat": false
+            },
+            {
+              "name": "NOV",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.NOV",
+              "repeat": false
+            },
+            {
+              "name": "DEC",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.DEC",
+              "repeat": false
+            },
+            {
+              "name": "FEB",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.FEB",
+              "repeat": false
+            },
+            {
+              "name": "MAR",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.MAR",
+              "repeat": false
+            },
+            {
+              "name": "APR",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.APR",
+              "repeat": false
+            },
+            {
+              "name": "MAY",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.MAY",
+              "repeat": false
+            },
+            {
+              "name": "JUN",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.JUN",
+              "repeat": false
+            },
+            {
+              "name": "JUL",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.JUL",
+              "repeat": false
+            },
+            {
+              "name": "AUG",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.AUG",
+              "repeat": false
+            },
+            {
+              "name": "SEP",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.SEP",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_5e61138b_0",
+      "node_name": "input_5e61138b_0",
+      "operation_id": "mongodbinput",
+      "operation_name": "MongoDbInput",
+      "params": {
+        "connection": "parrot_wc_v2_mongodb",
+        "collection": "full_source_08655_2",
+        "json_query": "[{\"$addFields\": {\"field_00001\": {\"$convert\": {\"input\": \"$field_00001\", \"to\": \"string\", \"onNull\": null}}, \"field_00002\": {\"$convert\": {\"input\": \"$field_00002\", \"to\": \"string\", \"onNull\": null}}, \"field_00003\": {\"$convert\": {\"input\": \"$field_00003\", \"to\": \"string\", \"onNull\": null}}, \"field_00004\": {\"$convert\": {\"input\": \"$field_00004\", \"to\": \"string\", \"onNull\": null}}, \"field_00005\": {\"$convert\": {\"input\": \"$field_00005\", \"to\": \"string\", \"onNull\": null}}, \"field_00006\": {\"$convert\": {\"input\": \"$field_00006\", \"to\": \"string\", \"onNull\": null}}, \"field_00007\": {\"$convert\": {\"input\": \"$field_00007\", \"to\": \"string\", \"onNull\": null}}, \"field_00008\": {\"$convert\": {\"input\": \"$field_00008\", \"to\": \"string\", \"onNull\": null}}, \"field_00009\": {\"$convert\": {\"input\": \"$field_00009\", \"to\": \"string\", \"onNull\": null}}, \"field_00010\": {\"$convert\": {\"input\": \"$field_00010\", \"to\": \"string\", \"onNull\": null}}, \"field_00011\": {\"$convert\": {\"input\": \"$field_00011\", \"to\": \"string\", \"onNull\": null}}, \"field_00012\": {\"$convert\": {\"input\": \"$field_00012\", \"to\": \"string\", \"onNull\": null}}}}]",
+        "output_json": false,
+        "query_is_pipeline": true,
+        "execute_for_each_row": false,
+        "fields_name": "",
+        "json_field_name": "json",
+        "mongo_fields": {
+          "mongo_field": [
+            {
+              "field_name": "Statistics",
+              "field_path": "field_00000",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "JAN",
+              "field_path": "field_00001",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "OCT",
+              "field_path": "field_00002",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "NOV",
+              "field_path": "field_00003",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "DEC",
+              "field_path": "field_00004",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "FEB",
+              "field_path": "field_00005",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "MAR",
+              "field_path": "field_00006",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "APR",
+              "field_path": "field_00007",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "MAY",
+              "field_path": "field_00008",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "JUN",
+              "field_path": "field_00009",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "JUL",
+              "field_path": "field_00010",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "AUG",
+              "field_path": "field_00011",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "SEP",
+              "field_path": "field_00012",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_2857caef_0",
+      "node_name": "branch_2857caef_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import java.util.ArrayList;\nimport java.util.List;\nimport org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    if (inputRowMeta == null) { setOutputDone(); return false; }\n    for (int j = 1; j < inputFieldNames.length; j++) {\n      Object[] out = new Object[data.outputRowMeta.size()];\n      out[0] = inputFieldNames[j];\n      for (int f = 0; f < outputFieldNames.length; f++) {\n        String label = outputFieldNames[f];\n        for (int i = 0; i < rows.size(); i++) {\n          Object[] saved = (Object[]) rows.get(i);\n          String rowLabel = saved[0] == null ? null : saved[0].toString();\n          if (label.equals(rowLabel)) {\n            out[1 + f] = saved[j];\n            break;\n          }\n        }\n      }\n      putRow(data.outputRowMeta, out);\n    }\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  rows.add((Object[]) r.clone());\n  return true;\n}\n\nprivate java.util.List rows = new java.util.ArrayList();\nprivate String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate String[] outputFieldNames = new String[]{\"Rain (mm)\", \"Rain days\", \"Day Temp\", \"Night Temp\", \"Sunshine hours\"};"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "Statistics",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain (mm)",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain days",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Day Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Night Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Sunshine hours",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_f30022b3_0",
+      "node_name": "branch_f30022b3_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import java.util.ArrayList;\nimport java.util.List;\nimport org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    if (inputRowMeta == null) { setOutputDone(); return false; }\n    for (int j = 1; j < inputFieldNames.length; j++) {\n      Object[] out = new Object[data.outputRowMeta.size()];\n      out[0] = inputFieldNames[j];\n      for (int f = 0; f < outputFieldNames.length; f++) {\n        String label = outputFieldNames[f];\n        for (int i = 0; i < rows.size(); i++) {\n          Object[] saved = (Object[]) rows.get(i);\n          String rowLabel = saved[0] == null ? null : saved[0].toString();\n          if (label.equals(rowLabel)) {\n            out[1 + f] = saved[j];\n            break;\n          }\n        }\n      }\n      putRow(data.outputRowMeta, out);\n    }\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  rows.add((Object[]) r.clone());\n  return true;\n}\n\nprivate java.util.List rows = new java.util.ArrayList();\nprivate String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate String[] outputFieldNames = new String[]{\"Rain (mm)\", \"Rain days\", \"Day Temp\", \"Night Temp\", \"Sunshine hours\"};"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "Statistics",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain (mm)",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain days",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Day Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Night Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Sunshine hours",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_5e61138b_0",
+      "node_name": "branch_5e61138b_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import java.util.ArrayList;\nimport java.util.List;\nimport org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    if (inputRowMeta == null) { setOutputDone(); return false; }\n    for (int j = 1; j < inputFieldNames.length; j++) {\n      Object[] out = new Object[data.outputRowMeta.size()];\n      out[0] = inputFieldNames[j];\n      for (int f = 0; f < outputFieldNames.length; f++) {\n        String label = outputFieldNames[f];\n        for (int i = 0; i < rows.size(); i++) {\n          Object[] saved = (Object[]) rows.get(i);\n          String rowLabel = saved[0] == null ? null : saved[0].toString();\n          if (label.equals(rowLabel)) {\n            out[1 + f] = saved[j];\n            break;\n          }\n        }\n      }\n      putRow(data.outputRowMeta, out);\n    }\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  rows.add((Object[]) r.clone());\n  return true;\n}\n\nprivate java.util.List rows = new java.util.ArrayList();\nprivate String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate String[] outputFieldNames = new String[]{\"Rain (mm)\", \"Rain days\", \"Day Temp\", \"Night Temp\", \"Sunshine hours\"};"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "Statistics",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain (mm)",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain days",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Day Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Night Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Sunshine hours",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_5e61138b_1",
+      "node_name": "branch_5e61138b_1",
+      "operation_id": "normaliser",
+      "operation_name": "Normaliser",
+      "params": {
+        "typefield": "variable",
+        "fields": {
+          "field": [
+            {
+              "name": "Rain days",
+              "value": "Rain days",
+              "norm": "value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_5e61138b_2",
+      "node_name": "branch_5e61138b_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import org.apache.hop.core.exception.HopException;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  int idx = getInputRowMeta().indexOfValue(\"variable\");\n  Object v = r[idx];\n  String s;\n  if (v == null) {\n    s = \"<NA>\";\n  } else {\n    s = v.toString();\n  }\n  out[data.outputRowMeta.indexOfValue(\"__variable_str\")] = s;\n  putRow(data.outputRowMeta, out);\n  return true;\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__variable_str",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_5e61138b_3",
+      "node_name": "branch_5e61138b_3",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Night Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__variable_str",
+              "rename": "variable",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_5e61138b_4",
+      "node_name": "branch_5e61138b_4",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "value",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Statistics",
+              "rename": "__pbf_r1_15cfa824",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "__pbf_r1_21711f15",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days",
+              "rename": "__pbf_r1_d50d9631",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "__pbf_r1_a122a456",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp",
+              "rename": "__pbf_r1_108453b1",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours",
+              "rename": "__pbf_r1_838f49a0",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_1",
+      "node_name": "left_key_type_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"Rain (mm)\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_left_1\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_left_1",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "left_key_type_1_nonnull",
+      "node_name": "left_key_type_1_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_left_1",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_1",
+      "node_name": "right_key_type_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"__pbf_r1_21711f15\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_right_1\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_right_1",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "right_key_type_1_nonnull",
+      "node_name": "right_key_type_1_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_right_1",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_1"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_1"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Statistics",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_15cfa824",
+              "rename": "Statistics_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_d50d9631",
+              "rename": "Rain days_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a122a456",
+              "rename": "Day Temp_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_108453b1",
+              "rename": "Night Temp_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_838f49a0",
+              "rename": "Sunshine hours_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Night Temp",
+              "rename": "__pbf_r2_cef0bff5",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "__pbf_r2_21d270d5",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_2",
+      "node_name": "left_key_type_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"Rain (mm)\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_left_2\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_left_2",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "left_key_type_2_nonnull",
+      "node_name": "left_key_type_2_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_left_2",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_2",
+      "node_name": "right_key_type_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"__pbf_r2_21d270d5\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_right_2\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_right_2",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "right_key_type_2_nonnull",
+      "node_name": "right_key_type_2_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_right_2",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_2",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_2",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_2"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_2"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Statistics",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Statistics_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_cef0bff5",
+              "rename": "Night Temp_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_aux_regex_buffer",
+      "node_name": "enhancement_aux_regex_buffer",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException { Object[] r=getRow(); if(r==null){setOutputDone();return false;} putRow(data.outputRowMeta,java.util.Arrays.copyOf(r,data.outputRowMeta.size()+1)); return true; }"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "filterregexrows",
+      "operation_name": "FilterRegexRows",
+      "params": {
+        "field": "Statistics",
+        "regex": "^JAN$"
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Statistics",
+              "rename": "`Statistics`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "`Rain (mm)`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days",
+              "rename": "`Rain days`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "`Day Temp`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp",
+              "rename": "`Night Temp`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours",
+              "rename": "`Sunshine hours`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Statistics_2",
+              "rename": "`Statistics_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain days_2",
+              "rename": "`Rain days_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp_2",
+              "rename": "`Day Temp_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp_2",
+              "rename": "`Night Temp_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sunshine hours_2",
+              "rename": "`Sunshine hours_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp_3",
+              "rename": "`Night Temp_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "`variable`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "`value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_08655"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_2857caef_0",
+      "target_node_id": "branch_2857caef_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "input_f30022b3_0",
+      "target_node_id": "branch_f30022b3_0"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "input_5e61138b_0",
+      "target_node_id": "branch_5e61138b_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_5e61138b_0",
+      "target_node_id": "branch_5e61138b_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_5e61138b_1",
+      "target_node_id": "branch_5e61138b_2"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_5e61138b_2",
+      "target_node_id": "branch_5e61138b_3"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_5e61138b_3",
+      "target_node_id": "branch_5e61138b_4"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_f30022b3_0",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_2857caef_0",
+      "target_node_id": "left_key_type_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "left_key_type_1",
+      "target_node_id": "left_key_type_1_nonnull"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_key_type_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "right_key_type_1",
+      "target_node_id": "right_key_type_1_nonnull"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "left_key_type_1_nonnull",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "right_key_type_1_nonnull",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "branch_5e61138b_4",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "project_1",
+      "target_node_id": "left_key_type_2"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "left_key_type_2",
+      "target_node_id": "left_key_type_2_nonnull"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_key_type_2"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "right_key_type_2",
+      "target_node_id": "right_key_type_2_nonnull"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "left_key_type_2_nonnull",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "right_key_type_2_nonnull",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e26",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e27",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e28",
+      "source_node_id": "project_2",
+      "target_node_id": "enhancement_aux_regex_buffer"
+    },
+    {
+      "edge_id": "auto_e29",
+      "source_node_id": "enhancement_aux_regex_buffer",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e30",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e31",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

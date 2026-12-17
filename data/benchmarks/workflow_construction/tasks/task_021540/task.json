@@ -1,0 +1,97 @@
+{
+  "task_id": "task_021540",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "line 1 number building",
+          "type": "VARCHAR(30)"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "zip postcode",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "state province county",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "e68377bcaf309a9597c12e16c1422d3f2698f323506f817b246f7399c88e2e0d"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "date from",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "date to",
+          "type": "VARCHAR(19)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "72f0fe050bec7715990c37a2e1b163a4460ed56d65a0a5724b9fab986dac02c7"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(3)",
+          "description": "Non-null country code identifying the summary."
+        },
+        {
+          "name": "customer id",
+          "type": "INT",
+          "description": "Sum of numeric customer identifiers for the country across customer-address observations; missing identifiers contribute zero and an all-missing total is zero."
+        },
+        {
+          "name": "address id",
+          "type": "DOUBLE",
+          "description": "Maximum address identifier for the country across customer-address observations; missing identifiers do not contribute."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "da75502a6361101d68cfa389183de665bb4f77d1e3ea49c173852a1ac3a6212d"
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "task_id": "task_023912",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Commodities",
+          "type": "VARCHAR(43)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "COORDINATE",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "VALUE",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "7d5af876d905f7de7959926395a75c9e5f1b18ade4e6ea41ad42de284d5839d9"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Commodities",
+          "type": "VARCHAR(56)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "COORDINATE",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "VALUE",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "debbf0b5dcd182dad037fb7085c1e9208476ca4b275e98449eb168a8a84c7ede"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)",
+          "description": "Reference month of the commodity observation, in YYYY-MM format; repeated observations are retained."
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)",
+          "description": "Geographic area represented by the observation."
+        },
+        {
+          "name": "Commodities",
+          "type": "VARCHAR(56)",
+          "description": "Commodity category represented by the observation."
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(15)",
+          "description": "Unit of measure for the reported value."
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT",
+          "description": "Identifier of the unit of measure."
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)",
+          "description": "Scale applied to the reported value."
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT",
+          "description": "Identifier of the scalar factor."
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(8)",
+          "description": "Identifier of the statistical time series."
+        },
+        {
+          "name": "COORDINATE",
+          "type": "DOUBLE",
+          "description": "Coordinate identifier for the statistical series."
+        },
+        {
+          "name": "VALUE",
+          "type": "DOUBLE",
+          "description": "Reported commodity statistic in the stated unit and scalar convention; missing statistics remain null."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "89a3236fca9d396e90e902c7ed0894252e590631dcaa54161288a19ee993546e"
+      }
+    }
+  ]
+}

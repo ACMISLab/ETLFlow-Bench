@@ -1,0 +1,104 @@
+{
+  "task_id": "task_010262",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "cpi",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 42,
+        "sha256": "0fa1c32ded594a46e04d077793667bdf5787f0a2e6d742a51dae56529d0cfec9"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "cpi",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 42,
+        "sha256": "0fa1c32ded594a46e04d077793667bdf5787f0a2e6d742a51dae56529d0cfec9"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "cpi",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 42,
+        "sha256": "0fa1c32ded594a46e04d077793667bdf5787f0a2e6d742a51dae56529d0cfec9"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(15)",
+          "description": "Country name identifying the CPI observation; country and individual CPI value must be non-null, and repeated observations are retained. All CPI observations and summaries in the row concern this same country."
+        },
+        {
+          "name": "cpi",
+          "type": "DOUBLE",
+          "description": "Reported CPI measure for the country."
+        },
+        {
+          "name": "cpi_2",
+          "type": "DOUBLE",
+          "description": "Reported CPI measure for the associated country observation; repeated observations are retained."
+        },
+        {
+          "name": "cpi_3",
+          "type": "DOUBLE",
+          "description": "Mean reported CPI measure for the country across distinct country-and-CPI observations, excluding missing CPI values."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Sequential identifier assigned in case-sensitive ascending country-name order, starting at 1 and increasing by one."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "7ae4834e075cf2e25631b6cef4f79de78390bebde58478cb6c1bc880983f8447"
+      }
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "task_id": "task_00221_1",
+  "instruction": "Optimize the supplied correct ETL workflow to reduce its execution time while preserving the required result. You may change operators and dependencies. Any described sequence specifies result semantics, not a mandatory physical execution order.\n\nTarget requirements:\nPreserve the original packed cause repair, both descending identifier sorts and exact string cause inner join, then report every observed left IdCausa with the exact joined occurrence count as num_records.",
+  "source_tables": [
+    {
+      "table_name": "source_895022101_0",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "IdCausa",
+          "type": "INT"
+        },
+        {
+          "name": "__etl_packed",
+          "type": "TEXT"
+        }
+      ]
+    },
+    {
+      "table_name": "source_895022101_1",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "IdCausa",
+          "type": "INT"
+        },
+        {
+          "name": "Causa",
+          "type": "VARCHAR(42)"
+        }
+      ]
+    }
+  ],
+  "target_columns": [
+    {
+      "name": "IdCausa",
+      "type": "INT"
+    },
+    {
+      "name": "num_records",
+      "type": "BIGINT"
+    }
+  ],
+  "initial_workflow": {
+    "node": [
+      {
+        "node_id": "input_c17cc58e_0",
+        "node_name": "读取_c17cc58e_0",
+        "operation_id": "jsoninput",
+        "operation_name": "JsonInput",
+        "params": {
+          "file": {
+            "fileObject": [
+              {
+                "name": "parrot_opt_v2/task_895022101/source_895022101_0.json",
+                "filemask": "",
+                "exclude_filemask": "",
+                "file_required": "Y",
+                "include_subfolders": "N"
+              }
+            ]
+          },
+          "fields": {
+            "field": [
+              {
+                "name": "IdCausa",
+                "type": "Integer",
+                "length": -1,
+                "precision": -1,
+                "trim_type": "none",
+                "path": "$.*.IdCausa",
+                "repeat": false
+              },
+              {
+                "name": "__etl_packed",
+                "type": "String",
+                "length": -1,
+                "precision": -1,
+                "trim_type": "none",
+                "path": "$.*.__etl_packed",
+                "repeat": false
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "enhancement_repair",
+        "node_name": "增强算子修复",
+        "operation_id": "fieldsplit",
+        "operation_name": "FieldSplitter",
+        "params": {
+          "splitfield": "__etl_packed",
+          "delimiter": "|",
+          "fields": {
+            "field": [
+              {
+                "name": "__etl_prefix",
+                "id": null,
+                "idrem": false,
+                "type": "String",
+                "length": -1,
+                "precision": -1,
+                "format": null,
+                "group": null,
+                "decimal": null,
+                "currency": null,
+                "nullif": null,
+                "ifnull": null,
+                "trimtype": "none"
+              },
+              {
+                "name": "Causa",
+                "id": null,
+                "idrem": false,
+                "type": "String",
+                "length": -1,
+                "precision": -1,
+                "format": null,
+                "group": null,
+                "decimal": null,
+                "currency": null,
+                "nullif": null,
+                "ifnull": null,
+                "trimtype": "none"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "enhancement_output",
+        "node_name": "恢复增强字段布局",
+        "operation_id": "selectvalues",
+        "operation_name": "SelectValues",
+        "params": {
+          "fields": {
+            "select_unspecified": false,
+            "field": [
+              {
+                "name": "IdCausa",
+                "rename": "",
+                "length": -1,
+                "precision": -1
+              },
+              {
+                "name": "Causa",
+                "rename": "",
+                "length": -1,
+                "precision": -1
+              }
+            ],
+            "meta": [
+              {
+                "name": "IdCausa",
+                "rename": "IdCausa",
+                "type": "Integer",
+                "length": -1,
+                "precision": -1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "input_a7d32364_0",
+        "node_name": "读取_a7d32364_0",
+        "operation_id": "csvinput",
+        "operation_name": "CSVInput",
+        "params": {
+          "filename": "parrot_opt_v2/task_895022101/source_895022101_1.csv",
+          "encoding": "UTF-8",
+          "separator": ",",
+          "enclosure": "\"",
+          "header": false,
+          "lazy_conversion": false,
+          "newline_possible": true,
+          "buffer_size": "50000",
+          "parallel": false,
+          "include_filename": false,
+          "rownum_field": "",
+          "fields": {
+            "field": [
+              {
+                "name": "IdCausa",
+                "type": "Integer",
+                "length": -1,
+                "precision": -1,
+                "trim_type": "none"
+              },
+              {
+                "name": "Causa",
+                "type": "String",
+                "length": -1,
+                "precision": -1,
+                "trim_type": "none"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "transform_c17cc58e_0",
+        "node_name": "原任务转换_c17cc58e_0",
+        "operation_id": "sortrows",
+        "operation_name": "SortRows",
+        "params": {
+          "fields": {
+            "field": [
+              {
+                "name": "IdCausa",
+                "ascending": false,
+                "case_sensitive": true,
+                "collator_enabled": false,
+                "collator_strength": 0,
+                "presorted": false
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "transform_c17cc58e_1",
+        "node_name": "原任务转换_c17cc58e_1",
+        "operation_id": "selectvalues",
+        "operation_name": "SelectValues",
+        "params": {
+          "fields": {
+            "select_unspecified": false,
+            "field": [
+              {
+                "name": "Causa",
+                "rename": "",
+                "length": -1,
+                "precision": -1
+              },
+              {
+                "name": "IdCausa",
+                "rename": "",
+                "length": -1,
+                "precision": -1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "transform_a7d32364_0",
+        "node_name": "原任务转换_a7d32364_0",
+        "operation_id": "sortrows",
+        "operation_name": "SortRows",
+        "params": {
+          "fields": {
+            "field": [
+              {
+                "name": "IdCausa",
+                "ascending": false,
+                "case_sensitive": true,
+                "collator_enabled": false,
+                "collator_strength": 0,
+                "presorted": false
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "alias_1",
+        "node_name": "连接1右侧字段消歧",
+        "operation_id": "selectvalues",
+        "operation_name": "SelectValues",
+        "params": {
+          "fields": {
+            "select_unspecified": false,
+            "field": [
+              {
+                "name": "IdCausa",
+                "rename": "__pbf_r1_3e41e3db",
+                "length": -1,
+                "precision": -1
+              },
+              {
+                "name": "Causa",
+                "rename": "__pbf_r1_30ab4b22",
+                "length": -1,
+                "precision": -1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "left_sort_1",
+        "node_name": "连接1左侧排序",
+        "operation_id": "sortrows",
+        "operation_name": "SortRows",
+        "params": {
+          "fields": {
+            "field": [
+              {
+                "name": "Causa",
+                "ascending": true,
+                "case_sensitive": true,
+                "collator_enabled": false,
+                "collator_strength": 0,
+                "presorted": false
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "right_sort_1",
+        "node_name": "连接1右侧排序",
+        "operation_id": "sortrows",
+        "operation_name": "SortRows",
+        "params": {
+          "fields": {
+            "field": [
+              {
+                "name": "__pbf_r1_30ab4b22",
+                "ascending": true,
+                "case_sensitive": true,
+                "collator_enabled": false,
+                "collator_strength": 0,
+                "presorted": false
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "join_1",
+        "node_name": "原任务内连接1",
+        "operation_id": "rowsjoin",
+        "operation_name": "MergeJoin",
+        "params": {
+          "join_type": "INNER",
+          "transform1": "连接1左侧排序",
+          "transform2": "连接1右侧排序",
+          "keys_1": {
+            "key": [
+              "Causa"
+            ]
+          },
+          "keys_2": {
+            "key": [
+              "__pbf_r1_30ab4b22"
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "project_1",
+        "node_name": "连接1目标字段",
+        "operation_id": "selectvalues",
+        "operation_name": "SelectValues",
+        "params": {
+          "fields": {
+            "select_unspecified": false,
+            "field": [
+              {
+                "name": "Causa",
+                "rename": "",
+                "length": -1,
+                "precision": -1
+              },
+              {
+                "name": "IdCausa",
+                "rename": "",
+                "length": -1,
+                "precision": -1
+              },
+              {
+                "name": "__pbf_r1_3e41e3db",
+                "rename": "IdCausa_2",
+                "length": -1,
+                "precision": -1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "quote_output",
+        "node_name": "引用目标字段名",
+        "operation_id": "selectvalues",
+        "operation_name": "SelectValues",
+        "params": {
+          "fields": {
+            "select_unspecified": false,
+            "field": [
+              {
+                "name": "IdCausa",
+                "rename": "`IdCausa`",
+                "length": -1,
+                "precision": -1
+              },
+              {
+                "name": "num_records",
+                "rename": "`num_records`",
+                "length": -1,
+                "precision": -1
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "load",
+        "node_name": "写入合成目标表",
+        "operation_id": "tableoutput",
+        "operation_name": "TableOutput",
+        "params": {
+          "connection": "optimization1",
+          "schema": "",
+          "table": "target_895022101"
+        }
+      },
+      {
+        "node_id": "native_extension_sortrows",
+        "node_name": "Sort target summary keys",
+        "operation_id": "sortrows",
+        "operation_name": "SortRows",
+        "params": {
+          "fields": {
+            "field": [
+              {
+                "name": "IdCausa",
+                "ascending": true,
+                "case_sensitive": true,
+                "collator_enabled": false,
+                "collator_strength": 0,
+                "presorted": false
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "native_extension_groupby",
+        "node_name": "Compute target summary",
+        "operation_id": "groupby",
+        "operation_name": "GroupBy",
+        "params": {
+          "group": {
+            "field": [
+              {
+                "name": "IdCausa"
+              }
+            ]
+          },
+          "all_rows": false,
+          "fields": {
+            "field": [
+              {
+                "aggregate": "__native_aggregate_0",
+                "subject": "IdCausa",
+                "type": "COUNT_ANY"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "node_id": "native_extension_selectvalues",
+        "node_name": "Select target summary fields",
+        "operation_id": "selectvalues",
+        "operation_name": "SelectValues",
+        "params": {
+          "fields": {
+            "select_unspecified": false,
+            "field": [
+              {
+                "name": "IdCausa",
+                "rename": "",
+                "length": -1,
+                "precision": -1
+              },
+              {
+                "name": "__native_aggregate_0",
+                "rename": "num_records",
+                "length": -1,
+                "precision": -1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "auto_e1",
+        "source_node_id": "input_c17cc58e_0",
+        "target_node_id": "enhancement_repair"
+      },
+      {
+        "edge_id": "auto_e2",
+        "source_node_id": "enhancement_repair",
+        "target_node_id": "enhancement_output"
+      },
+      {
+        "edge_id": "auto_e3",
+        "source_node_id": "enhancement_output",
+        "target_node_id": "transform_c17cc58e_0"
+      },
+      {
+        "edge_id": "auto_e4",
+        "source_node_id": "transform_c17cc58e_0",
+        "target_node_id": "transform_c17cc58e_1"
+      },
+      {
+        "edge_id": "auto_e5",
+        "source_node_id": "input_a7d32364_0",
+        "target_node_id": "transform_a7d32364_0"
+      },
+      {
+        "edge_id": "auto_e6",
+        "source_node_id": "transform_a7d32364_0",
+        "target_node_id": "alias_1"
+      },
+      {
+        "edge_id": "auto_e7",
+        "source_node_id": "transform_c17cc58e_1",
+        "target_node_id": "left_sort_1"
+      },
+      {
+        "edge_id": "auto_e8",
+        "source_node_id": "alias_1",
+        "target_node_id": "right_sort_1"
+      },
+      {
+        "edge_id": "auto_e9",
+        "source_node_id": "left_sort_1",
+        "target_node_id": "join_1"
+      },
+      {
+        "edge_id": "auto_e10",
+        "source_node_id": "right_sort_1",
+        "target_node_id": "join_1"
+      },
+      {
+        "edge_id": "auto_e11",
+        "source_node_id": "join_1",
+        "target_node_id": "project_1"
+      },
+      {
+        "edge_id": "auto_e12",
+        "source_node_id": "project_1",
+        "target_node_id": "native_extension_sortrows"
+      },
+      {
+        "edge_id": "auto_e13",
+        "source_node_id": "quote_output",
+        "target_node_id": "load"
+      },
+      {
+        "edge_id": "native_extension_edge",
+        "source_node_id": "native_extension_sortrows",
+        "target_node_id": "native_extension_groupby"
+      },
+      {
+        "edge_id": "native_extension_edge_1",
+        "source_node_id": "native_extension_groupby",
+        "target_node_id": "native_extension_selectvalues"
+      },
+      {
+        "edge_id": "native_extension_edge_2",
+        "source_node_id": "native_extension_selectvalues",
+        "target_node_id": "quote_output"
+      }
+    ]
+  }
+}

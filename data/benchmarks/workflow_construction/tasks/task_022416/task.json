@@ -1,0 +1,51 @@
+{
+  "task_id": "task_022416",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Title",
+          "type": "VARCHAR(64)"
+        },
+        {
+          "name": "Runtime",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": "Netflix exclusive region",
+          "type": "VARCHAR(236)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 32,
+        "sha256": "108cc2a62cb87ed6f36edfd0e9f794ab4726a968d44a12720edc82405ed0b554"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Netflix exclusive region",
+          "type": "VARCHAR(23)",
+          "description": "非空Netflix独占地区标签中的单个逗号分隔条目，保留空格、重复条目与空文本；范围为时长条目计数最高的五个完整地区标签中计数不等于4的标签，计数并列时完整地区标签文本升序者优先。"
+        },
+        {
+          "name": "Runtime",
+          "type": "INT",
+          "description": "对应完整独占地区标签的非空时长条目数量；每个逗号分隔时长条目分别计数，重复与空文本条目保留，该计数随地区各条目重复展示。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "804aadbb2faf06c086eb75bef14c357508d4f04742060730c718acc272e05664"
+      }
+    }
+  ]
+}

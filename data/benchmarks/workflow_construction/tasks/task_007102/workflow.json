@@ -1,0 +1,1063 @@
+{
+  "node": [
+    {
+      "node_id": "input_35201e42_0",
+      "node_name": "input_35201e42_0",
+      "operation_id": "mongodbinput",
+      "operation_name": "MongoDbInput",
+      "params": {
+        "connection": "parrot_wc_v2_mongodb",
+        "collection": "full_source_07102_0",
+        "json_query": "{}",
+        "output_json": false,
+        "query_is_pipeline": false,
+        "execute_for_each_row": false,
+        "fields_name": "",
+        "json_field_name": "json",
+        "mongo_fields": {
+          "mongo_field": [
+            {
+              "field_name": "document type code",
+              "field_path": "field_00000",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "document type description",
+              "field_path": "field_00001",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "stringcut",
+      "operation_name": "StringCut",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "in_stream_name": "document type code",
+              "out_stream_name": "__pbf_cut_3dac68f6",
+              "cut_from": "18",
+              "cut_to": "10000"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_cut_3dac68f6",
+              "rename": "document type code",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document type description",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_35201e42_1",
+      "node_name": "input_35201e42_1",
+      "operation_id": "mongodbinput",
+      "operation_name": "MongoDbInput",
+      "params": {
+        "connection": "parrot_wc_v2_mongodb",
+        "collection": "full_source_07102_1",
+        "json_query": "[{\"$addFields\": {\"field_00000\": {\"$convert\": {\"input\": \"$field_00000\", \"to\": \"string\", \"onNull\": null}}, \"field_00005\": {\"$convert\": {\"input\": \"$field_00005\", \"to\": \"string\", \"onNull\": null}}}}]",
+        "output_json": false,
+        "query_is_pipeline": true,
+        "execute_for_each_row": false,
+        "fields_name": "",
+        "json_field_name": "json",
+        "mongo_fields": {
+          "mongo_field": [
+            {
+              "field_name": "document id",
+              "field_path": "field_00000",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "document status code",
+              "field_path": "field_00001",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "document type code",
+              "field_path": "field_00002",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "shipping agent code",
+              "field_path": "field_00003",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "receipt date",
+              "field_path": "field_00004",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "receipt number",
+              "field_path": "field_00005",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "other details",
+              "field_path": "field_00006",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_b336c55e_0",
+      "node_name": "input_b336c55e_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"document type code\", \"document type description\" FROM \"full_source_07102_2\""
+      }
+    },
+    {
+      "node_id": "input_b336c55e_1",
+      "node_name": "input_b336c55e_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"document id\", \"document status code\", \"document type code\", \"shipping agent code\", \"receipt date\", \"receipt number\", \"other details\" FROM \"full_source_07102_3\""
+      }
+    },
+    {
+      "node_id": "branch_35201e42_0",
+      "node_name": "branch_35201e42_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "document type code",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_35201e42_1",
+      "node_name": "branch_35201e42_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "document type code",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_35201e42_2",
+      "node_name": "branch_35201e42_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "LEFT OUTER",
+        "transform1": "branch_35201e42_0",
+        "transform2": "branch_35201e42_1",
+        "keys_1": {
+          "key": [
+            "document type code"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "document type code"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_35201e42_3",
+      "node_name": "branch_35201e42_3",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "document type code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document type description",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document status code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "shipping agent code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "receipt date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "receipt number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "other details",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_b336c55e_0",
+      "node_name": "branch_b336c55e_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "document type code",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_b336c55e_1",
+      "node_name": "branch_b336c55e_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "document type code",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_b336c55e_2",
+      "node_name": "branch_b336c55e_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "branch_b336c55e_0",
+        "transform2": "branch_b336c55e_1",
+        "keys_1": {
+          "key": [
+            "document type code"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "document type code"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_b336c55e_3",
+      "node_name": "branch_b336c55e_3",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "document type code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document type description",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document status code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "shipping agent code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "receipt date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "receipt number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "other details",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_b336c55e_4",
+      "node_name": "branch_b336c55e_4",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "document type code",
+              "rename": "",
+              "type": "String",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document status code",
+              "rename": "",
+              "type": "String",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_b336c55e_5",
+      "node_name": "branch_b336c55e_5",
+      "operation_id": "normaliser",
+      "operation_name": "Normaliser",
+      "params": {
+        "typefield": "variable",
+        "fields": {
+          "field": [
+            {
+              "name": "document type code",
+              "value": "document type code",
+              "norm": "value"
+            },
+            {
+              "name": "document status code",
+              "value": "document status code",
+              "norm": "value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_b336c55e_6",
+      "node_name": "branch_b336c55e_6",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "document id",
+            "function": "<>",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "3",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_b336c55e_7",
+      "node_name": "branch_b336c55e_7",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "receipt date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "receipt date",
+              "rename": "__pbf_r1_38ba31a9",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document id",
+              "rename": "__pbf_r1_3822327d",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_1",
+      "node_name": "left_key_type_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"document id\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_left_1\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_left_1",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "left_key_type_1_nonnull",
+      "node_name": "left_key_type_1_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_left_1",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_1",
+      "node_name": "right_key_type_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"__pbf_r1_3822327d\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_right_1\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_right_1",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "right_key_type_1_nonnull",
+      "node_name": "right_key_type_1_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_right_1",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_1"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_1"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "document type code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document type description",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document status code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "shipping agent code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "receipt date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "receipt number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "other details",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_38ba31a9",
+              "rename": "receipt date_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "document type code",
+              "rename": "`document type code`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document type description",
+              "rename": "`document type description`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document id",
+              "rename": "`document id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "document status code",
+              "rename": "`document status code`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "shipping agent code",
+              "rename": "`shipping agent code`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "receipt date",
+              "rename": "`receipt date`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "receipt number",
+              "rename": "`receipt number`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "other details",
+              "rename": "`other details`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "receipt date_2",
+              "rename": "`receipt date_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "`variable`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "`value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_07102"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_35201e42_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_35201e42_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "input_35201e42_1",
+      "target_node_id": "branch_35201e42_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_35201e42_0",
+      "target_node_id": "branch_35201e42_2"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_35201e42_1",
+      "target_node_id": "branch_35201e42_2"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_35201e42_2",
+      "target_node_id": "branch_35201e42_3"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "input_b336c55e_0",
+      "target_node_id": "branch_b336c55e_0"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "input_b336c55e_1",
+      "target_node_id": "branch_b336c55e_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_b336c55e_0",
+      "target_node_id": "branch_b336c55e_2"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "branch_b336c55e_1",
+      "target_node_id": "branch_b336c55e_2"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "branch_b336c55e_2",
+      "target_node_id": "branch_b336c55e_3"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "branch_b336c55e_3",
+      "target_node_id": "branch_b336c55e_4"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "branch_b336c55e_4",
+      "target_node_id": "branch_b336c55e_5"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "branch_b336c55e_5",
+      "target_node_id": "branch_b336c55e_6"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "branch_b336c55e_6",
+      "target_node_id": "branch_b336c55e_7"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "branch_b336c55e_7",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "branch_35201e42_3",
+      "target_node_id": "left_key_type_1"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "left_key_type_1",
+      "target_node_id": "left_key_type_1_nonnull"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_key_type_1"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "right_key_type_1",
+      "target_node_id": "right_key_type_1_nonnull"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "left_key_type_1_nonnull",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "right_key_type_1_nonnull",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e26",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e27",
+      "source_node_id": "project_1",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e28",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

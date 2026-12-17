@@ -1,0 +1,417 @@
+State,var,Median,Standard,Standard error,Median income
+United States,2020,,,475,67521
+Alabama,2020,,,2587,54393
+Alaska,2020,,,3570,74476
+Arizona,2020,,,3534,66628
+Arkansas,2020,,,1992,50540
+California,2020,,,1351,77358
+Colorado,2020,,,6144,82611
+Connecticut,2020,,,3601,79043
+Delaware,2020,,,5258,69132
+District of Columbia,2020,,,3531,88311
+Florida,2020,,,1766,57435
+Georgia,2020,,,2080,58952
+Hawaii,2020,,,2487,80729
+Idaho,2020,,,1961,66499
+Illinois,2020,,,2335,73753
+Indiana,2020,,,4086,66360
+Iowa,2020,,,3475,68469
+Kansas,2020,,,3671,72815
+Kentucky,2020,,,2361,56525
+Louisiana,2020,,,1637,50935
+Maine,2020,,,3198,63440
+Maryland,2020,,,4208,94384
+Massachusetts,2020,,,6349,86725
+Michigan,2020,,,3320,63829
+Minnesota,2020,,,3498,78461
+Mississippi,2020,,,2695,44966
+Missouri,2020,,,2594,61901
+Montana,2020,,,2479,56442
+Nebraska,2020,,,2409,72024
+Nevada,2020,,,2448,60956
+New Hampshire,2020,,,3325,88235
+New Jersey,2020,,,4164,85239
+New Mexico,2020,,,1732,50822
+New York,2020,,,2384,68304
+North Carolina,2020,,,1823,60266
+North Dakota,2020,,,2312,63657
+Ohio,2020,,,1577,60110
+Oklahoma,2020,,,1785,52341
+Oregon,2020,,,3465,76554
+Pennsylvania,2020,,,3524,70117
+Rhode Island,2020,,,3430,80012
+South Carolina,2020,,,2037,60097
+South Dakota,2020,,,4317,69787
+Tennessee,2020,,,1803,54665
+Texas,2020,,,1914,68093
+Utah,2020,,,2981,83670
+Vermont,2020,,,4046,66902
+Virginia,2020,,,3172,81947
+Washington,2020,,,3095,81083
+West Virginia,2020,,,2177,51615
+Wisconsin,2020,,,4690,67094
+Wyoming,2020,,,2152,65108
+United States,2019,,,557,69560
+Alabama,2019,,,2544,56901
+Alaska,2019,,,6769,79373
+Arizona,2019,,,3433,71556
+Arkansas,2019,,,2414,55220
+California,2019,,,1873,79080
+Colorado,2019,,,5286,73404
+Connecticut,2019,,,4688,88380
+Delaware,2019,,,3047,75120
+District of Columbia,2019,,,3933,94273
+Florida,2019,,,1598,59097
+Georgia,2019,,,1804,57335
+Hawaii,2019,,,3610,89105
+Idaho,2019,,,2179,66812
+Illinois,2019,,,2658,75328
+Indiana,2019,,,3151,67526
+Iowa,2019,,,4059,66879
+Kansas,2019,,,4383,74065
+Kentucky,2019,,,2585,56357
+Louisiana,2019,,,1430,52352
+Maine,2019,,,5064,67377
+Maryland,2019,,,3325,96765
+Massachusetts,2019,,,2863,88802
+Michigan,2019,,,1701,64920
+Minnesota,2019,,,3025,82443
+Mississippi,2019,,,3034,45346
+Missouri,2019,,,2969,61353
+Montana,2019,,,2322,60946
+Nebraska,2019,,,3300,73983
+Nevada,2019,,,3508,71791
+New Hampshire,2019,,,2755,87984
+New Jersey,2019,,,4119,88821
+New Mexico,2019,,,2224,53776
+New York,2019,,,1721,72752
+North Carolina,2019,,,1669,61922
+North Dakota,2019,,,3210,70905
+Ohio,2019,,,3049,65470
+Oklahoma,2019,,,2386,60138
+Oregon,2019,,,5746,75342
+Pennsylvania,2019,,,3266,71463
+Rhode Island,2019,,,5042,71027
+South Carolina,2019,,,1805,62803
+South Dakota,2019,,,3823,65057
+Tennessee,2019,,,2801,57334
+Texas,2019,,,1791,68286
+Utah,2019,,,3538,85578
+Vermont,2019,,,3123,75233
+Virginia,2019,,,3094,82328
+Washington,2019,,,2956,83483
+West Virginia,2019,,,3032,54376
+Wisconsin,2019,,,2352,68196
+Wyoming,2019,,,3820,65947
+United States,2018,,,433,65127
+Alabama,2018,,,2498,51475
+Alaska,2018,,,3495,70853
+Arizona,2018,,,2362,64203
+Arkansas,2018,,,2173,51316
+California,2018,,,1271,72662
+Colorado,2018,,,3672,75285
+Connecticut,2018,,,5277,75057
+Delaware,2018,,,3710,67016
+District of Columbia,2018,,,2741,88393
+Florida,2018,,,1945,56329
+Georgia,2018,,,2095,57542
+Hawaii,2018,,,3589,82578
+Idaho,2018,,,2479,60538
+Illinois,2018,,,2322,72307
+Indiana,2018,,,2059,61738
+Iowa,2018,,,3000,70836
+Kansas,2018,,,2089,65909
+Kentucky,2018,,,3781,56237
+Louisiana,2018,,,1808,51514
+Maine,2018,,,5858,60471
+Maryland,2018,,,3434,88881
+Massachusetts,2018,,,2871,89007
+Michigan,2018,,,1965,62312
+Minnesota,2018,,,3769,74031
+Mississippi,2018,,,2375,44100
+Missouri,2018,,,2517,63629
+Montana,2018,,,2965,59457
+Nebraska,2018,,,4054,69658
+Nevada,2018,,,2181,63771
+New Hampshire,2018,,,3499,83854
+New Jersey,2018,,,2933,76463
+New Mexico,2018,,,2270,49771
+New York,2018,,,1775,69348
+North Carolina,2018,,,1815,55014
+North Dakota,2018,,,3190,68555
+Ohio,2018,,,2323,63533
+Oklahoma,2018,,,2860,56112
+Oregon,2018,,,3768,71297
+Pennsylvania,2018,,,1685,66513
+Rhode Island,2018,,,3451,64186
+South Carolina,2018,,,2146,59215
+South Dakota,2018,,,2723,61296
+Tennessee,2018,,,1486,57788
+Texas,2018,,,1414,61628
+Utah,2018,,,2399,79443
+Vermont,2018,,,2422,72226
+Virginia,2018,,,3181,79529
+Washington,2018,,,3118,82184
+West Virginia,2018,,,1378,52132
+Wisconsin,2018,,,2102,64560
+Wyoming,2018,,,4012,64467
+United States,2017,,,354,64806
+Alabama,2017,,,892,53973
+Alaska,2017,,,2871,76273
+Arizona,2017,,,2790,64545
+Arkansas,2017,,,2790,51561
+California,2017,,,1533,73662
+Colorado,2017,,,3149,78322
+Connecticut,2017,,,3705,76852
+Delaware,2017,,,3485,65805
+District of Columbia,2017,,,3505,88048
+Florida,2017,,,1918,56685
+Georgia,2017,,,2570,60206
+Hawaii,2017,,,2352,77692
+Idaho,2017,,,2534,63577
+Illinois,2017,,,2111,68224
+Indiana,2017,,,2139,62167
+Iowa,2017,,,5820,67033
+Kansas,2017,,,3060,61110
+Kentucky,2017,,,1440,54221
+Louisiana,2017,,,1534,46360
+Maine,2017,,,2266,54555
+Maryland,2017,,,3856,85621
+Massachusetts,2017,,,3514,77324
+Michigan,2017,,,2468,60929
+Minnesota,2017,,,3158,75944
+Mississippi,2017,,,2327,45872
+Missouri,2017,,,2757,60068
+Montana,2017,,,2734,62393
+Nebraska,2017,,,3007,62955
+Nevada,2017,,,3209,59714
+New Hampshire,2017,,,3211,78987
+New Jersey,2017,,,3167,77082
+New Mexico,2017,,,2079,50533
+New York,2017,,,2210,65941
+North Carolina,2017,,,1858,53160
+North Dakota,2017,,,1770,63237
+Ohio,2017,,,1996,63112
+Oklahoma,2017,,,3276,58084
+Oregon,2017,,,3016,68225
+Pennsylvania,2017,,,2907,66708
+Rhode Island,2017,,,4445,70105
+South Carolina,2017,,,2194,58047
+South Dakota,2017,,,3836,60078
+Tennessee,2017,,,2283,58331
+Texas,2017,,,1797,62613
+Utah,2017,,,2376,75310
+Vermont,2017,,,3308,67375
+Virginia,2017,,,3459,75282
+Washington,2017,,,3492,79638
+West Virginia,2017,,,1568,47932
+Wisconsin,2017,,,3879,67001
+Wyoming,2017,,,3309,61073
+United States,2016,,,470,63683
+Alabama,2016,,,2482,50936
+Alaska,2016,,,4407,81680
+Arizona,2016,,,2126,61592
+Arkansas,2016,,,2335,49518
+California,2016,,,1160,71879
+Colorado,2016,,,4449,76117
+Connecticut,2016,,,3672,81895
+Delaware,2016,,,3227,62612
+District of Columbia,2016,,,2949,76566
+Florida,2016,,,901,55202
+Georgia,2016,,,1811,57738
+Hawaii,2016,,,2707,77807
+Idaho,2016,,,1360,61014
+Illinois,2016,,,1900,66215
+Indiana,2016,,,3103,60507
+Iowa,2016,,,2679,63743
+Kansas,2016,,,3525,61279
+Kentucky,2016,,,2163,48938
+Louisiana,2016,,,1291,45515
+Maine,2016,,,3609,54857
+Maryland,2016,,,2795,79562
+Massachusetts,2016,,,3140,77951
+Michigan,2016,,,2058,61582
+Minnesota,2016,,,4363,75742
+Mississippi,2016,,,1322,44332
+Missouri,2016,,,1854,59344
+Montana,2016,,,3107,61565
+Nebraska,2016,,,2889,64045
+Nevada,2016,,,2305,59791
+New Hampshire,2016,,,3142,82259
+New Jersey,2016,,,3093,73854
+New Mexico,2016,,,3194,52262
+New York,2016,,,1516,66270
+North Carolina,2016,,,1757,57993
+North Dakota,2016,,,2470,64918
+Ohio,2016,,,2043,58232
+Oklahoma,2016,,,1782,54950
+Oregon,2016,,,2828,63787
+Pennsylvania,2016,,,2196,65776
+Rhode Island,2016,,,3050,66368
+South Carolina,2016,,,3401,58610
+South Dakota,2016,,,3317,61969
+Tennessee,2016,,,1496,55383
+Texas,2016,,,1518,62720
+Utah,2016,,,2413,72789
+Vermont,2016,,,1471,65623
+Virginia,2016,,,2628,71678
+Washington,2016,,,2257,75841
+West Virginia,2016,,,2151,47843
+Wisconsin,2016,,,1990,64522
+Wyoming,2016,,,3368,62378
+United States,2015,,,351,61748
+Alabama,2015,,,3736,48629
+Alaska,2015,,,3808,82066
+Arizona,2015,,,2194,57085
+Arkansas,2015,,,1718,46760
+California,2015,,,1869,69527
+Colorado,2015,,,4023,72761
+Connecticut,2015,,,4861,79637
+Delaware,2015,,,3706,63103
+District of Columbia,2015,,,3126,76558
+Florida,2015,,,1524,53345
+Georgia,2015,,,1531,55468
+Hawaii,2015,,,3103,70486
+Idaho,2015,,,1377,56403
+Illinois,2015,,,2184,66006
+Indiana,2015,,,1838,56795
+Iowa,2015,,,3578,66489
+Kansas,2015,,,4076,59944
+Kentucky,2015,,,2479,46311
+Louisiana,2015,,,2338,50173
+Maine,2015,,,2108,55455
+Maryland,2015,,,2941,80407
+Massachusetts,2015,,,3048,74143
+Michigan,2015,,,2191,59221
+Minnesota,2015,,,3347,75093
+Mississippi,2015,,,1170,43743
+Missouri,2015,,,2848,64676
+Montana,2015,,,3209,56153
+Nebraska,2015,,,3209,66072
+Nevada,2015,,,2482,56823
+New Hampshire,2015,,,3845,82681
+New Jersey,2015,,,3422,74685
+New Mexico,2015,,,3152,49296
+New York,2015,,,2409,63375
+North Carolina,2015,,,1467,55500
+North Dakota,2015,,,3532,62730
+Ohio,2015,,,2138,58235
+Oklahoma,2015,,,2116,51435
+Oregon,2015,,,2594,66466
+Pennsylvania,2015,,,2433,65980
+Rhode Island,2015,,,3548,60858
+South Carolina,2015,,,2476,50652
+South Dakota,2015,,,2845,60163
+Tennessee,2015,,,1866,51712
+Texas,2015,,,1408,61701
+Utah,2015,,,2690,72392
+Vermont,2015,,,2865,65002
+Virginia,2015,,,2665,67178
+Washington,2015,,,3554,73468
+West Virginia,2015,,,3422,46789
+Wisconsin,2015,,,1625,60556
+Wyoming,2015,,,2211,66565
+United States,2014,,,429,58725
+Alabama,2014,,,1673,46272
+Alaska,2014,,,3451,74017
+Arizona,2014,,,2522,53906
+Arkansas,2014,,,2786,49165
+California,2014,,,978,66201
+Colorado,2014,,,2642,66696
+Connecticut,2014,,,2917,76788
+Delaware,2014,,,3251,62955
+District of Columbia,2014,,,4818,74726
+Florida,2014,,,1040,50498
+Georgia,2014,,,2199,54236
+Hawaii,2014,,,2929,77951
+Idaho,2014,,,2815,58486
+Illinois,2014,,,1778,60103
+Indiana,2014,,,2127,52600
+Iowa,2014,,,3749,63271
+Kansas,2014,,,3133,58492
+Kentucky,2014,,,1729,46828
+Louisiana,2014,,,2038,46412
+Maine,2014,,,2376,56594
+Maryland,2014,,,4676,83359
+Massachusetts,2014,,,2913,69116
+Michigan,2014,,,1312,56917
+Minnesota,2014,,,3510,73596
+Mississippi,2014,,,1416,38876
+Missouri,2014,,,3316,61979
+Montana,2014,,,1946,55929
+Nebraska,2014,,,2467,62242
+Nevada,2014,,,2009,54586
+New Hampshire,2014,,,3560,80330
+New Jersey,2014,,,2947,71406
+New Mexico,2014,,,3625,51096
+New York,2014,,,1949,59440
+North Carolina,2014,,,1872,51203
+North Dakota,2014,,,3434,66466
+Ohio,2014,,,1525,54333
+Oklahoma,2014,,,3037,51657
+Oregon,2014,,,3281,64436
+Pennsylvania,2014,,,2480,60385
+Rhode Island,2014,,,4379,64171
+South Carolina,2014,,,2456,49173
+South Dakota,2014,,,3877,58064
+Tennessee,2014,,,2546,47845
+Texas,2014,,,1471,58964
+Utah,2014,,,3536,69370
+Vermont,2014,,,3391,66442
+Virginia,2014,,,3224,72404
+Washington,2014,,,2402,64647
+West Virginia,2014,,,2402,43288
+Wisconsin,2014,,,2357,63566
+Wyoming,2014,,,2210,60950
+United States,2013,,,728,59640
+Alabama,2013,,,6134,52667
+Alaska,2013,,,6061,80661
+Arizona,2013,,,4858,58556
+Arkansas,2013,,,2673,43825
+California,2013,,,2016,67663
+Colorado,2013,,,4596,75586
+Connecticut,2013,,,3604,77120
+Delaware,2013,,,4842,60203
+District of Columbia,2013,,,6154,66843
+Florida,2013,,,3133,54016
+Georgia,2013,,,4715,52302
+Hawaii,2013,,,4361,71493
+Idaho,2013,,,6104,53943
+Illinois,2013,,,3658,60031
+Indiana,2013,,,5017,55043
+Iowa,2013,,,6827,66953
+Kansas,2013,,,5004,53223
+Kentucky,2013,,,4367,49950
+Louisiana,2013,,,2830,51671
+Maine,2013,,,4299,61167
+Maryland,2013,,,3306,77189
+Massachusetts,2013,,,5902,69594
+Michigan,2013,,,1766,62959
+Minnesota,2013,,,4443,71592
+Mississippi,2013,,,3038,35992
+Missouri,2013,,,4601,51535
+Montana,2013,,,6618,48082
+Nebraska,2013,,,4693,64134
+Nevada,2013,,,3537,57704
+New Hampshire,2013,,,4415,76907
+New Jersey,2013,,,4968,70958
+New Mexico,2013,,,4906,44704
+New York,2013,,,2523,55612
+North Carolina,2013,,,3310,51573
+North Dakota,2013,,,3841,65836
+Ohio,2013,,,2725,56482
+Oklahoma,2013,,,3831,51378
+Oregon,2013,,,3213,54536
+Pennsylvania,2013,,,3268,61388
+Rhode Island,2013,,,4287,62687
+South Carolina,2013,,,2658,48485
+South Dakota,2013,,,3247,59448
+Tennessee,2013,,,3823,48260
+Texas,2013,,,1514,57215
+Utah,2013,,,1728,67945
+Vermont,2013,,,4466,72915
+Virginia,2013,,,3050,73354
+Washington,2013,,,3769,71145
+West Virginia,2013,,,3844,47935
+Wisconsin,2013,,,2926,57571
+Wyoming,2013,,,4439,75061

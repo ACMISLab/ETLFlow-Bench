@@ -1,0 +1,119 @@
+{
+  "task_id": "task_021077",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_74c8d9756be71000"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_018b5819b625f00e"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_77e35e8e9668aba3"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_0a1569d9151d2f0a"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_97eb6d43b94e6080"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "7abf9386c20624cbd938a036940e001b88559651f8d2788d66b40c8580812d46"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)",
+          "description": "农场人口与经营统计指标名称，指标标签注明对应单位；保留重复观察。"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE",
+          "description": "农业经营面积为2至小于10公顷类别对应的统计值。",
+          "stream_name": "__parrot_col_74c8d9756be71000"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE",
+          "description": "农业经营面积为10至小于20公顷类别对应的统计值。",
+          "stream_name": "__parrot_col_018b5819b625f00e"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE",
+          "description": "农业经营面积为20至小于30公顷类别对应的统计值。",
+          "stream_name": "__parrot_col_77e35e8e9668aba3"
+        },
+        {
+          "name": "Age Range: Under 50",
+          "type": "DOUBLE",
+          "description": "该统计指标在农业利用面积30至不足50公顷农场中的数值；字段名称不表示年龄分组。"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE",
+          "description": "农业经营面积为50至小于100公顷类别对应的统计值。",
+          "stream_name": "__parrot_col_97eb6d43b94e6080"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE",
+          "description": "农业经营面积达到100公顷及以上类别对应的统计值。"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE",
+          "description": "丘陵农场类别对应的统计值。"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE",
+          "description": "所有经营规模类别对应的统计值。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "79741ee7c2fe33c1fad9356f7dc5b23a294eeb7ad0650a98220f26c3961db654"
+      }
+    }
+  ]
+}

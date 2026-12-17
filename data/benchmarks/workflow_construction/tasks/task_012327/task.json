@@ -1,0 +1,42 @@
+{
+  "task_id": "task_012327",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Range_Percent",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Frequency",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 36,
+        "sha256": "80f268343086ab169b1fe2aebb86434a9b13b336451b97977a0e85ae5060b24d"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Percentage Range",
+          "type": "VARCHAR(7)",
+          "description": "Nonmissing percentage-interval label for observations whose reported frequency exceeds 28; preserve the reported percent formatting and repeated qualifying observations."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "fb067dbfe5388a5c18efeedd34c11f5a55e52f953a20964802ffa76eda6484e4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "task_id": "task_008082",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "TEXT"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "ff973447f0038138431b9cff7fa40cc9aeab37840c7e776f828b5127ef767b29"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "6104fd672921ffd6280408371ff5df3734dde27e14d0c4730058fdf0bf73deb5"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "3fe1434a68273bf1dae93dc9451dfcd9741a750a3290e339183437656dec19aa"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Nonmissing field name identifying completeness reports and a total-count summary. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Reported missing-value count for the field, in entries; repeated reports are retained."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "Companion reported missing-value count for the field, in entries; repeated companion reports are retained."
+        },
+        {
+          "name": "Missing_Count_3",
+          "type": "INT",
+          "description": "Sum of the nonmissing reported missing-value counts for the field, in entries; repeated reports contribute separately."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "0bf1dc8a242fb5a858aac13aa882735f4d068c12b1ea67c9b5beef94f67e9f8d"
+      }
+    }
+  ]
+}

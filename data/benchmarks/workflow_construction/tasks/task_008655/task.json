@@ -1,0 +1,281 @@
+{
+  "task_id": "task_008655",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(3)",
+          "description": "Monthly weather reporting-period label; restricted to January, denoted JAN."
+        },
+        {
+          "name": "Rain (mm)",
+          "type": "INT",
+          "description": "Monthly rainfall amount, measured in millimeters."
+        },
+        {
+          "name": "Rain days",
+          "type": "INT",
+          "description": "Number of days with rainfall in the reporting period."
+        },
+        {
+          "name": "Day Temp",
+          "type": "INT",
+          "description": "Recorded daytime temperature for the reporting period."
+        },
+        {
+          "name": "Night Temp",
+          "type": "INT",
+          "description": "Recorded nighttime temperature for the reporting period."
+        },
+        {
+          "name": "Sunshine hours",
+          "type": "INT",
+          "description": "Number of sunshine hours in the reporting period."
+        },
+        {
+          "name": "Statistics_2",
+          "type": "VARCHAR(3)",
+          "description": "Reporting-period label for the monthly weather statistics."
+        },
+        {
+          "name": "Rain days_2",
+          "type": "INT",
+          "description": "Number of days with rainfall in the reporting period."
+        },
+        {
+          "name": "Day Temp_2",
+          "type": "INT",
+          "description": "Recorded daytime temperature for the reporting period."
+        },
+        {
+          "name": "Night Temp_2",
+          "type": "INT",
+          "description": "Recorded nighttime temperature for the reporting period."
+        },
+        {
+          "name": "Sunshine hours_2",
+          "type": "INT",
+          "description": "Number of sunshine hours in the reporting period."
+        },
+        {
+          "name": "Night Temp_3",
+          "type": "INT",
+          "description": "Recorded nighttime temperature for the reporting period."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(9)",
+          "description": "Weather-measure label Rain days, indicating a count of rainy days."
+        },
+        {
+          "name": "value",
+          "type": "INT",
+          "description": "Number of rainy days in the associated monthly weather observation."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "bd32ffbe3b38a8c0e84654848628a94e15d12ce84e728bbb345b4fd79d30284d"
+      }
+    }
+  ]
+}

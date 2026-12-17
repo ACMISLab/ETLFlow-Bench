@@ -1,0 +1,50 @@
+{
+  "task_id": "task_018557",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 67,
+        "sha256": "be0900802fc4016457a59584f8d7519e05c72eae195ba6c2f364a19d514bc622"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Kids' Word Book",
+          "type": "DOUBLE",
+          "description": "儿童词典商品的非空采购数量或单价数值，每种属性分别一条；仅纳入单价等于11.39的商品观察，采购数量单位为件。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "f5f76bae0aeb7c88b570749eb553095ef56b3c8ac30f66f6bedf8d35a469a181"
+      }
+    }
+  ]
+}

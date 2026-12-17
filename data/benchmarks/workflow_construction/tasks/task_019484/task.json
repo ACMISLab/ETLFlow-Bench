@@ -1,0 +1,150 @@
+{
+  "task_id": "task_019484",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "customer names",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 47,
+        "sha256": "531e99c9d0001cdd8a5c9687dc90a20483c3132fa740fba6fc48c12b2b3e2871"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "_Customer ID",
+          "type": "INT"
+        },
+        {
+          "name": "Order Number",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Sales Channel",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Warehouse Code",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "Procured Date",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "Order Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Delivery Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Currency Code",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "_Sales Team ID",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 28,
+        "sha256": "9b3eaa56e9489aa9b9269141a03e8a2e076f95bbbf1d30f480328113a3ec7d5c"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT",
+          "description": "销售订单客户标识；仅纳入仓库代码非空的订单。"
+        },
+        {
+          "name": "customer names",
+          "type": "VARCHAR(12)",
+          "description": "客户名称。"
+        },
+        {
+          "name": "_Customer ID",
+          "type": "INT",
+          "description": "关联客户的数值标识。"
+        },
+        {
+          "name": "Order Number",
+          "type": "VARCHAR(11)",
+          "description": "销售订单编号。"
+        },
+        {
+          "name": "Sales Channel",
+          "type": "VARCHAR(11)",
+          "description": "销售渠道名称或代码。"
+        },
+        {
+          "name": "Warehouse Code",
+          "type": "VARCHAR(12)",
+          "description": "仓库代码。"
+        },
+        {
+          "name": "Procured Date",
+          "type": "VARCHAR(8)",
+          "description": "采购日期，格式为M/D/YY。"
+        },
+        {
+          "name": "Order Date",
+          "type": "VARCHAR(7)",
+          "description": "订单日期，格式为M/D/YY。"
+        },
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)",
+          "description": "发货日期，格式为M/D/YY。"
+        },
+        {
+          "name": "Delivery Date",
+          "type": "VARCHAR(7)",
+          "description": "交付日期，格式为M/D/YY。"
+        },
+        {
+          "name": "Currency Code",
+          "type": "VARCHAR(3)",
+          "description": "订单金额所用货币的代码。"
+        },
+        {
+          "name": "_Sales Team ID",
+          "type": "INT",
+          "description": "销售团队的数值标识。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "282904ec141d861ad6bfb6a56d47109d17a8e386862a61667c979e7b8d5bc395"
+      }
+    }
+  ]
+}

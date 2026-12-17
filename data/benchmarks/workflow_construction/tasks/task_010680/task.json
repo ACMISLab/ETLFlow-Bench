@@ -1,0 +1,64 @@
+{
+  "task_id": "task_010680",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "A",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "B",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "C",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "D",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 30,
+        "sha256": "0f532926aee44c08a767a692e6079cc3bf23a667cdc21fcb0cf7490a22daac3f"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "date",
+          "type": "VARCHAR(10)",
+          "description": "Nonmissing observation date, formatted as YYYY-MM-DD; one summary is reported per date, and observations require specified B and C values."
+        },
+        {
+          "name": "C",
+          "type": "DOUBLE",
+          "description": "Minimum C value per date among observations where C is at least 0.4658780982705681."
+        },
+        {
+          "name": "B",
+          "type": "DOUBLE",
+          "description": "Maximum B value per date among observations where C is at least 0.4658780982705681."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "23b52d8501dbf721a7930364f1ff4bcd88acf1e97a3cb329326bad244fd5c120"
+      }
+    }
+  ]
+}

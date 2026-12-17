@@ -1,0 +1,616 @@
+{
+  "task_id": "task_001202",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(255)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        },
+        {
+          "name": "__pbf_backup_185a8609",
+          "type": "VARCHAR(8)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "eb8470bf8fd41dbbd53d6c643f06d086c3bee07f862daa9ebbe7396464d427f7"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "74bb99bdfa91c569efa18e49c6170eab224c8f80e231d8001e0d9bf0f49d25b3"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "74bb99bdfa91c569efa18e49c6170eab224c8f80e231d8001e0d9bf0f49d25b3"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)",
+          "description": "素数序号区间标签；仅包含第8位与第12位素数均非空的观察，保留重复观察。"
+        },
+        {
+          "name": "1",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第1个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "10",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第10个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "11",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第11个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "12",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第12个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "13",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第13个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "14",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第14个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "15",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第15个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "16",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第16个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "17",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第17个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "18",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第18个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "19",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第19个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第2个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "20",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第20个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第3个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "4",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第4个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "5",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第5个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "6",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第6个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "7",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第7个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "8",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第8个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "9",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第9个素数。 所属数列区间由Unnamed: 0标识。"
+        },
+        {
+          "name": "Unnamed: 0_2",
+          "type": "VARCHAR(8)",
+          "description": "配对素数观察的序号区间；每个第11位素数保留一个完整代表观察。"
+        },
+        {
+          "name": "10_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第10个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "11_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第11个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "12_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第12个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "13_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第13个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "14_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第14个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "15_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第15个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "16_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第16个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "17_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第17个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "18_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第18个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "19_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第19个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "2_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第2个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "20_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第20个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "3_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第3个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "4_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第4个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "5_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第5个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "6_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第6个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "7_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第7个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "8_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第8个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "9_2",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第9个素数。 所属数列区间由Unnamed: 0_2标识。"
+        },
+        {
+          "name": "Unnamed: 0_3",
+          "type": "VARCHAR(8)",
+          "description": "附加素数观察的序号区间；保留重复观察。"
+        },
+        {
+          "name": "10_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第10个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "11_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第11个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "12_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第12个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "13_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第13个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "14_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第14个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "fifteen",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第15个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "16_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第16个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "17_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第17个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "eighteen",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第18个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "19_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第19个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "2_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第2个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "20_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第20个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "3_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第3个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "4_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第4个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "5_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第5个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "6_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第6个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "7_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第7个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "8_3",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第8个素数。 所属数列区间由Unnamed: 0_3标识。"
+        },
+        {
+          "name": "nine",
+          "type": "INT",
+          "description": "该行所示素数序号区间内第9个素数。 所属数列区间由Unnamed: 0_3标识。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "72a4834d8b75df06fb9ba3be90e6d7c289377a594968af5f9196c4201c6d9aac"
+      }
+    }
+  ]
+}

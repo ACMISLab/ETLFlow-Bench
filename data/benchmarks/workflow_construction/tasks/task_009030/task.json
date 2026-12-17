@@ -1,0 +1,156 @@
+{
+  "task_id": "task_009030",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "DATE",
+          "type": "TEXT"
+        },
+        {
+          "name": "SPY",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "JPM",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "AAPL",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "GLD",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "IBM",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "TWTR",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "NFLX",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 10,
+        "sha256": "ad8db8624b2076a38da5ce27f9cd69bd859bfa871aaf44c5824433c12599272d"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "DATE",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "SPY",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "JPM",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "AAPL",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "GLD",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "IBM",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "TWTR",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "NFLX",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 10,
+        "sha256": "a1b630b3edddc634a8587d66be6e38532585f203fc90d821264b902e68c9ef4b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "SPY",
+          "type": "DOUBLE",
+          "description": "Reported SPY price; observations with a value equal to 109.1 are excluded."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(4)",
+          "description": "Security ticker represented by value, either NFLX or JPM."
+        },
+        {
+          "name": "value",
+          "type": "DOUBLE",
+          "description": "Reported market price of the security identified by variable."
+        },
+        {
+          "name": "DATE",
+          "type": "VARCHAR(10)",
+          "description": "Trading date of the price observations, in M/D/YYYY format; distinct complete additional price observations are included once."
+        },
+        {
+          "name": "JPM",
+          "type": "DOUBLE",
+          "description": "Reported market price of the security identified by ticker JPM."
+        },
+        {
+          "name": "AAPL",
+          "type": "DOUBLE",
+          "description": "Reported market price of the security identified by ticker AAPL."
+        },
+        {
+          "name": "GLD",
+          "type": "DOUBLE",
+          "description": "Reported GLD price; observations with a value equal to 111.51 are excluded."
+        },
+        {
+          "name": "IBM",
+          "type": "DOUBLE",
+          "description": "Reported market price of the security identified by ticker IBM."
+        },
+        {
+          "name": "TWTR",
+          "type": "DOUBLE",
+          "description": "Reported market price of the security identified by ticker TWTR."
+        },
+        {
+          "name": "NFLX",
+          "type": "DOUBLE",
+          "description": "Reported market price of the security identified by ticker NFLX."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "8ea1d3b500ab7d2bd67156820e65aa3508b5c7261376b37a5b5bcc53f4940ba6"
+      }
+    }
+  ]
+}

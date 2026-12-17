@@ -1,0 +1,91 @@
+{
+  "task_id": "task_023211",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Night Temp",
+          "type": "INT",
+          "description": "Nonmissing nighttime-temperature value defining the reporting class; one summary is reported per temperature, and eligible weather measures require their November report to be below 264."
+        },
+        {
+          "name": "Rain (mm)",
+          "type": "INT",
+          "description": "Number of nonmissing monthly rainfall observations for the nighttime-temperature class, in observations; missing rainfall values do not contribute."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "24ed97d9ca661a7611d52f4f47510787a556ea26dcd363567869bbbe21655a79"
+      }
+    }
+  ]
+}

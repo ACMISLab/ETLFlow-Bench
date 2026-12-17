@@ -1,0 +1,62 @@
+{
+  "task_id": "task_011613",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "movie_title",
+          "type": "VARCHAR(86)"
+        },
+        {
+          "name": "actor_1",
+          "type": "VARCHAR(27)"
+        },
+        {
+          "name": "actor_2",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "actor_3",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "fb_like_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "fb_like_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "fb_like_3",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 4916,
+        "sha256": "0ece02ff04310450e37f5a17f43b3b4a150aa45101c1333f743c45f9928c4880"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "fb_like_3",
+          "type": "DOUBLE",
+          "description": "Number of Facebook likes for the third actor credited in a movie observation; repeated observations and missing like counts are retained."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "a7c439b108b43fbe84af3a4c5126508780637b93ee0dbbb801441d48995db5c9"
+      }
+    }
+  ]
+}

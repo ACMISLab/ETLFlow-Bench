@@ -1,0 +1,105 @@
+{
+  "task_id": "task_017183",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "line 1",
+          "type": "VARCHAR(62)"
+        },
+        {
+          "name": "line 2",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "zip postcode",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "state province county",
+          "type": "VARCHAR(13)"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "1845bb57159ad2e5b3a3b6f95aaead9df1282ae718762cc2506025a6c443e7d9"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "person address id",
+          "type": "INT"
+        },
+        {
+          "name": "person id",
+          "type": "INT"
+        },
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "date from",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "date to",
+          "type": "VARCHAR(19)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 8,
+        "sha256": "ff0264b7effe86ab1b891f95842f2ba862e64a73eb006db1386dc9dbc1001d4b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "location identifier",
+          "type": "DOUBLE",
+          "description": "Sum of non-null address identifiers for each country; an all-missing sum is zero, and repeated person-address observations contribute separately."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(21)",
+          "description": "Country-summary attribute represented by value: nation or individual identifier."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(5)",
+          "description": "Country name for nation, or the arithmetic mean of non-null person identifiers for individual identifier, represented as text."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "543ddc2542aa3d4f4b2f22112155d1b6b4d36cba9d7f0bf7cbe60e53993f9361"
+      }
+    }
+  ]
+}

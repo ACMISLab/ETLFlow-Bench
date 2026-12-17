@@ -1,0 +1,21 @@
+address id,line 1 number building,city,postal code,state province county,country,customer id,date from,date to,city_2,zip postcode,state province county_2,date to_2,country_2
+1,4315 Kerluke Canyon Apt. 800,Hertafurt,740,Nevada,USA,6.0,2013-06-14 23:07:04,2018-03-16 14:49:28,Hertafurt,740,Nevada,2018-03-16 14:49:28,USA
+2,319 Kozey Highway Suite 973,Edgardoberg,282,Colorado,USA,12.0,2016-11-06 14:33:12,2018-03-14 21:36:28,Edgardoberg,282,Colorado,2018-03-14 21:36:28,USA
+3,592 Frederique Ridge,Gilbertmouth,167,Virginia,USA,12.0,2011-06-02 02:53:28,2018-03-10 00:47:18,Gilbertmouth,167,Virginia,2018-03-10 00:47:18,USA
+3,592 Frederique Ridge,Gilbertmouth,167,Virginia,USA,7.0,2012-11-09 07:15:16,2018-03-09 12:03:31,Gilbertmouth,167,Virginia,2018-03-09 12:03:31,USA
+3,592 Frederique Ridge,Gilbertmouth,167,Virginia,USA,7.0,2009-05-22 04:42:28,2018-03-18 11:13:27,Gilbertmouth,167,Virginia,2018-03-18 11:13:27,USA
+4,01868 Laverna Green,Lake Floyd,041,Oklahoma,USA,2.0,2011-11-02 17:31:41,2018-03-07 05:29:10,Lake Floyd,041,Oklahoma,2018-03-07 05:29:10,USA
+5,6017 Price Greens,Gibsonfurt,873,District of Columbia,USA,13.0,2012-03-16 17:42:30,2018-02-27 07:31:19,Gibsonfurt,873,District of Columbia,2018-02-27 07:31:19,USA
+7,044 Greenfelder Fort,East Rickey,564,Louisiana,USA,12.0,2015-07-23 14:37:18,2018-03-07 12:04:20,East Rickey,564,Louisiana,2018-03-07 12:04:20,USA
+9,6830 Alexanne Forks Apt. 925,Agustinstad,248,Illinois,USA,3.0,2011-11-19 12:17:36,2018-03-22 10:20:16,Agustinstad,248,Illinois,2018-03-22 10:20:16,USA
+9,6830 Alexanne Forks Apt. 925,Agustinstad,248,Illinois,USA,12.0,2016-12-23 04:42:07,2018-03-20 01:13:38,Agustinstad,248,Illinois,2018-03-20 01:13:38,USA
+10,918 Lauren Drive,Gleasonland,116,Kentucky,USA,11.0,2012-04-09 18:10:36,2018-03-11 20:16:56,Gleasonland,116,Kentucky,2018-03-11 20:16:56,USA
+10,918 Lauren Drive,Gleasonland,116,Kentucky,USA,11.0,2014-11-17 15:11:26,2018-03-08 23:31:30,Gleasonland,116,Kentucky,2018-03-08 23:31:30,USA
+11,70345 Marvin Glens Apt. 669,Lake Katheryn,505,Kentucky,USA,13.0,2015-05-01 12:44:46,2018-03-24 06:20:36,Lake Katheryn,505,Kentucky,2018-03-24 06:20:36,USA
+12,65854 McKenzie Tunnel,North Lisandroport,202,Maine,USA,3.0,2008-06-22 21:50:44,2018-03-13 00:08:29,North Lisandroport,202,Maine,2018-03-13 00:08:29,USA
+12,65854 McKenzie Tunnel,North Lisandroport,202,Maine,USA,14.0,2008-10-13 04:37:27,2018-03-19 10:10:53,North Lisandroport,202,Maine,2018-03-19 10:10:53,USA
+12,65854 McKenzie Tunnel,North Lisandroport,202,Maine,USA,6.0,2017-10-25 07:35:59,2018-03-11 21:40:52,North Lisandroport,202,Maine,2018-03-11 21:40:52,USA
+13,494 Bruen Radial Apt. 723,Estaland,381,Idaho,USA,2.0,2011-01-02 21:42:29,2018-02-25 19:55:00,Estaland,381,Idaho,2018-02-25 19:55:00,USA
+13,494 Bruen Radial Apt. 723,Estaland,381,Idaho,USA,7.0,2012-11-19 09:20:49,2018-03-11 20:11:21,Estaland,381,Idaho,2018-03-11 20:11:21,USA
+13,494 Bruen Radial Apt. 723,Estaland,381,Idaho,USA,9.0,2010-03-25 08:23:20,2018-03-09 16:41:55,Estaland,381,Idaho,2018-03-09 16:41:55,USA
+15,9590 Rogahn Point Apt. 466,Port Montytown,037,SouthDakota,USA,13.0,2009-02-16 23:04:20,2018-03-07 17:47:47,Port Montytown,037,SouthDakota,2018-03-07 17:47:47,USA

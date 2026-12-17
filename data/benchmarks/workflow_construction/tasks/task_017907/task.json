@@ -1,0 +1,47 @@
+{
+  "task_id": "task_017907",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8a6bd2ff5cfd74345d15c789be1aac0584d95eaea6cae3fde55b16401f1010d4"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "击球手姓名；每个击球手与得分的组合仅保留一条记录。"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "击球手在单条记录中的得分值；每个击球手与得分的组合仅保留一条记录。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "bf4493ad949ae43aae8f69cf855a123689b1ce1abc6c528e271a32836d0dab81"
+      }
+    }
+  ]
+}

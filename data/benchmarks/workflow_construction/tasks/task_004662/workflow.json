@@ -1,0 +1,3851 @@
+{
+  "node": [
+    {
+      "node_id": "input_3ac8b8e6_0",
+      "node_name": "input_3ac8b8e6_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_01.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "State",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2020",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2020",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2019",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2019",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2018",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2018",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2017",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2017",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2016",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2016",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2015",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2015",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2014",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2014",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2013",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2013",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2012",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2012",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2011",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2011",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2010",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2010",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2009",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2009",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2008",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2008",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2007",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2007",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2006",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2006",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2005",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2005",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2004",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2004",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2003",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2003",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2002",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2002",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2001",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2001",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_2000",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_2000",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Median income_1999",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Standard error_1999",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_a25108f0_0",
+      "node_name": "input_a25108f0_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_02.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "State",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.State",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2020",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2020']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2020",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2020']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2019",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2019']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2019",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2019']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2018",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2018']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2018",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2018']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2017",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2017']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2017",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2017']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2016",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2016']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2016",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2016']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2015",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2015']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2015",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2015']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2014",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2014']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2014",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2014']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2013",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2013']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2013",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2013']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2012",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2012']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2012",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2012']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2011",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2011']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2011",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2011']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2010",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2010']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2010",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2010']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2009",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2009']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2009",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2009']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2008",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2008']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2008",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2008']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2007",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2007']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2007",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2007']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2006",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2006']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2006",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2006']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2005",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2005']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2005",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2005']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2004",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2004']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2004",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2004']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2003",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2003']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2003",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2003']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2002",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2002']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2002",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2002']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2001",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2001']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2001",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2001']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_2000",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_2000']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_2000",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_2000']",
+              "repeat": false
+            },
+            {
+              "name": "Median income_1999",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Median income_1999']",
+              "repeat": false
+            },
+            {
+              "name": "Standard error_1999",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Standard error_1999']",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_113e30c5_0",
+      "node_name": "input_113e30c5_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"State\", \"Median income_2020\", \"Standard error_2020\", \"Median income_2019\", \"Standard error_2019\", \"Median income_2018\", \"Standard error_2018\", \"Median income_2017\", \"Standard error_2017\", \"Median income_2016\", \"Standard error_2016\", \"Median income_2015\", \"Standard error_2015\", \"Median income_2014\", \"Standard error_2014\", \"Median income_2013\", \"Standard error_2013\", \"Median income_2012\", \"Standard error_2012\", \"Median income_2011\", \"Standard error_2011\", \"Median income_2010\", \"Standard error_2010\", \"Median income_2009\", \"Standard error_2009\", \"Median income_2008\", \"Standard error_2008\", \"Median income_2007\", \"Standard error_2007\", \"Median income_2006\", \"Standard error_2006\", \"Median income_2005\", \"Standard error_2005\", \"Median income_2004\", \"Standard error_2004\", \"Median income_2003\", \"Standard error_2003\", \"Median income_2002\", \"Standard error_2002\", \"Median income_2001\", \"Standard error_2001\", \"Median income_2000\", \"Standard error_2000\", \"Median income_1999\", \"Standard error_1999\" FROM \"full_source_04662_2\""
+      }
+    },
+    {
+      "node_id": "branch_3ac8b8e6_0",
+      "node_name": "branch_3ac8b8e6_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import java.util.*;\nimport org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\nprivate String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  if (inputFieldNames == null) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  String state = inputRowMeta.getString(r, \"State\", null);\n  String[] suffixes = new String[]{\"2020\",\"2019\",\"2018\",\"2017\",\"2016\",\"2015\",\"2014\",\"2013\",\"2012\",\"2011\",\"2010\",\"2009\",\"2008\",\"2007\",\"2006\",\"2005\",\"2004\",\"2003\",\"2002\",\"2001\",\"2000\",\"1999\"};\n  for (int i = 0; i < suffixes.length; i++) {\n    String suffix = suffixes[i];\n    Object[] out = new Object[data.outputRowMeta.size()];\n    out[data.outputRowMeta.indexOfValue(\"State\")] = state;\n    out[data.outputRowMeta.indexOfValue(\"var\")] = Long.valueOf(suffix);\n    String miCol = \"Median income_\" + suffix;\n    int miIdx = inputRowMeta.indexOfValue(miCol);\n    Object miVal = miIdx >= 0 ? r[miIdx] : null;\n    out[data.outputRowMeta.indexOfValue(\"Median income\")] = miVal == null ? null : miVal.toString();\n    out[data.outputRowMeta.indexOfValue(\"Standard\")] = null;\n    String seCol = \"Standard error_\" + suffix;\n    int seIdx = inputRowMeta.indexOfValue(seCol);\n    Object seVal = seIdx >= 0 ? r[seIdx] : null;\n    out[data.outputRowMeta.indexOfValue(\"Standard error\")] = seVal == null ? null : seVal.toString();\n    out[data.outputRowMeta.indexOfValue(\"Median\")] = null;\n    putRow(data.outputRowMeta, out);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "State",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "var",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Median income",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Standard",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Standard error",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Median",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_3ac8b8e6_1",
+      "node_name": "branch_3ac8b8e6_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import java.util.*;\nimport org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\nprivate java.util.Map cache = new java.util.LinkedHashMap();\nprivate String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    for (Object obj : cache.values()) {\n      Object[] saved = (Object[]) obj;\n      putRow(data.outputRowMeta, saved);\n    }\n    setOutputDone();\n    return false;\n  }\n  if (inputFieldNames == null) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  String state = inputRowMeta.getString(r, \"State\", null);\n  Long var = inputRowMeta.getInteger(r, \"var\", null);\n  String key = state + \"\\u0001\" + (var == null ? \"\" : var.toString());\n  cache.put(key, r.clone());\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_a25108f0_0",
+      "node_name": "branch_a25108f0_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [
+            {
+              "name": "Median income_2009",
+              "rename": "2009 Median Earnings",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_113e30c5_0",
+      "node_name": "branch_113e30c5_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Standard error_2012",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "__pbf_r1_8791dfac",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2009 Median Earnings",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2009",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2006",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2006",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "State",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_8791dfac",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "State"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_8791dfac"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2009 Median Earnings",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2009",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2006",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2006",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "__pbf_r2_e6baf5a3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2020",
+              "rename": "__pbf_r2_84dcd8dd",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2020",
+              "rename": "__pbf_r2_21135116",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2019",
+              "rename": "__pbf_r2_474f92a3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2019",
+              "rename": "__pbf_r2_38b9afcd",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2018",
+              "rename": "__pbf_r2_684fde30",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2018",
+              "rename": "__pbf_r2_d234951f",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2017",
+              "rename": "__pbf_r2_65844841",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2017",
+              "rename": "__pbf_r2_ad0f29a7",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2016",
+              "rename": "__pbf_r2_5fa6847f",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2016",
+              "rename": "__pbf_r2_de6bde83",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2015",
+              "rename": "__pbf_r2_74c68eb9",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2015",
+              "rename": "__pbf_r2_a39df31b",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2014",
+              "rename": "__pbf_r2_ecd3c21d",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2014",
+              "rename": "__pbf_r2_0df6df06",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2013",
+              "rename": "__pbf_r2_59156843",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2013",
+              "rename": "__pbf_r2_18b07f48",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2012",
+              "rename": "__pbf_r2_c672de15",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2012",
+              "rename": "__pbf_r2_0edda45b",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2011",
+              "rename": "__pbf_r2_eab27bf4",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2011",
+              "rename": "__pbf_r2_1525b696",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2010",
+              "rename": "__pbf_r2_c21f2c7b",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2010",
+              "rename": "__pbf_r2_50ea6b10",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2009",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2009",
+              "rename": "__pbf_r2_43030562",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2008",
+              "rename": "__pbf_r2_52f4271e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2008",
+              "rename": "__pbf_r2_e3ef6616",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2007",
+              "rename": "__pbf_r2_8748df9d",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2007",
+              "rename": "__pbf_r2_78a1ce77",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2006",
+              "rename": "__pbf_r2_0477334c",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2006",
+              "rename": "__pbf_r2_05db6e22",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2005",
+              "rename": "__pbf_r2_163ceaa8",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2005",
+              "rename": "__pbf_r2_c2f1c88e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "__pbf_r2_7b128953",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2004",
+              "rename": "__pbf_r2_fc4655ce",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2003",
+              "rename": "__pbf_r2_b1a961a5",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2003",
+              "rename": "__pbf_r2_f1eabe1d",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2002",
+              "rename": "__pbf_r2_6fe83af6",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2002",
+              "rename": "__pbf_r2_32a5f205",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2001",
+              "rename": "__pbf_r2_3d060e14",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2001",
+              "rename": "__pbf_r2_89b47e60",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2000",
+              "rename": "__pbf_r2_dde20cdb",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "__pbf_r2_bb36fe0b",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_1999",
+              "rename": "__pbf_r2_941b1e8c",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_1999",
+              "rename": "__pbf_r2_80b1067c",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_2",
+      "node_name": "left_key_type_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2009 Median Earnings",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2009",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2006",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2006",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_1999",
+              "rename": "__etl_numeric_left_2",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_left_2",
+              "rename": "__etl_numeric_left_2",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_2",
+      "node_name": "right_key_type_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_r2_e6baf5a3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_84dcd8dd",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_21135116",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_474f92a3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_38b9afcd",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_684fde30",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_d234951f",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_65844841",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_ad0f29a7",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_5fa6847f",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_de6bde83",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_74c68eb9",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_a39df31b",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_ecd3c21d",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_0df6df06",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_59156843",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_18b07f48",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_c672de15",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_0edda45b",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_eab27bf4",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_1525b696",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_c21f2c7b",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_50ea6b10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2009",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_43030562",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_52f4271e",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_e3ef6616",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_8748df9d",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_78a1ce77",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_0477334c",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_05db6e22",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_163ceaa8",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_c2f1c88e",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_7b128953",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_fc4655ce",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_b1a961a5",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_f1eabe1d",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_6fe83af6",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_32a5f205",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_3d060e14",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_89b47e60",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_dde20cdb",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_bb36fe0b",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_941b1e8c",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_80b1067c",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_941b1e8c",
+              "rename": "__etl_numeric_right_2",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_right_2",
+              "rename": "__etl_numeric_right_2",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_2",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_2",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_2"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_2"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2009 Median Earnings",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2009",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2006",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2006",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_e6baf5a3",
+              "rename": "State_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_84dcd8dd",
+              "rename": "Median income_2020_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_21135116",
+              "rename": "Standard error_2020_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_474f92a3",
+              "rename": "Median income_2019_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_38b9afcd",
+              "rename": "Standard error_2019_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_684fde30",
+              "rename": "Median income_2018_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_d234951f",
+              "rename": "Standard error_2018_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_65844841",
+              "rename": "Median income_2017_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_ad0f29a7",
+              "rename": "Standard error_2017_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_5fa6847f",
+              "rename": "Median income_2016_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_de6bde83",
+              "rename": "Standard error_2016_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_74c68eb9",
+              "rename": "Median income_2015_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_a39df31b",
+              "rename": "Standard error_2015_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_ecd3c21d",
+              "rename": "Median income_2014_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_0df6df06",
+              "rename": "Standard error_2014_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_59156843",
+              "rename": "Median income_2013_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_18b07f48",
+              "rename": "Standard error_2013_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_c672de15",
+              "rename": "Median income_2012_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_0edda45b",
+              "rename": "Standard error_2012_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_eab27bf4",
+              "rename": "Median income_2011_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_1525b696",
+              "rename": "Standard error_2011_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_c21f2c7b",
+              "rename": "Median income_2010_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_50ea6b10",
+              "rename": "Standard error_2010_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2009",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_43030562",
+              "rename": "Standard error_2009_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_52f4271e",
+              "rename": "Median income_2008_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_e3ef6616",
+              "rename": "Standard error_2008_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_8748df9d",
+              "rename": "Median income_2007_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_78a1ce77",
+              "rename": "Standard error_2007_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_0477334c",
+              "rename": "Median income_2006_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_05db6e22",
+              "rename": "Standard error_2006_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_163ceaa8",
+              "rename": "Median income_2005_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_c2f1c88e",
+              "rename": "Standard error_2005_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_7b128953",
+              "rename": "Median income_2004_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_fc4655ce",
+              "rename": "Standard error_2004_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_b1a961a5",
+              "rename": "Median income_2003_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_f1eabe1d",
+              "rename": "Standard error_2003_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_6fe83af6",
+              "rename": "Median income_2002_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_32a5f205",
+              "rename": "Standard error_2002_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_3d060e14",
+              "rename": "Median income_2001_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_89b47e60",
+              "rename": "Standard error_2001_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_dde20cdb",
+              "rename": "Median income_2000_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_bb36fe0b",
+              "rename": "Standard error_2000_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_80b1067c",
+              "rename": "Standard error_1999_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "concatfields",
+      "operation_name": "ConcatFields",
+      "params": {
+        "ConcatFields": {
+          "targetFieldName": "etl_derived_value",
+          "targetFieldLength": -1
+        },
+        "separator": "|",
+        "enclosure": "",
+        "fields": {
+          "field": [
+            {
+              "name": "State",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": null,
+              "trim_type": "none"
+            },
+            {
+              "name": "State_2",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": null,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "`State`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "`var`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income",
+              "rename": "`Median income`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard",
+              "rename": "`Standard`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error",
+              "rename": "`Standard error`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median",
+              "rename": "`Median`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2020",
+              "rename": "`Median income_2020`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2020",
+              "rename": "`Standard error_2020`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2019",
+              "rename": "`Median income_2019`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2019",
+              "rename": "`Standard error_2019`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2018",
+              "rename": "`Median income_2018`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2018",
+              "rename": "`Standard error_2018`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2017",
+              "rename": "`Median income_2017`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2017",
+              "rename": "`Standard error_2017`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2016",
+              "rename": "`Median income_2016`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2016",
+              "rename": "`Standard error_2016`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2015",
+              "rename": "`Median income_2015`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2015",
+              "rename": "`Standard error_2015`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2014",
+              "rename": "`Median income_2014`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2014",
+              "rename": "`Standard error_2014`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2013",
+              "rename": "`Median income_2013`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2013",
+              "rename": "`Standard error_2013`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2012",
+              "rename": "`Median income_2012`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2012",
+              "rename": "`Standard error_2012`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2011",
+              "rename": "`Median income_2011`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2011",
+              "rename": "`Standard error_2011`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2010",
+              "rename": "`Median income_2010`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2010",
+              "rename": "`Standard error_2010`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2009 Median Earnings",
+              "rename": "`2009 Median Earnings`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2009",
+              "rename": "`Standard error_2009`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2008",
+              "rename": "`Median income_2008`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2008",
+              "rename": "`Standard error_2008`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2007",
+              "rename": "`Median income_2007`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2007",
+              "rename": "`Standard error_2007`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2006",
+              "rename": "`Median income_2006`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2006",
+              "rename": "`Standard error_2006`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2005",
+              "rename": "`Median income_2005`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2005",
+              "rename": "`Standard error_2005`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "`Median income_2004`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2004",
+              "rename": "`Standard error_2004`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2003",
+              "rename": "`Median income_2003`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2003",
+              "rename": "`Standard error_2003`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2002",
+              "rename": "`Median income_2002`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2002",
+              "rename": "`Standard error_2002`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2001",
+              "rename": "`Median income_2001`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2001",
+              "rename": "`Standard error_2001`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2000",
+              "rename": "`Median income_2000`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "`Standard error_2000`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_1999",
+              "rename": "`Median income_1999`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_1999",
+              "rename": "`Standard error_1999`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "State_2",
+              "rename": "`State_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2020_2",
+              "rename": "`Median income_2020_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2020_2",
+              "rename": "`Standard error_2020_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2019_2",
+              "rename": "`Median income_2019_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2019_2",
+              "rename": "`Standard error_2019_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2018_2",
+              "rename": "`Median income_2018_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2018_2",
+              "rename": "`Standard error_2018_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2017_2",
+              "rename": "`Median income_2017_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2017_2",
+              "rename": "`Standard error_2017_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2016_2",
+              "rename": "`Median income_2016_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2016_2",
+              "rename": "`Standard error_2016_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2015_2",
+              "rename": "`Median income_2015_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2015_2",
+              "rename": "`Standard error_2015_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2014_2",
+              "rename": "`Median income_2014_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2014_2",
+              "rename": "`Standard error_2014_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2013_2",
+              "rename": "`Median income_2013_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2013_2",
+              "rename": "`Standard error_2013_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2012_2",
+              "rename": "`Median income_2012_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2012_2",
+              "rename": "`Standard error_2012_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2011_2",
+              "rename": "`Median income_2011_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2011_2",
+              "rename": "`Standard error_2011_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2010_2",
+              "rename": "`Median income_2010_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2010_2",
+              "rename": "`Standard error_2010_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2009",
+              "rename": "`Median income_2009`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2009_2",
+              "rename": "`Standard error_2009_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2008_2",
+              "rename": "`Median income_2008_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2008_2",
+              "rename": "`Standard error_2008_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2007_2",
+              "rename": "`Median income_2007_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2007_2",
+              "rename": "`Standard error_2007_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2006_2",
+              "rename": "`Median income_2006_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2006_2",
+              "rename": "`Standard error_2006_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2005_2",
+              "rename": "`Median income_2005_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2005_2",
+              "rename": "`Standard error_2005_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004_2",
+              "rename": "`Median income_2004_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2004_2",
+              "rename": "`Standard error_2004_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2003_2",
+              "rename": "`Median income_2003_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2003_2",
+              "rename": "`Standard error_2003_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2002_2",
+              "rename": "`Median income_2002_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2002_2",
+              "rename": "`Standard error_2002_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2001_2",
+              "rename": "`Median income_2001_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2001_2",
+              "rename": "`Standard error_2001_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2000_2",
+              "rename": "`Median income_2000_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000_2",
+              "rename": "`Standard error_2000_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_1999_2",
+              "rename": "`Standard error_1999_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_04662"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_3ac8b8e6_0",
+      "target_node_id": "branch_3ac8b8e6_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "branch_3ac8b8e6_0",
+      "target_node_id": "branch_3ac8b8e6_1"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "input_a25108f0_0",
+      "target_node_id": "branch_a25108f0_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "input_113e30c5_0",
+      "target_node_id": "branch_113e30c5_0"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_a25108f0_0",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_3ac8b8e6_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "branch_113e30c5_0",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "project_1",
+      "target_node_id": "left_key_type_2"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_key_type_2"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "left_key_type_2",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "right_key_type_2",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "project_2",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

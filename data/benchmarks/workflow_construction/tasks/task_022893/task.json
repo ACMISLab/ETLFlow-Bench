@@ -1,0 +1,67 @@
+{
+  "task_id": "task_022893",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "movie_title",
+          "type": "VARCHAR(86)"
+        },
+        {
+          "name": "actor_1",
+          "type": "VARCHAR(27)"
+        },
+        {
+          "name": "actor_2",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "actor_3",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "fb_like_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "fb_like_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "fb_like_3",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 4916,
+        "sha256": "0ece02ff04310450e37f5a17f43b3b4a150aa45101c1333f743c45f9928c4880"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "fb_like",
+          "type": "DOUBLE",
+          "description": "Non-null reported Facebook-like total for an actor appearance; one count per like total."
+        },
+        {
+          "name": "variable",
+          "type": "INT",
+          "description": "Number of actor-appearance observations with the like total; repeated appearances contribute separately, including appearances with an unreported actor name."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "577c5f2e265e43335e9432b6d7fe95f99cf176f82c67ada3578a33075c94cccd"
+      }
+    }
+  ]
+}

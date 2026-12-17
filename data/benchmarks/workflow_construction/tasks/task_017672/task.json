@@ -1,0 +1,55 @@
+{
+  "task_id": "task_017672",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 67,
+        "sha256": "be0900802fc4016457a59584f8d7519e05c72eae195ba6c2f364a19d514bc622"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Required Amount",
+          "type": "VARCHAR(20)",
+          "description": "Non-null required-quantity designation; one summary per designation based on distinct project-item-quantity-price observations."
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE",
+          "description": "Maximum reported price for the required-quantity designation; retain up to ten highest maxima, with ties resolved by descending case-sensitive quantity designation and missing prices last."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "948e5f6d8cba40f88531391a97511b18cd747f96977f24d3c752f79737b94c35"
+      }
+    }
+  ]
+}

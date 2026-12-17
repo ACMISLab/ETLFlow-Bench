@@ -1,0 +1,597 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain5",
+        "sql": "SELECT * FROM `source_1792322140426183900_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  int idx = getInputRowMeta().indexOfValue(\"Median income_2006\");\n  Object value = (idx >= 0) ? r[idx] : null;\n  String text;\n  if (value == null) {\n    text = \"nan\";\n  } else if (value instanceof java.lang.Number) {\n    java.lang.Number n = (java.lang.Number) value;\n    double d = n.doubleValue();\n    if (d == Math.rint(d) && !Double.isInfinite(d)) {\n      text = Long.toString((long) d);\n    } else {\n      text = Double.toString(d);\n    }\n  } else {\n    text = value.toString();\n  }\n  Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__mi2006_str\")] = text;\n  parrotEmitTypedRow(out);\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__mi2006_str",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2020",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2019",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2018",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2017",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2016",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2014",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2013",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2012",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2011",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2010",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2009",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2009",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2008",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2007",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__mi2006_str",
+              "rename": "Median income_2006",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2006",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2005",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2004",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2003",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2002",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2001",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_2000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error_1999",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  int iState = getInputRowMeta().indexOfValue(\"State\");\n  int iInc = getInputRowMeta().indexOfValue(\"Median income_2018\");\n  Object state = (iState >= 0) ? r[iState] : null;\n  Object inc = (iInc >= 0) ? r[iInc] : null;\n  if (state != null || inc != null) {\n    parrotEmitTypedRow(r);\n  }\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private int[] suffixes = new int[]{2020,2019,2018,2017,2016,2015,2014,2013,2012,2011,2010,2009,2008,2007,2006,2005,2004,2003,2002,2001,2000,1999};\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  org.apache.hop.core.row.IRowMeta inMeta = getInputRowMeta();\n  int iState = inMeta.indexOfValue(\"State\");\n  Object state = (iState >= 0) ? r[iState] : null;\n  for (int s = 0; s < suffixes.length; s++) {\n    int year = suffixes[s];\n    String seName = \"Standard error_\" + year;\n    String miName = \"Median income_\" + year;\n    int iSe = inMeta.indexOfValue(seName);\n    int iMi = inMeta.indexOfValue(miName);\n    Object seVal = (iSe >= 0) ? r[iSe] : null;\n    Object miVal = (iMi >= 0) ? r[iMi] : null;\n    Object[] out = new Object[data.outputRowMeta.size()];\n    out[data.outputRowMeta.indexOfValue(\"State\")] = state;\n    out[data.outputRowMeta.indexOfValue(\"var\")] = Long.valueOf((long) year);\n    out[data.outputRowMeta.indexOfValue(\"Median\")] = null;\n    out[data.outputRowMeta.indexOfValue(\"Standard\")] = null;\n    out[data.outputRowMeta.indexOfValue(\"Standard error\")] = (seVal == null) ? null : seVal.toString();\n    out[data.outputRowMeta.indexOfValue(\"Median income\")] = (miVal == null) ? null : miVal.toString();\n    parrotEmitTypedRow(out);\n  }\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "State",
+              "field_type": "String",
+              "field_length": 20,
+              "field_precision": -1
+            },
+            {
+              "field_name": "var",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Median",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Standard",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Standard error",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Median income",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_original_4",
+      "node_name": "branch_original_4",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "var",
+            "function": ">",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "2012",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_5",
+      "node_name": "branch_original_5",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "Standard error",
+              "rename": "",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income",
+              "rename": "",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "State",
+              "rename": "`State`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "`var`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median",
+              "rename": "`Median`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard",
+              "rename": "`Standard`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Standard error",
+              "rename": "`Standard error`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Median income",
+              "rename": "`Median income`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain5",
+        "schema": "",
+        "table": "target_1792322140426183900"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "edge_id": "e4",
+      "source_node_id": "branch_original_3",
+      "target_node_id": "branch_original_4"
+    },
+    {
+      "edge_id": "e5",
+      "source_node_id": "branch_original_4",
+      "target_node_id": "branch_original_5"
+    },
+    {
+      "source_node_id": "branch_original_5",
+      "target_node_id": "chain_project",
+      "edge_id": "e6"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e7"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "task_id": "task_022685",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "3fe1434a68273bf1dae93dc9451dfcd9741a750a3290e339183437656dec19aa"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Missing_Count",
+          "type": "DOUBLE",
+          "description": "Missing-entry count for the named attribute; must be at or below zero, and identical attribute-and-count observations are represented once."
+        },
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(20)",
+          "description": "Name of the field whose missing entries are summarized."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "2a55caf4b3dcf122f2a8046eba73faa0dec411ea2dc3effb0dd28dbee4cc0167"
+      }
+    }
+  ]
+}

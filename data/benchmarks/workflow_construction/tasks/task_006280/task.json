@@ -1,0 +1,1060 @@
+{
+  "task_id": "task_006280",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 52,
+        "sha256": "878d36f574c7ac430be61662f82540b50ddf3b924c0b2806af63577dd8c990d4"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 52,
+        "sha256": "878d36f574c7ac430be61662f82540b50ddf3b924c0b2806af63577dd8c990d4"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 52,
+        "sha256": "0efb2e140c673494cbb78e5d41827cc231d22037af9782c19e11dce802937aca"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)",
+          "description": "州或地区名称；仅纳入2012年标准误非空的收入观察，保留重复观察。"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT",
+          "description": "2020 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT",
+          "description": "2020 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT",
+          "description": "2019 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT",
+          "description": "2019 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT",
+          "description": "2018 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT",
+          "description": "2018 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT",
+          "description": "2017 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT",
+          "description": "2017 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT",
+          "description": "2016 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT",
+          "description": "2016 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT",
+          "description": "2015 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT",
+          "description": "2015 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT",
+          "description": "2014 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT",
+          "description": "2014 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT",
+          "description": "2013 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT",
+          "description": "2013 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT",
+          "description": "2012 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT",
+          "description": "2012 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT",
+          "description": "2011 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT",
+          "description": "2011 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT",
+          "description": "2010 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT",
+          "description": "2010 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT",
+          "description": "2009 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT",
+          "description": "2009 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT",
+          "description": "2008 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT",
+          "description": "2008 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT",
+          "description": "2007 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT",
+          "description": "2007 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT",
+          "description": "2006 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT",
+          "description": "2006 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT",
+          "description": "2005 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT",
+          "description": "2005 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT",
+          "description": "2004 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT",
+          "description": "2004 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT",
+          "description": "2003 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT",
+          "description": "2003 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT",
+          "description": "2002 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT",
+          "description": "2002 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT",
+          "description": "2001 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT",
+          "description": "2001 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT",
+          "description": "2000 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT",
+          "description": "2000 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT",
+          "description": "1999 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT",
+          "description": "1999 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "State_2",
+          "type": "VARCHAR(20)",
+          "description": "配对收入观察所属州或地区；完全相同的年度收入与标准误概况仅保留一次。"
+        },
+        {
+          "name": "Median income_2020_2",
+          "type": "INT",
+          "description": "2020 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2020_2",
+          "type": "INT",
+          "description": "2020 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2019_2",
+          "type": "INT",
+          "description": "2019 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2019_2",
+          "type": "INT",
+          "description": "2019 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2018_2",
+          "type": "INT",
+          "description": "2018 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2018_2",
+          "type": "INT",
+          "description": "2018 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2017_2",
+          "type": "INT",
+          "description": "2017 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2017_2",
+          "type": "INT",
+          "description": "2017 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2016_2",
+          "type": "INT",
+          "description": "2016 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2016_2",
+          "type": "INT",
+          "description": "2016 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2015_2",
+          "type": "INT",
+          "description": "2015 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2015_2",
+          "type": "INT",
+          "description": "2015 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2014_2",
+          "type": "INT",
+          "description": "2014 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2014_2",
+          "type": "INT",
+          "description": "2014 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2013_2",
+          "type": "INT",
+          "description": "2013 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2013_2",
+          "type": "INT",
+          "description": "2013 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2012_2",
+          "type": "INT",
+          "description": "2012 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2012_2",
+          "type": "INT",
+          "description": "2012 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2011_2",
+          "type": "INT",
+          "description": "2011 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2011_2",
+          "type": "INT",
+          "description": "2011 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2010_2",
+          "type": "INT",
+          "description": "2010 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2010_2",
+          "type": "INT",
+          "description": "2010 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2009_2",
+          "type": "INT",
+          "description": "2009 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2009_2",
+          "type": "INT",
+          "description": "2009 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2008_2",
+          "type": "INT",
+          "description": "2008 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2008_2",
+          "type": "INT",
+          "description": "2008 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2007_2",
+          "type": "INT",
+          "description": "2007 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2007_2",
+          "type": "INT",
+          "description": "2007 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2006_2",
+          "type": "INT",
+          "description": "2006 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2006_2",
+          "type": "INT",
+          "description": "2006 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2005_2",
+          "type": "INT",
+          "description": "2005 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2005_2",
+          "type": "INT",
+          "description": "2005 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2004_2",
+          "type": "INT",
+          "description": "2004 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2004_2",
+          "type": "INT",
+          "description": "2004 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2003_2",
+          "type": "INT",
+          "description": "2003 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2003_2",
+          "type": "INT",
+          "description": "2003 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2002_2",
+          "type": "INT",
+          "description": "2002 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2002_2",
+          "type": "INT",
+          "description": "2002 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2001_2",
+          "type": "INT",
+          "description": "2001 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2001_2",
+          "type": "INT",
+          "description": "2001 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Median income_2000_2",
+          "type": "INT",
+          "description": "2000 年该州或地区的收入中位数，表示收入分布的中间水平；单位为美元。"
+        },
+        {
+          "name": "Standard error_2000_2",
+          "type": "INT",
+          "description": "2000 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "Standard error_1999_2",
+          "type": "INT",
+          "description": "1999 年收入中位数估计值的标准误，表示该估计的不确定程度；单位为美元。"
+        },
+        {
+          "name": "State_3",
+          "type": "VARCHAR(20)",
+          "description": "非空州或地区名称，用于标识收入汇总范围。"
+        },
+        {
+          "name": "Standard error_1999_3",
+          "type": "INT",
+          "description": "该州或地区1999年已报告标准误的最大值；单位为美元。"
+        },
+        {
+          "name": "Median income_2003_3",
+          "type": "INT",
+          "description": "该州或地区2003年已报告收入中位数的记录数；缺失值不计入。"
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "收入区间标记：2020年收入中位数大于或等于44965且小于47753时为low，其余为other。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "b0d55f0e9341b3eee47a86ede4d993603652571e3741333974a78f74dff3a24a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1046 @@
+{
+  "node": [
+    {
+      "node_id": "input_27f0bcf0_0",
+      "node_name": "input_27f0bcf0_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_00258_0`"
+      }
+    },
+    {
+      "node_id": "input_d926208d_0",
+      "node_name": "input_d926208d_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_02.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "Site",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Site",
+              "repeat": false
+            },
+            {
+              "name": "Date1",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Date1",
+              "repeat": false
+            },
+            {
+              "name": "Date2",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Date2",
+              "repeat": false
+            },
+            {
+              "name": "Taxon",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Taxon",
+              "repeat": false
+            },
+            {
+              "name": "Cover1",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Cover1",
+              "repeat": false
+            },
+            {
+              "name": "Height1",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Height1",
+              "repeat": false
+            },
+            {
+              "name": "Cover2",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Cover2",
+              "repeat": false
+            },
+            {
+              "name": "Height2",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Height2",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_468fca89_0",
+      "node_name": "input_468fca89_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_03.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "Site",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Date1",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Date2",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Taxon",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Cover1",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Height1",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Cover2",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Height2",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "transform_27f0bcf0_0",
+      "node_name": "transform_27f0bcf0_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Height1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Site",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Taxon",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "dedup_d926208d",
+      "node_name": "dedup_d926208d",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_type": "TRANSFORM_CLASS",
+              "class_name": "Processor",
+              "class_source": "import java.util.*;\n\nprivate Map<Object, Object[]> cache = new HashMap<Object, Object[]>();\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    for (Object[] saved : cache.values()) {\n      putRow(data.outputRowMeta, saved);\n    }\n    setOutputDone();\n    return false;\n  }\n  Object key = r[3];\n  cache.put(key, (Object[]) r.clone());\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "transform_468fca89_0",
+      "node_name": "transform_468fca89_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Cover1",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Site",
+              "rename": "__pbf_r1_cf2d677f",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date1",
+              "rename": "__pbf_r1_2c401007",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date2",
+              "rename": "__pbf_r1_b158a456",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Taxon",
+              "rename": "__pbf_r1_91fa5380",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover1",
+              "rename": "__pbf_r1_18b7084c",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height1",
+              "rename": "__pbf_r1_b5ca3761",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover2",
+              "rename": "__pbf_r1_6af5f42e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height2",
+              "rename": "__pbf_r1_26750b52",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Taxon",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_91fa5380",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "Taxon"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_91fa5380"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Height1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Site",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Taxon",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_cf2d677f",
+              "rename": "Site_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_2c401007",
+              "rename": "Date1_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_b158a456",
+              "rename": "Date2_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_18b7084c",
+              "rename": "Cover1_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_b5ca3761",
+              "rename": "Height1_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_6af5f42e",
+              "rename": "Cover2_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_26750b52",
+              "rename": "Height2_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Site",
+              "rename": "__pbf_r2_47a8e503",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date1",
+              "rename": "__pbf_r2_7b29f157",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date2",
+              "rename": "__pbf_r2_4659ed6b",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Taxon",
+              "rename": "__pbf_r2_36d8746c",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover1",
+              "rename": "__pbf_r2_d60ac96e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height1",
+              "rename": "__pbf_r2_713d8d9d",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover2",
+              "rename": "__pbf_r2_446aaaf8",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height2",
+              "rename": "__pbf_r2_ed77c855",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Taxon",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r2_36d8746c",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            "Taxon"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r2_36d8746c"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Height1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Site",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Taxon",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Site_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date1_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date2_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover1_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height1_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover2_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height2_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_47a8e503",
+              "rename": "Site_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_7b29f157",
+              "rename": "Date1_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_4659ed6b",
+              "rename": "Date2_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_d60ac96e",
+              "rename": "Cover1_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_713d8d9d",
+              "rename": "Height1_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_446aaaf8",
+              "rename": "Cover2_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_ed77c855",
+              "rename": "Height2_3",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "filternullrows",
+      "operation_name": "FilterNullRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "field_name": "Height1",
+              "operator": "-"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Height1",
+              "rename": "`Height1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height2",
+              "rename": "`Height2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date2",
+              "rename": "`Date2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover2",
+              "rename": "`Cover2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Site",
+              "rename": "`Site`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date1",
+              "rename": "`Date1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Taxon",
+              "rename": "`Taxon`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover1",
+              "rename": "`Cover1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Site_2",
+              "rename": "`Site_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date1_2",
+              "rename": "`Date1_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date2_2",
+              "rename": "`Date2_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover1_2",
+              "rename": "`Cover1_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height1_2",
+              "rename": "`Height1_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover2_2",
+              "rename": "`Cover2_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height2_2",
+              "rename": "`Height2_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Site_3",
+              "rename": "`Site_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date1_3",
+              "rename": "`Date1_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Date2_3",
+              "rename": "`Date2_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover1_3",
+              "rename": "`Cover1_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height1_3",
+              "rename": "`Height1_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cover2_3",
+              "rename": "`Cover2_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Height2_3",
+              "rename": "`Height2_3`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_00258"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_27f0bcf0_0",
+      "target_node_id": "transform_27f0bcf0_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "input_d926208d_0",
+      "target_node_id": "dedup_d926208d"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "input_468fca89_0",
+      "target_node_id": "transform_468fca89_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "dedup_d926208d",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "transform_27f0bcf0_0",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "transform_468fca89_0",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "project_1",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "project_2",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

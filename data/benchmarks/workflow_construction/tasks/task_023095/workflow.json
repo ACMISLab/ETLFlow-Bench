@@ -1,0 +1,206 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain4",
+        "sql": "SELECT `parrot_field_0001` AS `Size (UAA-ha)`,`parrot_field_0002` AS `__parrot_col_74c8d9756be71000`,`parrot_field_0003` AS `__parrot_col_018b5819b625f00e`,`parrot_field_0004` AS `__parrot_col_77e35e8e9668aba3`,`parrot_field_0005` AS `__parrot_col_0a1569d9151d2f0a`,`parrot_field_0006` AS `__parrot_col_97eb6d43b94e6080`,`parrot_field_0007` AS `>= 100`,`parrot_field_0008` AS `Hill Farms`,`parrot_field_0009` AS `All Sizes` FROM `source_1792220698285888400_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": ">= 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_97eb6d43b94e6080",
+              "rename": "50 -\n< 100",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_77e35e8e9668aba3",
+              "rename": "20 -\n< 30",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_74c8d9756be71000",
+              "rename": "2 -\n< 10",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Hill Farms",
+            "function": "=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Number",
+              "text": "3.56",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.List rows = new java.util.ArrayList();\nprivate String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    if (inputRowMeta == null) { setOutputDone(); return false; }\n    int labelIdx = inputRowMeta.indexOfValue(\">= 100\");\n    int outSize = data.outputRowMeta.size();\n    for (int c = 0; c < inputFieldNames.length; c++) {\n      if (c == labelIdx) continue;\n      Object[] out = new Object[outSize];\n      out[0] = inputFieldNames[c];\n      for (int k = 1; k < outSize; k++) {\n        String targetLabel = data.outputRowMeta.getValueMeta(k).getName();\n        Object val = null;\n        for (int i = 0; i < rows.size(); i++) {\n          Object[] saved = (Object[]) rows.get(i);\n          Object labelObj = saved[labelIdx];\n          if (labelObj != null && targetLabel.equals(labelObj.toString())) {\n            val = saved[c];\n            break;\n          }\n        }\n        if (val != null) {\n          out[k] = Double.valueOf(((java.lang.Number) val).doubleValue());\n        } else {\n          out[k] = null;\n        }\n      }\n      parrotEmitTypedRow(out);\n    }\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  rows.add((Object[]) r.clone());\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": ">= 100",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "0.0",
+              "field_type": "Number",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": ">= 100",
+              "rename": "at least one hundred",
+              "type": "String",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "at least one hundred",
+              "rename": "`at least one hundred`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "0.0",
+              "rename": "`0.0`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain4",
+        "schema": "",
+        "table": "target_1792220698285888400"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "source_node_id": "branch_original_3",
+      "target_node_id": "chain_project",
+      "edge_id": "e4"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e5"
+    }
+  ]
+}

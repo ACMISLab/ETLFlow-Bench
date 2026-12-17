@@ -1,0 +1,73 @@
+{
+  "task_id": "task_001803",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "eb04a9a5cee6bec9eb96f548aef3492615a4510816f80effa73bb5b7777fdf33"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8510cd2385cd983e2eaad8511f3b46d6a4eeb052cfd250ff36bcde252b51a987"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Cricket batter name, restricted to the exact case-sensitive name A Dananjaya. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "runs scored by batsman",
+          "type": "INT",
+          "description": "Number of non-null reported batter-run observations for the batter. Each qualifying non-null measure observation contributes one, including an observation whose reported value is zero."
+        },
+        {
+          "name": "total_runs",
+          "type": "INT",
+          "description": "Reported total runs for the batter; each distinct batter-and-total observation is included once."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "f2fea07bd3e1e834263da1a48d1ddf268b973fed4f3eff31fbb034e376964ea2"
+      }
+    }
+  ]
+}

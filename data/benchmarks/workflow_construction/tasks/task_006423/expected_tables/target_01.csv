@@ -1,0 +1,10 @@
+year (january),population (thousands),rural percentage,"urban , %",source,population (000),"rural , %","urban , %_2",source_2,etl_derived_value
+1939,6081,72,28,census,6081,72,28,census,6
+1959,9295,56,44,census,9295,56,44,census,6
+1970,13001,50,50,census,13001,50,50,census,6
+1979,14685,46,54,census,14685,46,54,census,6
+1989,16537,43,57,census,16537,43,57,census,6
+1999,14953,43,57,census,14953,43,57,census,6
+2002,14851,43,57,estimate,14851,43,57,estimate,8
+2005,15075,43,57,estimate,15075,43,57,estimate,8
+2008,15572,47,53,estimate,15572,47,53,estimate,8

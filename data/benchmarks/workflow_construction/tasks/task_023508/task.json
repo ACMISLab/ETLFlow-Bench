@@ -1,0 +1,217 @@
+{
+  "task_id": "task_023508",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "episode id",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "season",
+          "type": "INT"
+        },
+        {
+          "name": "episode",
+          "type": "INT"
+        },
+        {
+          "name": "number in series",
+          "type": "INT"
+        },
+        {
+          "name": "title",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "summary",
+          "type": "VARCHAR(231)"
+        },
+        {
+          "name": "air date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "episode image",
+          "type": "VARCHAR(116)"
+        },
+        {
+          "name": "rating",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "votes",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 21,
+        "sha256": "922f12c633efe350b2f731670ccd5b053c4667bee80f77f4913b6da536a63708"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "episode id",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "award id",
+          "type": "INT"
+        },
+        {
+          "name": "organization",
+          "type": "VARCHAR(21)"
+        },
+        {
+          "name": "year",
+          "type": "INT"
+        },
+        {
+          "name": "award_category",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "award",
+          "type": "VARCHAR(65)"
+        },
+        {
+          "name": "person",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": "role",
+          "type": "VARCHAR(21)"
+        },
+        {
+          "name": "season",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "song",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "595a29ccd80be94f468f71fef006720854d187f331416c6cfce4d65e8828ce00"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "episode id",
+          "type": "VARCHAR(7)",
+          "description": "Television episode identifier; each episode is represented with any associated award observations, retaining repeated awards, and award details are null when unavailable."
+        },
+        {
+          "name": "season_x",
+          "type": "INT",
+          "description": "Season number assigned to the episode."
+        },
+        {
+          "name": "episode",
+          "type": "INT",
+          "description": "Episode number within the season."
+        },
+        {
+          "name": "number in series",
+          "type": "INT",
+          "description": "Episode number across the full television series."
+        },
+        {
+          "name": "title",
+          "type": "VARCHAR(35)",
+          "description": "Title of the television episode."
+        },
+        {
+          "name": "summary",
+          "type": "VARCHAR(231)",
+          "description": "Synopsis of the television episode."
+        },
+        {
+          "name": "air date",
+          "type": "VARCHAR(10)",
+          "description": "First broadcast date of the episode, in YYYY-MM-DD format."
+        },
+        {
+          "name": "episode image",
+          "type": "VARCHAR(116)",
+          "description": "Image reference associated with the episode."
+        },
+        {
+          "name": "rating",
+          "type": "DOUBLE",
+          "description": "Audience rating associated with the episode."
+        },
+        {
+          "name": "votes",
+          "type": "INT",
+          "description": "Number of recorded ratings or votes for the episode."
+        },
+        {
+          "name": "award id",
+          "type": "VARCHAR(1)",
+          "description": "Identifier assigned to the award."
+        },
+        {
+          "name": "organization",
+          "type": "VARCHAR(1)",
+          "description": "Organization associated with the award."
+        },
+        {
+          "name": "year",
+          "type": "VARCHAR(1)",
+          "description": "Year associated with the award."
+        },
+        {
+          "name": "award_category",
+          "type": "VARCHAR(1)",
+          "description": "Category of the award."
+        },
+        {
+          "name": "award",
+          "type": "VARCHAR(1)",
+          "description": "Name or title of the award."
+        },
+        {
+          "name": "person",
+          "type": "VARCHAR(1)",
+          "description": "Person associated with the award record."
+        },
+        {
+          "name": "role",
+          "type": "VARCHAR(1)",
+          "description": "Role of the person in the award record."
+        },
+        {
+          "name": "season_y",
+          "type": "VARCHAR(1)",
+          "description": "Season designation associated with the award record."
+        },
+        {
+          "name": "song",
+          "type": "VARCHAR(1)",
+          "description": "Song information associated with the award record."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "06b0501f5ea0b25fd15e008f7c76cc61bacb00736b4041c91ef1d50bef65e7bb"
+      }
+    }
+  ]
+}

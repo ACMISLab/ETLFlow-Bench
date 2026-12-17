@@ -1,0 +1,91 @@
+{
+  "task_id": "task_015184",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Column1",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "Aliases",
+          "type": "VARCHAR(30)"
+        },
+        {
+          "name": "Hardy\nThrough\nZone",
+          "type": "INT",
+          "stream_name": "__parrot_col_4e660bed20fcfb76"
+        },
+        {
+          "name": "Heat",
+          "type": "INT"
+        },
+        {
+          "name": "Drought",
+          "type": "INT"
+        },
+        {
+          "name": "Shade",
+          "type": "INT"
+        },
+        {
+          "name": "Flood",
+          "type": "INT"
+        },
+        {
+          "name": "Low\nFert",
+          "type": "INT",
+          "stream_name": "__parrot_col_1e6b6c247120abd7"
+        },
+        {
+          "name": "Growth\nHabit",
+          "type": "VARCHAR(14)",
+          "stream_name": "__parrot_col_d1bb4a3b258725e6"
+        },
+        {
+          "name": "Median",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "+/-",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 21,
+        "sha256": "315aadae48ff0cb4135b8c40901a4a15bbeadcff3e80d0f9468915415647caee"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "value",
+          "type": "INT",
+          "description": "Non-null heat or shade rating category; one summary per rating, requiring reported Heat and Shade counts."
+        },
+        {
+          "name": "Heat",
+          "type": "DOUBLE",
+          "description": "Number of heat-rating observations equal to value with a non-negative flood rating."
+        },
+        {
+          "name": "Shade",
+          "type": "DOUBLE",
+          "description": "Number of shade-rating observations equal to value with a non-negative flood rating."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "8810495ea71c3be7a9e6c1a02c74063ccc71f54c7d033e809420892975854e12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "task_id": "task_022979",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "League",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "Season",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "game_id",
+          "type": "INT"
+        },
+        {
+          "name": "Team_Home",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Goal_Home",
+          "type": "INT"
+        },
+        {
+          "name": "Win_Home",
+          "type": "INT"
+        },
+        {
+          "name": "o_rating_Home",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "d_rating_Home",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Team_Away",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Goal_Away",
+          "type": "INT"
+        },
+        {
+          "name": "Win_Away",
+          "type": "INT"
+        },
+        {
+          "name": "o_rating_Away",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "d_rating_Away",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 6979,
+        "sha256": "c45a2a2e44ff935bd9473b4a816ef831bf4158a9c13b178b05f96ed4a3ad840e"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "visiting_team",
+          "type": "VARCHAR(15)",
+          "description": "Nonmissing visiting-team name; one season profile is reported per team, requiring at least one reported away offensive rating across the covered seasons."
+        },
+        {
+          "name": "2017-2018",
+          "type": "DOUBLE",
+          "description": "Minimum reported away offensive rating for the visiting team in the 2017–2018 season; absent team-season coverage remains missing."
+        },
+        {
+          "name": "2018-2019",
+          "type": "DOUBLE",
+          "description": "Minimum reported away offensive rating for the visiting team in the 2018–2019 season; absent team-season coverage remains missing."
+        },
+        {
+          "name": "2019-2020",
+          "type": "DOUBLE",
+          "description": "Minimum reported away offensive rating for the visiting team in the 2019–2020 season; absent team-season coverage remains missing."
+        },
+        {
+          "name": "2020-2021",
+          "type": "DOUBLE",
+          "description": "Minimum reported away offensive rating for the visiting team in the 2020–2021 season; absent team-season coverage remains missing."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "5ca6ff22b541609036ec4a590e58511e53325ee1039223a4c11b1aa738d0bd55"
+      }
+    }
+  ]
+}

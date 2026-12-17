@@ -1,0 +1,43 @@
+country,cpi,cpi_2,etl_derived_value
+Uruguay ,4.3,4.3,selected
+Peru ,4.5,4.5,other
+Poland ,4.6,4.6,other
+Italy ,4.6,4.6,other
+Jordan ,4.7,4.7,other
+Czech Republic ,4.8,4.8,other
+Greece ,4.9,4.9,other
+Tunisia ,5.0,5.0,other
+Hungary ,5.0,5.0,other
+Mauritius ,5.0,5.0,other
+South Africa ,5.2,5.2,other
+Malaysia ,5.3,5.3,other
+Namibia ,5.3,5.3,other
+Taiwan ,5.3,5.3,other
+Belgium ,5.4,5.4,other
+Costa Rica ,5.6,5.6,other
+Estonia ,5.7,5.7,other
+Japan ,5.8,5.8,other
+Botswana ,6.1,6.1,other
+Spain ,6.1,6.1,other
+Portugal ,6.5,6.5,other
+France ,6.7,6.7,other
+Chile ,6.8,6.8,other
+Israel ,7.1,7.1,other
+Austria ,7.5,7.5,other
+United States ,7.5,7.5,other
+Hong Kong ,7.8,7.8,other
+Germany ,7.9,7.9,other
+Ireland ,8.2,8.2,other
+United Kingdom ,8.7,8.7,other
+Australia ,8.7,8.7,other
+Luxembourg ,8.7,8.7,other
+Switzerland ,8.9,8.9,other
+Netherlands ,9.0,9.0,other
+Norway ,9.0,9.0,other
+Singapore ,9.1,9.1,other
+Canada ,9.2,9.2,other
+Iceland ,9.3,9.3,other
+New Zealand ,9.4,9.4,other
+Sweden ,9.5,9.5,other
+Finland ,9.6,9.6,other
+Denmark ,10.0,10.0,other

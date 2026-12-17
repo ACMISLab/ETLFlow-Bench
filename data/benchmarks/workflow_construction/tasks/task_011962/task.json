@@ -1,0 +1,137 @@
+{
+  "task_id": "task_011962",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿contract-number",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "amendment_number",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "award_date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "expiry-date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "contract-value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "gsin",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "gsin-description_en",
+          "type": "VARCHAR(93)"
+        },
+        {
+          "name": "gsin-description_fr",
+          "type": "VARCHAR(176)"
+        },
+        {
+          "name": "competitive-tender_en",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "competitive-tender_fr",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "134a8c1a80ad56110fff9faf3b26c068302781d702567e1b4c21353926b809af"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿contract-number",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "amendment_number",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "award_date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "expiry-date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "contract-value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "gsin",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "gsin-description_en",
+          "type": "VARCHAR(103)"
+        },
+        {
+          "name": "gsin-description_fr",
+          "type": "VARCHAR(176)"
+        },
+        {
+          "name": "competitive-tender_en",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "competitive-tender_fr",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "7757721a36055062a0c10be5a54bbbe3a596d74fa6a05be709cb2f72090e5d50"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "GSIN Description (English)",
+          "type": "VARCHAR(91)",
+          "description": "Non-null English procurement-category description identifying the summary; only contracts with a value at or below 27801 and a non-null tendering status are in scope."
+        },
+        {
+          "name": "No",
+          "type": "DOUBLE",
+          "description": "Mean contract value for non-competitive tenders in the category and qualifying contract-value range; zero when no non-competitive value is available."
+        },
+        {
+          "name": "Yes",
+          "type": "INT",
+          "description": "Number of available competitive-tender mean-value assessments for the category; an absent competitive-tender value contributes zero."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "d1b0dab34131968b59962fb54d2c145bde104f99680ab64ee0c597c04852ded1"
+      }
+    }
+  ]
+}

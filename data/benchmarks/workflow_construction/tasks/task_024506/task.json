@@ -1,0 +1,51 @@
+{
+  "task_id": "task_024506",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Index",
+          "type": "INT"
+        },
+        {
+          "name": "title",
+          "type": "VARCHAR(104)"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(134)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 6172,
+        "sha256": "96344f14dd426195ddf6a0371d0621763a1187a133da7e539365b22caaad22aa"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(8)",
+          "description": "Non-null country or territory of the title; the two country summaries with greatest integer mean title index are included."
+        },
+        {
+          "name": "Index",
+          "type": "INT",
+          "description": "Arithmetic mean of non-null title indices for the country, expressed as an integer by discarding the fractional part; an unavailable or invalid mean is represented by zero."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "3be6fbd50c99e3e3c7ec9298cdf2d93d8bfee6712d03f10f86adb5128825cdd2"
+      }
+    }
+  ]
+}

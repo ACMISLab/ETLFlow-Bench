@@ -1,0 +1,94 @@
+{
+  "task_id": "task_007261",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 50,
+        "sha256": "11340ab339b42400074c99f70d9cf4826380738d3e1ff53f852b1bf82c6be3b8"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)",
+          "description": "Season or box-set designation; Box Set 9 is excluded, and repeated qualifying observations are retained."
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)",
+          "description": "Episode-number range for the release observation; the companion release scope excludes 114–117 and retains the last observation for each equal episode range."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(11)",
+          "description": "Release attribute represented by the observation, designated as Launch Date or Volume."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(18)",
+          "description": "Reported release-attribute value; only missing values or empty strings qualify."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "8e2dbe359b8902200d0d65c976905bf4f06d9bd3545f3107cea636f0875c4b45"
+      }
+    }
+  ]
+}

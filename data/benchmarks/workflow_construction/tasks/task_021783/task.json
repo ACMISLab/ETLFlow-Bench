@@ -1,0 +1,74 @@
+{
+  "task_id": "task_021783",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Desc",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "ID",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": "Size",
+          "type": "INT"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Colors",
+          "type": "VARCHAR(26)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 30,
+        "sha256": "ac5a4968f12bc051d919e0facaf51e13d3bb66202f040a5db0ab5eca93115719"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Description",
+          "type": "VARCHAR(3)",
+          "description": "Item description for the eligible observation with greatest reported size."
+        },
+        {
+          "name": "ID",
+          "type": "VARCHAR(5)",
+          "description": "Identifier of the item."
+        },
+        {
+          "name": "Dimensions",
+          "type": "INT",
+          "description": "Reported item size; greatest size determines the selected observation."
+        },
+        {
+          "name": "Cost",
+          "type": "DOUBLE",
+          "description": "Reported item price, restricted to exactly 24.81."
+        },
+        {
+          "name": "Colors",
+          "type": "VARCHAR(4)",
+          "description": "Individual comma-separated item color entry, with whitespace preserved."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "08ced4c27ec3befa585b2ce91a061f3c6c72a69c1086b9339b28563c767c1d7e"
+      }
+    }
+  ]
+}

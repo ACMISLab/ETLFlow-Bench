@@ -1,0 +1,127 @@
+{
+  "task_id": "task_011334",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Année / Year",
+          "type": "INT"
+        },
+        {
+          "name": "ID INRP / NPRI ID",
+          "type": "INT"
+        },
+        {
+          "name": "Raison Sociale / Company Name",
+          "type": "VARCHAR(68)"
+        },
+        {
+          "name": "Nom de l'installation / Facility Name",
+          "type": "VARCHAR(56)"
+        },
+        {
+          "name": "Ville / City",
+          "type": "VARCHAR(38)"
+        },
+        {
+          "name": "SDR / CSD",
+          "type": "VARCHAR(33)"
+        },
+        {
+          "name": "Région économique / Economic Region",
+          "type": "VARCHAR(83)"
+        },
+        {
+          "name": "Province / Province",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "Code postal / Postal Code",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Écozone terrestre (Anglais) / Terrestrial ecozone (English)",
+          "type": "VARCHAR(18)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "bfe0d0a7043f4e2edcde486dad271f4b3f166d42c7c64724cdbb24bf6fe5e108"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Année / Year",
+          "type": "INT"
+        },
+        {
+          "name": "ID INRP / NPRI ID",
+          "type": "INT"
+        },
+        {
+          "name": "Raison Sociale / Company Name",
+          "type": "VARCHAR(63)"
+        },
+        {
+          "name": "Nom de l'installation / Facility Name",
+          "type": "VARCHAR(64)"
+        },
+        {
+          "name": "Ville / City",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "SDR / CSD",
+          "type": "VARCHAR(25)"
+        },
+        {
+          "name": "Région économique / Economic Region",
+          "type": "VARCHAR(53)"
+        },
+        {
+          "name": "Province / Province",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "Code postal / Postal Code",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Écozone terrestre (Anglais) / Terrestrial ecozone (English)",
+          "type": "VARCHAR(16)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "e6dcf5377dc9f25be33479400172440e681a4ace7510f2aed50fb120c4aa28f5"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "value",
+          "type": "INT",
+          "description": "Latest reporting year for each non-null company name, restricted to 2021; company-level observations remain separate even when their year values coincide."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "d6839c65e1395744c8062e25a1b0535802af859dd2fbe1ac01b6ed2409defc7b"
+      }
+    }
+  ]
+}

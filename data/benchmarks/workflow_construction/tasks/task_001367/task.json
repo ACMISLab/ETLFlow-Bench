@@ -1,0 +1,420 @@
+{
+  "task_id": "task_001367",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "74bb99bdfa91c569efa18e49c6170eab224c8f80e231d8001e0d9bf0f49d25b3"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "74bb99bdfa91c569efa18e49c6170eab224c8f80e231d8001e0d9bf0f49d25b3"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)",
+          "description": "Ordinal interval identifying a block of consecutive prime numbers; observations require both the eighth and twelfth positions to be present, and repeated observations are retained."
+        },
+        {
+          "name": "1",
+          "type": "INT",
+          "description": "Prime number at the first position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "10",
+          "type": "INT",
+          "description": "Prime number at the tenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "11",
+          "type": "INT",
+          "description": "Prime number at the eleventh position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "12",
+          "type": "INT",
+          "description": "Prime number at the twelfth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "13",
+          "type": "INT",
+          "description": "Prime number at the thirteenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "14",
+          "type": "INT",
+          "description": "Prime number at the fourteenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "15",
+          "type": "INT",
+          "description": "Prime number at the fifteenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "16",
+          "type": "INT",
+          "description": "Prime number at the sixteenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "17",
+          "type": "INT",
+          "description": "Prime number at the seventeenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "18",
+          "type": "INT",
+          "description": "Prime number at the eighteenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "19",
+          "type": "INT",
+          "description": "Prime number at the nineteenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "2",
+          "type": "INT",
+          "description": "Prime number at the second position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "20",
+          "type": "INT",
+          "description": "Prime number at the twentieth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "3",
+          "type": "INT",
+          "description": "Prime number at the third position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "4",
+          "type": "INT",
+          "description": "Prime number at the fourth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "5",
+          "type": "INT",
+          "description": "Prime number at the fifth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "6",
+          "type": "INT",
+          "description": "Prime number at the sixth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "7",
+          "type": "INT",
+          "description": "Prime number at the seventh position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "8",
+          "type": "INT",
+          "description": "Prime number at the eighth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "9",
+          "type": "INT",
+          "description": "Prime number at the ninth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "Unnamed: 0_2",
+          "type": "VARCHAR(8)",
+          "description": "Ordinal interval identifying the companion block of consecutive prime numbers; repeated companion observations are retained."
+        },
+        {
+          "name": "10_2",
+          "type": "INT",
+          "description": "Prime number at the tenth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "11_2",
+          "type": "INT",
+          "description": "Prime number at the eleventh position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "12_2",
+          "type": "INT",
+          "description": "Prime number at the twelfth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "13_2",
+          "type": "INT",
+          "description": "Prime number at the thirteenth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "14_2",
+          "type": "INT",
+          "description": "Prime number at the fourteenth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "fifteen",
+          "type": "INT",
+          "description": "Prime number at the fifteenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "16_2",
+          "type": "INT",
+          "description": "Prime number at the sixteenth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "17_2",
+          "type": "INT",
+          "description": "Prime number at the seventeenth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "eighteen",
+          "type": "INT",
+          "description": "Prime number at the eighteenth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "19_2",
+          "type": "INT",
+          "description": "Prime number at the nineteenth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "2_2",
+          "type": "INT",
+          "description": "Prime number at the second position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "20_2",
+          "type": "INT",
+          "description": "Prime number at the twentieth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "3_2",
+          "type": "INT",
+          "description": "Prime number at the third position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "4_2",
+          "type": "INT",
+          "description": "Prime number at the fourth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "5_2",
+          "type": "INT",
+          "description": "Prime number at the fifth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "6_2",
+          "type": "INT",
+          "description": "Prime number at the sixth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "7_2",
+          "type": "INT",
+          "description": "Prime number at the seventh position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "8_2",
+          "type": "INT",
+          "description": "Prime number at the eighth position in the additional series for the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "nine",
+          "type": "INT",
+          "description": "Prime number at the ninth position within the block identified by the row interval. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Snapshot status: deleted for records present only in the earlier snapshot and new for records present only in the later snapshot; a block whose first prime is at most 3433 belongs to the earlier snapshot, and a block with a greater first prime belongs to the later snapshot."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "bd2db7fac52722263fa4a2d55073f93c8ac0b7db806697556114b5dd088e984b"
+      }
+    }
+  ]
+}

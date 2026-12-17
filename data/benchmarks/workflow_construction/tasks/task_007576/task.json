@@ -1,0 +1,175 @@
+{
+  "task_id": "task_007576",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "A",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "B",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "C",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "D",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 30,
+        "sha256": "0f532926aee44c08a767a692e6079cc3bf23a667cdc21fcb0cf7490a22daac3f"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "A",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "B",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "C",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "D",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 30,
+        "sha256": "69dc5d3ca3af52fc8767cbeb73c5f04ada207da838076267cf63ac51c5423ad3"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "A",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "B",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "C",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "D",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 30,
+        "sha256": "0f532926aee44c08a767a692e6079cc3bf23a667cdc21fcb0cf7490a22daac3f"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "date",
+          "type": "VARCHAR(10)",
+          "description": "数值观察日期，格式为YYYY-MM-DD；保留重复观察。"
+        },
+        {
+          "name": "A",
+          "type": "DOUBLE",
+          "description": "数值指标A。 该测量或汇总针对date所表示的观测日期。"
+        },
+        {
+          "name": "B",
+          "type": "DOUBLE",
+          "description": "数值指标B。 该测量或汇总针对date所表示的观测日期。"
+        },
+        {
+          "name": "C",
+          "type": "DOUBLE",
+          "description": "观察中报告的指标C数值。 该测量或汇总针对date所表示的观测日期。"
+        },
+        {
+          "name": "D",
+          "type": "DOUBLE",
+          "description": "观察中报告的指标D数值；不表示记录数。 该测量或汇总针对date所表示的观测日期。"
+        },
+        {
+          "name": "date_2",
+          "type": "VARCHAR(10)",
+          "description": "指标C最大值与指标D计数汇总所对应的非空日期，格式为YYYY-MM-DD。"
+        },
+        {
+          "name": "D_2",
+          "type": "INT",
+          "description": "对应日期内指标D非空值的记录数；缺失指标D不计入。 该测量或汇总针对date_2所表示的观测日期。"
+        },
+        {
+          "name": "date_3",
+          "type": "VARCHAR(10)",
+          "description": "附加数值观察的日期，格式为YYYY-MM-DD；保留重复观察。"
+        },
+        {
+          "name": "A_2",
+          "type": "DOUBLE",
+          "description": "数值指标A。 该测量或汇总针对date_3所表示的观测日期。"
+        },
+        {
+          "name": "B_2",
+          "type": "DOUBLE",
+          "description": "数值指标B。 该测量或汇总针对date_3所表示的观测日期。"
+        },
+        {
+          "name": "D_3",
+          "type": "DOUBLE",
+          "description": "数值指标D。 该测量或汇总针对date_3所表示的观测日期。"
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BOOLEAN",
+          "description": "日期文本是否包含至少一个ASCII数字0至9；包含为true，否则为false。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "2cdd66eb9ffbc403bf28afa4e7221d520fe1e8978f8344f59a60c4ae2c49c99e"
+      }
+    }
+  ]
+}

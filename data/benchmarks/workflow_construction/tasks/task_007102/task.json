@@ -1,0 +1,195 @@
+{
+  "task_id": "task_007102",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "document type code",
+          "type": "TEXT"
+        },
+        {
+          "name": "document type description",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 3,
+        "sha256": "95b5e514fe99253e2fb6f9a170ad5afb8b07068ef90b93c0a2ff613f102ef000"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "document id",
+          "type": "INT"
+        },
+        {
+          "name": "document status code",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "document type code",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "shipping agent code",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "receipt date",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "receipt number",
+          "type": "INT"
+        },
+        {
+          "name": "other details",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "5b72ce03443bdf2ea270a61bdf5acaa95ff02d8509ca13c7c71c4c54d042b805"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "document type code",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "document type description",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 3,
+        "sha256": "3df437a7ba0825d702ebd932caaf8a1193746bcaf547fad5add6bd31204a2860"
+      }
+    },
+    {
+      "table_id": "source_04",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "document id",
+          "type": "INT"
+        },
+        {
+          "name": "document status code",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "document type code",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "shipping agent code",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "receipt date",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "receipt number",
+          "type": "INT"
+        },
+        {
+          "name": "other details",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_04.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "5b72ce03443bdf2ea270a61bdf5acaa95ff02d8509ca13c7c71c4c54d042b805"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "document type code",
+          "type": "VARCHAR(10)",
+          "description": "Code identifying the document type."
+        },
+        {
+          "name": "document type description",
+          "type": "VARCHAR(1)",
+          "description": "Description of the document type."
+        },
+        {
+          "name": "document id",
+          "type": "INT",
+          "description": "Document identifier; document 3 is excluded."
+        },
+        {
+          "name": "document status code",
+          "type": "VARCHAR(7)",
+          "description": "Reported document status code."
+        },
+        {
+          "name": "shipping agent code",
+          "type": "VARCHAR(2)",
+          "description": "Code identifying the shipping agent."
+        },
+        {
+          "name": "receipt date",
+          "type": "VARCHAR(19)",
+          "description": "Receipt date and time, in YYYY-MM-DD HH:MM:SS format."
+        },
+        {
+          "name": "receipt number",
+          "type": "INT",
+          "description": "Receipt identifier."
+        },
+        {
+          "name": "other details",
+          "type": "VARCHAR(1)",
+          "description": "Additional reported receipt information."
+        },
+        {
+          "name": "receipt date_2",
+          "type": "VARCHAR(19)",
+          "description": "Date and time of an additional receipt, in YYYY-MM-DD HH:MM:SS format."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(20)",
+          "description": "Document attribute represented by value: document type code or document status code."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(10)",
+          "description": "Reported code for the document attribute identified by variable."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "e399ed01613d3b46d7df4fe1f8c849ec24fa34b36d650753ee2cb465f53d4c8c"
+      }
+    }
+  ]
+}

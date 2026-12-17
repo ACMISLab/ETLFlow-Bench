@@ -1,0 +1,96 @@
+{
+  "task_id": "task_006255",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Title",
+          "type": "VARCHAR(64)"
+        },
+        {
+          "name": "Runtime",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": "Netflix exclusive region",
+          "type": "VARCHAR(236)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 32,
+        "sha256": "108cc2a62cb87ed6f36edfd0e9f794ab4726a968d44a12720edc82405ed0b554"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Title",
+          "type": "VARCHAR(64)"
+        },
+        {
+          "name": "Runtime",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": "Netflix exclusive region",
+          "type": "VARCHAR(236)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 32,
+        "sha256": "108cc2a62cb87ed6f36edfd0e9f794ab4726a968d44a12720edc82405ed0b554"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Title",
+          "type": "VARCHAR(64)",
+          "description": "影视作品名称。"
+        },
+        {
+          "name": "Runtime",
+          "type": "VARCHAR(8)",
+          "description": "Individual comma-delimited component of the work's runtime text, with surrounding whitespace preserved; each component has a separate observation."
+        },
+        {
+          "name": "Netflix exclusive region",
+          "type": "VARCHAR(236)",
+          "description": "作品由Netflix独家提供的地区范围。"
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(7)",
+          "description": "固定表示影视作品时长这一属性类别。"
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(16)",
+          "description": "Full runtime text for the work; the exact duration label 1 hour, 47 min. is excluded, and a representative runtime observation is used for each work title."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BOOLEAN",
+          "description": "布尔标记，表示影视作品名称是否包含ASCII数字字符。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "9b5e6b30896f5a86ed41eb4bf0d94276da83a7b9133c4ceb4d006f8ee2c35f26"
+      }
+    }
+  ]
+}

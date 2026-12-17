@@ -1,0 +1,137 @@
+{
+  "task_id": "task_022542",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Année / Year",
+          "type": "INT"
+        },
+        {
+          "name": "ID INRP / NPRI ID",
+          "type": "INT"
+        },
+        {
+          "name": "Raison Sociale / Company Name",
+          "type": "VARCHAR(63)"
+        },
+        {
+          "name": "Nom de l'installation / Facility Name",
+          "type": "VARCHAR(64)"
+        },
+        {
+          "name": "Ville / City",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "SDR / CSD",
+          "type": "VARCHAR(25)"
+        },
+        {
+          "name": "Région économique / Economic Region",
+          "type": "VARCHAR(53)"
+        },
+        {
+          "name": "Province / Province",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "Code postal / Postal Code",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Écozone terrestre (Anglais) / Terrestrial ecozone (English)",
+          "type": "VARCHAR(16)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "e6dcf5377dc9f25be33479400172440e681a4ace7510f2aed50fb120c4aa28f5"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Année / Year",
+          "type": "INT"
+        },
+        {
+          "name": "ID INRP / NPRI ID",
+          "type": "INT"
+        },
+        {
+          "name": "Raison Sociale / Company Name",
+          "type": "VARCHAR(68)"
+        },
+        {
+          "name": "Nom de l'installation / Facility Name",
+          "type": "VARCHAR(56)"
+        },
+        {
+          "name": "Ville / City",
+          "type": "VARCHAR(38)"
+        },
+        {
+          "name": "SDR / CSD",
+          "type": "VARCHAR(33)"
+        },
+        {
+          "name": "Région économique / Economic Region",
+          "type": "VARCHAR(83)"
+        },
+        {
+          "name": "Province / Province",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "Code postal / Postal Code",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Écozone terrestre (Anglais) / Terrestrial ecozone (English)",
+          "type": "VARCHAR(18)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "bfe0d0a7043f4e2edcde486dad271f4b3f166d42c7c64724cdbb24bf6fe5e108"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Year",
+          "type": "DOUBLE",
+          "description": "Arithmetic mean of non-null reporting years for distinct complete NPRI submission observations in the census subdivision; only means below 2020.2380952380952 are included."
+        },
+        {
+          "name": "Identifier INRP / NPRI Identifier",
+          "type": "INT",
+          "description": "Sum of non-null numeric NPRI registration identifiers for distinct complete submissions in the census subdivision; an all-missing sum is zero."
+        },
+        {
+          "name": "Sales Development Representative / Customer Success Director",
+          "type": "VARCHAR(22)",
+          "description": "Non-null census subdivision of the NPRI submission; one summary per subdivision."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "6f1b128c39fbaee8f5e1d5d6bacddd41ba3ba7ba594ad719ba45c97b0613eaf6"
+      }
+    }
+  ]
+}

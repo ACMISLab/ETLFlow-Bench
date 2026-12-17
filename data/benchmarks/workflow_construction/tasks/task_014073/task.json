@@ -1,0 +1,95 @@
+{
+  "task_id": "task_014073",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "captain id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "ship id",
+          "type": "INT"
+        },
+        {
+          "name": "age",
+          "type": "INT"
+        },
+        {
+          "name": "class",
+          "type": "VARCHAR(27)"
+        },
+        {
+          "name": "rank",
+          "type": "VARCHAR(25)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 7,
+        "sha256": "20cf14fcf452753dcd6780bd920ba1317dcccd114d3aed11890afe6afbaebf18"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ship id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "type",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "built year",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "class",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "flag",
+          "type": "VARCHAR(6)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 9,
+        "sha256": "e27aed1e69e941ce4277f26481cef17e77aa802aaff9cfe0c976c07cb8353837"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Panamax",
+          "type": "INT",
+          "description": "按非空船长类别统计的非空Panamax建造年份计数项数量；没有Panamax计数项的类别不纳入，结果须不大于1，不同类别的相同结果分别保留。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "3220eeb494712d5d998eb5c24643d5e4d0709dd6f7995d306cef6d70f7a22132"
+      }
+    }
+  ]
+}

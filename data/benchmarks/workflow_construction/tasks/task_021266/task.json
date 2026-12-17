@@ -1,0 +1,74 @@
+{
+  "task_id": "task_021266",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "A",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "B",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "C",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "D",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 30,
+        "sha256": "0f532926aee44c08a767a692e6079cc3bf23a667cdc21fcb0cf7490a22daac3f"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "D",
+          "type": "DOUBLE",
+          "description": "D指标对应的数值。"
+        },
+        {
+          "name": "Gamma",
+          "type": "DOUBLE",
+          "description": "Gamma指标对应的数值。"
+        },
+        {
+          "name": "Beta",
+          "type": "DOUBLE",
+          "description": "Beta indicator value; must be non-null."
+        },
+        {
+          "name": "Alpha",
+          "type": "DOUBLE",
+          "description": "Alpha indicator value; observations exactly equal to -0.3220570003277885 are excluded."
+        },
+        {
+          "name": "date",
+          "type": "VARCHAR(10)",
+          "description": "Non-null observation date in YYYY-MM-DD format; eligible observations are the eight with smallest Beta measurements, retaining repeated observations."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "4ba3a27b7faf48e02de1ed7a7bee177ec41832dd45c054b37d08de3eaa11cecd"
+      }
+    }
+  ]
+}

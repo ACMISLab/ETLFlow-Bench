@@ -1,0 +1,172 @@
+{
+  "task_id": "task_012176",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿year",
+          "type": "INT"
+        },
+        {
+          "name": "mandate_description_en",
+          "type": "VARCHAR(5768)"
+        },
+        {
+          "name": "mandate_description_fr",
+          "type": "VARCHAR(7055)"
+        },
+        {
+          "name": "operational_activities_kdollars",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "key_stakeholders_kdollars",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "training_kdollars",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "other_kdollars",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "internal_governance_kdollars",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": "hospitality_kdollars",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "conference_fees_kdollars",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 415,
+        "sha256": "95954a8b07bcbd0f2f7305d8069ee390a2ba33d1ff83d39045489fe3af3b0810"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿year",
+          "type": "INT"
+        },
+        {
+          "name": "mandate_description_en",
+          "type": "VARCHAR(5768)"
+        },
+        {
+          "name": "mandate_description_fr",
+          "type": "VARCHAR(7055)"
+        },
+        {
+          "name": "operational_activities_kdollars",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "key_stakeholders_kdollars",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "training_kdollars",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "other_kdollars",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "internal_governance_kdollars",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": "hospitality_kdollars",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "conference_fees_kdollars",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 415,
+        "sha256": "95954a8b07bcbd0f2f7305d8069ee390a2ba33d1ff83d39045489fe3af3b0810"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "ï»¿year",
+          "type": "INT",
+          "description": "Calendar year of a departmental travel, hospitality and conference expenditure report; each distinct complete report is represented once."
+        },
+        {
+          "name": "mandate_description_en",
+          "type": "VARCHAR(5768)",
+          "description": "English text describing the department mandate."
+        },
+        {
+          "name": "mandate_description_fr",
+          "type": "VARCHAR(7055)",
+          "description": "French text describing the department mandate."
+        },
+        {
+          "name": "operational_activities_kdollars",
+          "type": "VARCHAR(7)",
+          "description": "Annual expenditure for operational activities, in thousands of dollars."
+        },
+        {
+          "name": "key_stakeholders_kdollars",
+          "type": "VARCHAR(6)",
+          "description": "Annual expenditure related to key stakeholders, in thousands of dollars."
+        },
+        {
+          "name": "training_kdollars",
+          "type": "VARCHAR(6)",
+          "description": "Annual training expenditure, in thousands of dollars."
+        },
+        {
+          "name": "other_kdollars",
+          "type": "VARCHAR(7)",
+          "description": "Annual expenditure for other categories, in thousands of dollars."
+        },
+        {
+          "name": "internal_governance_kdollars",
+          "type": "VARCHAR(5)",
+          "description": "Annual internal-governance expenditure, in thousands of dollars."
+        },
+        {
+          "name": "hospitality_kdollars",
+          "type": "DOUBLE",
+          "description": "Annual hospitality expenditure, in thousands of dollars."
+        },
+        {
+          "name": "conference_fees_kdollars",
+          "type": "DOUBLE",
+          "description": "Annual conference-fee expenditure, in thousands of dollars."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "bca53096ac85f4fb37ad76c061aab7ba27f2c331e0c8bb6930add56a8616dc79"
+      }
+    }
+  ]
+}

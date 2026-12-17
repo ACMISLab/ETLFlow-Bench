@@ -1,0 +1,262 @@
+{
+  "task_id": "task_001846",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "__etl_part_a",
+          "type": "TEXT"
+        },
+        {
+          "name": "__etl_part_b",
+          "type": "TEXT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "b804978314bf8d8e63205d1462f0cc899c68a60ddfb6a444b683f08c38dbd93d"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "7abf9386c20624cbd938a036940e001b88559651f8d2788d66b40c8580812d46"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 19,
+        "sha256": "6f3223f717f9417b310f59fde3203a8b50a435d9afd60a871a38a769df993c59"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)",
+          "description": "Farm statistic name identifying the measure represented by the associated farm-size values."
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE",
+          "description": "Sum of reported values of the named farm statistic for holdings with 50 to under 100 hectares of utilised agricultural area (UAA), across repeated observations of that statistic."
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE",
+          "description": "Sum of reported values of the named farm statistic across all farm sizes, including repeated observations of that statistic."
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with 2 to under 10 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with 10 to under 20 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with 20 to under 30 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with 30 to under 50 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": "50 -\n< 100_2",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with 50 to under 100 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with at least 100 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for hill farms."
+        },
+        {
+          "name": "All Sizes_2",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic across all utilised agricultural area size categories."
+        },
+        {
+          "name": "Size (UAA-ha)_2",
+          "type": "VARCHAR(29)",
+          "description": "Farm statistic name identifying the measure represented by the associated farm-size values."
+        },
+        {
+          "name": "2 -\n< 10_2",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with 2 to under 10 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": "20 -\n< 30_2",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with 20 to under 30 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": "30 -\n< 50_2",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with 30 to under 50 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": "50 -\n< 100_3",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with 50 to under 100 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": ">= 100_2",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for holdings with at least 100 hectares of utilised agricultural area (UAA)."
+        },
+        {
+          "name": "Hill Farms_2",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic for hill farms."
+        },
+        {
+          "name": "All Sizes_3",
+          "type": "DOUBLE",
+          "description": "Value of the named farm statistic across all utilised agricultural area size categories."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "7c5a22488a5aa8a6eb49e2b6d7d5216368194730b14e3bddde6df813cde10dc7"
+      }
+    }
+  ]
+}

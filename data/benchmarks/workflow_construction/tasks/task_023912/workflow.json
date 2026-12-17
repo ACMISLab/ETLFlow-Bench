@@ -1,0 +1,206 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "test",
+        "sql": "SELECT * FROM `source_210002363_0`"
+      }
+    },
+    {
+      "node_id": "input_1",
+      "node_name": "input_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "test",
+        "sql": "SELECT * FROM `source_210002363_1`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "Commodities",
+              "rename": "",
+              "type": "String",
+              "length": 56,
+              "precision": -1
+            },
+            {
+              "name": "VECTOR",
+              "rename": "",
+              "type": "String",
+              "length": 8,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "Commodities",
+              "rename": "",
+              "type": "String",
+              "length": 56,
+              "precision": -1
+            },
+            {
+              "name": "VECTOR",
+              "rename": "",
+              "type": "String",
+              "length": 8,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "append",
+      "operation_name": "Append",
+      "params": {
+        "head_name": "branch_original_0",
+        "tail_name": "branch_original_1"
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ï»¿\"REF_DATE\"",
+              "rename": "`ï»¿\"REF_DATE\"`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "GEO",
+              "rename": "`GEO`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Commodities",
+              "rename": "`Commodities`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "UOM",
+              "rename": "`UOM`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "UOM_ID",
+              "rename": "`UOM_ID`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SCALAR_FACTOR",
+              "rename": "`SCALAR_FACTOR`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SCALAR_ID",
+              "rename": "`SCALAR_ID`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "VECTOR",
+              "rename": "`VECTOR`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "COORDINATE",
+              "rename": "`COORDINATE`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "VALUE",
+              "rename": "`VALUE`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "test",
+        "schema": "",
+        "table": "target_210002363"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "input_1",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "source_node_id": "branch_original_2",
+      "target_node_id": "chain_project",
+      "edge_id": "e4"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e5"
+    }
+  ]
+}

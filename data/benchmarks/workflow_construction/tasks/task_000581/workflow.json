@@ -1,0 +1,1977 @@
+{
+  "node": [
+    {
+      "node_id": "input_21f360cd_0",
+      "node_name": "input_21f360cd_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_01.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_packed",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "1",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "10",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "11",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "12",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "13",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "14",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "15",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "16",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "17",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "18",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "19",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "2",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "20",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "3",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "4",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "5",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "6",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "7",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "8",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "9",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "fieldsplit",
+      "operation_name": "FieldSplitter",
+      "params": {
+        "splitfield": "__etl_packed",
+        "delimiter": "|",
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_prefix",
+              "id": null,
+              "idrem": false,
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "format": null,
+              "group": null,
+              "decimal": null,
+              "currency": null,
+              "nullif": null,
+              "ifnull": null,
+              "trimtype": "none"
+            },
+            {
+              "name": "Unnamed: 0",
+              "id": null,
+              "idrem": false,
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "format": null,
+              "group": null,
+              "decimal": null,
+              "currency": null,
+              "nullif": null,
+              "ifnull": null,
+              "trimtype": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Unnamed: 0",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "11",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "12",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "13",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "14",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "15",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "16",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "17",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "18",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "19",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "4",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "5",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "6",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "7",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "8",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "9",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "1",
+              "rename": "1",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10",
+              "rename": "10",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "11",
+              "rename": "11",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "12",
+              "rename": "12",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "13",
+              "rename": "13",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "14",
+              "rename": "14",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "15",
+              "rename": "15",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "16",
+              "rename": "16",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "17",
+              "rename": "17",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "18",
+              "rename": "18",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "19",
+              "rename": "19",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2",
+              "rename": "2",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20",
+              "rename": "20",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "3",
+              "rename": "3",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "4",
+              "rename": "4",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "5",
+              "rename": "5",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "6",
+              "rename": "6",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "7",
+              "rename": "7",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "8",
+              "rename": "8",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "9",
+              "rename": "9",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_2b8d4c02_0",
+      "node_name": "input_2b8d4c02_0",
+      "operation_id": "mongodbinput",
+      "operation_name": "MongoDbInput",
+      "params": {
+        "connection": "parrot_wc_v2_mongodb",
+        "collection": "full_source_00581_1",
+        "json_query": "[{\"$addFields\": {\"field_00001\": {\"$convert\": {\"input\": \"$field_00001\", \"to\": \"string\", \"onNull\": null}}, \"field_00002\": {\"$convert\": {\"input\": \"$field_00002\", \"to\": \"string\", \"onNull\": null}}, \"field_00003\": {\"$convert\": {\"input\": \"$field_00003\", \"to\": \"string\", \"onNull\": null}}, \"field_00004\": {\"$convert\": {\"input\": \"$field_00004\", \"to\": \"string\", \"onNull\": null}}, \"field_00005\": {\"$convert\": {\"input\": \"$field_00005\", \"to\": \"string\", \"onNull\": null}}, \"field_00006\": {\"$convert\": {\"input\": \"$field_00006\", \"to\": \"string\", \"onNull\": null}}, \"field_00007\": {\"$convert\": {\"input\": \"$field_00007\", \"to\": \"string\", \"onNull\": null}}, \"field_00008\": {\"$convert\": {\"input\": \"$field_00008\", \"to\": \"string\", \"onNull\": null}}, \"field_00009\": {\"$convert\": {\"input\": \"$field_00009\", \"to\": \"string\", \"onNull\": null}}, \"field_00010\": {\"$convert\": {\"input\": \"$field_00010\", \"to\": \"string\", \"onNull\": null}}, \"field_00011\": {\"$convert\": {\"input\": \"$field_00011\", \"to\": \"string\", \"onNull\": null}}, \"field_00012\": {\"$convert\": {\"input\": \"$field_00012\", \"to\": \"string\", \"onNull\": null}}, \"field_00013\": {\"$convert\": {\"input\": \"$field_00013\", \"to\": \"string\", \"onNull\": null}}, \"field_00014\": {\"$convert\": {\"input\": \"$field_00014\", \"to\": \"string\", \"onNull\": null}}, \"field_00015\": {\"$convert\": {\"input\": \"$field_00015\", \"to\": \"string\", \"onNull\": null}}, \"field_00016\": {\"$convert\": {\"input\": \"$field_00016\", \"to\": \"string\", \"onNull\": null}}, \"field_00017\": {\"$convert\": {\"input\": \"$field_00017\", \"to\": \"string\", \"onNull\": null}}, \"field_00018\": {\"$convert\": {\"input\": \"$field_00018\", \"to\": \"string\", \"onNull\": null}}, \"field_00019\": {\"$convert\": {\"input\": \"$field_00019\", \"to\": \"string\", \"onNull\": null}}, \"field_00020\": {\"$convert\": {\"input\": \"$field_00020\", \"to\": \"string\", \"onNull\": null}}}}]",
+        "output_json": false,
+        "query_is_pipeline": true,
+        "execute_for_each_row": false,
+        "fields_name": "",
+        "json_field_name": "json",
+        "mongo_fields": {
+          "mongo_field": [
+            {
+              "field_name": "Unnamed: 0",
+              "field_path": "field_00000",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "1",
+              "field_path": "field_00001",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "10",
+              "field_path": "field_00002",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "11",
+              "field_path": "field_00003",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "12",
+              "field_path": "field_00004",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "13",
+              "field_path": "field_00005",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "14",
+              "field_path": "field_00006",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "15",
+              "field_path": "field_00007",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "16",
+              "field_path": "field_00008",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "17",
+              "field_path": "field_00009",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "18",
+              "field_path": "field_00010",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "19",
+              "field_path": "field_00011",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "2",
+              "field_path": "field_00012",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "20",
+              "field_path": "field_00013",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "3",
+              "field_path": "field_00014",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "4",
+              "field_path": "field_00015",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "5",
+              "field_path": "field_00016",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "6",
+              "field_path": "field_00017",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "7",
+              "field_path": "field_00018",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "8",
+              "field_path": "field_00019",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "9",
+              "field_path": "field_00020",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_21f360cd_0",
+      "node_name": "branch_21f360cd_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "12",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_2b8d4c02_0",
+      "node_name": "branch_2b8d4c02_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Unnamed: 0",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "11",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "12",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "13",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "14",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "15",
+              "rename": "fifteen",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "16",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "17",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "18",
+              "rename": "eighteen",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "19",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "4",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "5",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "6",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "7",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "8",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "9",
+              "rename": "nine",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Unnamed: 0",
+              "rename": "__pbf_r1_f9905666",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "1",
+              "rename": "__pbf_r1_315e921f",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10",
+              "rename": "__pbf_r1_db450ecc",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "11",
+              "rename": "__pbf_r1_db3dbf4e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "12",
+              "rename": "__pbf_r1_a6d9da90",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "13",
+              "rename": "__pbf_r1_a0065119",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "14",
+              "rename": "__pbf_r1_7cfeceef",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fifteen",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "16",
+              "rename": "__pbf_r1_52ca493d",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "17",
+              "rename": "__pbf_r1_1520fa94",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "eighteen",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "19",
+              "rename": "__pbf_r1_941f17fe",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2",
+              "rename": "__pbf_r1_761760ca",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20",
+              "rename": "__pbf_r1_34003793",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "3",
+              "rename": "__pbf_r1_284a5634",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "4",
+              "rename": "__pbf_r1_716d0e25",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "5",
+              "rename": "__pbf_r1_1367db9e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "6",
+              "rename": "__pbf_r1_74f3d468",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "7",
+              "rename": "__pbf_r1_3f6f89ee",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "8",
+              "rename": "__pbf_r1_c3ad1e28",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "nine",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_1",
+      "node_name": "left_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Unnamed: 0",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "11",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "12",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "13",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "14",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "15",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "16",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "17",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "18",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "19",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "4",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "5",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "6",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "7",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "8",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "9",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "1",
+              "rename": "__etl_numeric_left_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_left_1",
+              "rename": "__etl_numeric_left_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_1",
+      "node_name": "right_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_r1_f9905666",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_315e921f",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_db450ecc",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_db3dbf4e",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a6d9da90",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a0065119",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_7cfeceef",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fifteen",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_52ca493d",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_1520fa94",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "eighteen",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_941f17fe",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_761760ca",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_34003793",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_284a5634",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_716d0e25",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_1367db9e",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_74f3d468",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_3f6f89ee",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_c3ad1e28",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "nine",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_315e921f",
+              "rename": "__etl_numeric_right_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_right_1",
+              "rename": "__etl_numeric_right_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_1"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_1"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Unnamed: 0",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "11",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "12",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "13",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "14",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "15",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "16",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "17",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "18",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "19",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "4",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "5",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "6",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "7",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "8",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "9",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_f9905666",
+              "rename": "Unnamed: 0_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_db450ecc",
+              "rename": "10_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_db3dbf4e",
+              "rename": "11_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a6d9da90",
+              "rename": "12_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a0065119",
+              "rename": "13_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_7cfeceef",
+              "rename": "14_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fifteen",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_52ca493d",
+              "rename": "16_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_1520fa94",
+              "rename": "17_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "eighteen",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_941f17fe",
+              "rename": "19_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_761760ca",
+              "rename": "2_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_34003793",
+              "rename": "20_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_284a5634",
+              "rename": "3_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_716d0e25",
+              "rename": "4_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_1367db9e",
+              "rename": "5_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_74f3d468",
+              "rename": "6_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_3f6f89ee",
+              "rename": "7_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_c3ad1e28",
+              "rename": "8_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "nine",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Unnamed: 0",
+              "rename": "`Unnamed: 0`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "1",
+              "rename": "`1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10",
+              "rename": "`10`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "11",
+              "rename": "`11`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "12",
+              "rename": "`12`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "13",
+              "rename": "`13`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "14",
+              "rename": "`14`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "15",
+              "rename": "`15`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "16",
+              "rename": "`16`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "17",
+              "rename": "`17`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "18",
+              "rename": "`18`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "19",
+              "rename": "`19`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2",
+              "rename": "`2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20",
+              "rename": "`20`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "3",
+              "rename": "`3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "4",
+              "rename": "`4`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "5",
+              "rename": "`5`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "6",
+              "rename": "`6`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "7",
+              "rename": "`7`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "8",
+              "rename": "`8`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "9",
+              "rename": "`9`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Unnamed: 0_2",
+              "rename": "`Unnamed: 0_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10_2",
+              "rename": "`10_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "11_2",
+              "rename": "`11_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "12_2",
+              "rename": "`12_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "13_2",
+              "rename": "`13_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "14_2",
+              "rename": "`14_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fifteen",
+              "rename": "`fifteen`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "16_2",
+              "rename": "`16_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "17_2",
+              "rename": "`17_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "eighteen",
+              "rename": "`eighteen`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "19_2",
+              "rename": "`19_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2_2",
+              "rename": "`2_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20_2",
+              "rename": "`20_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "3_2",
+              "rename": "`3_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "4_2",
+              "rename": "`4_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "5_2",
+              "rename": "`5_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "6_2",
+              "rename": "`6_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "7_2",
+              "rename": "`7_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "8_2",
+              "rename": "`8_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "nine",
+              "rename": "`nine`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_00581"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_21f360cd_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_21f360cd_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "input_2b8d4c02_0",
+      "target_node_id": "branch_2b8d4c02_0"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_2b8d4c02_0",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_21f360cd_0",
+      "target_node_id": "left_key_type_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_key_type_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "left_key_type_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "right_key_type_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "project_1",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

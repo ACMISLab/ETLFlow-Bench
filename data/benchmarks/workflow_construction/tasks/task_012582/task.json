@@ -1,0 +1,117 @@
+{
+  "task_id": "task_012582",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "episode id",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "season",
+          "type": "INT"
+        },
+        {
+          "name": "episode",
+          "type": "INT"
+        },
+        {
+          "name": "number in series",
+          "type": "INT"
+        },
+        {
+          "name": "title",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "summary",
+          "type": "VARCHAR(231)"
+        },
+        {
+          "name": "air date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "episode image",
+          "type": "VARCHAR(116)"
+        },
+        {
+          "name": "rating",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "votes",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 21,
+        "sha256": "922f12c633efe350b2f731670ccd5b053c4667bee80f77f4913b6da536a63708"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "episode id",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "person",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "role",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": "credited",
+          "type": "VARCHAR(4)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 21,
+        "sha256": "d757a24c266f7d994ac8df7bd37b85213ef22e20af0544afe93f4759f03dc6c8"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "credited",
+          "type": "VARCHAR(4)",
+          "description": "Non-null credit-status indicator; one summary per credit status."
+        },
+        {
+          "name": "Animation Department",
+          "type": "INT",
+          "description": "Maximum season number associated with an Animation Department credit for the credit status; null when none is reported."
+        },
+        {
+          "name": "Casting Department",
+          "type": "INT",
+          "description": "Maximum season number associated with a Casting Department credit for the credit status; null when none is reported."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "23a1d20bc421c43a4d97276f9938a7212c85e79850c01fa170fe743dd6c1f86c"
+      }
+    }
+  ]
+}

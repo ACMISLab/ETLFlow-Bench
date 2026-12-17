@@ -1,0 +1,68 @@
+{
+  "task_id": "task_018309",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "course id",
+          "type": "INT"
+        },
+        {
+          "name": "course level",
+          "type": "VARCHAR(9)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "ffc0a6c4ede1004f6aa24897e81dda1cd0ae66ba151996ed106e978ce27b6b9b"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "course ID",
+          "type": "INT"
+        },
+        {
+          "name": "person ID",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "039fe0ab4842f4a71d23c8637b622bb81a952d2402eb4c542c18d8886729dbc7"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "value",
+          "type": "INT",
+          "description": "Numeric class identifier; one summary per class, excluding participants whose person identifier equals 40."
+        },
+        {
+          "name": "class identifier",
+          "type": "INT",
+          "description": "Sum of numeric individual identifiers for participants in the class, including repeated participation observations; missing identifiers contribute zero and an all-missing total is zero."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "918b0fdce0389cf531cd97dc2704724d424721b32fc06fadc1ff71c85c17f919"
+      }
+    }
+  ]
+}

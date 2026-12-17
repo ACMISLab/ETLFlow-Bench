@@ -1,0 +1,575 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "test",
+        "sql": "SELECT * FROM `source_210004080_0`"
+      }
+    },
+    {
+      "node_id": "input_1",
+      "node_name": "input_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "test",
+        "sql": "SELECT * FROM `source_210004080_1`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ï»¿contract-number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amendment_number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "award_date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "expiry-date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "contract-value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin-description_en",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin-description_fr",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competitive-tender_en",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competitive-tender_fr",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "contract-value",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ï»¿contract-number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amendment_number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "award_date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "expiry-date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "contract-value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin-description_en",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin-description_fr",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competitive-tender_en",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competitive-tender_fr",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "contract-value",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "append",
+      "operation_name": "Append",
+      "params": {
+        "head_name": "branch_original_0",
+        "tail_name": "branch_original_1"
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "contract-value",
+            "function": ">",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Number",
+              "text": "-8527.0",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_4",
+      "node_name": "branch_original_4",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [
+            {
+              "name": "amendment_number",
+              "rename": "revision_id",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competitive-tender_fr",
+              "rename": "fr_competitive_bid",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "ï»¿contract-number",
+              "rename": "contract_id",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_5",
+      "node_name": "branch_original_5",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "award_date",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_6",
+      "node_name": "branch_original_6",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "award_date",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_7",
+      "node_name": "branch_original_7",
+      "operation_id": "groupby",
+      "operation_name": "GroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "award_date"
+            }
+          ]
+        },
+        "all_rows": false,
+        "fields": {
+          "field": [
+            {
+              "aggregate": "contract-value",
+              "subject": "contract-value",
+              "type": "COUNT_ALL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_8",
+      "node_name": "branch_original_8",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  boolean anyNonNull = false;\n  for (int i = 0; i < getInputRowMeta().size(); i++) {\n    if (r[i] != null) { anyNonNull = true; break; }\n  }\n  if (anyNonNull) {\n    putRow(data.outputRowMeta, (Object[]) r.clone());\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_original_9",
+      "node_name": "branch_original_9",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "contract-value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_10",
+      "node_name": "branch_original_10",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "contract-value",
+            "function": ">=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "5",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_11",
+      "node_name": "branch_original_11",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "award_date",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_group_nonnull_12",
+      "node_name": "parrot_group_nonnull_12",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "award_date",
+            "function": "<>",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sorted_input_13",
+      "node_name": "parrot_sorted_input_13",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "award_date",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "contract-value",
+              "rename": "`contract-value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "test",
+        "schema": "",
+        "table": "target_210004080"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "input_1",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e4",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "edge_id": "e5",
+      "source_node_id": "branch_original_3",
+      "target_node_id": "branch_original_4"
+    },
+    {
+      "edge_id": "e6",
+      "source_node_id": "branch_original_4",
+      "target_node_id": "branch_original_5"
+    },
+    {
+      "edge_id": "e7",
+      "source_node_id": "branch_original_5",
+      "target_node_id": "branch_original_6"
+    },
+    {
+      "edge_id": "e8",
+      "source_node_id": "branch_original_6",
+      "target_node_id": "branch_original_11"
+    },
+    {
+      "edge_id": "e9",
+      "source_node_id": "branch_original_7",
+      "target_node_id": "branch_original_8"
+    },
+    {
+      "edge_id": "e10",
+      "source_node_id": "branch_original_8",
+      "target_node_id": "branch_original_9"
+    },
+    {
+      "edge_id": "e11",
+      "source_node_id": "branch_original_9",
+      "target_node_id": "branch_original_10"
+    },
+    {
+      "edge_id": "e12",
+      "source_node_id": "parrot_sorted_input_13",
+      "target_node_id": "branch_original_7"
+    },
+    {
+      "source_node_id": "branch_original_11",
+      "target_node_id": "parrot_group_nonnull_12",
+      "edge_id": "e13"
+    },
+    {
+      "source_node_id": "parrot_group_nonnull_12",
+      "target_node_id": "parrot_sorted_input_13",
+      "edge_id": "e14"
+    },
+    {
+      "source_node_id": "branch_original_10",
+      "target_node_id": "chain_project",
+      "edge_id": "e15"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e16"
+    }
+  ]
+}

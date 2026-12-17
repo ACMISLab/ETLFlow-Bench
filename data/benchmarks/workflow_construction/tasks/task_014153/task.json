@@ -1,0 +1,83 @@
+{
+  "task_id": "task_014153",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Time",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Date",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Room",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Room_Capacity",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Module",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": "Registered_Students",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 10,
+        "sha256": "d677ccdc773d3463613a5280cc3f9205b6fe469ef2c03db4ec068c568e15532e"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Time",
+          "type": "VARCHAR(1)",
+          "description": "活动或课程安排的时间。"
+        },
+        {
+          "name": "Date",
+          "type": "VARCHAR(1)",
+          "description": "活动或课程安排的日期。"
+        },
+        {
+          "name": "Room",
+          "type": "VARCHAR(1)",
+          "description": "授课或活动所在房间的标识。"
+        },
+        {
+          "name": "Room_Capacity",
+          "type": "VARCHAR(1)",
+          "description": "房间可容纳的人数。"
+        },
+        {
+          "name": "Module",
+          "type": "VARCHAR(1)",
+          "description": "课程模块标识；全部课程安排观测均在范围内，包括属性全部未报告的观测。每种完整属性组合一行，所有目标属性相同者仅保留一项，缺失属性保持为空。"
+        },
+        {
+          "name": "Registered_Students",
+          "type": "VARCHAR(1)",
+          "description": "已注册学生人数。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "326de9a1f6e76e92a015f76abf1c5a5e46a4ddf9a6775a1b020fe5a989775828"
+      }
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "node": [
+    {
+      "node_id": "input_b79b67da_0",
+      "node_name": "input_b79b67da_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_01.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "Field_Name",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Field_Name",
+              "repeat": false
+            },
+            {
+              "name": "Missing_Count",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.Missing_Count",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_ad55cfa6_0",
+      "node_name": "input_ad55cfa6_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_02.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "Field_Name",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Missing_Count",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_b79b67da_0",
+      "node_name": "branch_b79b67da_0",
+      "operation_id": "uniquerowsbyhashset",
+      "operation_name": "UniqueRowsByHashSet",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Field_Name"
+            },
+            {
+              "name": "Missing_Count"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_b79b67da_1",
+      "node_name": "branch_b79b67da_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Missing_Count",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_ad55cfa6_0",
+      "node_name": "branch_ad55cfa6_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Missing_Count",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_ad55cfa6_1",
+      "node_name": "branch_ad55cfa6_1",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Field_Name",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Field_Name",
+              "rename": "__pbf_r1_a1004d00",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Missing_Count",
+              "rename": "__pbf_r1_566d95c8",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Field_Name",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_a1004d00",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "Field_Name"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_a1004d00"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Field_Name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Missing_Count",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_566d95c8",
+              "rename": "Missing_Count_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "formula",
+      "operation_name": "Formula",
+      "params": {
+        "formulas": {
+          "formula": [
+            {
+              "field_name": "etl_derived_value",
+              "formula": "LEN([Field_Name])",
+              "value_type": "Integer",
+              "value_length": -1,
+              "value_precision": -1,
+              "replace_field": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Field_Name",
+              "rename": "`Field_Name`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Missing_Count",
+              "rename": "`Missing_Count`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Missing_Count_2",
+              "rename": "`Missing_Count_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_01853"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_b79b67da_0",
+      "target_node_id": "branch_b79b67da_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "branch_b79b67da_0",
+      "target_node_id": "branch_b79b67da_1"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "input_ad55cfa6_0",
+      "target_node_id": "branch_ad55cfa6_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_ad55cfa6_0",
+      "target_node_id": "branch_ad55cfa6_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_ad55cfa6_1",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_b79b67da_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "project_1",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

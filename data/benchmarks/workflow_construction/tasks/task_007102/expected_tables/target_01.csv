@@ -1,0 +1,29 @@
+document type code,document type description,document id,document status code,shipping agent code,receipt date,receipt number,other details,receipt date_2,variable,value
+CD,b,1,working,UP,2008-04-21 20:42:25,19,z,2008-04-21 20:42:25,document type code,CD
+CD,b,1,working,UP,2008-04-21 20:42:25,19,z,2008-04-21 20:42:25,document status code,working
+CD,b,7,working,SH,1982-09-27 14:52:15,61,w,1982-09-27 14:52:15,document type code,CD
+CD,b,7,working,SH,1982-09-27 14:52:15,61,w,1982-09-27 14:52:15,document status code,working
+CD,b,13,working,UP,2015-04-03 09:36:19,79,y,2015-04-03 09:36:19,document type code,CD
+CD,b,13,working,UP,2015-04-03 09:36:19,79,y,2015-04-03 09:36:19,document status code,working
+CD,b,14,working,FE,2017-07-02 17:39:09,117,u,2017-07-02 17:39:09,document type code,CD
+CD,b,14,working,FE,2017-07-02 17:39:09,117,u,2017-07-02 17:39:09,document status code,working
+CD,b,15,overdue,UP,1986-12-14 14:18:59,37,r,1986-12-14 14:18:59,document type code,CD
+CD,b,15,overdue,UP,1986-12-14 14:18:59,37,r,1986-12-14 14:18:59,document status code,overdue
+Paper,u,2,done,US,1974-05-08 00:00:46,34,h,1974-05-08 00:00:46,document type code,Paper
+Paper,u,2,done,US,1974-05-08 00:00:46,34,h,1974-05-08 00:00:46,document status code,done
+Paper,u,4,done,US,1973-11-05 21:48:53,80,q,1973-11-05 21:48:53,document type code,Paper
+Paper,u,4,done,US,1973-11-05 21:48:53,80,q,1973-11-05 21:48:53,document status code,done
+Paper,u,10,overdue,UP,1976-09-15 19:24:17,8,m,1976-09-15 19:24:17,document type code,Paper
+Paper,u,10,overdue,UP,1976-09-15 19:24:17,8,m,1976-09-15 19:24:17,document status code,overdue
+Paper,u,17,done,FE,1983-09-26 09:32:56,55,p,1983-09-26 09:32:56,document type code,Paper
+Paper,u,17,done,FE,1983-09-26 09:32:56,55,p,1983-09-26 09:32:56,document status code,done
+Paper,u,20,working,UP,1996-07-27 03:30:40,189,x,1996-07-27 03:30:40,document type code,Paper
+Paper,u,20,working,UP,1996-07-27 03:30:40,189,x,1996-07-27 03:30:40,document status code,working
+Hard Drive,f,12,overdue,US,1996-05-31 06:51:58,69,n,1996-05-31 06:51:58,document type code,Hard Drive
+Hard Drive,f,12,overdue,US,1996-05-31 06:51:58,69,n,1996-05-31 06:51:58,document status code,overdue
+Hard Drive,f,23,working,FE,1999-04-17 14:19:32,124,b,1999-04-17 14:19:32,document type code,Hard Drive
+Hard Drive,f,23,working,FE,1999-04-17 14:19:32,124,b,1999-04-17 14:19:32,document status code,working
+Hard Drive,f,24,working,FE,2005-09-30 00:10:02,114,j,2005-09-30 00:10:02,document type code,Hard Drive
+Hard Drive,f,24,working,FE,2005-09-30 00:10:02,114,j,2005-09-30 00:10:02,document status code,working
+Hard Drive,f,25,overdue,AL,1985-11-05 17:59:34,83,u,1985-11-05 17:59:34,document type code,Hard Drive
+Hard Drive,f,25,overdue,AL,1985-11-05 17:59:34,83,u,1985-11-05 17:59:34,document status code,overdue

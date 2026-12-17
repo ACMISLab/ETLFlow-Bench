@@ -1,0 +1,99 @@
+{
+  "task_id": "task_007486",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 21,
+        "sha256": "6332b61162da8dee1178cecfb4def6bc7e119eb9077a6b0b6cde7a0f62da2bb3"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "22b4c1c96b04f4c211e1d28a4c992e851a9c1590f3407b992e10af285571c479"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 20,
+        "sha256": "a7a3dbe0dec663abdc2267dcbdb0b0fafa3a83f2de9f7ea2a03a2bd00a36f156"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "非空字段名称，标识一组缺失情况报告与平均数汇总。 本行各项缺失计数和完整性统计均针对该字段。"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "该字段报告的缺失值数，单位为条；完全相同的字段名称与缺失计数报告仅保留一次。"
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "DOUBLE",
+          "description": "该字段各份非空缺失计数的算术平均值，单位为条，保留小数部分。 平均值为符合本项评估口径的非空报告计数之和除以这些报告的数量。"
+        },
+        {
+          "name": "Missing_Count_3",
+          "type": "INT",
+          "description": "附加报告记载的该字段缺失值数，单位为条；相同字段名与缺失数的完整报告仅保留一次。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "ce4a51932b51bfb9fda3541df02ddd7d3773e371aac569e215bb30468f259865"
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "task_id": "task_024635",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Level",
+          "type": "INT"
+        },
+        {
+          "name": "Code",
+          "type": "INT"
+        },
+        {
+          "name": "Class title",
+          "type": "VARCHAR(44)"
+        },
+        {
+          "name": "Element Type Label English",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "Element Description English",
+          "type": "VARCHAR(72)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "b6eaf1ee2480728d31009e8268e4dfa7edf2f0d88735d8e4e25a6db4ff5ace9a"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Level",
+          "type": "INT"
+        },
+        {
+          "name": "Code",
+          "type": "INT"
+        },
+        {
+          "name": "Class title",
+          "type": "VARCHAR(59)"
+        },
+        {
+          "name": "Element Type Label English",
+          "type": "VARCHAR(23)"
+        },
+        {
+          "name": "Element Description English",
+          "type": "VARCHAR(110)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "ec021cf9a260fa7efa7b8394e7224caa14d390f9bd7231c9120deecfff372822"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Element Type Label English",
+          "type": "VARCHAR(10)",
+          "description": "English type label for the level-3 classification element with code 1001259."
+        },
+        {
+          "name": "Code",
+          "type": "INT",
+          "description": "Classification-element identifier, restricted to code 1001259 at hierarchy level 3."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "56d4f414669efad319aa91eea8e4d17ffda75752f72629a9e2b9934b9cf79afe"
+      }
+    }
+  ]
+}

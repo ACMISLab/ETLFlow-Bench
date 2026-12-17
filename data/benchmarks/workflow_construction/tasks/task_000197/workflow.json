@@ -1,0 +1,989 @@
+{
+  "node": [
+    {
+      "node_id": "input_3f592f8d_0",
+      "node_name": "读取_3f592f8d_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_00197_0`"
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "增强算子修复",
+      "operation_id": "constant",
+      "operation_name": "Constant",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "country",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": "USA",
+              "set_empty_string": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "恢复增强字段布局",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "address id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1 number building",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "address id",
+              "rename": "address id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_3f592f8d_1",
+      "node_name": "读取_3f592f8d_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_00197_1`"
+      }
+    },
+    {
+      "node_id": "input_6a381bc9_0",
+      "node_name": "读取_6a381bc9_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_03.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "address id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['address id']",
+              "repeat": false
+            },
+            {
+              "name": "line 1 number building",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['line 1 number building']",
+              "repeat": false
+            },
+            {
+              "name": "city",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.city",
+              "repeat": false
+            },
+            {
+              "name": "zip postcode",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['zip postcode']",
+              "repeat": false
+            },
+            {
+              "name": "state province county",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['state province county']",
+              "repeat": false
+            },
+            {
+              "name": "country",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.country",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_6a381bc9_1",
+      "node_name": "读取_6a381bc9_1",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_04.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "customer id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['customer id']",
+              "repeat": false
+            },
+            {
+              "name": "address id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['address id']",
+              "repeat": false
+            },
+            {
+              "name": "date from",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['date from']",
+              "repeat": false
+            },
+            {
+              "name": "date to",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['date to']",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "3f592f8d_dropna",
+      "node_name": "3f592f8d_dropna",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_type": "TRANSFORM_CLASS",
+              "class_name": "Processor",
+              "class_source": "public boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  boolean allNull = true;\n  for (int i = 0; i < r.length; i++) {\n    if (r[i] != null) {\n      allNull = false;\n      break;\n    }\n  }\n  if (!allNull) {\n    putRow(data.outputRowMeta, r);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "3f592f8d_sort_left",
+      "node_name": "3f592f8d_sort_left",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "address id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "3f592f8d_sort_right",
+      "node_name": "3f592f8d_sort_right",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "address id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "3f592f8d_join",
+      "node_name": "3f592f8d_join",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "LEFT OUTER",
+        "transform1": "3f592f8d_sort_left",
+        "transform2": "3f592f8d_sort_right",
+        "keys_1": {
+          "key": [
+            "address id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "address id"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "3f592f8d_cast_country",
+      "node_name": "3f592f8d_cast_country",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "country",
+              "rename": "country",
+              "type": "String",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "3f592f8d_rename_zip",
+      "node_name": "3f592f8d_rename_zip",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [
+            {
+              "name": "zip postcode",
+              "rename": "postal code",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "6a381bc9_sort_left",
+      "node_name": "6a381bc9_sort_left",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "address id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "6a381bc9_sort_right",
+      "node_name": "6a381bc9_sort_right",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "address id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "6a381bc9_join",
+      "node_name": "6a381bc9_join",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "6a381bc9_sort_left",
+        "transform2": "6a381bc9_sort_right",
+        "keys_1": {
+          "key": [
+            "address id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "address id"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "6a381bc9_dropna",
+      "node_name": "6a381bc9_dropna",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_type": "TRANSFORM_CLASS",
+              "class_name": "Processor",
+              "class_source": "public boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  boolean allNull = true;\n  for (int i = 0; i < r.length; i++) {\n    if (r[i] != null) {\n      allNull = false;\n      break;\n    }\n  }\n  if (!allNull) {\n    putRow(data.outputRowMeta, r);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "6a381bc9_select",
+      "node_name": "6a381bc9_select",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "city",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date from",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "6a381bc9_filter",
+      "node_name": "6a381bc9_filter",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "country",
+            "function": "=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "USA",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "连接1右侧字段消歧",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "city",
+              "rename": "__pbf_r1_291b3cce",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date from",
+              "rename": "__pbf_r1_ebcc0223",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "__pbf_r1_7687451f",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to",
+              "rename": "__pbf_r1_2e7c963b",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "__pbf_r1_ed8f5f1e",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_nonnull_1",
+      "node_name": "连接1左键非空",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "date from",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "连接1左侧排序",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "date from",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "连接1右侧排序",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_ebcc0223",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "原任务内连接1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "连接1左侧排序",
+        "transform2": "连接1右侧排序",
+        "keys_1": {
+          "key": [
+            "date from"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_ebcc0223"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "连接1目标字段",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "address id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1 number building",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "postal code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date from",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_291b3cce",
+              "rename": "city_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_7687451f",
+              "rename": "state province county_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_2e7c963b",
+              "rename": "date to_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_ed8f5f1e",
+              "rename": "country_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "引用目标字段名",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "address id",
+              "rename": "`address id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1 number building",
+              "rename": "`line 1 number building`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city",
+              "rename": "`city`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "postal code",
+              "rename": "`postal code`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "`state province county`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "`country`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer id",
+              "rename": "`customer id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date from",
+              "rename": "`date from`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to",
+              "rename": "`date to`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city_2",
+              "rename": "`city_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "`zip postcode`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county_2",
+              "rename": "`state province county_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to_2",
+              "rename": "`date to_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country_2",
+              "rename": "`country_2`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "写入合成目标表",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_00197"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_3f592f8d_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "input_3f592f8d_1",
+      "target_node_id": "3f592f8d_dropna"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "3f592f8d_sort_left"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "3f592f8d_dropna",
+      "target_node_id": "3f592f8d_sort_right"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "3f592f8d_sort_left",
+      "target_node_id": "3f592f8d_join"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "3f592f8d_sort_right",
+      "target_node_id": "3f592f8d_join"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "3f592f8d_join",
+      "target_node_id": "3f592f8d_cast_country"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "3f592f8d_cast_country",
+      "target_node_id": "3f592f8d_rename_zip"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "input_6a381bc9_0",
+      "target_node_id": "6a381bc9_sort_left"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "input_6a381bc9_1",
+      "target_node_id": "6a381bc9_sort_right"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "6a381bc9_sort_left",
+      "target_node_id": "6a381bc9_join"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "6a381bc9_sort_right",
+      "target_node_id": "6a381bc9_join"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "6a381bc9_join",
+      "target_node_id": "6a381bc9_dropna"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "6a381bc9_dropna",
+      "target_node_id": "6a381bc9_select"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "6a381bc9_select",
+      "target_node_id": "6a381bc9_filter"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "6a381bc9_filter",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "3f592f8d_rename_zip",
+      "target_node_id": "left_nonnull_1"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "left_nonnull_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "project_1",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain3",
+        "sql": "SELECT * FROM `source_1792254676564414700_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [
+            {
+              "name": "provider_id",
+              "rename": "provider identifier",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "average_total_payments",
+              "rename": "mean total payments",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hospital_referral_region_hrr_description",
+              "rename": "hospital referral region description",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "total_discharges",
+            "function": "=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "392",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "average_covered_charges",
+              "rename": "`average_covered_charges`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "average_medicare_payments",
+              "rename": "`average_medicare_payments`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "mean total payments",
+              "rename": "`mean total payments`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "drg_definition",
+              "rename": "`drg_definition`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hospital referral region description",
+              "rename": "`hospital referral region description`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "provider_city",
+              "rename": "`provider_city`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "provider identifier",
+              "rename": "`provider identifier`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "provider_name",
+              "rename": "`provider_name`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "provider_state",
+              "rename": "`provider_state`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "provider_street_address",
+              "rename": "`provider_street_address`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "provider_zip_code",
+              "rename": "`provider_zip_code`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "total_discharges",
+              "rename": "`total_discharges`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain3",
+        "schema": "",
+        "table": "target_1792254676564414700"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "source_node_id": "branch_original_1",
+      "target_node_id": "chain_project",
+      "edge_id": "e2"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e3"
+    }
+  ]
+}

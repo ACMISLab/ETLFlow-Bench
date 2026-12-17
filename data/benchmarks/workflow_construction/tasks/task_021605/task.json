@@ -1,0 +1,136 @@
+{
+  "task_id": "task_021605",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR(2)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 100,
+        "sha256": "18410be87ed12a647dc46988e2239a0d16edb2ebb46a7bc4d2b93d68132b473f"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT"
+        },
+        {
+          "name": "brewery id",
+          "type": "INT"
+        },
+        {
+          "name": "alcohol by volume",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "International Bitterness Units",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(41)"
+        },
+        {
+          "name": "style",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "ounces",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 100,
+        "sha256": "b1126c3c12ca6b1996eed7d0f68daf0b89a342365858bae156768cd8d034e6b6"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "id_x",
+          "type": "INT",
+          "description": "Brewery record identifier; breweries with no associated beer observation are retained with null beer attributes."
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(35)",
+          "description": "Name of the brewery."
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(16)",
+          "description": "City where the brewery is located."
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR(2)",
+          "description": "State where the brewery is located."
+        },
+        {
+          "name": "id_y",
+          "type": "VARCHAR(1)",
+          "description": "Identifier associated with the product record."
+        },
+        {
+          "name": "brewery id",
+          "type": "VARCHAR(1)",
+          "description": "Identifier assigned to the brewery."
+        },
+        {
+          "name": "alcohol by volume",
+          "type": "VARCHAR(1)",
+          "description": "Beer alcohol by volume, expressed as a fraction of total volume; null when no associated beer measurement is available."
+        },
+        {
+          "name": "International Bitterness Units",
+          "type": "VARCHAR(1)",
+          "description": "International Bitterness Units rating for the product."
+        },
+        {
+          "name": "style",
+          "type": "VARCHAR(1)",
+          "description": "Style or category of the product."
+        },
+        {
+          "name": "ounces",
+          "type": "VARCHAR(1)",
+          "description": "Product volume measured in ounces."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "bac497545d3927faec14f5c2bfe7b99c016f2fe82825c77d089edab0ccb62b9d"
+      }
+    }
+  ]
+}

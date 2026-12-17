@@ -1,0 +1,13 @@
+Night Temp,Rain (mm),variable,value,Statistics,Rain days,Day Temp,Night Temp_2,Sunshine hours,etl_derived_value
+23,14,Rain days,1,FEB,1,34,23,255,46
+23,154,Rain days,10,APR,10,33,23,225,46
+20,88,Rain days,10,JUN,10,29,20,207,40
+19,72,Rain days,10,JUL,10,29,19,211,38
+22,236,Rain days,14,MAY,14,31,22,205,44
+22,34,Rain days,3,JAN,3,33,22,270,44
+23,56,Rain days,5,MAR,5,34,23,270,46
+22,76,Rain days,7,DEC,7,33,22,260,44
+22,105,Rain days,8,NOV,8,32,22,264,44
+19,68,Rain days,8,AUG,8,29,19,245,38
+21,103,Rain days,9,OCT,9,31,21,273,42
+20,67,Rain days,9,SEP,9,30,20,246,40

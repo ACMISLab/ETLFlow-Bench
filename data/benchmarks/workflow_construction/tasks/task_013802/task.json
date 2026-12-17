@@ -1,0 +1,47 @@
+{
+  "task_id": "task_013802",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "e2eaa8e0bd130153fe41830b620045e6e5c16c2b8eded7904452534aa604fa32"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Category",
+          "type": "VARCHAR(21)",
+          "description": "Nonmissing data-field name for a completeness summary; only ten categories with the lowest counts of nonmissing reported missing-count values qualify."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Number of nonmissing reported missing-count values for the field, in entries; missing values do not contribute."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "15835cd3ff9ef2f04d00b38f21d97498ecc1df795eec2efaa961a08110151a86"
+      }
+    }
+  ]
+}

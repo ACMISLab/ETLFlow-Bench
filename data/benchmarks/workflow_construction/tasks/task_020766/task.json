@@ -1,0 +1,81 @@
+{
+  "task_id": "task_020766",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "DATE",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "SPY",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "JPM",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "AAPL",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "GLD",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "IBM",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "TWTR",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "NFLX",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 10,
+        "sha256": "a1b630b3edddc634a8587d66be6e38532585f203fc90d821264b902e68c9ef4b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "IBM",
+          "type": "DOUBLE",
+          "description": "Reported IBM security price; each distinct complete IBM, GLD, SPY, and JPM price combination is included once."
+        },
+        {
+          "name": "GLD",
+          "type": "DOUBLE",
+          "description": "Reported GLD security price in the price combination."
+        },
+        {
+          "name": "SPY",
+          "type": "DOUBLE",
+          "description": "Reported SPY security price, required to be at least 123.64; eligible observations have at least one reported AAPL or TWTR price."
+        },
+        {
+          "name": "JPM",
+          "type": "DOUBLE",
+          "description": "Reported JPM security price in the price combination."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "1c233d7abf402da63e8e766222e72dc3f3f129cae5e2b40a511f0fff01512c13"
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "task_id": "task_019599",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "staff id",
+          "type": "INT"
+        },
+        {
+          "name": "gender",
+          "type": "INT"
+        },
+        {
+          "name": "first name",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "last name",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "email address",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "phone number",
+          "type": "VARCHAR(19)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 7,
+        "sha256": "006ed03d0b82d2f580f9f25b0456ff06bfb18b803040fbfbf1ec2188bdf8eb59"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "complaint id",
+          "type": "INT"
+        },
+        {
+          "name": "product id",
+          "type": "INT"
+        },
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "complaint outcome code",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "complaint status code",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "complaint type code",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": "date complaint raised",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "date complaint closed",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "staff id",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "44e02b98e69c7e2ad6c95f3219f8d5d8e59b834bdc034367de51f7ecd36acf5e"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "date complaint raised",
+          "type": "VARCHAR(19)",
+          "description": "Non-null complaint-raised timestamp in YYYY-MM-DD HH:MM:SS format; one summary per exact timestamp."
+        },
+        {
+          "name": "OK",
+          "type": "INT",
+          "description": "Number of complaint observations with resolution status OK and a non-null customer identifier at the timestamp, including repeated complaints; zero when no qualifying OK observation is available."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "0868efc868fe9dc0f7723295d017c689e420428f977f79c8013487c6814b882b"
+      }
+    }
+  ]
+}

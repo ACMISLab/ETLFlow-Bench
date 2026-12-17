@@ -1,0 +1,239 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain4",
+        "sql": "SELECT * FROM `source_1792335797749292200_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "uniquerowsbyhashset",
+      "operation_name": "UniqueRowsByHashSet",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "SP.POP.TOTL"
+            },
+            {
+              "name": "country"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__parrot_null_rank_2_0",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "SP.POP.TOTL",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "__parrot_null_rank_2_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "SI.DST.10TH.10",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sort_nulls_2",
+      "node_name": "parrot_sort_nulls_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "clear_result_fields": false,
+        "fields": {
+          "field": [
+            {
+              "field_name": "__parrot_null_rank_2_0",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "__parrot_null_rank_2_1",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r=getRow();\n  if (r==null) { setOutputDone(); return false; }\n  Object[] out=java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  String[] keys=new String[] {\"SP.POP.TOTL\",\"SI.DST.10TH.10\"};\n  String[] ranks=new String[] {\"__parrot_null_rank_2_0\",\"__parrot_null_rank_2_1\"};\n  for (int i=0;i<keys.length;i++) {\n    int key=getInputRowMeta().indexOfValue(keys[i]);\n    int rank=data.outputRowMeta.indexOfValue(ranks[i]);\n    if (key<0 || rank<0) throw new org.apache.hop.core.exception.HopException(\"Missing original sort field\");\n    out[rank]=Long.valueOf(r[key]==null ? 1 : 0);\n  }\n  parrotEmitTypedRow(out);\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sort_nulls_remove_3",
+      "node_name": "parrot_sort_nulls_remove_3",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "country",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "year",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "NY.GDP.MKTP.KN",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SI.DST.10TH.10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SP.POP.TOTL",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "country",
+              "rename": "`country`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "year",
+              "rename": "`year`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "NY.GDP.MKTP.KN",
+              "rename": "`NY.GDP.MKTP.KN`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SI.DST.10TH.10",
+              "rename": "`SI.DST.10TH.10`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SP.POP.TOTL",
+              "rename": "`SP.POP.TOTL`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain4",
+        "schema": "",
+        "table": "target_1792335797749292200"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "parrot_sort_nulls_2",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "source_node_id": "branch_original_0",
+      "target_node_id": "parrot_sort_nulls_2",
+      "edge_id": "e2"
+    },
+    {
+      "source_node_id": "branch_original_1",
+      "target_node_id": "parrot_sort_nulls_remove_3",
+      "edge_id": "e3"
+    },
+    {
+      "source_node_id": "parrot_sort_nulls_remove_3",
+      "target_node_id": "chain_project",
+      "edge_id": "e4"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e5"
+    }
+  ]
+}

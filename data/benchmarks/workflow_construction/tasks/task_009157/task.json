@@ -1,0 +1,99 @@
+{
+  "task_id": "task_009157",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 20,
+        "sha256": "21e72f3b476db298014ff9b430c6328480bd95816c1b3a383eb7c11ce3f6d889"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "22b4c1c96b04f4c211e1d28a4c992e851a9c1590f3407b992e10af285571c479"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "ced9e72df6bc431656fb9d9b0cca14951b5c83db0c5c1cd50117e295f27f118e"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Completeness-assessment attribute name; restricted to company_category_code. All completeness reports and summaries in the row assess this same data attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Sum of missing-value counts for the named attribute across its assessments; missing counts contribute zero and an all-missing total is zero."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "DOUBLE",
+          "description": "Average missing-value count recorded for the field."
+        },
+        {
+          "name": "Missing_Count_3",
+          "type": "INT",
+          "description": "Reported missing-value count for the named attribute; identical attribute-and-count observations are represented once."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "7317329be97baca3d4144ec0f4dfd8ca5a85a8248891bd2d76a2c8e5b3fd962d"
+      }
+    }
+  ]
+}

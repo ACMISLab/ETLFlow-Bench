@@ -1,0 +1,55 @@
+{
+  "task_id": "task_021072",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 67,
+        "sha256": "be0900802fc4016457a59584f8d7519e05c72eae195ba6c2f364a19d514bc622"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(22)",
+          "description": "Non-null required-quantity designation for the lowest qualifying whole-unit price total; equal totals favor the smallest case-sensitive designation, and only one summary is reported."
+        },
+        {
+          "name": "Price",
+          "type": "INT",
+          "description": "Sum of reported prices for the required-quantity designation, in whole monetary units with the fractional total truncated toward zero; missing or invalid totals are zero, and only totals below 2 qualify."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "593cf96ca7135579cc0340d73cd331462fa7bf981a6192df9aa5e10b407410c8"
+      }
+    }
+  ]
+}

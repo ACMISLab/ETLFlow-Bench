@@ -1,0 +1,77 @@
+{
+  "task_id": "task_001241",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        },
+        {
+          "name": "__etl_part_a",
+          "type": "TEXT"
+        },
+        {
+          "name": "__etl_part_b",
+          "type": "TEXT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "16cc74992ae1a654401eaadd0fa8fde526fad793998f5173ca6cbb45f0a088cc"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8510cd2385cd983e2eaad8511f3b46d6a4eeb052cfd250ff36bcde252b51a987"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Batter name identifying the batting summary; each distinct batter-and-total-runs record is retained. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Number of non-null batting-run observations recorded for the batter. Each qualifying non-null measure observation contributes one, including an observation whose reported value is zero."
+        },
+        {
+          "name": "total_runs",
+          "type": "INT",
+          "description": "Total runs credited to the batter in the reported batting record."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "96012d5a3308d429310c86dd95f9a14e8c114020cb338623c6686c7ee5ddf509"
+      }
+    }
+  ]
+}

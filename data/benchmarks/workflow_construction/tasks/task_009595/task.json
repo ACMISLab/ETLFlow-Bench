@@ -1,0 +1,216 @@
+{
+  "task_id": "task_009595",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "INT"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(21)"
+        },
+        {
+          "name": "hanzi",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "hanyu pinyin",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "regional population",
+          "type": "INT"
+        },
+        {
+          "name": "gdp",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 13,
+        "sha256": "aa1e7526e8624d924b341d899fb49c7ad5b40e7689dcc8d2d7192466b5b4a6af"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "INT"
+        },
+        {
+          "name": "jan",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "feb",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "mar",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "apr",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "jun",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "jul",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "aug",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "sep",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "oct",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 8,
+        "sha256": "c3770309361f20db973992cb91123b2c89ff3dd2c5c5e3912978c64404712e2a"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "INT"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(21)"
+        },
+        {
+          "name": "hanzi",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "hanyu pinyin",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "regional population",
+          "type": "INT"
+        },
+        {
+          "name": "gdp",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 13,
+        "sha256": "aa1e7526e8624d924b341d899fb49c7ad5b40e7689dcc8d2d7192466b5b4a6af"
+      }
+    },
+    {
+      "table_id": "source_04",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "INT"
+        },
+        {
+          "name": "jan",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "feb",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "mar",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "apr",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "jun",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "jul",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "aug",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "sep",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "oct",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_04.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 8,
+        "sha256": "c3770309361f20db973992cb91123b2c89ff3dd2c5c5e3912978c64404712e2a"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "DOUBLE",
+          "description": "Arithmetic mean of reported numeric city identifiers for the city; fractional means are retained, and equal regional-population and April-measure pairs are represented by an observation with the lowest February measure."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(4)",
+          "description": "City attribute designated as city."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(21)",
+          "description": "City name, restricted to Shanghai."
+        },
+        {
+          "name": "July",
+          "type": "DOUBLE",
+          "description": "Minimum reported July city measure within the city; unavailable values remain missing."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "758e5db1d9b82b02b605a632500254aef1cfe531d88cff8eb19353d094d491ad"
+      }
+    }
+  ]
+}

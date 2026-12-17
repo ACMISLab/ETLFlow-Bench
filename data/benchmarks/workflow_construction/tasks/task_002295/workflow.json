@@ -1,0 +1,526 @@
+{
+  "node": [
+    {
+      "node_id": "input_f8595d74_0",
+      "node_name": "input_f8595d74_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_01.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_packed",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.__etl_packed",
+              "repeat": false
+            },
+            {
+              "name": "tendercare",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.tendercare",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "fieldsplit",
+      "operation_name": "FieldSplitter",
+      "params": {
+        "splitfield": "__etl_packed",
+        "delimiter": "|",
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_prefix",
+              "id": null,
+              "idrem": false,
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "format": null,
+              "group": null,
+              "decimal": null,
+              "currency": null,
+              "nullif": null,
+              "ifnull": null,
+              "trimtype": "none"
+            },
+            {
+              "name": "start",
+              "id": null,
+              "idrem": false,
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "format": null,
+              "group": null,
+              "decimal": null,
+              "currency": null,
+              "nullif": null,
+              "ifnull": null,
+              "trimtype": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "start",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "tendercare",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "tendercare",
+              "rename": "tendercare",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_1a35351b_0",
+      "node_name": "input_1a35351b_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_02295_1`"
+      }
+    },
+    {
+      "node_id": "branch_f8595d74_0",
+      "node_name": "branch_f8595d74_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "tendercare",
+            "function": "<=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "1",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_1a35351b_0",
+      "node_name": "branch_1a35351b_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "tendercare",
+              "ascending": false,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "start",
+              "ascending": false,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_1a35351b_1",
+      "node_name": "branch_1a35351b_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "start",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "tendercare",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_1a35351b_2",
+      "node_name": "branch_1a35351b_2",
+      "operation_id": "groupby",
+      "operation_name": "GroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "start"
+            }
+          ]
+        },
+        "all_rows": false,
+        "fields": {
+          "field": [
+            {
+              "aggregate": "tendercare",
+              "subject": "tendercare",
+              "type": "MIN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_1a35351b_3",
+      "node_name": "branch_1a35351b_3",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "tendercare",
+              "ascending": false,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "start",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_1a35351b_4",
+      "node_name": "branch_1a35351b_4",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "start",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "start",
+              "rename": "__pbf_r1_cfec9472",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "tendercare",
+              "rename": "__pbf_r1_dd054ff4",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "start",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_cfec9472",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "start"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_cfec9472"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "start",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "tendercare",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_dd054ff4",
+              "rename": "tendercare_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "start",
+              "rename": "`start`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "tendercare",
+              "rename": "`tendercare`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "tendercare_2",
+              "rename": "`tendercare_2`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_02295"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_f8595d74_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_f8595d74_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "input_1a35351b_0",
+      "target_node_id": "branch_1a35351b_0"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_1a35351b_0",
+      "target_node_id": "branch_1a35351b_1"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_1a35351b_1",
+      "target_node_id": "branch_1a35351b_4"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_1a35351b_2",
+      "target_node_id": "branch_1a35351b_3"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_1a35351b_4",
+      "target_node_id": "branch_1a35351b_2"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_1a35351b_3",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_f8595d74_0",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "project_1",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

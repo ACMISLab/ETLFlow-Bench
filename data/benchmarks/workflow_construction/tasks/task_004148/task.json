@@ -1,0 +1,104 @@
+{
+  "task_id": "task_004148",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 20,
+        "sha256": "89544aa941a7adbb98c61a80934318e29c624575ed0bb396c8f30cd23dac6739"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "7b079a0aeaa7b93b5120a3154b7fff651e1b01a22a02d6b9be8784553110abe7"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "22b4c1c96b04f4c211e1d28a4c992e851a9c1590f3407b992e10af285571c479"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Name of a data field whose missingness is being assessed. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Number of missing entries recorded for the named field."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "Number of missing entries recorded for the named field."
+        },
+        {
+          "name": "Missing_Count_3",
+          "type": "DOUBLE",
+          "description": "Average number of missing entries recorded for the named field."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Completeness-record comparison status: deleted when the attribute name is at or before funded_quarter in case-sensitive text order, otherwise new."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "a061f2ab11c4e4981010ccd1ccd102d72e51472803e4dff5d94d1a3c2fc130e6"
+      }
+    }
+  ]
+}

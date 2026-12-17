@@ -1,0 +1,13 @@
+genre_name,id_x,genre id,id_left,genre id_2,etl_derived_value
+Action,4,4,4.0,4,1
+Adventure,4,4,4.0,4,2
+Fighting,4,4,4.0,4,3
+Misc,5,5,5.0,5,4
+Platform,4,4,4.0,4,5
+Puzzle,5,5,5.0,5,6
+Racing,11,11,11.0,11,7
+Role-Playing,11,11,11.0,11,8
+Shooter,11,11,11.0,11,9
+Simulation,2,2,2.0,2,10
+Sports,9,9,9.0,9,11
+Strategy,11,11,11.0,11,12

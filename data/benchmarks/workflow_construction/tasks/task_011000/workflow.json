@@ -1,0 +1,111 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain3",
+        "sql": "SELECT `parrot_field_0001` AS `Model`,`parrot_field_0002` AS `iPod touch (1st generation)`,`parrot_field_0003` AS `iPod touch (2nd generation)`,`parrot_field_0004` AS `iPod touch (3rd generation)`,`parrot_field_0005` AS `iPod touch (4th generation)`,`parrot_field_0006` AS `iPod touch (5th generation) Left: 32 and 64GB version and 16GB version for 2014 Right: 16GB version for 2013`,`parrot_field_0007` AS `iPod touch (6th generation)` FROM `source_1792309010527002700_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "iPod touch (3rd generation)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "iPod touch (3rd generation)",
+            "function": "=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "Contoured stainless steel back and bezel; plastic for Wi-Fi and Bluetooth antenna",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "iPod touch (3rd generation)",
+              "rename": "`iPod touch (3rd generation)`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain3",
+        "schema": "",
+        "table": "target_1792309010527002700"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "source_node_id": "branch_original_1",
+      "target_node_id": "chain_project",
+      "edge_id": "e2"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e3"
+    }
+  ]
+}

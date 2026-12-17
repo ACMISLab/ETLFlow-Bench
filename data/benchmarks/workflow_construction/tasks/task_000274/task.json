@@ -1,0 +1,474 @@
+{
+  "task_id": "task_000274",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Location ID",
+          "type": "VARCHAR(255)"
+        },
+        {
+          "name": " Location Name",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": " Status",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": " Latitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Longitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Date/Time(UTC)",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": " Parameter",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": " Value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Unit",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": " Grade",
+          "type": "VARCHAR(11)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "d5feda7907b0fe845d150aec5cba20df00bed46860d477ddef13e3e5e147d150"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Location ID",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": " Location Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": " Status",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": " Latitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Longitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Date/Time(UTC)",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": " Parameter",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": " Value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Unit",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": " Grade",
+          "type": "VARCHAR(5)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "f2bece67623973a7083bc7eb779d8edaebdd44506fc236f0ed1ad0489f1fd2ab"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Location ID",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": " Location Name",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": " Status",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": " Latitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Longitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Date/Time(UTC)",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": " Parameter",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": " Value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Unit",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": " Grade",
+          "type": "VARCHAR(11)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 1000,
+        "sha256": "42c084070f49f7920c375cff56a6403dadb0abef103252b64da59ad5857fd236"
+      }
+    },
+    {
+      "table_id": "source_04",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Location ID",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": " Location Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": " Status",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": " Latitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Longitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Date/Time(UTC)",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": " Parameter",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": " Value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Unit",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": " Grade",
+          "type": "VARCHAR(5)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_04.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 1000,
+        "sha256": "e7506f2cf96dd39eadb917c949e7cbd6d9872038e20273cc40f711065a6cd5ac"
+      }
+    },
+    {
+      "table_id": "source_05",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Location ID",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": " Location Name",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": " Status",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": " Latitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Longitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Date/Time(UTC)",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": " Parameter",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": " Value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Unit",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": " Grade",
+          "type": "VARCHAR(11)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_05.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "6679151a8b86bad6a6e2a2b31949b3fb3981490c706046813aa4babc8cac71f5"
+      }
+    },
+    {
+      "table_id": "source_06",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Location ID",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": " Location Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": " Status",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": " Latitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Longitude",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Date/Time(UTC)",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": " Parameter",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": " Value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": " Unit",
+          "type": "VARCHAR(1)"
+        },
+        {
+          "name": " Grade",
+          "type": "VARCHAR(5)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_06.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "f2bece67623973a7083bc7eb779d8edaebdd44506fc236f0ed1ad0489f1fd2ab"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": " Date/Time(UTC)",
+          "type": "VARCHAR(19)",
+          "description": "UTC observation timestamp in YYYY-MM-DD HH:MM:SS format. Every location-and-parameter observation role in the row concerns this UTC instant."
+        },
+        {
+          "name": " Status",
+          "type": "VARCHAR(7)",
+          "description": "Reported observation status for Location ID."
+        },
+        {
+          "name": " Latitude",
+          "type": "DOUBLE",
+          "description": "Latitude in decimal degrees for the associated measurement location."
+        },
+        {
+          "name": " Longitude",
+          "type": "DOUBLE",
+          "description": "Longitude in decimal degrees for the associated measurement location."
+        },
+        {
+          "name": " Parameter",
+          "type": "VARCHAR(9)",
+          "description": "Measured parameter for Location ID."
+        },
+        {
+          "name": " Location Name",
+          "type": "VARCHAR(29)",
+          "description": "Name of Location ID; observations with both a missing or empty name and null longitude are excluded."
+        },
+        {
+          "name": " Value",
+          "type": "DOUBLE",
+          "description": "Reported Parameter measurement for Location ID at Date/Time(UTC), expressed in Unit."
+        },
+        {
+          "name": " Grade",
+          "type": "VARCHAR(11)",
+          "description": "Reported measurement grade for Location ID."
+        },
+        {
+          "name": " Unit",
+          "type": "VARCHAR(5)",
+          "description": "Unit of Value for Location ID."
+        },
+        {
+          "name": "Location ID",
+          "type": "VARCHAR(8)",
+          "description": "Location identifier for the unsuffixed measurement; missing identifiers use 08EE0001, and observation multiplicity is retained."
+        },
+        {
+          "name": "Location ID_2",
+          "type": "VARCHAR(8)",
+          "description": "Location identifier for the measurement whose Latitude_2 is at least 54.592252; observation multiplicity is retained."
+        },
+        {
+          "name": " Location Name_2",
+          "type": "VARCHAR(29)",
+          "description": "Name of Location ID_2."
+        },
+        {
+          "name": " Status_2",
+          "type": "VARCHAR(6)",
+          "description": "Reported observation status for Location ID_2."
+        },
+        {
+          "name": " Latitude_2",
+          "type": "DOUBLE",
+          "description": "Latitude in decimal degrees for the associated measurement location; must be at least 54.592252."
+        },
+        {
+          "name": " Longitude_2",
+          "type": "DOUBLE",
+          "description": "Longitude in decimal degrees for the associated measurement location."
+        },
+        {
+          "name": " Parameter_2",
+          "type": "VARCHAR(9)",
+          "description": "Measured parameter for Location ID_2."
+        },
+        {
+          "name": " Value_2",
+          "type": "DOUBLE",
+          "description": "Reported Parameter_2 measurement for Location ID_2 at Date/Time(UTC), expressed in Unit_2."
+        },
+        {
+          "name": " Unit_2",
+          "type": "VARCHAR(5)",
+          "description": "Unit of Value_2 for Location ID_2."
+        },
+        {
+          "name": " Grade_2",
+          "type": "VARCHAR(11)",
+          "description": "Reported measurement grade for Location ID_2."
+        },
+        {
+          "name": "Location ID_3",
+          "type": "VARCHAR(8)",
+          "description": "Location identifier for the _3 measurement; each distinct combination of location attributes, timestamp, parameter, value, unit and grade is represented once for this role."
+        },
+        {
+          "name": " Location Name_3",
+          "type": "VARCHAR(29)",
+          "description": "Name of Location ID_3."
+        },
+        {
+          "name": " Status_3",
+          "type": "VARCHAR(7)",
+          "description": "Reported observation status for Location ID_3."
+        },
+        {
+          "name": " Latitude_3",
+          "type": "DOUBLE",
+          "description": "Latitude in decimal degrees for the associated measurement location."
+        },
+        {
+          "name": " Longitude_3",
+          "type": "DOUBLE",
+          "description": "Longitude in decimal degrees for the associated measurement location."
+        },
+        {
+          "name": " Parameter_3",
+          "type": "VARCHAR(9)",
+          "description": "Measured parameter for Location ID_3."
+        },
+        {
+          "name": " Value_3",
+          "type": "DOUBLE",
+          "description": "Reported Parameter_3 measurement for Location ID_3 at Date/Time(UTC), expressed in Unit_3."
+        },
+        {
+          "name": " Unit_3",
+          "type": "VARCHAR(5)",
+          "description": "Unit of Value_3 for Location ID_3."
+        },
+        {
+          "name": " Grade_3",
+          "type": "VARCHAR(11)",
+          "description": "Reported measurement grade for Location ID_3."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "cd41c8430b3cf99de1d23ccba794dae3c4a4fb707bd055c8c9d5fa927d9efb7b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain6",
+        "sql": "SELECT `parrot_field_0001` AS `Size (UAA-ha)`,`parrot_field_0002` AS `__parrot_col_74c8d9756be71000`,`parrot_field_0003` AS `__parrot_col_018b5819b625f00e`,`parrot_field_0004` AS `__parrot_col_77e35e8e9668aba3`,`parrot_field_0005` AS `__parrot_col_0a1569d9151d2f0a`,`parrot_field_0006` AS `__parrot_col_97eb6d43b94e6080`,`parrot_field_0007` AS `>= 100`,`parrot_field_0008` AS `Hill Farms`,`parrot_field_0009` AS `All Sizes` FROM `source_1792201808840629100_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_74c8d9756be71000",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_018b5819b625f00e",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_77e35e8e9668aba3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_0a1569d9151d2f0a",
+              "rename": "Age Range: Under 50",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_97eb6d43b94e6080",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "`parrot_field_0001`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_74c8d9756be71000",
+              "rename": "`parrot_field_0002`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_018b5819b625f00e",
+              "rename": "`parrot_field_0003`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_77e35e8e9668aba3",
+              "rename": "`parrot_field_0004`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Age Range: Under 50",
+              "rename": "`parrot_field_0005`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__parrot_col_97eb6d43b94e6080",
+              "rename": "`parrot_field_0006`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "`parrot_field_0007`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "`parrot_field_0008`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "`parrot_field_0009`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain6",
+        "schema": "",
+        "table": "target_1792201808840629100"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "source_node_id": "branch_original_0",
+      "target_node_id": "chain_project",
+      "edge_id": "e1"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e2"
+    }
+  ]
+}

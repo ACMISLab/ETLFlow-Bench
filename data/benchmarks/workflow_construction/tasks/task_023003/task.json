@@ -1,0 +1,132 @@
+{
+  "task_id": "task_023003",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Commodities",
+          "type": "VARCHAR(61)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "COORDINATE",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "VALUE",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "77e1e2ef5818f039e00fd339e0910d130fd60e3326311caf979ba400eec1826d"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Commodities",
+          "type": "VARCHAR(56)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "COORDINATE",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "VALUE",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "debbf0b5dcd182dad037fb7085c1e9208476ca4b275e98449eb168a8a84c7ede"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "UOM",
+          "type": "VARCHAR(9)",
+          "description": "Comma-separated component of the reported commodity unit label; the two unit summaries with the smallest Canadian observation counts are in scope."
+        },
+        {
+          "name": "Canada",
+          "type": "INT",
+          "description": "Number of non-null Canadian commodity statistics in the unit-of-measure category; repeated observations contribute separately."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "a8c54ca2c11e0f8478daa273acc0739fca0980b8882c2e90ad66eed942bccd06"
+      }
+    }
+  ]
+}

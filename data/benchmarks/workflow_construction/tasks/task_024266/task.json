@@ -1,0 +1,55 @@
+{
+  "task_id": "task_024266",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 67,
+        "sha256": "be0900802fc4016457a59584f8d7519e05c72eae195ba6c2f364a19d514bc622"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(24)",
+          "description": "Nonmissing project name; scope is the four lowest project-level minimum nonmissing item prices, with ties resolved by project name ascending, restricted to minima below 4.93."
+        },
+        {
+          "name": "Cost",
+          "type": "DOUBLE",
+          "description": "Minimum nonmissing item price for the project, restricted to values below 4.93; exact duplicate complete item observations contribute once."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "d11c14c7be779bb14364d6c57d2c07358d27df91a9decb52aa9e7106409f996a"
+      }
+    }
+  ]
+}

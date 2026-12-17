@@ -1,0 +1,627 @@
+{
+  "node": [
+    {
+      "node_id": "input_99b6a374_0",
+      "node_name": "input_99b6a374_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_01.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "batsman",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "total_runs",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "stringoperator",
+      "operation_name": "StringOperations",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "in_stream_name": "batsman",
+              "out_stream_name": "__pbf_trim_18ba94cf",
+              "trim_type": "both",
+              "lower_upper": "none",
+              "padding_type": "none",
+              "pad_char": null,
+              "pad_len": null,
+              "init_cap": "no",
+              "mask_xml": "none",
+              "digits": "none",
+              "remove_special_characters": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_trim_18ba94cf",
+              "rename": "batsman",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "total_runs",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "total_runs",
+              "rename": "total_runs",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_850206d2_0",
+      "node_name": "input_850206d2_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_01304_1`"
+      }
+    },
+    {
+      "node_id": "input_720b2a1d_0",
+      "node_name": "input_720b2a1d_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"batsman\", \"total_runs\" FROM \"full_source_01304_2\""
+      }
+    },
+    {
+      "node_id": "branch_99b6a374_0",
+      "node_name": "branch_99b6a374_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "total_runs",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "batsman",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_850206d2_0",
+      "node_name": "branch_850206d2_0",
+      "operation_id": "uniquerowsbyhashset",
+      "operation_name": "UniqueRowsByHashSet",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "batsman_runs"
+            },
+            {
+              "name": "batsman"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_850206d2_1",
+      "node_name": "branch_850206d2_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "batsman_runs",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "batsman",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_720b2a1d_0",
+      "node_name": "branch_720b2a1d_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "total_runs",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_720b2a1d_1",
+      "node_name": "branch_720b2a1d_1",
+      "operation_id": "uniquerowsbyhashset",
+      "operation_name": "UniqueRowsByHashSet",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "batsman"
+            },
+            {
+              "name": "total_runs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "batsman",
+              "rename": "__pbf_r1_27df1b5f",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "batsman_runs",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "batsman",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_27df1b5f",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "batsman"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_27df1b5f"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "batsman",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "total_runs",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "batsman_runs",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "batsman",
+              "rename": "__pbf_r2_a03d6056",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "total_runs",
+              "rename": "__pbf_r2_0e3e66a1",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "batsman",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r2_a03d6056",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            "batsman"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r2_a03d6056"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "batsman",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "total_runs",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "batsman_runs",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_0e3e66a1",
+              "rename": "total_runs_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "batsman",
+              "rename": "`batsman`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "total_runs",
+              "rename": "`total_runs`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "batsman_runs",
+              "rename": "`batsman_runs`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "total_runs_2",
+              "rename": "`total_runs_2`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_01304"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_99b6a374_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_99b6a374_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "input_850206d2_0",
+      "target_node_id": "branch_850206d2_0"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_850206d2_0",
+      "target_node_id": "branch_850206d2_1"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "input_720b2a1d_0",
+      "target_node_id": "branch_720b2a1d_0"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_720b2a1d_0",
+      "target_node_id": "branch_720b2a1d_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_850206d2_1",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_99b6a374_0",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "branch_720b2a1d_1",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "project_1",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "project_2",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

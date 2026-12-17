@@ -1,0 +1,43 @@
+country,cpi,cpi_2,cpi_3,etl_derived_value
+Australia ,8.7,8.7,8.7,1
+Austria ,7.5,7.5,7.5,2
+Belgium ,5.4,5.4,5.4,3
+Botswana ,6.1,6.1,6.1,4
+Canada ,9.2,9.2,9.2,5
+Chile ,6.8,6.8,6.8,6
+Costa Rica ,5.6,5.6,5.6,7
+Czech Republic ,4.8,4.8,4.8,8
+Denmark ,10.0,10.0,10.0,9
+Estonia ,5.7,5.7,5.7,10
+Finland ,9.6,9.6,9.6,11
+France ,6.7,6.7,6.7,12
+Germany ,7.9,7.9,7.9,13
+Greece ,4.9,4.9,4.9,14
+Hong Kong ,7.8,7.8,7.8,15
+Hungary ,5.0,5.0,5.0,16
+Iceland ,9.3,9.3,9.3,17
+Ireland ,8.2,8.2,8.2,18
+Israel ,7.1,7.1,7.1,19
+Italy ,4.6,4.6,4.6,20
+Japan ,5.8,5.8,5.8,21
+Jordan ,4.7,4.7,4.7,22
+Luxembourg ,8.7,8.7,8.7,23
+Malaysia ,5.3,5.3,5.3,24
+Mauritius ,5.0,5.0,5.0,25
+Namibia ,5.3,5.3,5.3,26
+Netherlands ,9.0,9.0,9.0,27
+New Zealand ,9.4,9.4,9.4,28
+Norway ,9.0,9.0,9.0,29
+Peru ,4.5,4.5,4.5,30
+Poland ,4.6,4.6,4.6,31
+Portugal ,6.5,6.5,6.5,32
+Singapore ,9.1,9.1,9.1,33
+South Africa ,5.2,5.2,5.2,34
+Spain ,6.1,6.1,6.1,35
+Sweden ,9.5,9.5,9.5,36
+Switzerland ,8.9,8.9,8.9,37
+Taiwan ,5.3,5.3,5.3,38
+Tunisia ,5.0,5.0,5.0,39
+United Kingdom ,8.7,8.7,8.7,40
+United States ,7.5,7.5,7.5,41
+Uruguay ,4.3,4.3,4.3,42

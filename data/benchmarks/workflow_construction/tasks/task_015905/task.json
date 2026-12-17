@@ -1,0 +1,101 @@
+{
+  "task_id": "task_015905",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 102,
+        "sha256": "a023e1d36708f38c6948dd36070085ef9028208f0113cc6e09f7db68515a4fc8"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)",
+          "description": "OCD-format proposition identifier for the seven proposition-committee observations with the lowest CALACCESS committee identifiers; missing committee identifiers have lowest priority, and repeated observations retain their multiplicity."
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT",
+          "description": "Proposition identifier in the CAL-ACCESS identification system."
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT",
+          "description": "Proposition identifier in the CCDC identification system."
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(121)",
+          "description": "Name of the proposition."
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT",
+          "description": "Committee identifier in the CCDC identification system."
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT",
+          "description": "Committee identifier in the CAL-ACCESS identification system."
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(106)",
+          "description": "Individual comma-delimited component of the committee name, with surrounding whitespace preserved; each name component has a separate observation."
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)",
+          "description": "Committee position on the ballot proposition."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "b29c533cf263bcad4ca11d7773cc835814e97abb324d1af723dbc87dbcc22c5b"
+      }
+    }
+  ]
+}

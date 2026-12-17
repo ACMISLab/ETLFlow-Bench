@@ -1,0 +1,51 @@
+{
+  "task_id": "task_011825",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Title",
+          "type": "VARCHAR(64)"
+        },
+        {
+          "name": "Runtime",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": "Netflix exclusive region",
+          "type": "VARCHAR(236)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 32,
+        "sha256": "108cc2a62cb87ed6f36edfd0e9f794ab4726a968d44a12720edc82405ed0b554"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "variable",
+          "type": "VARCHAR(7)",
+          "description": "Media-attribute label fixed to runtime."
+        },
+        {
+          "name": "value",
+          "type": "DOUBLE",
+          "description": "Number of non-null media-attribute observations for the reported attribute."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "74b457649dfafc4d7077b8e32b8c071a6a06a70a1400d7c34c1584fc22566eeb"
+      }
+    }
+  ]
+}

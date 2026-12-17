@@ -1,0 +1,127 @@
+{
+  "task_id": "task_017610",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Commodities",
+          "type": "VARCHAR(66)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "COORDINATE",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "VALUE",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "dcdc393d288ff6c52fc2ef0411a63df172ccf84f467db44b3372aef2b2495b6b"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Commodities",
+          "type": "VARCHAR(39)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "COORDINATE",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "VALUE",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "0df1177ea54071b02a7d04117ea2fbfb7f5df05eaeabd44e075eaa5624ea6e23"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Goods and Products",
+          "type": "VARCHAR(66)",
+          "description": "Non-null goods or commodity category; one category occurrence for each commodity summary, with repeated category labels retained."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "df859d90fe330e2f15607d3a448c551b4586e369cec0631bfcf81aab027c869d"
+      }
+    }
+  ]
+}

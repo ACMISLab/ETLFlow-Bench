@@ -1,0 +1,56 @@
+{
+  "task_id": "task_014642",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Index",
+          "type": "INT"
+        },
+        {
+          "name": "title",
+          "type": "VARCHAR(104)"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(134)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 6172,
+        "sha256": "96344f14dd426195ddf6a0371d0621763a1187a133da7e539365b22caaad22aa"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "identifier",
+          "type": "INT",
+          "description": "Work identifier, restricted to 5741; observations with the same work identifier, title and complete country-or-region list contribute once, while repeated items within a country-or-region list retain their multiplicity."
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(14)",
+          "description": "Title of the work."
+        },
+        {
+          "name": "nation",
+          "type": "VARCHAR(13)",
+          "description": "Individual comma-delimited country or region associated with the work; each country component is a separate observation, with surrounding whitespace preserved."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "563d0f39980595759fcfa684fc7b7d5e1441a468c11f06575a49485a460a52e2"
+      }
+    }
+  ]
+}

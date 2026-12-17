@@ -1,0 +1,75 @@
+{
+  "task_id": "task_012272",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Desc",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "ID",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": "Size",
+          "type": "INT"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Colors",
+          "type": "VARCHAR(26)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 30,
+        "sha256": "ac5a4968f12bc051d919e0facaf51e13d3bb66202f040a5db0ab5eca93115719"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Desc",
+          "type": "VARCHAR(3)",
+          "description": "Non-null item description; only complete item observations are included, retaining multiplicity."
+        },
+        {
+          "name": "ID",
+          "type": "VARCHAR(5)",
+          "description": "Non-null item identifier."
+        },
+        {
+          "name": "Size",
+          "type": "INT",
+          "description": "Non-null reported item size."
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE",
+          "description": "Non-null listed item price."
+        },
+        {
+          "name": "Colors",
+          "type": "VARCHAR(26)",
+          "description": "Non-null comma-separated item color names."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "ac5a4968f12bc051d919e0facaf51e13d3bb66202f040a5db0ab5eca93115719"
+      }
+    }
+  ],
+  "preserve_mysql_varchar": true
+}

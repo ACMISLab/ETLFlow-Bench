@@ -1,0 +1,132 @@
+{
+  "task_id": "task_017623",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿contract-number",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "amendment_number",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "award_date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "expiry-date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "contract-value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "gsin",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "gsin-description_en",
+          "type": "VARCHAR(184)"
+        },
+        {
+          "name": "gsin-description_fr",
+          "type": "VARCHAR(173)"
+        },
+        {
+          "name": "competitive-tender_en",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "competitive-tender_fr",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "9e8b74a707f5d27016a1015df15eef83f1aed8c133f0c95dfcd6a26b7645cf8f"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿contract-number",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "amendment_number",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "award_date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "expiry-date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "contract-value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "gsin",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "gsin-description_en",
+          "type": "VARCHAR(103)"
+        },
+        {
+          "name": "gsin-description_fr",
+          "type": "VARCHAR(176)"
+        },
+        {
+          "name": "competitive-tender_en",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "competitive-tender_fr",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "7757721a36055062a0c10be5a54bbbe3a596d74fa6a05be709cb2f72090e5d50"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "variable",
+          "type": "VARCHAR(2)",
+          "description": "Tender category, fixed by definition as No for non-competitive tenders."
+        },
+        {
+          "name": "amendment_number",
+          "type": "DOUBLE",
+          "description": "Maximum valid numeric amendment sequence for non-competitive tenders with a reported contract-value minimum."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "4ea53925cbfea4e21c72f1c796bd8904ed5b901371533feb0805d795cd2f2219"
+      }
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain3",
+        "sql": "SELECT * FROM `source_1792209344112023900_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "NOV",
+            "function": "<",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "264",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "clear_result_fields": true,
+        "fields": {
+          "field": [
+            {
+              "field_name": "Statistics",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain (mm)",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Rain days",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Day Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "Night Temp",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.LinkedHashMap parrotTransposeRows=new java.util.LinkedHashMap();\nprivate String[] parrotTransposeLabels=new String[] {\"Rain (mm)\",\"Rain days\",\"Day Temp\",\"Night Temp\"};\nprivate String[] parrotTransposeInputLabels=new String[] {\"JAN\",\"OCT\",\"NOV\",\"DEC\",\"FEB\",\"MAR\",\"APR\",\"MAY\",\"JUN\",\"JUL\",\"AUG\",\"SEP\"};\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r=getRow();\n  if (r==null) {\n    if (!parrotTransposeRows.isEmpty()) {\n      for (int col=1;col<getInputRowMeta().size();col++) {\n        Object[] out=new Object[data.outputRowMeta.size()];\n        out[0]=parrotTransposeInputLabels[col-1];\n        for (int i=0;i<parrotTransposeLabels.length;i++) {\n          Object[] saved=(Object[])parrotTransposeRows.get(parrotTransposeLabels[i]);\n          if (saved==null) throw new org.apache.hop.core.exception.HopException(\"Missing source-proven transpose label\");\n          out[i+1]=saved[col];\n        }\n        parrotEmitTypedRow(out);\n      }\n    }\n    parrotTransposeRows.clear();setOutputDone();return false;\n  }\n  if (getInputRowMeta().size()!=parrotTransposeInputLabels.length+1 || r[0]==null)\n    throw new org.apache.hop.core.exception.HopException(\"Invalid source-proven transpose input\");\n  String key=r[0].toString();\n  boolean found=false;\n  for (int i=0;i<parrotTransposeLabels.length;i++) if (key.equals(parrotTransposeLabels[i])) found=true;\n  if (!found || parrotTransposeRows.containsKey(key))\n    throw new org.apache.hop.core.exception.HopException(\"Unexpected or duplicate transpose label\");\n  parrotTransposeRows.put(key,(Object[])r.clone());return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Rain days",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Rain days",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Day Temp",
+              "rename": "Daily Temperature",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Night Temp",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_4",
+      "node_name": "branch_original_4",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Night Temp",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_5",
+      "node_name": "branch_original_5",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "Night Temp"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "Rain (mm)",
+              "subject": "Rain (mm)",
+              "type": "COUNT_ALL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_group_nonnull_6",
+      "node_name": "parrot_group_nonnull_6",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Night Temp",
+            "function": "<>",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "parrot_group_output_order_7",
+      "node_name": "parrot_group_output_order_7",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Night Temp",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Night Temp",
+              "rename": "`Night Temp`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Rain (mm)",
+              "rename": "`Rain (mm)`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain3",
+        "schema": "",
+        "table": "target_1792209344112023900"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "edge_id": "e4",
+      "source_node_id": "branch_original_3",
+      "target_node_id": "branch_original_4"
+    },
+    {
+      "edge_id": "e5",
+      "source_node_id": "parrot_group_nonnull_6",
+      "target_node_id": "branch_original_5"
+    },
+    {
+      "source_node_id": "branch_original_4",
+      "target_node_id": "parrot_group_nonnull_6",
+      "edge_id": "e6"
+    },
+    {
+      "source_node_id": "branch_original_5",
+      "target_node_id": "parrot_group_output_order_7",
+      "edge_id": "e7"
+    },
+    {
+      "source_node_id": "parrot_group_output_order_7",
+      "target_node_id": "chain_project",
+      "edge_id": "e8"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e9"
+    }
+  ]
+}

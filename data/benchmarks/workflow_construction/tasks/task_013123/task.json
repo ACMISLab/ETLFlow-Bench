@@ -1,0 +1,101 @@
+{
+  "task_id": "task_013123",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 102,
+        "sha256": "a023e1d36708f38c6948dd36070085ef9028208f0113cc6e09f7db68515a4fc8"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "property_id",
+          "type": "VARCHAR(48)",
+          "description": "Open Civic Data proposition identifier for the single selected committee-proposition observation: minimum committee identifier, with highest CCDC proposition identifier breaking ties."
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT",
+          "description": "CAL-ACCESS identifier for a ballot proposition."
+        },
+        {
+          "name": "cdc_property_id",
+          "type": "INT",
+          "description": "CCDC identifier for a ballot proposition."
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(95)",
+          "description": "Name of the ballot proposition."
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT",
+          "description": "CCDC identifier for a committee associated with the proposition."
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT",
+          "description": "CAL-ACCESS committee identifier of the representative observation; each distinct committee-identifier-and-proposition-name combination is represented once."
+        },
+        {
+          "name": "group_name",
+          "type": "VARCHAR(68)",
+          "description": "Name of the committee or group associated with the proposition."
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(6)",
+          "description": "Position taken by the committee or group on the proposition."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "01c2af229257fd4b6101efcc3800eca5d10a4dd46e0343b2db26e962d3e50e9f"
+      }
+    }
+  ]
+}

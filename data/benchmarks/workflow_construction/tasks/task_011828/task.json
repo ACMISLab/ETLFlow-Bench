@@ -1,0 +1,92 @@
+{
+  "task_id": "task_011828",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Model",
+          "type": "VARCHAR(38)"
+        },
+        {
+          "name": "iPod touch (1st generation)",
+          "type": "VARCHAR(151)"
+        },
+        {
+          "name": "iPod touch (2nd generation)",
+          "type": "VARCHAR(151)"
+        },
+        {
+          "name": "iPod touch (3rd generation)",
+          "type": "VARCHAR(151)"
+        },
+        {
+          "name": "iPod touch (4th generation)",
+          "type": "VARCHAR(153)"
+        },
+        {
+          "name": "iPod touch (5th generation) Left: 32 and 64GB version and 16GB version for 2014 Right: 16GB version for 2013",
+          "type": "VARCHAR(117)"
+        },
+        {
+          "name": "iPod touch (6th generation)",
+          "type": "VARCHAR(184)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 33,
+        "sha256": "b3af79fe5efe0de4ec89cc2a20faa2aba140e8bdca42ec7b7fe5bf1acf31abd4"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Model",
+          "type": "VARCHAR(8)",
+          "description": "Specification attribute for an iPod touch comparison; eligible observations are the two with smallest fourth-generation specification text, with greater sixth-generation specification text resolving ties."
+        },
+        {
+          "name": "iPod touch (1st generation)",
+          "type": "VARCHAR(13)",
+          "description": "One comma-delimited specification item for the first-generation iPod touch, preserving whitespace, repeated items and empty items; a missing specification remains missing."
+        },
+        {
+          "name": "iPod touch (2nd generation)",
+          "type": "VARCHAR(54)",
+          "description": "Reported second-generation iPod touch specification for the attribute."
+        },
+        {
+          "name": "iPod touch (3rd generation)",
+          "type": "VARCHAR(26)",
+          "description": "Reported third-generation iPod touch specification for the attribute."
+        },
+        {
+          "name": "iPod touch (4th generation)",
+          "type": "VARCHAR(95)",
+          "description": "Reported fourth-generation iPod touch specification for the attribute."
+        },
+        {
+          "name": "iPod touch (5th generation) Left: 32 and 64GB version and 16GB version for 2014 Right: 16GB version for 2013",
+          "type": "VARCHAR(44)",
+          "description": "Reported fifth-generation iPod touch specification, distinguishing the 32/64 GB and 2014 16 GB configurations from the 2013 16 GB configuration."
+        },
+        {
+          "name": "iPod touch (6th generation)",
+          "type": "VARCHAR(55)",
+          "description": "Reported sixth-generation iPod touch specification for the attribute."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "cdaeb32c806b7d369dafa3b0af2d14978b216cb9ab914dead7a3501121f7f30c"
+      }
+    }
+  ]
+}

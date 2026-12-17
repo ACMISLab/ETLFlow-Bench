@@ -1,0 +1,214 @@
+{
+  "task_id": "task_000197",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "line 1 number building",
+          "type": "VARCHAR(30)"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "zip postcode",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "state province county",
+          "type": "VARCHAR(20)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "2510de4a0a76b236d134051f664fdaa9bf97c34acb8d956b2e47381ecec93137"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "date from",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "date to",
+          "type": "VARCHAR(19)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "72f0fe050bec7715990c37a2e1b163a4460ed56d65a0a5724b9fab986dac02c7"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "line 1 number building",
+          "type": "VARCHAR(30)"
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "zip postcode",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "state province county",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "e68377bcaf309a9597c12e16c1422d3f2698f323506f817b246f7399c88e2e0d"
+      }
+    },
+    {
+      "table_id": "source_04",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "address id",
+          "type": "INT"
+        },
+        {
+          "name": "date from",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "date to",
+          "type": "VARCHAR(19)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_04.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "72f0fe050bec7715990c37a2e1b163a4460ed56d65a0a5724b9fab986dac02c7"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "address id",
+          "type": "INT",
+          "description": "Address identifier for a customer-address observation with a nonmissing validity start; repeated observations are retained."
+        },
+        {
+          "name": "line 1 number building",
+          "type": "VARCHAR(30)",
+          "description": "Building number and first address line in the customer-address observation."
+        },
+        {
+          "name": "city",
+          "type": "VARCHAR(18)",
+          "description": "City of the address in the customer-address observation."
+        },
+        {
+          "name": "postal code",
+          "type": "VARCHAR(3)",
+          "description": "Postal code of the address in the customer-address observation."
+        },
+        {
+          "name": "state province county",
+          "type": "VARCHAR(20)",
+          "description": "State, province or county of the address in the customer-address observation."
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(3)",
+          "description": "Country code of the address, fixed as USA."
+        },
+        {
+          "name": "customer id",
+          "type": "DOUBLE",
+          "description": "Identifier of the customer associated with the address."
+        },
+        {
+          "name": "date from",
+          "type": "VARCHAR(19)",
+          "description": "Nonmissing validity start of the customer-address association, formatted as YYYY-MM-DD HH:MM:SS."
+        },
+        {
+          "name": "date to",
+          "type": "VARCHAR(19)",
+          "description": "Validity end of the customer-address association, formatted as YYYY-MM-DD HH:MM:SS; missing ends remain missing."
+        },
+        {
+          "name": "city_2",
+          "type": "VARCHAR(18)",
+          "description": "City of the companion USA customer-address observation; repeated companion observations are retained."
+        },
+        {
+          "name": "zip postcode",
+          "type": "VARCHAR(3)",
+          "description": "Postal code in the companion USA address observation."
+        },
+        {
+          "name": "state province county_2",
+          "type": "VARCHAR(20)",
+          "description": "State, province or county in the companion USA address observation."
+        },
+        {
+          "name": "date to_2",
+          "type": "VARCHAR(19)",
+          "description": "Validity end of the companion customer-address association, formatted as YYYY-MM-DD HH:MM:SS; missing ends remain missing."
+        },
+        {
+          "name": "country_2",
+          "type": "VARCHAR(3)",
+          "description": "Country code of the companion address, restricted to USA."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "517f1cd2a195922ba3ba62e9fadbda440047b0eff6c4ad002c6a4eea8996bb95"
+      }
+    }
+  ]
+}

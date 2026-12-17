@@ -1,0 +1,47 @@
+{
+  "task_id": "task_021370",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "975eb0de84de19dd15c0bcc57819d1fbf82f2502c4101625a116b7fd4d22a607"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Category_Name",
+          "type": "VARCHAR(20)",
+          "description": "Nonmissing field name; scope is the eight lowest maximum missing-value counts, with ties resolved by field name ascending and one summary per field."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Maximum nonmissing reported missing-value count for the field, in entries; unavailable maxima remain missing."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "a44021299c68549e927cac970735ac2234b83e84699cf4d1d2094165290c4864"
+      }
+    }
+  ]
+}

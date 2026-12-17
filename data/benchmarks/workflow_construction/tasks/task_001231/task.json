@@ -1,0 +1,78 @@
+{
+  "task_id": "task_001231",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "cpi",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 42,
+        "sha256": "dccb53e141a51372f387f115986aaaf32a00257593c89df40e94dd96e8729a01"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "cpi",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 42,
+        "sha256": "0fa1c32ded594a46e04d077793667bdf5787f0a2e6d742a51dae56529d0cfec9"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(15)",
+          "description": "Country or territory of the corruption-perception observation; repeated observations are retained."
+        },
+        {
+          "name": "cpi",
+          "type": "DOUBLE",
+          "description": "Reported corruption-perceptions index score for the country."
+        },
+        {
+          "name": "cpi_2",
+          "type": "DOUBLE",
+          "description": "Additional reported corruption-perceptions index score for the country."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Country classification: selected when the country name equals Uruguay followed by one space, otherwise other; comparison is case-sensitive."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "1c1c7d804f9950cb51f4bf9500645038ca99234a7883762397b3ccab197e416e"
+      }
+    }
+  ]
+}

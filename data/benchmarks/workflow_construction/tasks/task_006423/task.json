@@ -1,0 +1,132 @@
+{
+  "task_id": "task_006423",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "year (january)",
+          "type": "INT"
+        },
+        {
+          "name": "population (000)",
+          "type": "INT"
+        },
+        {
+          "name": "rural , %",
+          "type": "INT"
+        },
+        {
+          "name": "urban , %",
+          "type": "INT"
+        },
+        {
+          "name": "source",
+          "type": "VARCHAR(8)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 9,
+        "sha256": "1019f9792672b0404ce5792b8235c946d11ee5cbc28fde2cf96e689253bc014e"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "year (january)",
+          "type": "INT"
+        },
+        {
+          "name": "population (000)",
+          "type": "INT"
+        },
+        {
+          "name": "rural , %",
+          "type": "INT"
+        },
+        {
+          "name": "urban , %",
+          "type": "INT"
+        },
+        {
+          "name": "source",
+          "type": "VARCHAR(8)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 9,
+        "sha256": "54c8497ffa247dfa702226904e767c40c138e71a84b16b7fe7eaf530423d56ad"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "year (january)",
+          "type": "INT",
+          "description": "Year of the January population observation; eligible additional observations are the nine largest reported populations, with repeated complete observations included once."
+        },
+        {
+          "name": "population (thousands)",
+          "type": "INT",
+          "description": "Reported population, in thousands of people."
+        },
+        {
+          "name": "rural percentage",
+          "type": "INT",
+          "description": "Reported rural share of population, in percent."
+        },
+        {
+          "name": "urban , %",
+          "type": "INT",
+          "description": "Reported urban share of population, in percent."
+        },
+        {
+          "name": "source",
+          "type": "VARCHAR(8)",
+          "description": "Name of the reporting authority for the population observation."
+        },
+        {
+          "name": "population (000)",
+          "type": "INT",
+          "description": "Additional reported population, in thousands of people, among the nine largest population observations."
+        },
+        {
+          "name": "rural , %",
+          "type": "INT",
+          "description": "Reported rural population share for the additional observation, in percent."
+        },
+        {
+          "name": "urban , %_2",
+          "type": "INT",
+          "description": "Reported urban population share for the additional observation, in percent."
+        },
+        {
+          "name": "source_2",
+          "type": "VARCHAR(8)",
+          "description": "Name of the reporting authority for the additional population observation."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Character length of the reporting-authority name."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "61958f5f70449d41973e131c65dbe7362764c4735cd971d47727244c0db9f0ea"
+      }
+    }
+  ]
+}

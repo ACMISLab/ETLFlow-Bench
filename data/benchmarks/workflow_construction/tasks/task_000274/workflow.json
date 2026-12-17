@@ -1,0 +1,1631 @@
+{
+  "node": [
+    {
+      "node_id": "input_2b63720b_0",
+      "node_name": "input_2b63720b_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT * FROM \"full_source_00274_0\""
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "ifnull",
+      "operation_name": "IfNull",
+      "params": {
+        "replaceAllByValue": "08EE0001"
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Location ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Date/Time(UTC)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": " Latitude",
+              "rename": " Latitude",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": " Longitude",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": " Value",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_2b63720b_1",
+      "node_name": "input_2b63720b_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT * FROM \"full_source_00274_1\""
+      }
+    },
+    {
+      "node_id": "input_5cdea0cf_0",
+      "node_name": "input_5cdea0cf_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_03.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "Location ID",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Location Name",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Status",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Latitude",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Longitude",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Date/Time(UTC)",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Parameter",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Value",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Unit",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Grade",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_5cdea0cf_1",
+      "node_name": "input_5cdea0cf_1",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_04.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "Location ID",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Location Name",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Status",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Latitude",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Longitude",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Date/Time(UTC)",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Parameter",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Value",
+              "type": "Number",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Unit",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": " Grade",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_5924332e_0",
+      "node_name": "input_5924332e_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_00274_4`"
+      }
+    },
+    {
+      "node_id": "input_5924332e_1",
+      "node_name": "input_5924332e_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_00274_5`"
+      }
+    },
+    {
+      "node_id": "branch_2b63720b_0",
+      "node_name": "branch_2b63720b_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "Location ID",
+              "rename": "",
+              "type": "String",
+              "length": 8,
+              "precision": -1
+            },
+            {
+              "name": " Location Name",
+              "rename": "",
+              "type": "String",
+              "length": 29,
+              "precision": -1
+            },
+            {
+              "name": " Status",
+              "rename": "",
+              "type": "String",
+              "length": 7,
+              "precision": -1
+            },
+            {
+              "name": " Latitude",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Date/Time(UTC)",
+              "rename": "",
+              "type": "String",
+              "length": 19,
+              "precision": -1
+            },
+            {
+              "name": " Parameter",
+              "rename": "",
+              "type": "String",
+              "length": 9,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit",
+              "rename": "",
+              "type": "String",
+              "length": 5,
+              "precision": -1
+            },
+            {
+              "name": " Grade",
+              "rename": "",
+              "type": "String",
+              "length": 11,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_2b63720b_1",
+      "node_name": "branch_2b63720b_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "Location ID",
+              "rename": "",
+              "type": "String",
+              "length": 8,
+              "precision": -1
+            },
+            {
+              "name": " Location Name",
+              "rename": "",
+              "type": "String",
+              "length": 29,
+              "precision": -1
+            },
+            {
+              "name": " Status",
+              "rename": "",
+              "type": "String",
+              "length": 7,
+              "precision": -1
+            },
+            {
+              "name": " Latitude",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Date/Time(UTC)",
+              "rename": "",
+              "type": "String",
+              "length": 19,
+              "precision": -1
+            },
+            {
+              "name": " Parameter",
+              "rename": "",
+              "type": "String",
+              "length": 9,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit",
+              "rename": "",
+              "type": "String",
+              "length": 5,
+              "precision": -1
+            },
+            {
+              "name": " Grade",
+              "rename": "",
+              "type": "String",
+              "length": 11,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_2b63720b_2",
+      "node_name": "branch_2b63720b_2",
+      "operation_id": "append",
+      "operation_name": "Append",
+      "params": {
+        "head_name": "branch_2b63720b_0",
+        "tail_name": "branch_2b63720b_1"
+      }
+    },
+    {
+      "node_id": "branch_2b63720b_3",
+      "node_name": "branch_2b63720b_3",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_type": "TRANSFORM_CLASS",
+              "class_name": "Processor",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  Object name = r[1];\n  Object lon = r[4];\n  boolean nameMissing = name == null || (name instanceof String && ((String) name).isEmpty());\n  boolean lonMissing = lon == null;\n  if (!(nameMissing && lonMissing)) {\n    Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n    putRow(data.outputRowMeta, out);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_2b63720b_4",
+      "node_name": "branch_2b63720b_4",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": " Date/Time(UTC)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Location ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_5cdea0cf_0",
+      "node_name": "branch_5cdea0cf_0",
+      "operation_id": "append",
+      "operation_name": "Append",
+      "params": {
+        "head_name": "input_5cdea0cf_0",
+        "tail_name": "input_5cdea0cf_1"
+      }
+    },
+    {
+      "node_id": "branch_5cdea0cf_1",
+      "node_name": "branch_5cdea0cf_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": " Value",
+              "rename": "",
+              "type": "String",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_5cdea0cf_2",
+      "node_name": "branch_5cdea0cf_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": " Latitude",
+            "function": ">=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Number",
+              "text": "54.592252",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_5924332e_0",
+      "node_name": "branch_5924332e_0",
+      "operation_id": "append",
+      "operation_name": "Append",
+      "params": {
+        "head_name": "input_5924332e_0",
+        "tail_name": "input_5924332e_1"
+      }
+    },
+    {
+      "node_id": "branch_5924332e_1",
+      "node_name": "branch_5924332e_1",
+      "operation_id": "uniquerowsbyhashset",
+      "operation_name": "UniqueRowsByHashSet",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Location ID"
+            },
+            {
+              "name": " Location Name"
+            },
+            {
+              "name": " Status"
+            },
+            {
+              "name": " Latitude"
+            },
+            {
+              "name": " Longitude"
+            },
+            {
+              "name": " Date/Time(UTC)"
+            },
+            {
+              "name": " Parameter"
+            },
+            {
+              "name": " Value"
+            },
+            {
+              "name": " Unit"
+            },
+            {
+              "name": " Grade"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Location ID",
+              "rename": "__pbf_r1_bde631aa",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name",
+              "rename": "__pbf_r1_5dc0a363",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status",
+              "rename": "__pbf_r1_c601c6ab",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude",
+              "rename": "__pbf_r1_d374e5c6",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": "__pbf_r1_1089e8cf",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Date/Time(UTC)",
+              "rename": "__pbf_r1_231b29e5",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter",
+              "rename": "__pbf_r1_9484dad3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": "__pbf_r1_a582d427",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit",
+              "rename": "__pbf_r1_c5bb9af9",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade",
+              "rename": "__pbf_r1_a2b7938a",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": " Date/Time(UTC)",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_231b29e5",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            " Date/Time(UTC)"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_231b29e5"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": " Date/Time(UTC)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Location ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_bde631aa",
+              "rename": "Location ID_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_5dc0a363",
+              "rename": " Location Name_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_c601c6ab",
+              "rename": " Status_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_d374e5c6",
+              "rename": " Latitude_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_1089e8cf",
+              "rename": " Longitude_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_9484dad3",
+              "rename": " Parameter_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a582d427",
+              "rename": " Value_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_c5bb9af9",
+              "rename": " Unit_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a2b7938a",
+              "rename": " Grade_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Location ID",
+              "rename": "__pbf_r2_303b07fe",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name",
+              "rename": "__pbf_r2_290351e9",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status",
+              "rename": "__pbf_r2_f36ddf91",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude",
+              "rename": "__pbf_r2_63ef2486",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": "__pbf_r2_66ebd61a",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Date/Time(UTC)",
+              "rename": "__pbf_r2_f082c396",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter",
+              "rename": "__pbf_r2_6404a17d",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": "__pbf_r2_ab439b70",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit",
+              "rename": "__pbf_r2_0eb73483",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade",
+              "rename": "__pbf_r2_02255b1c",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": " Date/Time(UTC)",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r2_f082c396",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            " Date/Time(UTC)"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r2_f082c396"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": " Date/Time(UTC)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Location ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Location ID_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_303b07fe",
+              "rename": "Location ID_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_290351e9",
+              "rename": " Location Name_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_f36ddf91",
+              "rename": " Status_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_63ef2486",
+              "rename": " Latitude_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_66ebd61a",
+              "rename": " Longitude_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_6404a17d",
+              "rename": " Parameter_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_ab439b70",
+              "rename": " Value_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_0eb73483",
+              "rename": " Unit_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_02255b1c",
+              "rename": " Grade_3",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": " Date/Time(UTC)",
+              "rename": "` Date/Time(UTC)`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status",
+              "rename": "` Status`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude",
+              "rename": "` Latitude`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude",
+              "rename": "` Longitude`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter",
+              "rename": "` Parameter`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name",
+              "rename": "` Location Name`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value",
+              "rename": "` Value`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade",
+              "rename": "` Grade`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit",
+              "rename": "` Unit`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Location ID",
+              "rename": "`Location ID`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Location ID_2",
+              "rename": "`Location ID_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name_2",
+              "rename": "` Location Name_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status_2",
+              "rename": "` Status_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude_2",
+              "rename": "` Latitude_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude_2",
+              "rename": "` Longitude_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter_2",
+              "rename": "` Parameter_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value_2",
+              "rename": "` Value_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit_2",
+              "rename": "` Unit_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade_2",
+              "rename": "` Grade_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Location ID_3",
+              "rename": "`Location ID_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Location Name_3",
+              "rename": "` Location Name_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Status_3",
+              "rename": "` Status_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Latitude_3",
+              "rename": "` Latitude_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Longitude_3",
+              "rename": "` Longitude_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Parameter_3",
+              "rename": "` Parameter_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Value_3",
+              "rename": "` Value_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Unit_3",
+              "rename": "` Unit_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": " Grade_3",
+              "rename": "` Grade_3`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_00274"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_2b63720b_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_2b63720b_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "input_2b63720b_1",
+      "target_node_id": "branch_2b63720b_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_2b63720b_0",
+      "target_node_id": "branch_2b63720b_2"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_2b63720b_1",
+      "target_node_id": "branch_2b63720b_2"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_2b63720b_2",
+      "target_node_id": "branch_2b63720b_3"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_2b63720b_3",
+      "target_node_id": "branch_2b63720b_4"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "input_5cdea0cf_0",
+      "target_node_id": "branch_5cdea0cf_0"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "input_5cdea0cf_1",
+      "target_node_id": "branch_5cdea0cf_0"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "branch_5cdea0cf_0",
+      "target_node_id": "branch_5cdea0cf_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "branch_5cdea0cf_1",
+      "target_node_id": "branch_5cdea0cf_2"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "input_5924332e_0",
+      "target_node_id": "branch_5924332e_0"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "input_5924332e_1",
+      "target_node_id": "branch_5924332e_0"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "branch_5924332e_0",
+      "target_node_id": "branch_5924332e_1"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "branch_5cdea0cf_2",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "branch_2b63720b_4",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "branch_5924332e_1",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "project_1",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e26",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e27",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e28",
+      "source_node_id": "project_2",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e29",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

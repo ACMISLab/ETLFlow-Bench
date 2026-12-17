@@ -1,0 +1,77 @@
+{
+  "task_id": "task_001277",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(255)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        },
+        {
+          "name": "__pbf_backup_f6f4278f",
+          "type": "VARCHAR(22)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "8aa70c93cb10160bcfb5165100eb77cffe2926f1b56e3f069afc372ffd649ac7"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "e2eaa8e0bd130153fe41830b620045e6e5c16c2b8eded7904452534aa604fa32"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "缺失值报告的字段名称；每行表示一组报告，第一份报告的字段名称与缺失数均须非空。 本行各项缺失计数和完整性统计均针对该字段。"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "第一份报告记载的字段缺失记录数，单位为条；重复报告保留。"
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "配对报告记载的同一字段缺失记录数，单位为条；完全相同的字段名与缺失数报告仅计一次。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "eb38832f7ed2dfd442e277a08177182ac26c1e92917117c51bbeea33855bd485"
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "task_id": "task_019185",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Days of Rain",
+          "type": "INT",
+          "description": "非空降雨日数中的最小值，单位为天；排除恰为7天的观测。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "293c0270dd6be465622d135f1bd414129dc78cea1bfe6120153d555797d3aedb"
+      }
+    }
+  ]
+}

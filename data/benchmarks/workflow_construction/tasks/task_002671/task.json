@@ -1,0 +1,77 @@
+{
+  "task_id": "task_002671",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(255)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        },
+        {
+          "name": "__pbf_backup_096290d0",
+          "type": "VARCHAR(22)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "57eb738d20a20d2eed4d01863400026a16301c829f02af8eb4eb65351f4291cd"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "7b079a0aeaa7b93b5120a3154b7fff651e1b01a22a02d6b9be8784553110abe7"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Non-null name of the attribute assessed for missingness. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Non-null reported missing-value count for the attribute; each distinct attribute-and-count observation is included once."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "DOUBLE",
+          "description": "Arithmetic mean of non-null missing-value counts for the attribute. The mean is the sum of eligible non-null reported counts divided by the number of those reports."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "18f007b2ce6012b91a2952693b341303e6b27616f9dd755f48386e2d858734dd"
+      }
+    }
+  ]
+}

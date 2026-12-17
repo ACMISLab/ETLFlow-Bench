@@ -1,0 +1,358 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain5",
+        "sql": "SELECT * FROM `source_1792291449422135800_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate boolean initialized = false;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  if (!initialized) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n    initialized = true;\n  }\n  int idxTitle = inputRowMeta.indexOfValue(\"movie_title\");\n  int idxFb1 = inputRowMeta.indexOfValue(\"fb_like_1\");\n  int idxFb2 = inputRowMeta.indexOfValue(\"fb_like_2\");\n  int idxFb3 = inputRowMeta.indexOfValue(\"fb_like_3\");\n  int idxAc1 = inputRowMeta.indexOfValue(\"actor_1\");\n  int idxAc2 = inputRowMeta.indexOfValue(\"actor_2\");\n  int idxAc3 = inputRowMeta.indexOfValue(\"actor_3\");\n  Object title = idxTitle >= 0 ? r[idxTitle] : null;\n  Object[] fbVals = new Object[]{\n    idxFb1 >= 0 ? r[idxFb1] : null,\n    idxFb2 >= 0 ? r[idxFb2] : null,\n    idxFb3 >= 0 ? r[idxFb3] : null\n  };\n  Object[] acVals = new Object[]{\n    idxAc1 >= 0 ? r[idxAc1] : null,\n    idxAc2 >= 0 ? r[idxAc2] : null,\n    idxAc3 >= 0 ? r[idxAc3] : null\n  };\n  for (int s = 0; s < 3; s++) {\n    Object[] out = new Object[data.outputRowMeta.size()];\n    out[data.outputRowMeta.indexOfValue(\"movie_title\")] = title;\n    Object fb = fbVals[s];\n    out[data.outputRowMeta.indexOfValue(\"fb_like\")] = fb == null ? null : fb.toString();\n    Object ac = acVals[s];\n    out[data.outputRowMeta.indexOfValue(\"actor\")] = ac == null ? null : ac.toString();\n    out[data.outputRowMeta.indexOfValue(\"var\")] = Long.valueOf((long)(s + 1));\n    parrotEmitTypedRow(out);\n  }\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "movie_title",
+              "field_type": "String",
+              "field_length": 86,
+              "field_precision": -1
+            },
+            {
+              "field_name": "fb_like",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "actor",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "var",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "movie_title",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "movie_title",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "groupby",
+      "operation_name": "GroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "movie_title"
+            }
+          ]
+        },
+        "all_rows": false,
+        "fields": {
+          "field": [
+            {
+              "aggregate": "var",
+              "subject": "var",
+              "type": "MAX"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_4",
+      "node_name": "branch_original_4",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "var",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_5",
+      "node_name": "branch_original_5",
+      "operation_id": "splitfieldtorows",
+      "operation_name": "SplitFieldToRows3",
+      "params": {
+        "splitfield": "movie_title",
+        "delimiter": ",",
+        "newfield": "__split_value",
+        "delimiter_is_regex": false
+      }
+    },
+    {
+      "node_id": "branch_original_6",
+      "node_name": "branch_original_6",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__split_value",
+              "rename": "movie_title",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_7",
+      "node_name": "branch_original_7",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "movie_title",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_group_nonnull_8",
+      "node_name": "parrot_group_nonnull_8",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "movie_title",
+            "function": "<>",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sorted_input_9",
+      "node_name": "parrot_sorted_input_9",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "movie_title",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "movie_title",
+              "rename": "`movie_title`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "`var`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain5",
+        "schema": "",
+        "table": "target_1792291449422135800"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_7"
+    },
+    {
+      "edge_id": "e4",
+      "source_node_id": "branch_original_3",
+      "target_node_id": "branch_original_4"
+    },
+    {
+      "edge_id": "e5",
+      "source_node_id": "branch_original_4",
+      "target_node_id": "branch_original_5"
+    },
+    {
+      "edge_id": "e6",
+      "source_node_id": "branch_original_5",
+      "target_node_id": "branch_original_6"
+    },
+    {
+      "edge_id": "e7",
+      "source_node_id": "parrot_sorted_input_9",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "source_node_id": "branch_original_7",
+      "target_node_id": "parrot_group_nonnull_8",
+      "edge_id": "e8"
+    },
+    {
+      "source_node_id": "parrot_group_nonnull_8",
+      "target_node_id": "parrot_sorted_input_9",
+      "edge_id": "e9"
+    },
+    {
+      "source_node_id": "branch_original_6",
+      "target_node_id": "chain_project",
+      "edge_id": "e10"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e11"
+    }
+  ]
+}

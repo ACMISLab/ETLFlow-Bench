@@ -1,0 +1,47 @@
+{
+  "task_id": "task_015132",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8a6bd2ff5cfd74345d15c789be1aac0584d95eaea6cae3fde55b16401f1010d4"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "player",
+          "type": "VARCHAR(14)",
+          "description": "Batter name for one of the ten lowest distinct batter-and-run observations with runs at most 1; equal run values are selected by batter name ascending."
+        },
+        {
+          "name": "player_scores",
+          "type": "INT",
+          "description": "Reported batter runs, limited to nonmissing values at most 1."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "cf57cc9ccff90a0e8b7715460bd7db714a914f1c65c42f1a8dcbd246df340626"
+      }
+    }
+  ]
+}

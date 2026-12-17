@@ -1,0 +1,56 @@
+{
+  "task_id": "task_015279",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "x",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "y",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "label",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 10,
+        "sha256": "75f5b9cbdfbb6a7edc21be4670a474e92393e88a37a7603e7ef7aea80610888e"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "x",
+          "type": "DOUBLE",
+          "description": "记录在 x 轴上的数值坐标。"
+        },
+        {
+          "name": "y",
+          "type": "DOUBLE",
+          "description": "记录在 y 轴上的数值坐标。"
+        },
+        {
+          "name": "label",
+          "type": "VARCHAR(1)",
+          "description": "用于区分类别的文本标签。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "75f5b9cbdfbb6a7edc21be4670a474e92393e88a37a7603e7ef7aea80610888e"
+      }
+    }
+  ]
+}

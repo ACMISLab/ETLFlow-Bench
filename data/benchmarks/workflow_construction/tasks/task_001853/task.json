@@ -1,0 +1,78 @@
+{
+  "task_id": "task_001853",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "7b079a0aeaa7b93b5120a3154b7fff651e1b01a22a02d6b9be8784553110abe7"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 20,
+        "sha256": "89544aa941a7adbb98c61a80934318e29c624575ed0bb396c8f30cd23dac6739"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Name of the field covered by paired completeness reports; only observations with a specified field name and a specified companion missing count are included. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Reported number of missing entries for the field, in entries; each distinct complete report is represented once."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "Companion report of the number of missing entries for the field, in entries; repeated companion reports are retained."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Character count of the reported field name, including any spaces and punctuation."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "db97822bc3c989f1e9d8d1ea2b466bd39fd92910456faf9230d2d1cf45c4e49d"
+      }
+    }
+  ]
+}

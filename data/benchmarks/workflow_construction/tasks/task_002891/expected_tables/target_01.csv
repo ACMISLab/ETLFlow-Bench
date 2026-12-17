@@ -1,0 +1,13 @@
+ssn,name,scientist,project,ssn_2,name_2,project_2,etl_derived_value
+123234877,Michael Rogers,123234877,AeH1,123234877,Michael Rogers,AeH1,selected
+152934485,Anand Manikutty,152934485,AeH3,152934485,Anand Manikutty,AeH3,other
+222364883,Carol Smith,222364883,Ast3,222364883,Carol Smith,Ast3,other
+326587417,Joe Stevens,326587417,Ast3,326587417,Joe Stevens,Ast3,other
+332154719,Mary-Anne Foster,332154719,Bte1,332154719,Mary-Anne Foster,Bte1,other
+332569843,George ODonnell,332569843,AeH4,332569843,George ODonnell,AeH4,other
+546523478,John Doe,546523478,Che1,546523478,John Doe,Che1,other
+631231482,David Smith,631231482,Ast3,631231482,David Smith,Ast3,other
+654873219,Zacary Efron,654873219,Che1,654873219,Zacary Efron,Che1,other
+745685214,Eric Goldsmith,745685214,AeH3,745685214,Eric Goldsmith,AeH3,other
+845657245,Elizabeth Doe,845657245,Ast1,845657245,Elizabeth Doe,Ast1,other
+845657246,Kumar Swamy,845657246,Ast2,845657246,Kumar Swamy,Ast2,other

@@ -1,0 +1,68 @@
+{
+  "task_id": "task_021214",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ssn",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(16)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "d77472cc69fb4f12495b39ed012e734feefc02f719092c6b41ba72c15ce1c77d"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "scientist",
+          "type": "INT"
+        },
+        {
+          "name": "project",
+          "type": "VARCHAR(4)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "7b1d7df73e5cfbd0eab87ae962c4241af37202fb18c6cbe50ae751db8d08f80a"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "variable",
+          "type": "VARCHAR(22)",
+          "description": "Person attribute category, fixed by definition as social security number."
+        },
+        {
+          "name": "name",
+          "type": "INT",
+          "description": "Number of scientist-project assignment observations with a non-null person name, retaining repeated assignments."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "fe57747604d516cb171d49415f7ee78e181a8d444db4eef81bc4b0941001f39e"
+      }
+    }
+  ]
+}

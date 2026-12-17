@@ -1,0 +1,637 @@
+{
+  "task_id": "task_001771",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "State",
+          "type": "TEXT"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 52,
+        "sha256": "284d9062ac9f462302562ccc8f357739de93d6251438188121e4e307df2e0204"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT"
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT"
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 52,
+        "sha256": "878d36f574c7ac430be61662f82540b50ddf3b924c0b2806af63577dd8c990d4"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "State",
+          "type": "VARCHAR(20)",
+          "description": "State for an income-summary observation; one summary is reported per state."
+        },
+        {
+          "name": "Median income_1999",
+          "type": "INT",
+          "description": "Minimum reported median income for 1999 within the state; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2009",
+          "type": "INT",
+          "description": "Sum of reported standard-error values for 2009 within the state; amounts are in US dollars."
+        },
+        {
+          "name": "State_2",
+          "type": "VARCHAR(20)",
+          "description": "State for the companion annual income profile; each distinct complete profile is represented once."
+        },
+        {
+          "name": "Median income_2020",
+          "type": "INT",
+          "description": "Median income estimate for 2020; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2020",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2020; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2019",
+          "type": "INT",
+          "description": "Median income estimate for 2019; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2019",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2019; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2018",
+          "type": "INT",
+          "description": "Median income estimate for 2018; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2018",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2018; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2017",
+          "type": "INT",
+          "description": "Median income estimate for 2017; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2017",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2017; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2016",
+          "type": "INT",
+          "description": "Median income estimate for 2016; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2016",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2016; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2015",
+          "type": "INT",
+          "description": "Median income estimate for 2015; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2015",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2015; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2014",
+          "type": "INT",
+          "description": "Median income estimate for 2014; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2014",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2014; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2013",
+          "type": "INT",
+          "description": "Median income estimate for 2013; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2013",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2013; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2012",
+          "type": "INT",
+          "description": "Median income estimate for 2012; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2012",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2012; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2011",
+          "type": "INT",
+          "description": "Median income estimate for 2011; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2011",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2011; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2010",
+          "type": "INT",
+          "description": "Median income estimate for 2010; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2010",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2010; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2009",
+          "type": "INT",
+          "description": "Median income estimate for 2009; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2009_2",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2009; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2008",
+          "type": "INT",
+          "description": "Median income estimate for 2008; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2008",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2008; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2007",
+          "type": "INT",
+          "description": "Median income estimate for 2007; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2007",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2007; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2006",
+          "type": "INT",
+          "description": "Median income estimate for 2006; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2006",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2006; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2005",
+          "type": "INT",
+          "description": "Median income estimate for 2005; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2005",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2005; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2004",
+          "type": "INT",
+          "description": "Median income estimate for 2004; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2004",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2004; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2003",
+          "type": "INT",
+          "description": "Median income estimate for 2003; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2003",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2003; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2002",
+          "type": "INT",
+          "description": "Median income estimate for 2002; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2002",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2002; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2001",
+          "type": "INT",
+          "description": "Median income estimate for 2001; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2001",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2001; amounts are in US dollars."
+        },
+        {
+          "name": "Median income_2000",
+          "type": "INT",
+          "description": "Median income estimate for 2000; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_2000",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 2000; amounts are in US dollars."
+        },
+        {
+          "name": "Standard error_1999",
+          "type": "INT",
+          "description": "Statistical standard error accompanying the median income estimate for 1999; amounts are in US dollars."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "f2cc84d8c22f315c7a92e23d049b38e555877e048abf1a6804474f2aa8a2e827"
+      }
+    }
+  ]
+}

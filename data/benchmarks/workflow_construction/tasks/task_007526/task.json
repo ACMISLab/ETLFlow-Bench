@@ -1,0 +1,148 @@
+{
+  "task_id": "task_007526",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)",
+          "description": "Non-null reported release date."
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "INT",
+          "description": "Number of non-null reported season or boxed-set entries on the release date."
+        },
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)",
+          "description": "Identifier of the release volume."
+        },
+        {
+          "name": "Season/Box Set_2",
+          "type": "VARCHAR(15)",
+          "description": "Season or boxed-set designation for the volume."
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)",
+          "description": "Reported episode identifiers or range included in the volume. This release observation has the season or box-set role identified by Season/Box Set_2."
+        },
+        {
+          "name": "Launch Date",
+          "type": "VARCHAR(18)",
+          "description": "Reported date of an additional release. This release observation has the season or box-set role identified by Season/Box Set_3."
+        },
+        {
+          "name": "Season/Box Set_3",
+          "type": "VARCHAR(15)",
+          "description": "Season or boxed-set designation for the additional release."
+        },
+        {
+          "name": "Installments",
+          "type": "VARCHAR(15)",
+          "description": "Non-null reported episode identifiers or range for the additional release. This release observation has the season or box-set role identified by Season/Box Set_3."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Composite release label consisting of Release Date, a literal | separator, and Volume."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "1e775be65d297b2408bd4139f316ccd21b381bb53a4618538ee8939147ad3373"
+      }
+    }
+  ]
+}

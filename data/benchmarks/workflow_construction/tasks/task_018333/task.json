@@ -1,0 +1,67 @@
+{
+  "task_id": "task_018333",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "movie_title",
+          "type": "VARCHAR(86)"
+        },
+        {
+          "name": "actor_1",
+          "type": "VARCHAR(27)"
+        },
+        {
+          "name": "actor_2",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "actor_3",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "actor_facebook_likes_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "actor_facebook_likes_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "actor_facebook_likes_3",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 4916,
+        "sha256": "ce3768005b5d2fd2d323c4137ee87d53fd5b37ff6b8498b0256b94844b383275"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "variable",
+          "type": "VARCHAR(22)",
+          "description": "影片或演员属性类别，口径包括第三演员点赞数、第一演员姓名、第一演员点赞数及影片名称；每类一行。"
+        },
+        {
+          "name": "actor_facebook_likes_2",
+          "type": "INT",
+          "description": "第二演员Facebook点赞数不超过660且第三演员姓名非空的观察数量；第二演员点赞数缺失不计入，重复观察分别计入。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "75fbc00e27ec28f39701da2002cef3e2bae3fdd9963b72e6675de91a5e833667"
+      }
+    }
+  ]
+}

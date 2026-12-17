@@ -1,0 +1,92 @@
+{
+  "task_id": "task_017832",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT"
+        },
+        {
+          "name": "brewery id",
+          "type": "INT"
+        },
+        {
+          "name": "alcohol by volume",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "International Bitterness Units",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(41)"
+        },
+        {
+          "name": "style",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "ounces",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 100,
+        "sha256": "b1126c3c12ca6b1996eed7d0f68daf0b89a342365858bae156768cd8d034e6b6"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "id",
+          "type": "INT",
+          "description": "啤酒记录标识码；重复记录与缺失属性均保留。"
+        },
+        {
+          "name": "brewery id",
+          "type": "INT",
+          "description": "酿造厂标识码。"
+        },
+        {
+          "name": "alcohol by volume",
+          "type": "DOUBLE",
+          "description": "啤酒酒精体积占比ABV，以0至1的比例数表示，1代表100%；缺失值保留。"
+        },
+        {
+          "name": "International Bitterness Units",
+          "type": "DOUBLE",
+          "description": "啤酒国际苦度单位（IBU）数值。"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(41)",
+          "description": "啤酒名称。"
+        },
+        {
+          "name": "style",
+          "type": "VARCHAR(35)",
+          "description": "啤酒风格类别。"
+        },
+        {
+          "name": "ounces",
+          "type": "DOUBLE",
+          "description": "啤酒容量，单位为液量盎司。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "e04e41ee5068ea38a4d8773cecd3e71a98f132a8525c21f9d250a68149f4155b"
+      }
+    }
+  ]
+}

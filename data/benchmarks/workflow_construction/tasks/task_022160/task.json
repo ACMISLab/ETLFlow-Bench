@@ -1,0 +1,97 @@
+{
+  "task_id": "task_022160",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "pilot id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(25)"
+        },
+        {
+          "name": "age",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "e4457de15f200771e91126ca59ba4bcbd1aa2c22229c7aa23eff71776ab0b2cd"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "round",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "location",
+          "type": "VARCHAR(31)"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "date",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "fastest qualifying",
+          "type": "VARCHAR(13)"
+        },
+        {
+          "name": "winning pilot",
+          "type": "INT"
+        },
+        {
+          "name": "winning aircraft",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 7,
+        "sha256": "f6749826e49d9512a59685b65bfed3fb205b2bbb2a1f7c22b5f9cfb10fa235d8"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Paul Bonhomme",
+          "type": "DOUBLE",
+          "description": "Mean count of race observations with nonmissing winning-pilot age and fastest qualifier Paul Bonhomme within each nonmissing winning-aircraft identifier; only means at most 1 qualify. Equal means favor the aircraft with the lowest Cancelled-category coverage count."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(16)",
+          "description": "Aircraft attribute designation, fixed as winning aircraft."
+        },
+        {
+          "name": "value",
+          "type": "INT",
+          "description": "Winning-aircraft identifier for the qualifying race summary."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "77274c504658c3f55eec3639dda43f85e01338c36d63341c36ea2721dab29240"
+      }
+    }
+  ]
+}

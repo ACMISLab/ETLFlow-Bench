@@ -1,0 +1,105 @@
+{
+  "task_id": "task_018408",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "customer id",
+          "type": "INT"
+        },
+        {
+          "name": "customer names",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 47,
+        "sha256": "531e99c9d0001cdd8a5c9687dc90a20483c3132fa740fba6fc48c12b2b3e2871"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "_Customer ID",
+          "type": "INT"
+        },
+        {
+          "name": "Order Number",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Sales Channel",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "Warehouse Code",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "Procured Date",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "Order Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Delivery Date",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "Currency Code",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "_Sales Team ID",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 28,
+        "sha256": "9b3eaa56e9489aa9b9269141a03e8a2e076f95bbbf1d30f480328113a3ec7d5c"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Ship Date",
+          "type": "VARCHAR(7)",
+          "description": "Non-null shipment date, in M/D/YY format; one summary per date, excluding shipments for customer 20."
+        },
+        {
+          "name": "_Customer ID",
+          "type": "DOUBLE",
+          "description": "该发运日期对应的最小客户标识值。"
+        },
+        {
+          "name": "_Sales Team ID",
+          "type": "DOUBLE",
+          "description": "该发运日期对应的最大销售团队标识值。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "d95ad2a7178d74ef121ae9250a8f0e7748ca0fc5ad23ea7da379874cf5adc272"
+      }
+    }
+  ]
+}

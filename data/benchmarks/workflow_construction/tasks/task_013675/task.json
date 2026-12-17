@@ -1,0 +1,92 @@
+{
+  "task_id": "task_013675",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Index",
+          "type": "INT"
+        },
+        {
+          "name": "state_abuja",
+          "type": "INT"
+        },
+        {
+          "name": "state_kwara",
+          "type": "INT"
+        },
+        {
+          "name": "state_lagos",
+          "type": "INT"
+        },
+        {
+          "name": "state_ogun",
+          "type": "INT"
+        },
+        {
+          "name": "state_oyo",
+          "type": "INT"
+        },
+        {
+          "name": "state_rivers",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 6304,
+        "sha256": "f0116e799155cac234ce68936df50ab85dac6cfe6d9cdb7e86a9742612f2e6d2"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Index",
+          "type": "INT",
+          "description": "Observation identifier for the three qualifying records with the greatest Oyo indicators, then greatest Abuja indicators, with missing indicators given lowest priority; Rivers indicators must be nonnegative, and one observation represents each Abuja-and-Ogun indicator combination."
+        },
+        {
+          "name": "state_abuja",
+          "type": "INT",
+          "description": "Numeric indicator of whether the observation pertains to Abuja."
+        },
+        {
+          "name": "state_kwara",
+          "type": "INT",
+          "description": "Numeric indicator of whether the observation pertains to Kwara."
+        },
+        {
+          "name": "state_lagos",
+          "type": "INT",
+          "description": "Numeric indicator of whether the observation pertains to Lagos."
+        },
+        {
+          "name": "state_ogun",
+          "type": "INT",
+          "description": "Numeric indicator of whether the observation pertains to Ogun."
+        },
+        {
+          "name": "state_oyo",
+          "type": "INT",
+          "description": "Numeric indicator of whether the observation pertains to Oyo."
+        },
+        {
+          "name": "state_rivers",
+          "type": "INT",
+          "description": "Numeric indicator of whether the observation pertains to Rivers."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "c48251b398fa1c27281119ce5092ce6e66bf08ba5c31cf1a601a79d968c7533d"
+      }
+    }
+  ]
+}

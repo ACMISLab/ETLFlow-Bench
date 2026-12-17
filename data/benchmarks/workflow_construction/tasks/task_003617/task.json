@@ -1,0 +1,78 @@
+{
+  "task_id": "task_003617",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "f869d9379c31d8a572b87e7cb60630e3f6f0b2b2f51f05c39a36924c0a9d51c0"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "6104fd672921ffd6280408371ff5df3734dde27e14d0c4730058fdf0bf73deb5"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Name of the attribute assessed for missing values; both the attribute name and associated missing count must be non-null, and repeated assessments are retained. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Number of missing values recorded for the field."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "Number of missing values recorded for the field."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Marks the company_permalink field as selected and other field names as other."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "e53e916834ea7c01fcfe4c608c4a52c05941da0fd4ac2835c32933e867c4f0a9"
+      }
+    }
+  ]
+}

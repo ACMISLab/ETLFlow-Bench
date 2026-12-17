@@ -1,0 +1,1001 @@
+"ï»¿""REF_DATE""",GEO,DGUID,Employment size,North American Industry Classification System (NAICS),UOM,UOM_ID,SCALAR_FACTOR,SCALAR_ID,VECTOR
+2018-07,Canada,2016A000011124,"Total, with employees","Total, all industries [1]",Number,223,units ,0,v1038256533
+2018-07,Canada,2016A000011124,"Total, with employees",Unclassified [2],Number,223,units ,0,v1038256534
+2018-07,Canada,2016A000011124,"Total, with employees","Sub-total, classified [3]",Number,223,units ,0,v1038256535
+2018-07,Canada,2016A000011124,"Total, with employees","Agriculture, forestry, fishing and hunting [11]",Number,223,units ,0,v1038256536
+2018-07,Canada,2016A000011124,"Total, with employees","Mining, quarrying, and oil and gas extraction [21]",Number,223,units ,0,v1038256537
+2018-07,Canada,2016A000011124,"Total, with employees",Utilities [22],Number,223,units ,0,v1038256538
+2018-07,Canada,2016A000011124,"Total, with employees",Construction [23],Number,223,units ,0,v1038256539
+2018-07,Canada,2016A000011124,"Total, with employees",Manufacturing [31-33],Number,223,units ,0,v1038256540
+2018-07,Canada,2016A000011124,"Total, with employees",Wholesale trade [41],Number,223,units ,0,v1038256541
+2018-07,Canada,2016A000011124,"Total, with employees",Retail trade [44-45],Number,223,units ,0,v1038256542
+2018-07,Canada,2016A000011124,"Total, with employees",Transportation and warehousing [48-49],Number,223,units ,0,v1038256543
+2018-07,Canada,2016A000011124,"Total, with employees",Information and cultural industries [51],Number,223,units ,0,v1038256544
+2018-07,Canada,2016A000011124,"Total, with employees",Finance and insurance [52],Number,223,units ,0,v1038256545
+2018-07,Canada,2016A000011124,"Total, with employees",Real estate and rental and leasing [53],Number,223,units ,0,v1038256546
+2018-07,Canada,2016A000011124,"Total, with employees","Professional, scientific and technical services [54]",Number,223,units ,0,v1038256547
+2018-07,Canada,2016A000011124,"Total, with employees",Management of companies and enterprises [55],Number,223,units ,0,v1038256548
+2018-07,Canada,2016A000011124,"Total, with employees","Administrative and support, waste management and remediation services [56]",Number,223,units ,0,v1038256549
+2018-07,Canada,2016A000011124,"Total, with employees",Educational services [61],Number,223,units ,0,v1038256550
+2018-07,Canada,2016A000011124,"Total, with employees",Health care and social assistance [62],Number,223,units ,0,v1038256551
+2018-07,Canada,2016A000011124,"Total, with employees","Arts, entertainment and recreation [71]",Number,223,units ,0,v1038256552
+2018-07,Canada,2016A000011124,"Total, with employees",Accommodation and food services [72],Number,223,units ,0,v1038256553
+2018-07,Canada,2016A000011124,"Total, with employees",Other services (except public administration) [81],Number,223,units ,0,v1038256554
+2018-07,Canada,2016A000011124,"Total, with employees",Public administration [91],Number,223,units ,0,v1038256555
+2018-07,Canada,2016A000011124,"Total, with employees",Crop production [111],Number,223,units ,0,v1038256556
+2018-07,Canada,2016A000011124,"Total, with employees",Animal production and aquaculture [112],Number,223,units ,0,v1038256557
+2018-07,Canada,2016A000011124,"Total, with employees",Forestry and logging [113],Number,223,units ,0,v1038256558
+2018-07,Canada,2016A000011124,"Total, with employees","Fishing, hunting and trapping [114]",Number,223,units ,0,v1038256559
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for agriculture and forestry [115],Number,223,units ,0,v1038256560
+2018-07,Canada,2016A000011124,"Total, with employees",Oil and gas extraction [211],Number,223,units ,0,v1038256561
+2018-07,Canada,2016A000011124,"Total, with employees",Mining and quarrying (except oil and gas) [212],Number,223,units ,0,v1038256562
+2018-07,Canada,2016A000011124,"Total, with employees","Support activities for mining, and oil and gas extraction [213]",Number,223,units ,0,v1038256563
+2018-07,Canada,2016A000011124,"Total, with employees",Utilities [221],Number,223,units ,0,v1038256564
+2018-07,Canada,2016A000011124,"Total, with employees",Construction of buildings [236],Number,223,units ,0,v1038256565
+2018-07,Canada,2016A000011124,"Total, with employees",Heavy and civil engineering construction [237],Number,223,units ,0,v1038256566
+2018-07,Canada,2016A000011124,"Total, with employees",Specialty trade contractors [238],Number,223,units ,0,v1038256567
+2018-07,Canada,2016A000011124,"Total, with employees",Food manufacturing [311],Number,223,units ,0,v1038256568
+2018-07,Canada,2016A000011124,"Total, with employees",Beverage and tobacco product manufacturing [312],Number,223,units ,0,v1038256569
+2018-07,Canada,2016A000011124,"Total, with employees",Textile mills [313],Number,223,units ,0,v1038256570
+2018-07,Canada,2016A000011124,"Total, with employees",Textile product mills [314],Number,223,units ,0,v1038256571
+2018-07,Canada,2016A000011124,"Total, with employees",Clothing manufacturing [315],Number,223,units ,0,v1038256572
+2018-07,Canada,2016A000011124,"Total, with employees",Leather and allied product manufacturing [316],Number,223,units ,0,v1038256573
+2018-07,Canada,2016A000011124,"Total, with employees",Wood product manufacturing [321],Number,223,units ,0,v1038256574
+2018-07,Canada,2016A000011124,"Total, with employees",Paper manufacturing [322],Number,223,units ,0,v1038256575
+2018-07,Canada,2016A000011124,"Total, with employees",Printing and related support activities [323],Number,223,units ,0,v1038256576
+2018-07,Canada,2016A000011124,"Total, with employees",Petroleum and coal product manufacturing [324],Number,223,units ,0,v1038256577
+2018-07,Canada,2016A000011124,"Total, with employees",Chemical manufacturing [325],Number,223,units ,0,v1038256578
+2018-07,Canada,2016A000011124,"Total, with employees",Plastics and rubber products manufacturing [326],Number,223,units ,0,v1038256579
+2018-07,Canada,2016A000011124,"Total, with employees",Non-metallic mineral product manufacturing [327],Number,223,units ,0,v1038256580
+2018-07,Canada,2016A000011124,"Total, with employees",Primary metal manufacturing [331],Number,223,units ,0,v1038256581
+2018-07,Canada,2016A000011124,"Total, with employees",Fabricated metal product manufacturing [332],Number,223,units ,0,v1038256582
+2018-07,Canada,2016A000011124,"Total, with employees",Machinery manufacturing [333],Number,223,units ,0,v1038256583
+2018-07,Canada,2016A000011124,"Total, with employees",Computer and electronic product manufacturing [334],Number,223,units ,0,v1038256584
+2018-07,Canada,2016A000011124,"Total, with employees","Electrical equipment, appliance and component manufacturing [335]",Number,223,units ,0,v1038256585
+2018-07,Canada,2016A000011124,"Total, with employees",Transportation equipment manufacturing [336],Number,223,units ,0,v1038256586
+2018-07,Canada,2016A000011124,"Total, with employees",Furniture and related product manufacturing [337],Number,223,units ,0,v1038256587
+2018-07,Canada,2016A000011124,"Total, with employees",Miscellaneous manufacturing [339],Number,223,units ,0,v1038256588
+2018-07,Canada,2016A000011124,"Total, with employees",Farm product merchant wholesalers [411],Number,223,units ,0,v1038256589
+2018-07,Canada,2016A000011124,"Total, with employees",Petroleum and petroleum products merchant wholesalers [412],Number,223,units ,0,v1038256590
+2018-07,Canada,2016A000011124,"Total, with employees","Food, beverage and tobacco merchant wholesalers [413]",Number,223,units ,0,v1038256591
+2018-07,Canada,2016A000011124,"Total, with employees",Personal and household goods merchant wholesalers [414],Number,223,units ,0,v1038256592
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle and motor vehicle parts and accessories merchant wholesalers [415],Number,223,units ,0,v1038256593
+2018-07,Canada,2016A000011124,"Total, with employees",Building material and supplies merchant wholesalers [416],Number,223,units ,0,v1038256594
+2018-07,Canada,2016A000011124,"Total, with employees","Machinery, equipment and supplies merchant wholesalers [417]",Number,223,units ,0,v1038256595
+2018-07,Canada,2016A000011124,"Total, with employees",Miscellaneous merchant wholesalers [418],Number,223,units ,0,v1038256596
+2018-07,Canada,2016A000011124,"Total, with employees","Business-to-business electronic markets, and agents and brokers [419]",Number,223,units ,0,v1038256597
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle and parts dealers [441],Number,223,units ,0,v1038256598
+2018-07,Canada,2016A000011124,"Total, with employees",Furniture and home furnishings stores [442],Number,223,units ,0,v1038256599
+2018-07,Canada,2016A000011124,"Total, with employees",Electronics and appliance stores [443],Number,223,units ,0,v1038256600
+2018-07,Canada,2016A000011124,"Total, with employees",Building material and garden equipment and supplies dealers [444],Number,223,units ,0,v1038256601
+2018-07,Canada,2016A000011124,"Total, with employees",Food and beverage stores [445],Number,223,units ,0,v1038256602
+2018-07,Canada,2016A000011124,"Total, with employees",Health and personal care stores [446],Number,223,units ,0,v1038256603
+2018-07,Canada,2016A000011124,"Total, with employees",Gasoline stations [447],Number,223,units ,0,v1038256604
+2018-07,Canada,2016A000011124,"Total, with employees",Clothing and clothing accessories stores [448],Number,223,units ,0,v1038256605
+2018-07,Canada,2016A000011124,"Total, with employees","Sporting goods, hobby, book and music stores [451]",Number,223,units ,0,v1038256606
+2018-07,Canada,2016A000011124,"Total, with employees",General merchandise stores [452],Number,223,units ,0,v1038256607
+2018-07,Canada,2016A000011124,"Total, with employees",Miscellaneous store retailers [453],Number,223,units ,0,v1038256608
+2018-07,Canada,2016A000011124,"Total, with employees",Non-store retailers [454],Number,223,units ,0,v1038256609
+2018-07,Canada,2016A000011124,"Total, with employees",Air transportation [481],Number,223,units ,0,v1038256610
+2018-07,Canada,2016A000011124,"Total, with employees",Rail transportation [482],Number,223,units ,0,v1038256611
+2018-07,Canada,2016A000011124,"Total, with employees",Water transportation [483],Number,223,units ,0,v1038256612
+2018-07,Canada,2016A000011124,"Total, with employees",Truck transportation [484],Number,223,units ,0,v1038256613
+2018-07,Canada,2016A000011124,"Total, with employees",Transit and ground passenger transportation [485],Number,223,units ,0,v1038256614
+2018-07,Canada,2016A000011124,"Total, with employees",Pipeline transportation [486],Number,223,units ,0,v1038256615
+2018-07,Canada,2016A000011124,"Total, with employees",Scenic and sightseeing transportation [487],Number,223,units ,0,v1038256616
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for transportation [488],Number,223,units ,0,v1038256617
+2018-07,Canada,2016A000011124,"Total, with employees",Postal service [491],Number,223,units ,0,v1038256618
+2018-07,Canada,2016A000011124,"Total, with employees",Couriers and messengers [492],Number,223,units ,0,v1038256619
+2018-07,Canada,2016A000011124,"Total, with employees",Warehousing and storage [493],Number,223,units ,0,v1038256620
+2018-07,Canada,2016A000011124,"Total, with employees",Publishing industries [511],Number,223,units ,0,v1038256621
+2018-07,Canada,2016A000011124,"Total, with employees",Motion picture and sound recording industries [512],Number,223,units ,0,v1038256622
+2018-07,Canada,2016A000011124,"Total, with employees",Broadcasting (except Internet) [515],Number,223,units ,0,v1038256623
+2018-07,Canada,2016A000011124,"Total, with employees",Telecommunications [517],Number,223,units ,0,v1038256624
+2018-07,Canada,2016A000011124,"Total, with employees","Data processing, hosting, and related services [518]",Number,223,units ,0,v1038256625
+2018-07,Canada,2016A000011124,"Total, with employees",Other information services [519],Number,223,units ,0,v1038256626
+2018-07,Canada,2016A000011124,"Total, with employees",Monetary authorities - central bank [521],Number,223,units ,0,v1038256627
+2018-07,Canada,2016A000011124,"Total, with employees",Credit intermediation and related activities [522],Number,223,units ,0,v1038256628
+2018-07,Canada,2016A000011124,"Total, with employees","Securities, commodity contracts, and other financial investment and related activities [523]",Number,223,units ,0,v1038256629
+2018-07,Canada,2016A000011124,"Total, with employees",Insurance carriers and related activities [524],Number,223,units ,0,v1038256630
+2018-07,Canada,2016A000011124,"Total, with employees",Funds and other financial vehicles [526],Number,223,units ,0,v1038256631
+2018-07,Canada,2016A000011124,"Total, with employees",Real estate [531],Number,223,units ,0,v1038256632
+2018-07,Canada,2016A000011124,"Total, with employees",Rental and leasing services [532],Number,223,units ,0,v1038256633
+2018-07,Canada,2016A000011124,"Total, with employees",Lessors of non-financial intangible assets (except copyrighted works) [533],Number,223,units ,0,v1038256634
+2018-07,Canada,2016A000011124,"Total, with employees","Professional, scientific and technical services [541]",Number,223,units ,0,v1038256635
+2018-07,Canada,2016A000011124,"Total, with employees",Management of companies and enterprises [551],Number,223,units ,0,v1038256636
+2018-07,Canada,2016A000011124,"Total, with employees",Administrative and support services [561],Number,223,units ,0,v1038256637
+2018-07,Canada,2016A000011124,"Total, with employees",Waste management and remediation services [562],Number,223,units ,0,v1038256638
+2018-07,Canada,2016A000011124,"Total, with employees",Educational services [611],Number,223,units ,0,v1038256639
+2018-07,Canada,2016A000011124,"Total, with employees",Ambulatory health care services [621],Number,223,units ,0,v1038256640
+2018-07,Canada,2016A000011124,"Total, with employees",Hospitals [622],Number,223,units ,0,v1038256641
+2018-07,Canada,2016A000011124,"Total, with employees",Nursing and residential care facilities [623],Number,223,units ,0,v1038256642
+2018-07,Canada,2016A000011124,"Total, with employees",Social assistance [624],Number,223,units ,0,v1038256643
+2018-07,Canada,2016A000011124,"Total, with employees","Performing arts, spectator sports and related industries [711]",Number,223,units ,0,v1038256644
+2018-07,Canada,2016A000011124,"Total, with employees",Heritage institutions [712],Number,223,units ,0,v1038256645
+2018-07,Canada,2016A000011124,"Total, with employees","Amusement, gambling and recreation industries [713]",Number,223,units ,0,v1038256646
+2018-07,Canada,2016A000011124,"Total, with employees",Accommodation services [721],Number,223,units ,0,v1038256647
+2018-07,Canada,2016A000011124,"Total, with employees",Food services and drinking places [722],Number,223,units ,0,v1038256648
+2018-07,Canada,2016A000011124,"Total, with employees",Repair and maintenance [811],Number,223,units ,0,v1038256649
+2018-07,Canada,2016A000011124,"Total, with employees",Personal and laundry services [812],Number,223,units ,0,v1038256650
+2018-07,Canada,2016A000011124,"Total, with employees","Religious, grant-making, civic, and professional and similar organizations [813]",Number,223,units ,0,v1038256651
+2018-07,Canada,2016A000011124,"Total, with employees",Private households [814],Number,223,units ,0,v1038256652
+2018-07,Canada,2016A000011124,"Total, with employees",Federal government public administration [911],Number,223,units ,0,v1038256653
+2018-07,Canada,2016A000011124,"Total, with employees",Provincial and territorial public administration [912],Number,223,units ,0,v1038256654
+2018-07,Canada,2016A000011124,"Total, with employees","Local, municipal and regional public administration [913]",Number,223,units ,0,v1038256655
+2018-07,Canada,2016A000011124,"Total, with employees",Aboriginal public administration [914],Number,223,units ,0,v1038256656
+2018-07,Canada,2016A000011124,"Total, with employees",International and other extra-territorial public administration [919],Number,223,units ,0,v1038256657
+2018-07,Canada,2016A000011124,"Total, with employees",Oilseed and grain farming [1111],Number,223,units ,0,v1038256658
+2018-07,Canada,2016A000011124,"Total, with employees",Vegetable and melon farming [1112],Number,223,units ,0,v1038256659
+2018-07,Canada,2016A000011124,"Total, with employees",Fruit and tree nut farming [1113],Number,223,units ,0,v1038256660
+2018-07,Canada,2016A000011124,"Total, with employees","Greenhouse, nursery and floriculture production [1114]",Number,223,units ,0,v1038256661
+2018-07,Canada,2016A000011124,"Total, with employees",Other crop farming [1119],Number,223,units ,0,v1038256662
+2018-07,Canada,2016A000011124,"Total, with employees",Cattle ranching and farming [1121],Number,223,units ,0,v1038256663
+2018-07,Canada,2016A000011124,"Total, with employees",Hog and pig farming [1122],Number,223,units ,0,v1038256664
+2018-07,Canada,2016A000011124,"Total, with employees",Poultry and egg production [1123],Number,223,units ,0,v1038256665
+2018-07,Canada,2016A000011124,"Total, with employees",Sheep and goat farming [1124],Number,223,units ,0,v1038256666
+2018-07,Canada,2016A000011124,"Total, with employees",Aquaculture [1125],Number,223,units ,0,v1038256667
+2018-07,Canada,2016A000011124,"Total, with employees",Other animal production [1129],Number,223,units ,0,v1038256668
+2018-07,Canada,2016A000011124,"Total, with employees",Timber tract operations [1131],Number,223,units ,0,v1038256669
+2018-07,Canada,2016A000011124,"Total, with employees",Forest nurseries and gathering of forest products [1132],Number,223,units ,0,v1038256670
+2018-07,Canada,2016A000011124,"Total, with employees",Logging [1133],Number,223,units ,0,v1038256671
+2018-07,Canada,2016A000011124,"Total, with employees",Fishing [1141],Number,223,units ,0,v1038256672
+2018-07,Canada,2016A000011124,"Total, with employees",Hunting and trapping [1142],Number,223,units ,0,v1038256673
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for crop production [1151],Number,223,units ,0,v1038256674
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for animal production [1152],Number,223,units ,0,v1038256675
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for forestry [1153],Number,223,units ,0,v1038256676
+2018-07,Canada,2016A000011124,"Total, with employees",Oil and gas extraction [2111],Number,223,units ,0,v1038256677
+2018-07,Canada,2016A000011124,"Total, with employees",Coal mining [2121],Number,223,units ,0,v1038256678
+2018-07,Canada,2016A000011124,"Total, with employees",Metal ore mining [2122],Number,223,units ,0,v1038256679
+2018-07,Canada,2016A000011124,"Total, with employees",Non-metallic mineral mining and quarrying [2123],Number,223,units ,0,v1038256680
+2018-07,Canada,2016A000011124,"Total, with employees","Support activities for mining, and oil and gas extraction [2131]",Number,223,units ,0,v1038256681
+2018-07,Canada,2016A000011124,"Total, with employees","Electric power generation, transmission and distribution [2211]",Number,223,units ,0,v1038256682
+2018-07,Canada,2016A000011124,"Total, with employees",Natural gas distribution [2212],Number,223,units ,0,v1038256683
+2018-07,Canada,2016A000011124,"Total, with employees","Water, sewage and other systems [2213]",Number,223,units ,0,v1038256684
+2018-07,Canada,2016A000011124,"Total, with employees",Residential building construction [2361],Number,223,units ,0,v1038256685
+2018-07,Canada,2016A000011124,"Total, with employees",Non-residential building construction [2362],Number,223,units ,0,v1038256686
+2018-07,Canada,2016A000011124,"Total, with employees",Utility system construction [2371],Number,223,units ,0,v1038256687
+2018-07,Canada,2016A000011124,"Total, with employees",Land subdivision [2372],Number,223,units ,0,v1038256688
+2018-07,Canada,2016A000011124,"Total, with employees","Highway, street and bridge construction [2373]",Number,223,units ,0,v1038256689
+2018-07,Canada,2016A000011124,"Total, with employees",Other heavy and civil engineering construction [2379],Number,223,units ,0,v1038256690
+2018-07,Canada,2016A000011124,"Total, with employees","Foundation, structure, and building exterior contractors [2381]",Number,223,units ,0,v1038256691
+2018-07,Canada,2016A000011124,"Total, with employees",Building equipment contractors [2382],Number,223,units ,0,v1038256692
+2018-07,Canada,2016A000011124,"Total, with employees",Building finishing contractors [2383],Number,223,units ,0,v1038256693
+2018-07,Canada,2016A000011124,"Total, with employees",Other specialty trade contractors [2389],Number,223,units ,0,v1038256694
+2018-07,Canada,2016A000011124,"Total, with employees",Animal food manufacturing [3111],Number,223,units ,0,v1038256695
+2018-07,Canada,2016A000011124,"Total, with employees",Grain and oilseed milling [3112],Number,223,units ,0,v1038256696
+2018-07,Canada,2016A000011124,"Total, with employees",Sugar and confectionery product manufacturing [3113],Number,223,units ,0,v1038256697
+2018-07,Canada,2016A000011124,"Total, with employees",Fruit and vegetable preserving and specialty food manufacturing [3114],Number,223,units ,0,v1038256698
+2018-07,Canada,2016A000011124,"Total, with employees",Dairy product manufacturing [3115],Number,223,units ,0,v1038256699
+2018-07,Canada,2016A000011124,"Total, with employees",Meat product manufacturing [3116],Number,223,units ,0,v1038256700
+2018-07,Canada,2016A000011124,"Total, with employees",Seafood product preparation and packaging [3117],Number,223,units ,0,v1038256701
+2018-07,Canada,2016A000011124,"Total, with employees",Bakeries and tortilla manufacturing [3118],Number,223,units ,0,v1038256702
+2018-07,Canada,2016A000011124,"Total, with employees",Other food manufacturing [3119],Number,223,units ,0,v1038256703
+2018-07,Canada,2016A000011124,"Total, with employees",Beverage manufacturing [3121],Number,223,units ,0,v1038256704
+2018-07,Canada,2016A000011124,"Total, with employees",Tobacco manufacturing [3122],Number,223,units ,0,v1038256705
+2018-07,Canada,2016A000011124,"Total, with employees",Cannabis product manufacturing [3123],Number,223,units ,0,v1038256706
+2018-07,Canada,2016A000011124,"Total, with employees","Fibre, yarn and thread mills [3131]",Number,223,units ,0,v1038256707
+2018-07,Canada,2016A000011124,"Total, with employees",Fabric mills [3132],Number,223,units ,0,v1038256708
+2018-07,Canada,2016A000011124,"Total, with employees",Textile and fabric finishing and fabric coating [3133],Number,223,units ,0,v1038256709
+2018-07,Canada,2016A000011124,"Total, with employees",Textile furnishings mills [3141],Number,223,units ,0,v1038256710
+2018-07,Canada,2016A000011124,"Total, with employees",Other textile product mills [3149],Number,223,units ,0,v1038256711
+2018-07,Canada,2016A000011124,"Total, with employees",Clothing knitting mills [3151],Number,223,units ,0,v1038256712
+2018-07,Canada,2016A000011124,"Total, with employees",Cut and sew clothing manufacturing [3152],Number,223,units ,0,v1038256713
+2018-07,Canada,2016A000011124,"Total, with employees",Clothing accessories and other clothing manufacturing [3159],Number,223,units ,0,v1038256714
+2018-07,Canada,2016A000011124,"Total, with employees",Leather and hide tanning and finishing [3161],Number,223,units ,0,v1038256715
+2018-07,Canada,2016A000011124,"Total, with employees",Footwear manufacturing [3162],Number,223,units ,0,v1038256716
+2018-07,Canada,2016A000011124,"Total, with employees",Other leather and allied product manufacturing [3169],Number,223,units ,0,v1038256717
+2018-07,Canada,2016A000011124,"Total, with employees",Sawmills and wood preservation [3211],Number,223,units ,0,v1038256718
+2018-07,Canada,2016A000011124,"Total, with employees","Veneer, plywood and engineered wood product manufacturing [3212]",Number,223,units ,0,v1038256719
+2018-07,Canada,2016A000011124,"Total, with employees",Other wood product manufacturing [3219],Number,223,units ,0,v1038256720
+2018-07,Canada,2016A000011124,"Total, with employees","Pulp, paper and paperboard mills [3221]",Number,223,units ,0,v1038256721
+2018-07,Canada,2016A000011124,"Total, with employees",Converted paper product manufacturing [3222],Number,223,units ,0,v1038256722
+2018-07,Canada,2016A000011124,"Total, with employees",Printing and related support activities [3231],Number,223,units ,0,v1038256723
+2018-07,Canada,2016A000011124,"Total, with employees",Petroleum and coal product manufacturing [3241],Number,223,units ,0,v1038256724
+2018-07,Canada,2016A000011124,"Total, with employees",Basic chemical manufacturing [3251],Number,223,units ,0,v1038256725
+2018-07,Canada,2016A000011124,"Total, with employees","Resin, synthetic rubber, and artificial and synthetic fibres and filaments manufacturing [3252]",Number,223,units ,0,v1038256726
+2018-07,Canada,2016A000011124,"Total, with employees","Pesticide, fertilizer and other agricultural chemical manufacturing [3253]",Number,223,units ,0,v1038256727
+2018-07,Canada,2016A000011124,"Total, with employees",Pharmaceutical and medicine manufacturing [3254],Number,223,units ,0,v1038256728
+2018-07,Canada,2016A000011124,"Total, with employees","Paint, coating and adhesive manufacturing [3255]",Number,223,units ,0,v1038256729
+2018-07,Canada,2016A000011124,"Total, with employees","Soap, cleaning compound and toilet preparation manufacturing [3256]",Number,223,units ,0,v1038256730
+2018-07,Canada,2016A000011124,"Total, with employees",Other chemical product manufacturing [3259],Number,223,units ,0,v1038256731
+2018-07,Canada,2016A000011124,"Total, with employees",Plastic product manufacturing [3261],Number,223,units ,0,v1038256732
+2018-07,Canada,2016A000011124,"Total, with employees",Rubber product manufacturing [3262],Number,223,units ,0,v1038256733
+2018-07,Canada,2016A000011124,"Total, with employees",Clay product and refractory manufacturing [3271],Number,223,units ,0,v1038256734
+2018-07,Canada,2016A000011124,"Total, with employees",Glass and glass product manufacturing [3272],Number,223,units ,0,v1038256735
+2018-07,Canada,2016A000011124,"Total, with employees",Cement and concrete product manufacturing [3273],Number,223,units ,0,v1038256736
+2018-07,Canada,2016A000011124,"Total, with employees",Lime and gypsum product manufacturing [3274],Number,223,units ,0,v1038256737
+2018-07,Canada,2016A000011124,"Total, with employees",Other non-metallic mineral product manufacturing [3279],Number,223,units ,0,v1038256738
+2018-07,Canada,2016A000011124,"Total, with employees",Iron and steel mills and ferro-alloy manufacturing [3311],Number,223,units ,0,v1038256739
+2018-07,Canada,2016A000011124,"Total, with employees",Steel product manufacturing from purchased steel [3312],Number,223,units ,0,v1038256740
+2018-07,Canada,2016A000011124,"Total, with employees",Alumina and aluminum production and processing [3313],Number,223,units ,0,v1038256741
+2018-07,Canada,2016A000011124,"Total, with employees",Non-ferrous metal (except aluminum) production and processing [3314],Number,223,units ,0,v1038256742
+2018-07,Canada,2016A000011124,"Total, with employees",Foundries [3315],Number,223,units ,0,v1038256743
+2018-07,Canada,2016A000011124,"Total, with employees",Forging and stamping [3321],Number,223,units ,0,v1038256744
+2018-07,Canada,2016A000011124,"Total, with employees",Cutlery and hand tool manufacturing [3322],Number,223,units ,0,v1038256745
+2018-07,Canada,2016A000011124,"Total, with employees",Architectural and structural metals manufacturing [3323],Number,223,units ,0,v1038256746
+2018-07,Canada,2016A000011124,"Total, with employees","Boiler, tank and shipping container manufacturing [3324]",Number,223,units ,0,v1038256747
+2018-07,Canada,2016A000011124,"Total, with employees",Hardware manufacturing [3325],Number,223,units ,0,v1038256748
+2018-07,Canada,2016A000011124,"Total, with employees",Spring and wire product manufacturing [3326],Number,223,units ,0,v1038256749
+2018-07,Canada,2016A000011124,"Total, with employees","Machine shops, turned product, and screw, nut and bolt manufacturing [3327]",Number,223,units ,0,v1038256750
+2018-07,Canada,2016A000011124,"Total, with employees","Coating, engraving, cold and heat treating and allied activities [3328]",Number,223,units ,0,v1038256751
+2018-07,Canada,2016A000011124,"Total, with employees",Other fabricated metal product manufacturing [3329],Number,223,units ,0,v1038256752
+2018-07,Canada,2016A000011124,"Total, with employees","Agricultural, construction and mining machinery manufacturing [3331]",Number,223,units ,0,v1038256753
+2018-07,Canada,2016A000011124,"Total, with employees",Industrial machinery manufacturing [3332],Number,223,units ,0,v1038256754
+2018-07,Canada,2016A000011124,"Total, with employees",Commercial and service industry machinery manufacturing [3333],Number,223,units ,0,v1038256755
+2018-07,Canada,2016A000011124,"Total, with employees","Ventilation, heating, air-conditioning and commercial refrigeration equipment manufacturing [3334]",Number,223,units ,0,v1038256756
+2018-07,Canada,2016A000011124,"Total, with employees",Metalworking machinery manufacturing [3335],Number,223,units ,0,v1038256757
+2018-07,Canada,2016A000011124,"Total, with employees","Engine, turbine and power transmission equipment manufacturing [3336]",Number,223,units ,0,v1038256758
+2018-07,Canada,2016A000011124,"Total, with employees",Other general-purpose machinery manufacturing [3339],Number,223,units ,0,v1038256759
+2018-07,Canada,2016A000011124,"Total, with employees",Computer and peripheral equipment manufacturing [3341],Number,223,units ,0,v1038256760
+2018-07,Canada,2016A000011124,"Total, with employees",Communications equipment manufacturing [3342],Number,223,units ,0,v1038256761
+2018-07,Canada,2016A000011124,"Total, with employees",Audio and video equipment manufacturing [3343],Number,223,units ,0,v1038256762
+2018-07,Canada,2016A000011124,"Total, with employees",Semiconductor and other electronic component manufacturing [3344],Number,223,units ,0,v1038256763
+2018-07,Canada,2016A000011124,"Total, with employees","Navigational, measuring, medical and control instruments manufacturing [3345]",Number,223,units ,0,v1038256764
+2018-07,Canada,2016A000011124,"Total, with employees",Manufacturing and reproducing magnetic and optical media [3346],Number,223,units ,0,v1038256765
+2018-07,Canada,2016A000011124,"Total, with employees",Electric lighting equipment manufacturing [3351],Number,223,units ,0,v1038256766
+2018-07,Canada,2016A000011124,"Total, with employees",Household appliance manufacturing [3352],Number,223,units ,0,v1038256767
+2018-07,Canada,2016A000011124,"Total, with employees",Electrical equipment manufacturing [3353],Number,223,units ,0,v1038256768
+2018-07,Canada,2016A000011124,"Total, with employees",Other electrical equipment and component manufacturing [3359],Number,223,units ,0,v1038256769
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle manufacturing [3361],Number,223,units ,0,v1038256770
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle body and trailer manufacturing [3362],Number,223,units ,0,v1038256771
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle parts manufacturing [3363],Number,223,units ,0,v1038256772
+2018-07,Canada,2016A000011124,"Total, with employees",Aerospace product and parts manufacturing [3364],Number,223,units ,0,v1038256773
+2018-07,Canada,2016A000011124,"Total, with employees",Railroad rolling stock manufacturing [3365],Number,223,units ,0,v1038256774
+2018-07,Canada,2016A000011124,"Total, with employees",Ship and boat building [3366],Number,223,units ,0,v1038256775
+2018-07,Canada,2016A000011124,"Total, with employees",Other transportation equipment manufacturing [3369],Number,223,units ,0,v1038256776
+2018-07,Canada,2016A000011124,"Total, with employees",Household and institutional furniture and kitchen cabinet manufacturing [3371],Number,223,units ,0,v1038256777
+2018-07,Canada,2016A000011124,"Total, with employees",Office furniture (including fixtures) manufacturing [3372],Number,223,units ,0,v1038256778
+2018-07,Canada,2016A000011124,"Total, with employees",Other furniture-related product manufacturing [3379],Number,223,units ,0,v1038256779
+2018-07,Canada,2016A000011124,"Total, with employees",Medical equipment and supplies manufacturing [3391],Number,223,units ,0,v1038256780
+2018-07,Canada,2016A000011124,"Total, with employees",Other miscellaneous manufacturing [3399],Number,223,units ,0,v1038256781
+2018-07,Canada,2016A000011124,"Total, with employees",Farm product merchant wholesalers [4111],Number,223,units ,0,v1038256782
+2018-07,Canada,2016A000011124,"Total, with employees",Petroleum and petroleum products merchant wholesalers [4121],Number,223,units ,0,v1038256783
+2018-07,Canada,2016A000011124,"Total, with employees",Food merchant wholesalers [4131],Number,223,units ,0,v1038256784
+2018-07,Canada,2016A000011124,"Total, with employees",Beverage merchant wholesalers [4132],Number,223,units ,0,v1038256785
+2018-07,Canada,2016A000011124,"Total, with employees",Cigarette and tobacco product merchant wholesalers [4133],Number,223,units ,0,v1038256786
+2018-07,Canada,2016A000011124,"Total, with employees","Textile, clothing and footwear merchant wholesalers [4141]",Number,223,units ,0,v1038256788
+2018-07,Canada,2016A000011124,"Total, with employees",Home entertainment equipment and household appliance merchant wholesalers [4142],Number,223,units ,0,v1038256789
+2018-07,Canada,2016A000011124,"Total, with employees",Home furnishings merchant wholesalers [4143],Number,223,units ,0,v1038256790
+2018-07,Canada,2016A000011124,"Total, with employees",Personal goods merchant wholesalers [4144],Number,223,units ,0,v1038256791
+2018-07,Canada,2016A000011124,"Total, with employees","Pharmaceuticals, toiletries, cosmetics and sundries merchant wholesalers [4145]",Number,223,units ,0,v1038256792
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle merchant wholesalers [4151],Number,223,units ,0,v1038256793
+2018-07,Canada,2016A000011124,"Total, with employees",New motor vehicle parts and accessories merchant wholesalers [4152],Number,223,units ,0,v1038256794
+2018-07,Canada,2016A000011124,"Total, with employees",Used motor vehicle parts and accessories merchant wholesalers [4153],Number,223,units ,0,v1038256795
+2018-07,Canada,2016A000011124,"Total, with employees","Electrical, plumbing, heating and air-conditioning equipment and supplies merchant wholesalers [4161]",Number,223,units ,0,v1038256796
+2018-07,Canada,2016A000011124,"Total, with employees",Metal service centres [4162],Number,223,units ,0,v1038256797
+2018-07,Canada,2016A000011124,"Total, with employees","Lumber, millwork, hardware and other building supplies merchant wholesalers [4163]",Number,223,units ,0,v1038256798
+2018-07,Canada,2016A000011124,"Total, with employees","Farm, lawn and garden machinery and equipment merchant wholesalers [4171]",Number,223,units ,0,v1038256799
+2018-07,Canada,2016A000011124,"Total, with employees","Construction, forestry, mining, and industrial machinery, equipment and supplies merchant wholesalers [4172]",Number,223,units ,0,v1038256800
+2018-07,Canada,2016A000011124,"Total, with employees",Computer and communications equipment and supplies merchant wholesalers [4173],Number,223,units ,0,v1038256801
+2018-07,Canada,2016A000011124,"Total, with employees","Other machinery, equipment and supplies merchant wholesalers [4179]",Number,223,units ,0,v1038256802
+2018-07,Canada,2016A000011124,"Total, with employees",Recyclable material merchant wholesalers [4181],Number,223,units ,0,v1038256803
+2018-07,Canada,2016A000011124,"Total, with employees","Paper, paper product and disposable plastic product merchant wholesalers [4182]",Number,223,units ,0,v1038256804
+2018-07,Canada,2016A000011124,"Total, with employees",Agricultural supplies merchant wholesalers [4183],Number,223,units ,0,v1038256805
+2018-07,Canada,2016A000011124,"Total, with employees",Chemical (except agricultural) and allied product merchant wholesalers [4184],Number,223,units ,0,v1038256806
+2018-07,Canada,2016A000011124,"Total, with employees",Other miscellaneous merchant wholesalers [4189],Number,223,units ,0,v1038256807
+2018-07,Canada,2016A000011124,"Total, with employees","Business-to-business electronic markets, and agents and brokers [4191]",Number,223,units ,0,v1038256808
+2018-07,Canada,2016A000011124,"Total, with employees",Automobile dealers [4411],Number,223,units ,0,v1038256809
+2018-07,Canada,2016A000011124,"Total, with employees",Other motor vehicle dealers [4412],Number,223,units ,0,v1038256810
+2018-07,Canada,2016A000011124,"Total, with employees","Automotive parts, accessories and tire stores [4413]",Number,223,units ,0,v1038256811
+2018-07,Canada,2016A000011124,"Total, with employees",Furniture stores [4421],Number,223,units ,0,v1038256812
+2018-07,Canada,2016A000011124,"Total, with employees",Home furnishings stores [4422],Number,223,units ,0,v1038256813
+2018-07,Canada,2016A000011124,"Total, with employees",Electronics and appliance stores [4431],Number,223,units ,0,v1038256814
+2018-07,Canada,2016A000011124,"Total, with employees",Building material and supplies dealers [4441],Number,223,units ,0,v1038256815
+2018-07,Canada,2016A000011124,"Total, with employees",Lawn and garden equipment and supplies stores [4442],Number,223,units ,0,v1038256816
+2018-07,Canada,2016A000011124,"Total, with employees",Grocery stores [4451],Number,223,units ,0,v1038256817
+2018-07,Canada,2016A000011124,"Total, with employees",Specialty food stores [4452],Number,223,units ,0,v1038256818
+2018-07,Canada,2016A000011124,"Total, with employees","Beer, wine and liquor stores [4453]",Number,223,units ,0,v1038256819
+2018-07,Canada,2016A000011124,"Total, with employees",Health and personal care stores [4461],Number,223,units ,0,v1038256820
+2018-07,Canada,2016A000011124,"Total, with employees",Gasoline stations [4471],Number,223,units ,0,v1038256821
+2018-07,Canada,2016A000011124,"Total, with employees",Clothing stores [4481],Number,223,units ,0,v1038256822
+2018-07,Canada,2016A000011124,"Total, with employees",Shoe stores [4482],Number,223,units ,0,v1038256823
+2018-07,Canada,2016A000011124,"Total, with employees","Jewellery, luggage and leather goods stores [4483]",Number,223,units ,0,v1038256824
+2018-07,Canada,2016A000011124,"Total, with employees","Sporting goods, hobby and musical instrument stores [4511]",Number,223,units ,0,v1038256825
+2018-07,Canada,2016A000011124,"Total, with employees",Book stores and news dealers [4513],Number,223,units ,0,v1038256826
+2018-07,Canada,2016A000011124,"Total, with employees",Department stores [4521],Number,223,units ,0,v1038256827
+2018-07,Canada,2016A000011124,"Total, with employees",Other general merchandise stores [4529],Number,223,units ,0,v1038256828
+2018-07,Canada,2016A000011124,"Total, with employees",Florists [4531],Number,223,units ,0,v1038256829
+2018-07,Canada,2016A000011124,"Total, with employees","Office supplies, stationery and gift stores [4532]",Number,223,units ,0,v1038256830
+2018-07,Canada,2016A000011124,"Total, with employees",Used merchandise stores [4533],Number,223,units ,0,v1038256831
+2018-07,Canada,2016A000011124,"Total, with employees",Other miscellaneous store retailers [4539],Number,223,units ,0,v1038256832
+2018-07,Canada,2016A000011124,"Total, with employees",Electronic shopping and mail-order houses [4541],Number,223,units ,0,v1038256833
+2018-07,Canada,2016A000011124,"Total, with employees",Vending machine operators [4542],Number,223,units ,0,v1038256834
+2018-07,Canada,2016A000011124,"Total, with employees",Direct selling establishments [4543],Number,223,units ,0,v1038256835
+2018-07,Canada,2016A000011124,"Total, with employees",Scheduled air transportation [4811],Number,223,units ,0,v1038256836
+2018-07,Canada,2016A000011124,"Total, with employees",Non-scheduled air transportation [4812],Number,223,units ,0,v1038256837
+2018-07,Canada,2016A000011124,"Total, with employees",Rail transportation [4821],Number,223,units ,0,v1038256838
+2018-07,Canada,2016A000011124,"Total, with employees","Deep sea, coastal and Great Lakes water transportation [4831]",Number,223,units ,0,v1038256839
+2018-07,Canada,2016A000011124,"Total, with employees",Inland water transportation [4832],Number,223,units ,0,v1038256840
+2018-07,Canada,2016A000011124,"Total, with employees",General freight trucking [4841],Number,223,units ,0,v1038256841
+2018-07,Canada,2016A000011124,"Total, with employees",Specialized freight trucking [4842],Number,223,units ,0,v1038256842
+2018-07,Canada,2016A000011124,"Total, with employees",Urban transit systems [4851],Number,223,units ,0,v1038256843
+2018-07,Canada,2016A000011124,"Total, with employees",Interurban and rural bus transportation [4852],Number,223,units ,0,v1038256844
+2018-07,Canada,2016A000011124,"Total, with employees",Taxi and limousine service [4853],Number,223,units ,0,v1038256845
+2018-07,Canada,2016A000011124,"Total, with employees",School and employee bus transportation [4854],Number,223,units ,0,v1038256846
+2018-07,Canada,2016A000011124,"Total, with employees",Charter bus industry [4855],Number,223,units ,0,v1038256847
+2018-07,Canada,2016A000011124,"Total, with employees",Other transit and ground passenger transportation [4859],Number,223,units ,0,v1038256848
+2018-07,Canada,2016A000011124,"Total, with employees",Pipeline transportation of crude oil [4861],Number,223,units ,0,v1038256849
+2018-07,Canada,2016A000011124,"Total, with employees",Pipeline transportation of natural gas [4862],Number,223,units ,0,v1038256850
+2018-07,Canada,2016A000011124,"Total, with employees",Other pipeline transportation [4869],Number,223,units ,0,v1038256851
+2018-07,Canada,2016A000011124,"Total, with employees","Scenic and sightseeing transportation, land [4871]",Number,223,units ,0,v1038256852
+2018-07,Canada,2016A000011124,"Total, with employees","Scenic and sightseeing transportation, water [4872]",Number,223,units ,0,v1038256853
+2018-07,Canada,2016A000011124,"Total, with employees","Scenic and sightseeing transportation, other [4879]",Number,223,units ,0,v1038256854
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for air transportation [4881],Number,223,units ,0,v1038256855
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for rail transportation [4882],Number,223,units ,0,v1038256856
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for water transportation [4883],Number,223,units ,0,v1038256857
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for road transportation [4884],Number,223,units ,0,v1038256858
+2018-07,Canada,2016A000011124,"Total, with employees",Freight transportation arrangement [4885],Number,223,units ,0,v1038256859
+2018-07,Canada,2016A000011124,"Total, with employees",Other support activities for transportation [4889],Number,223,units ,0,v1038256860
+2018-07,Canada,2016A000011124,"Total, with employees",Postal service [4911],Number,223,units ,0,v1038256861
+2018-07,Canada,2016A000011124,"Total, with employees",Couriers [4921],Number,223,units ,0,v1038256862
+2018-07,Canada,2016A000011124,"Total, with employees",Local messengers and local delivery [4922],Number,223,units ,0,v1038256863
+2018-07,Canada,2016A000011124,"Total, with employees",Warehousing and storage [4931],Number,223,units ,0,v1038256864
+2018-07,Canada,2016A000011124,"Total, with employees","Newspaper, periodical, book and directory publishers [5111]",Number,223,units ,0,v1038256865
+2018-07,Canada,2016A000011124,"Total, with employees",Software publishers [5112],Number,223,units ,0,v1038256866
+2018-07,Canada,2016A000011124,"Total, with employees",Motion picture and video industries [5121],Number,223,units ,0,v1038256867
+2018-07,Canada,2016A000011124,"Total, with employees",Sound recording industries [5122],Number,223,units ,0,v1038256868
+2018-07,Canada,2016A000011124,"Total, with employees",Radio and television broadcasting [5151],Number,223,units ,0,v1038256869
+2018-07,Canada,2016A000011124,"Total, with employees",Pay and specialty television [5152],Number,223,units ,0,v1038256870
+2018-07,Canada,2016A000011124,"Total, with employees",Wired and wireless telecommunications carriers(except satellite) [5173],Number,223,units ,0,v1038256871
+2018-07,Canada,2016A000011124,"Total, with employees",Satellite telecommunications [5174],Number,223,units ,0,v1038256872
+2018-07,Canada,2016A000011124,"Total, with employees",Other telecommunications [5179],Number,223,units ,0,v1038256873
+2018-07,Canada,2016A000011124,"Total, with employees","Data processing, hosting, and related services [5182]",Number,223,units ,0,v1038256874
+2018-07,Canada,2016A000011124,"Total, with employees",Other information services [5191],Number,223,units ,0,v1038256875
+2018-07,Canada,2016A000011124,"Total, with employees",Monetary authorities - central bank [5211],Number,223,units ,0,v1038256876
+2018-07,Canada,2016A000011124,"Total, with employees",Depository credit intermediation [5221],Number,223,units ,0,v1038256877
+2018-07,Canada,2016A000011124,"Total, with employees",Non-depository credit intermediation [5222],Number,223,units ,0,v1038256878
+2018-07,Canada,2016A000011124,"Total, with employees",Activities related to credit intermediation [5223],Number,223,units ,0,v1038256879
+2018-07,Canada,2016A000011124,"Total, with employees",Securities and commodity contracts intermediation and brokerage [5231],Number,223,units ,0,v1038256880
+2018-07,Canada,2016A000011124,"Total, with employees",Securities and commodity exchanges [5232],Number,223,units ,0,v1038256881
+2018-07,Canada,2016A000011124,"Total, with employees",Other financial investment activities [5239],Number,223,units ,0,v1038256882
+2018-07,Canada,2016A000011124,"Total, with employees",Insurance carriers [5241],Number,223,units ,0,v1038256883
+2018-07,Canada,2016A000011124,"Total, with employees","Agencies, brokerages and other insurance related activities [5242]",Number,223,units ,0,v1038256884
+2018-07,Canada,2016A000011124,"Total, with employees",Pension funds [5261],Number,223,units ,0,v1038256885
+2018-07,Canada,2016A000011124,"Total, with employees",Other funds and financial vehicles [5269],Number,223,units ,0,v1038256886
+2018-07,Canada,2016A000011124,"Total, with employees",Lessors of real estate [5311],Number,223,units ,0,v1038256887
+2018-07,Canada,2016A000011124,"Total, with employees",Offices of real estate agents and brokers [5312],Number,223,units ,0,v1038256888
+2018-07,Canada,2016A000011124,"Total, with employees",Activities related to real estate [5313],Number,223,units ,0,v1038256889
+2018-07,Canada,2016A000011124,"Total, with employees",Automotive equipment rental and leasing [5321],Number,223,units ,0,v1038256890
+2018-07,Canada,2016A000011124,"Total, with employees",Consumer goods rental [5322],Number,223,units ,0,v1038256891
+2018-07,Canada,2016A000011124,"Total, with employees",General rental centres [5323],Number,223,units ,0,v1038256892
+2018-07,Canada,2016A000011124,"Total, with employees",Commercial and industrial machinery and equipment rental and leasing [5324],Number,223,units ,0,v1038256893
+2018-07,Canada,2016A000011124,"Total, with employees",Lessors of non-financial intangible assets (except copyrighted works) [5331],Number,223,units ,0,v1038256894
+2018-07,Canada,2016A000011124,"Total, with employees",Legal services [5411],Number,223,units ,0,v1038256895
+2018-07,Canada,2016A000011124,"Total, with employees","Accounting, tax preparation, bookkeeping and payroll services [5412]",Number,223,units ,0,v1038256896
+2018-07,Canada,2016A000011124,"Total, with employees","Architectural, engineering and related services [5413]",Number,223,units ,0,v1038256897
+2018-07,Canada,2016A000011124,"Total, with employees",Specialized design services [5414],Number,223,units ,0,v1038256898
+2018-07,Canada,2016A000011124,"Total, with employees",Computer systems design and related services [5415],Number,223,units ,0,v1038256899
+2018-07,Canada,2016A000011124,"Total, with employees","Management, scientific and technical consulting services [5416]",Number,223,units ,0,v1038256900
+2018-07,Canada,2016A000011124,"Total, with employees",Scientific research and development services [5417],Number,223,units ,0,v1038256901
+2018-07,Canada,2016A000011124,"Total, with employees","Advertising, public relations, and related services [5418]",Number,223,units ,0,v1038256902
+2018-07,Canada,2016A000011124,"Total, with employees","Other professional, scientific and technical services [5419]",Number,223,units ,0,v1038256903
+2018-07,Canada,2016A000011124,"Total, with employees",Management of companies and enterprises [5511],Number,223,units ,0,v1038256904
+2018-07,Canada,2016A000011124,"Total, with employees",Office administrative services [5611],Number,223,units ,0,v1038256905
+2018-07,Canada,2016A000011124,"Total, with employees",Facilities support services [5612],Number,223,units ,0,v1038256906
+2018-07,Canada,2016A000011124,"Total, with employees",Employment services [5613],Number,223,units ,0,v1038256907
+2018-07,Canada,2016A000011124,"Total, with employees",Business support services [5614],Number,223,units ,0,v1038256908
+2018-07,Canada,2016A000011124,"Total, with employees",Travel arrangement and reservation services [5615],Number,223,units ,0,v1038256909
+2018-07,Canada,2016A000011124,"Total, with employees",Investigation and security services [5616],Number,223,units ,0,v1038256910
+2018-07,Canada,2016A000011124,"Total, with employees",Services to buildings and dwellings [5617],Number,223,units ,0,v1038256911
+2018-07,Canada,2016A000011124,"Total, with employees",Other support services [5619],Number,223,units ,0,v1038256912
+2018-07,Canada,2016A000011124,"Total, with employees",Waste collection [5621],Number,223,units ,0,v1038256913
+2018-07,Canada,2016A000011124,"Total, with employees",Waste treatment and disposal [5622],Number,223,units ,0,v1038256914
+2018-07,Canada,2016A000011124,"Total, with employees",Remediation and other waste management services [5629],Number,223,units ,0,v1038256915
+2018-07,Canada,2016A000011124,"Total, with employees",Elementary and secondary schools [6111],Number,223,units ,0,v1038256916
+2018-07,Canada,2016A000011124,"Total, with employees",Community colleges and C.E.G.E.P.s [6112],Number,223,units ,0,v1038256917
+2018-07,Canada,2016A000011124,"Total, with employees",Universities [6113],Number,223,units ,0,v1038256918
+2018-07,Canada,2016A000011124,"Total, with employees",Business schools and computer and management training [6114],Number,223,units ,0,v1038256919
+2018-07,Canada,2016A000011124,"Total, with employees",Technical and trade schools [6115],Number,223,units ,0,v1038256920
+2018-07,Canada,2016A000011124,"Total, with employees",Other schools and instruction [6116],Number,223,units ,0,v1038256921
+2018-07,Canada,2016A000011124,"Total, with employees",Educational support services [6117],Number,223,units ,0,v1038256922
+2018-07,Canada,2016A000011124,"Total, with employees",Offices of physicians [6211],Number,223,units ,0,v1038256923
+2018-07,Canada,2016A000011124,"Total, with employees",Offices of dentists [6212],Number,223,units ,0,v1038256924
+2018-07,Canada,2016A000011124,"Total, with employees",Offices of other health practitioners [6213],Number,223,units ,0,v1038256925
+2018-07,Canada,2016A000011124,"Total, with employees",Out-patient care centres [6214],Number,223,units ,0,v1038256926
+2018-07,Canada,2016A000011124,"Total, with employees",Medical and diagnostic laboratories [6215],Number,223,units ,0,v1038256927
+2018-07,Canada,2016A000011124,"Total, with employees",Home health care services [6216],Number,223,units ,0,v1038256928
+2018-07,Canada,2016A000011124,"Total, with employees",Other ambulatory health care services [6219],Number,223,units ,0,v1038256929
+2018-07,Canada,2016A000011124,"Total, with employees",General medical and surgical hospitals [6221],Number,223,units ,0,v1038256930
+2018-07,Canada,2016A000011124,"Total, with employees",Psychiatric and substance abuse hospitals [6222],Number,223,units ,0,v1038256931
+2018-07,Canada,2016A000011124,"Total, with employees",Specialty (except psychiatric and substance abuse) hospitals [6223],Number,223,units ,0,v1038256932
+2018-07,Canada,2016A000011124,"Total, with employees",Nursing care facilities [6231],Number,223,units ,0,v1038256933
+2018-07,Canada,2016A000011124,"Total, with employees","Residential developmental handicap, mental health and substance abuse facilities [6232]",Number,223,units ,0,v1038256934
+2018-07,Canada,2016A000011124,"Total, with employees",Community care facilities for the elderly [6233],Number,223,units ,0,v1038256935
+2018-07,Canada,2016A000011124,"Total, with employees",Other residential care facilities [6239],Number,223,units ,0,v1038256936
+2018-07,Canada,2016A000011124,"Total, with employees",Individual and family services [6241],Number,223,units ,0,v1038256937
+2018-07,Canada,2016A000011124,"Total, with employees","Community food and housing, and emergency and other relief services [6242]",Number,223,units ,0,v1038256938
+2018-07,Canada,2016A000011124,"Total, with employees",Vocational rehabilitation services [6243],Number,223,units ,0,v1038256939
+2018-07,Canada,2016A000011124,"Total, with employees",Child day-care services [6244],Number,223,units ,0,v1038256940
+2018-07,Canada,2016A000011124,"Total, with employees",Performing arts companies [7111],Number,223,units ,0,v1038256941
+2018-07,Canada,2016A000011124,"Total, with employees",Spectator sports [7112],Number,223,units ,0,v1038256942
+2018-07,Canada,2016A000011124,"Total, with employees","Promoters (presenters) of performing arts, sports and similar events [7113]",Number,223,units ,0,v1038256943
+2018-07,Canada,2016A000011124,"Total, with employees","Agents and managers for artists, athletes, entertainers and other public figures [7114]",Number,223,units ,0,v1038256944
+2018-07,Canada,2016A000011124,"Total, with employees","Independent artists, writers and performers [7115]",Number,223,units ,0,v1038256945
+2018-07,Canada,2016A000011124,"Total, with employees",Heritage institutions [7121],Number,223,units ,0,v1038256946
+2018-07,Canada,2016A000011124,"Total, with employees",Amusement parks and arcades [7131],Number,223,units ,0,v1038256947
+2018-07,Canada,2016A000011124,"Total, with employees",Gambling industries [7132],Number,223,units ,0,v1038256948
+2018-07,Canada,2016A000011124,"Total, with employees",Other amusement and recreation industries [7139],Number,223,units ,0,v1038256949
+2018-07,Canada,2016A000011124,"Total, with employees",Traveller accommodation [7211],Number,223,units ,0,v1038256950
+2018-07,Canada,2016A000011124,"Total, with employees",Recreational vehicle (RV) parks and recreational camps [7212],Number,223,units ,0,v1038256951
+2018-07,Canada,2016A000011124,"Total, with employees",Rooming and boarding houses [7213],Number,223,units ,0,v1038256952
+2018-07,Canada,2016A000011124,"Total, with employees",Special food services [7223],Number,223,units ,0,v1038256953
+2018-07,Canada,2016A000011124,"Total, with employees",Drinking places (alcoholic beverages) [7224],Number,223,units ,0,v1038256954
+2018-07,Canada,2016A000011124,"Total, with employees",Full-service restaurants and limited-service eating places [7225],Number,223,units ,0,v1038256955
+2018-07,Canada,2016A000011124,"Total, with employees",Automotive repair and maintenance [8111],Number,223,units ,0,v1038256956
+2018-07,Canada,2016A000011124,"Total, with employees",Electronic and precision equipment repair and maintenance [8112],Number,223,units ,0,v1038256957
+2018-07,Canada,2016A000011124,"Total, with employees",Commercial and industrial machinery and equipment (except automotive and electronic) repair and maintenance [8113],Number,223,units ,0,v1038256958
+2018-07,Canada,2016A000011124,"Total, with employees",Personal and household goods repair and maintenance [8114],Number,223,units ,0,v1038256959
+2018-07,Canada,2016A000011124,"Total, with employees",Personal care services [8121],Number,223,units ,0,v1038256960
+2018-07,Canada,2016A000011124,"Total, with employees",Funeral services [8122],Number,223,units ,0,v1038256961
+2018-07,Canada,2016A000011124,"Total, with employees",Dry cleaning and laundry services [8123],Number,223,units ,0,v1038256962
+2018-07,Canada,2016A000011124,"Total, with employees",Other personal services [8129],Number,223,units ,0,v1038256963
+2018-07,Canada,2016A000011124,"Total, with employees",Religious organizations [8131],Number,223,units ,0,v1038256964
+2018-07,Canada,2016A000011124,"Total, with employees",Grant-making and giving services [8132],Number,223,units ,0,v1038256965
+2018-07,Canada,2016A000011124,"Total, with employees",Social advocacy organizations [8133],Number,223,units ,0,v1038256966
+2018-07,Canada,2016A000011124,"Total, with employees",Civic and social organizations [8134],Number,223,units ,0,v1038256967
+2018-07,Canada,2016A000011124,"Total, with employees","Business, professional, labour and other membership organizations [8139]",Number,223,units ,0,v1038256968
+2018-07,Canada,2016A000011124,"Total, with employees",Private households [8141],Number,223,units ,0,v1038256969
+2018-07,Canada,2016A000011124,"Total, with employees",Defence services [9111],Number,223,units ,0,v1038256970
+2018-07,Canada,2016A000011124,"Total, with employees",Federal protective services [9112],Number,223,units ,0,v1038256971
+2018-07,Canada,2016A000011124,"Total, with employees","Federal labour, employment and immigration services [9113]",Number,223,units ,0,v1038256972
+2018-07,Canada,2016A000011124,"Total, with employees",Foreign affairs and international assistance [9114],Number,223,units ,0,v1038256973
+2018-07,Canada,2016A000011124,"Total, with employees",Other federal government public administration [9119],Number,223,units ,0,v1038256974
+2018-07,Canada,2016A000011124,"Total, with employees",Provincial protective services [9121],Number,223,units ,0,v1038256975
+2018-07,Canada,2016A000011124,"Total, with employees",Provincial labour and employment services [9122],Number,223,units ,0,v1038256976
+2018-07,Canada,2016A000011124,"Total, with employees",Other provincial and territorial public administration [9129],Number,223,units ,0,v1038256977
+2018-07,Canada,2016A000011124,"Total, with employees",Municipal protective services [9131],Number,223,units ,0,v1038256978
+2018-07,Canada,2016A000011124,"Total, with employees","Other local, municipal and regional public administration [9139]",Number,223,units ,0,v1038256979
+2018-07,Canada,2016A000011124,"Total, with employees",Aboriginal public administration [9141],Number,223,units ,0,v1038256980
+2018-07,Canada,2016A000011124,"Total, with employees",International and other extra-territorial public administration [9191],Number,223,units ,0,v1038256981
+2018-07,Canada,2016A000011124,"Total, with employees",Soybean farming [111110],Number,223,units ,0,v1038256982
+2018-07,Canada,2016A000011124,"Total, with employees",Oilseed (except soybean) farming [111120],Number,223,units ,0,v1038256983
+2018-07,Canada,2016A000011124,"Total, with employees",Dry pea and bean farming [111130],Number,223,units ,0,v1038256984
+2018-07,Canada,2016A000011124,"Total, with employees",Wheat farming [111140],Number,223,units ,0,v1038256985
+2018-07,Canada,2016A000011124,"Total, with employees",Corn farming [111150],Number,223,units ,0,v1038256986
+2018-07,Canada,2016A000011124,"Total, with employees",Rice farming [111160],Number,223,units ,0,v1038256987
+2018-07,Canada,2016A000011124,"Total, with employees",Other grain farming [111190],Number,223,units ,0,v1038256988
+2018-07,Canada,2016A000011124,"Total, with employees",Potato farming [111211],Number,223,units ,0,v1038256989
+2018-07,Canada,2016A000011124,"Total, with employees",Other vegetable (except potato) and melon farming [111219],Number,223,units ,0,v1038256990
+2018-07,Canada,2016A000011124,"Total, with employees",Citrus (except orange) groves [111320],Number,223,units ,0,v1038256992
+2018-07,Canada,2016A000011124,"Total, with employees",Non-citrus fruit and tree nut farming [111330],Number,223,units ,0,v1038256993
+2018-07,Canada,2016A000011124,"Total, with employees",Mushroom production [111411],Number,223,units ,0,v1038256994
+2018-07,Canada,2016A000011124,"Total, with employees",Cannabis grown under cover [111412],Number,223,units ,0,v1038256995
+2018-07,Canada,2016A000011124,"Total, with employees",Other food crops grown under cover [111419],Number,223,units ,0,v1038256996
+2018-07,Canada,2016A000011124,"Total, with employees",Nursery and tree production [111421],Number,223,units ,0,v1038256997
+2018-07,Canada,2016A000011124,"Total, with employees",Floriculture production [111422],Number,223,units ,0,v1038256998
+2018-07,Canada,2016A000011124,"Total, with employees",Tobacco farming [111910],Number,223,units ,0,v1038256999
+2018-07,Canada,2016A000011124,"Total, with employees",Cotton farming [111920],Number,223,units ,0,v1038257000
+2018-07,Canada,2016A000011124,"Total, with employees",Hay farming [111940],Number,223,units ,0,v1038257002
+2018-07,Canada,2016A000011124,"Total, with employees",Fruit and vegetable combination farming [111993],Number,223,units ,0,v1038257003
+2018-07,Canada,2016A000011124,"Total, with employees",Maple syrup and products production [111994],Number,223,units ,0,v1038257004
+2018-07,Canada,2016A000011124,"Total, with employees",All other miscellaneous crop farming [111999],Number,223,units ,0,v1038257006
+2018-07,Canada,2016A000011124,"Total, with employees","Beef cattle ranching and farming, including feedlots [112110]",Number,223,units ,0,v1038257007
+2018-07,Canada,2016A000011124,"Total, with employees",Dairy cattle and milk production [112120],Number,223,units ,0,v1038257008
+2018-07,Canada,2016A000011124,"Total, with employees",Hog and pig farming [112210],Number,223,units ,0,v1038257009
+2018-07,Canada,2016A000011124,"Total, with employees",Chicken egg production [112310],Number,223,units ,0,v1038257010
+2018-07,Canada,2016A000011124,"Total, with employees",Broiler and other meat-type chicken production [112320],Number,223,units ,0,v1038257011
+2018-07,Canada,2016A000011124,"Total, with employees",Turkey production [112330],Number,223,units ,0,v1038257012
+2018-07,Canada,2016A000011124,"Total, with employees",Poultry hatcheries [112340],Number,223,units ,0,v1038257013
+2018-07,Canada,2016A000011124,"Total, with employees",Combination poultry and egg production [112391],Number,223,units ,0,v1038257014
+2018-07,Canada,2016A000011124,"Total, with employees",All other poultry production [112399],Number,223,units ,0,v1038257015
+2018-07,Canada,2016A000011124,"Total, with employees",Sheep farming [112410],Number,223,units ,0,v1038257016
+2018-07,Canada,2016A000011124,"Total, with employees",Goat farming [112420],Number,223,units ,0,v1038257017
+2018-07,Canada,2016A000011124,"Total, with employees",Aquaculture [112510],Number,223,units ,0,v1038257018
+2018-07,Canada,2016A000011124,"Total, with employees",Apiculture [112910],Number,223,units ,0,v1038257019
+2018-07,Canada,2016A000011124,"Total, with employees",Horse and other equine production [112920],Number,223,units ,0,v1038257020
+2018-07,Canada,2016A000011124,"Total, with employees",Fur-bearing animal and rabbit production [112930],Number,223,units ,0,v1038257021
+2018-07,Canada,2016A000011124,"Total, with employees",Animal combination farming [112991],Number,223,units ,0,v1038257022
+2018-07,Canada,2016A000011124,"Total, with employees",All other miscellaneous animal production [112999],Number,223,units ,0,v1038257023
+2018-07,Canada,2016A000011124,"Total, with employees",Timber tract operations [113110],Number,223,units ,0,v1038257024
+2018-07,Canada,2016A000011124,"Total, with employees",Forest nurseries and gathering of forest products [113210],Number,223,units ,0,v1038257025
+2018-07,Canada,2016A000011124,"Total, with employees",Logging (except contract) [113311],Number,223,units ,0,v1038257026
+2018-07,Canada,2016A000011124,"Total, with employees",Contract logging [113312],Number,223,units ,0,v1038257027
+2018-07,Canada,2016A000011124,"Total, with employees",Salt water fishing [114113],Number,223,units ,0,v1038257028
+2018-07,Canada,2016A000011124,"Total, with employees",Freshwater fishing [114114],Number,223,units ,0,v1038257029
+2018-07,Canada,2016A000011124,"Total, with employees",Hunting and trapping [114210],Number,223,units ,0,v1038257030
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for crop production [115110],Number,223,units ,0,v1038257031
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for animal production [115210],Number,223,units ,0,v1038257032
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for forestry [115310],Number,223,units ,0,v1038257033
+2018-07,Canada,2016A000011124,"Total, with employees",Oil and gas extraction (except oil sands) [211110],Number,223,units ,0,v1038257034
+2018-07,Canada,2016A000011124,"Total, with employees",In-situ oil sands extraction [211141],Number,223,units ,0,v1038257035
+2018-07,Canada,2016A000011124,"Total, with employees",Mined oil sands extraction [211142],Number,223,units ,0,v1038257036
+2018-07,Canada,2016A000011124,"Total, with employees",Bituminous coal mining [212114],Number,223,units ,0,v1038257037
+2018-07,Canada,2016A000011124,"Total, with employees",Subbituminous coal mining [212115],Number,223,units ,0,v1038257038
+2018-07,Canada,2016A000011124,"Total, with employees",Lignite coal mining [212116],Number,223,units ,0,v1038257039
+2018-07,Canada,2016A000011124,"Total, with employees",Iron ore mining [212210],Number,223,units ,0,v1038257040
+2018-07,Canada,2016A000011124,"Total, with employees",Gold and silver ore mining [212220],Number,223,units ,0,v1038257041
+2018-07,Canada,2016A000011124,"Total, with employees",Lead-zinc ore mining [212231],Number,223,units ,0,v1038257042
+2018-07,Canada,2016A000011124,"Total, with employees",Nickel-copper ore mining [212232],Number,223,units ,0,v1038257043
+2018-07,Canada,2016A000011124,"Total, with employees",Copper-zinc ore mining [212233],Number,223,units ,0,v1038257044
+2018-07,Canada,2016A000011124,"Total, with employees",Uranium ore mining [212291],Number,223,units ,0,v1038257045
+2018-07,Canada,2016A000011124,"Total, with employees",All other metal ore mining [212299],Number,223,units ,0,v1038257046
+2018-07,Canada,2016A000011124,"Total, with employees",Granite mining and quarrying [212314],Number,223,units ,0,v1038257047
+2018-07,Canada,2016A000011124,"Total, with employees",Limestone mining and quarrying [212315],Number,223,units ,0,v1038257048
+2018-07,Canada,2016A000011124,"Total, with employees",Marble mining and quarrying [212316],Number,223,units ,0,v1038257049
+2018-07,Canada,2016A000011124,"Total, with employees",Sandstone mining and quarrying [212317],Number,223,units ,0,v1038257050
+2018-07,Canada,2016A000011124,"Total, with employees",Sand and gravel mining and quarrying [212323],Number,223,units ,0,v1038257051
+2018-07,Canada,2016A000011124,"Total, with employees","Shale, clay and refractory mineral mining and quarrying [212326]",Number,223,units ,0,v1038257052
+2018-07,Canada,2016A000011124,"Total, with employees",Diamond mining [212392],Number,223,units ,0,v1038257053
+2018-07,Canada,2016A000011124,"Total, with employees",Salt mining [212393],Number,223,units ,0,v1038257054
+2018-07,Canada,2016A000011124,"Total, with employees",Asbestos mining [212394],Number,223,units ,0,v1038257055
+2018-07,Canada,2016A000011124,"Total, with employees",Gypsum mining [212395],Number,223,units ,0,v1038257056
+2018-07,Canada,2016A000011124,"Total, with employees",Potash mining [212396],Number,223,units ,0,v1038257057
+2018-07,Canada,2016A000011124,"Total, with employees",Peat extraction [212397],Number,223,units ,0,v1038257058
+2018-07,Canada,2016A000011124,"Total, with employees",All other non-metallic mineral mining and quarrying [212398],Number,223,units ,0,v1038257059
+2018-07,Canada,2016A000011124,"Total, with employees",Oil and gas contract drilling [213111],Number,223,units ,0,v1038257060
+2018-07,Canada,2016A000011124,"Total, with employees",Contract drilling (except oil and gas) [213117],Number,223,units ,0,v1038257061
+2018-07,Canada,2016A000011124,"Total, with employees",Services to oil and gas extraction [213118],Number,223,units ,0,v1038257062
+2018-07,Canada,2016A000011124,"Total, with employees",Other support activities for mining [213119],Number,223,units ,0,v1038257063
+2018-07,Canada,2016A000011124,"Total, with employees",Hydro-electric power generation [221111],Number,223,units ,0,v1038257064
+2018-07,Canada,2016A000011124,"Total, with employees",Fossil-fuel electric power generation [221112],Number,223,units ,0,v1038257065
+2018-07,Canada,2016A000011124,"Total, with employees",Nuclear electric power generation [221113],Number,223,units ,0,v1038257066
+2018-07,Canada,2016A000011124,"Total, with employees",Other electric power generation [221119],Number,223,units ,0,v1038257067
+2018-07,Canada,2016A000011124,"Total, with employees",Electric bulk power transmission and control [221121],Number,223,units ,0,v1038257068
+2018-07,Canada,2016A000011124,"Total, with employees",Electric power distribution [221122],Number,223,units ,0,v1038257069
+2018-07,Canada,2016A000011124,"Total, with employees",Natural gas distribution [221210],Number,223,units ,0,v1038257070
+2018-07,Canada,2016A000011124,"Total, with employees",Water supply and irrigation systems [221310],Number,223,units ,0,v1038257071
+2018-07,Canada,2016A000011124,"Total, with employees",Sewage treatment facilities [221320],Number,223,units ,0,v1038257072
+2018-07,Canada,2016A000011124,"Total, with employees",Steam and air-conditioning supply [221330],Number,223,units ,0,v1038257073
+2018-07,Canada,2016A000011124,"Total, with employees",Residential building construction [236110],Number,223,units ,0,v1038257074
+2018-07,Canada,2016A000011124,"Total, with employees",Industrial building and structure construction [236210],Number,223,units ,0,v1038257075
+2018-07,Canada,2016A000011124,"Total, with employees",Commercial and institutional building construction [236220],Number,223,units ,0,v1038257076
+2018-07,Canada,2016A000011124,"Total, with employees",Water and sewer line and related structures construction [237110],Number,223,units ,0,v1038257077
+2018-07,Canada,2016A000011124,"Total, with employees",Oil and gas pipeline and related structures construction [237120],Number,223,units ,0,v1038257078
+2018-07,Canada,2016A000011124,"Total, with employees",Power and communication line and related structures construction [237130],Number,223,units ,0,v1038257079
+2018-07,Canada,2016A000011124,"Total, with employees",Land subdivision [237210],Number,223,units ,0,v1038257080
+2018-07,Canada,2016A000011124,"Total, with employees","Highway, street and bridge construction [237310]",Number,223,units ,0,v1038257081
+2018-07,Canada,2016A000011124,"Total, with employees",Other heavy and civil engineering construction [237990],Number,223,units ,0,v1038257082
+2018-07,Canada,2016A000011124,"Total, with employees",Poured concrete foundation and structure contractors [238110],Number,223,units ,0,v1038257083
+2018-07,Canada,2016A000011124,"Total, with employees",Structural steel and precast concrete contractors [238120],Number,223,units ,0,v1038257084
+2018-07,Canada,2016A000011124,"Total, with employees",Framing contractors [238130],Number,223,units ,0,v1038257085
+2018-07,Canada,2016A000011124,"Total, with employees",Masonry contractors [238140],Number,223,units ,0,v1038257086
+2018-07,Canada,2016A000011124,"Total, with employees",Glass and glazing contractors [238150],Number,223,units ,0,v1038257087
+2018-07,Canada,2016A000011124,"Total, with employees",Roofing contractors [238160],Number,223,units ,0,v1038257088
+2018-07,Canada,2016A000011124,"Total, with employees",Siding contractors [238170],Number,223,units ,0,v1038257089
+2018-07,Canada,2016A000011124,"Total, with employees","Other foundation, structure and building exterior contractors [238190]",Number,223,units ,0,v1038257090
+2018-07,Canada,2016A000011124,"Total, with employees",Electrical contractors and other wiring installation contractors [238210],Number,223,units ,0,v1038257091
+2018-07,Canada,2016A000011124,"Total, with employees","Plumbing, heating and air-conditioning contractors [238220]",Number,223,units ,0,v1038257092
+2018-07,Canada,2016A000011124,"Total, with employees",Elevator and escalator installation contractors [238291],Number,223,units ,0,v1038257093
+2018-07,Canada,2016A000011124,"Total, with employees",All other building equipment contractors [238299],Number,223,units ,0,v1038257094
+2018-07,Canada,2016A000011124,"Total, with employees",Drywall and insulation contractors [238310],Number,223,units ,0,v1038257095
+2018-07,Canada,2016A000011124,"Total, with employees",Painting and wall covering contractors [238320],Number,223,units ,0,v1038257096
+2018-07,Canada,2016A000011124,"Total, with employees",Flooring contractors [238330],Number,223,units ,0,v1038257097
+2018-07,Canada,2016A000011124,"Total, with employees",Tile and terrazzo contractors [238340],Number,223,units ,0,v1038257098
+2018-07,Canada,2016A000011124,"Total, with employees",Finish carpentry contractors [238350],Number,223,units ,0,v1038257099
+2018-07,Canada,2016A000011124,"Total, with employees",Other building finishing contractors [238390],Number,223,units ,0,v1038257100
+2018-07,Canada,2016A000011124,"Total, with employees",Site preparation contractors [238910],Number,223,units ,0,v1038257101
+2018-07,Canada,2016A000011124,"Total, with employees",All other specialty trade contractors [238990],Number,223,units ,0,v1038257102
+2018-07,Canada,2016A000011124,"Total, with employees",Dog and cat food manufacturing [311111],Number,223,units ,0,v1038257103
+2018-07,Canada,2016A000011124,"Total, with employees",Other animal food manufacturing [311119],Number,223,units ,0,v1038257104
+2018-07,Canada,2016A000011124,"Total, with employees",Flour milling [311211],Number,223,units ,0,v1038257105
+2018-07,Canada,2016A000011124,"Total, with employees",Rice milling and malt manufacturing [311214],Number,223,units ,0,v1038257106
+2018-07,Canada,2016A000011124,"Total, with employees",Wet corn milling [311221],Number,223,units ,0,v1038257107
+2018-07,Canada,2016A000011124,"Total, with employees",Oilseed processing [311224],Number,223,units ,0,v1038257108
+2018-07,Canada,2016A000011124,"Total, with employees",Fat and oil refining and blending [311225],Number,223,units ,0,v1038257109
+2018-07,Canada,2016A000011124,"Total, with employees",Breakfast cereal manufacturing [311230],Number,223,units ,0,v1038257110
+2018-07,Canada,2016A000011124,"Total, with employees",Sugar manufacturing [311310],Number,223,units ,0,v1038257111
+2018-07,Canada,2016A000011124,"Total, with employees",Non-chocolate confectionery manufacturing [311340],Number,223,units ,0,v1038257112
+2018-07,Canada,2016A000011124,"Total, with employees",Chocolate and chocolate confectionery manufacturing from cacao beans [311351],Number,223,units ,0,v1038257113
+2018-07,Canada,2016A000011124,"Total, with employees",Confectionery manufacturing from purchased chocolate [311352],Number,223,units ,0,v1038257114
+2018-07,Canada,2016A000011124,"Total, with employees",Frozen food manufacturing [311410],Number,223,units ,0,v1038257115
+2018-07,Canada,2016A000011124,"Total, with employees","Fruit and vegetable canning, pickling and drying [311420]",Number,223,units ,0,v1038257116
+2018-07,Canada,2016A000011124,"Total, with employees",Fluid milk manufacturing [311511],Number,223,units ,0,v1038257117
+2018-07,Canada,2016A000011124,"Total, with employees","Butter, cheese, and dry and condensed dairy product manufacturing [311515]",Number,223,units ,0,v1038257118
+2018-07,Canada,2016A000011124,"Total, with employees",Ice cream and frozen dessert manufacturing [311520],Number,223,units ,0,v1038257119
+2018-07,Canada,2016A000011124,"Total, with employees",Animal (except poultry) slaughtering [311611],Number,223,units ,0,v1038257120
+2018-07,Canada,2016A000011124,"Total, with employees",Rendering and meat processing from carcasses [311614],Number,223,units ,0,v1038257121
+2018-07,Canada,2016A000011124,"Total, with employees",Poultry processing [311615],Number,223,units ,0,v1038257122
+2018-07,Canada,2016A000011124,"Total, with employees",Seafood product preparation and packaging [311710],Number,223,units ,0,v1038257123
+2018-07,Canada,2016A000011124,"Total, with employees",Retail bakeries [311811],Number,223,units ,0,v1038257124
+2018-07,Canada,2016A000011124,"Total, with employees",Commercial bakeries and frozen bakery product manufacturing [311814],Number,223,units ,0,v1038257125
+2018-07,Canada,2016A000011124,"Total, with employees",Cookie and cracker manufacturing [311821],Number,223,units ,0,v1038257126
+2018-07,Canada,2016A000011124,"Total, with employees","Flour mixes, dough, and pasta manufacturing from purchased flour [311824]",Number,223,units ,0,v1038257127
+2018-07,Canada,2016A000011124,"Total, with employees",Tortilla manufacturing [311830],Number,223,units ,0,v1038257128
+2018-07,Canada,2016A000011124,"Total, with employees",Roasted nut and peanut butter manufacturing [311911],Number,223,units ,0,v1038257129
+2018-07,Canada,2016A000011124,"Total, with employees",Other snack food manufacturing [311919],Number,223,units ,0,v1038257130
+2018-07,Canada,2016A000011124,"Total, with employees",Coffee and tea manufacturing [311920],Number,223,units ,0,v1038257131
+2018-07,Canada,2016A000011124,"Total, with employees",Flavouring syrup and concentrate manufacturing [311930],Number,223,units ,0,v1038257132
+2018-07,Canada,2016A000011124,"Total, with employees",Seasoning and dressing manufacturing [311940],Number,223,units ,0,v1038257133
+2018-07,Canada,2016A000011124,"Total, with employees",All other food manufacturing [311990],Number,223,units ,0,v1038257134
+2018-07,Canada,2016A000011124,"Total, with employees",Soft drink and ice manufacturing [312110],Number,223,units ,0,v1038257135
+2018-07,Canada,2016A000011124,"Total, with employees",Breweries [312120],Number,223,units ,0,v1038257136
+2018-07,Canada,2016A000011124,"Total, with employees",Wineries [312130],Number,223,units ,0,v1038257137
+2018-07,Canada,2016A000011124,"Total, with employees",Distilleries [312140],Number,223,units ,0,v1038257138
+2018-07,Canada,2016A000011124,"Total, with employees",Tobacco stemming and redrying [312210],Number,223,units ,0,v1038257139
+2018-07,Canada,2016A000011124,"Total, with employees",Tobacco product manufacturing [312220],Number,223,units ,0,v1038257140
+2018-07,Canada,2016A000011124,"Total, with employees",Cannabis product manufacturing [312310],Number,223,units ,0,v1038257141
+2018-07,Canada,2016A000011124,"Total, with employees","Fibre, yarn and thread mills [313110]",Number,223,units ,0,v1038257142
+2018-07,Canada,2016A000011124,"Total, with employees",Broad-woven fabric mills [313210],Number,223,units ,0,v1038257143
+2018-07,Canada,2016A000011124,"Total, with employees",Narrow fabric mills and Schiffli machine embroidery [313220],Number,223,units ,0,v1038257144
+2018-07,Canada,2016A000011124,"Total, with employees",Nonwoven fabric mills [313230],Number,223,units ,0,v1038257145
+2018-07,Canada,2016A000011124,"Total, with employees",Knit fabric mills [313240],Number,223,units ,0,v1038257146
+2018-07,Canada,2016A000011124,"Total, with employees",Textile and fabric finishing [313310],Number,223,units ,0,v1038257147
+2018-07,Canada,2016A000011124,"Total, with employees",Fabric coating [313320],Number,223,units ,0,v1038257148
+2018-07,Canada,2016A000011124,"Total, with employees",Carpet and rug mills [314110],Number,223,units ,0,v1038257149
+2018-07,Canada,2016A000011124,"Total, with employees",Curtain and linen mills [314120],Number,223,units ,0,v1038257150
+2018-07,Canada,2016A000011124,"Total, with employees",Textile bag and canvas mills [314910],Number,223,units ,0,v1038257151
+2018-07,Canada,2016A000011124,"Total, with employees",All other textile product mills [314990],Number,223,units ,0,v1038257152
+2018-07,Canada,2016A000011124,"Total, with employees",Hosiery and sock mills [315110],Number,223,units ,0,v1038257153
+2018-07,Canada,2016A000011124,"Total, with employees",Other clothing knitting mills [315190],Number,223,units ,0,v1038257154
+2018-07,Canada,2016A000011124,"Total, with employees",Cut and sew clothing contracting [315210],Number,223,units ,0,v1038257155
+2018-07,Canada,2016A000011124,"Total, with employees",Men's and boys' cut and sew clothing manufacturing [315220],Number,223,units ,0,v1038257156
+2018-07,Canada,2016A000011124,"Total, with employees",Infants' cut and sew clothing manufacturing [315241],Number,223,units ,0,v1038257157
+2018-07,Canada,2016A000011124,"Total, with employees",Women's and girls' cut and sew clothing manufacturing [315249],Number,223,units ,0,v1038257158
+2018-07,Canada,2016A000011124,"Total, with employees",Fur and leather clothing manufacturing [315281],Number,223,units ,0,v1038257159
+2018-07,Canada,2016A000011124,"Total, with employees",All other cut and sew clothing manufacturing [315289],Number,223,units ,0,v1038257160
+2018-07,Canada,2016A000011124,"Total, with employees",Clothing accessories and other clothing manufacturing [315990],Number,223,units ,0,v1038257161
+2018-07,Canada,2016A000011124,"Total, with employees",Leather and hide tanning and finishing [316110],Number,223,units ,0,v1038257162
+2018-07,Canada,2016A000011124,"Total, with employees",Footwear manufacturing [316210],Number,223,units ,0,v1038257163
+2018-07,Canada,2016A000011124,"Total, with employees",Other leather and allied product manufacturing [316990],Number,223,units ,0,v1038257164
+2018-07,Canada,2016A000011124,"Total, with employees",Sawmills (except shingle and shake mills) [321111],Number,223,units ,0,v1038257165
+2018-07,Canada,2016A000011124,"Total, with employees",Shingle and shake mills [321112],Number,223,units ,0,v1038257166
+2018-07,Canada,2016A000011124,"Total, with employees",Wood preservation [321114],Number,223,units ,0,v1038257167
+2018-07,Canada,2016A000011124,"Total, with employees",Hardwood veneer and plywood mills [321211],Number,223,units ,0,v1038257168
+2018-07,Canada,2016A000011124,"Total, with employees",Softwood veneer and plywood mills [321212],Number,223,units ,0,v1038257169
+2018-07,Canada,2016A000011124,"Total, with employees",Structural wood product manufacturing [321215],Number,223,units ,0,v1038257170
+2018-07,Canada,2016A000011124,"Total, with employees",Particle board and fibreboard mills [321216],Number,223,units ,0,v1038257171
+2018-07,Canada,2016A000011124,"Total, with employees",Waferboard mills [321217],Number,223,units ,0,v1038257172
+2018-07,Canada,2016A000011124,"Total, with employees",Wood window and door manufacturing [321911],Number,223,units ,0,v1038257173
+2018-07,Canada,2016A000011124,"Total, with employees",Other millwork [321919],Number,223,units ,0,v1038257174
+2018-07,Canada,2016A000011124,"Total, with employees",Wood container and pallet manufacturing [321920],Number,223,units ,0,v1038257175
+2018-07,Canada,2016A000011124,"Total, with employees",Manufactured (mobile) home manufacturing [321991],Number,223,units ,0,v1038257176
+2018-07,Canada,2016A000011124,"Total, with employees",Prefabricated wood building manufacturing [321992],Number,223,units ,0,v1038257177
+2018-07,Canada,2016A000011124,"Total, with employees",All other miscellaneous wood product manufacturing [321999],Number,223,units ,0,v1038257178
+2018-07,Canada,2016A000011124,"Total, with employees",Mechanical pulp mills [322111],Number,223,units ,0,v1038257179
+2018-07,Canada,2016A000011124,"Total, with employees",Chemical pulp mills [322112],Number,223,units ,0,v1038257180
+2018-07,Canada,2016A000011124,"Total, with employees",Paper (except newsprint) mills [322121],Number,223,units ,0,v1038257181
+2018-07,Canada,2016A000011124,"Total, with employees",Newsprint mills [322122],Number,223,units ,0,v1038257182
+2018-07,Canada,2016A000011124,"Total, with employees",Paperboard mills [322130],Number,223,units ,0,v1038257183
+2018-07,Canada,2016A000011124,"Total, with employees",Corrugated and solid fibre box manufacturing [322211],Number,223,units ,0,v1038257184
+2018-07,Canada,2016A000011124,"Total, with employees",Folding paperboard box manufacturing [322212],Number,223,units ,0,v1038257185
+2018-07,Canada,2016A000011124,"Total, with employees",Other paperboard container manufacturing [322219],Number,223,units ,0,v1038257186
+2018-07,Canada,2016A000011124,"Total, with employees",Paper bag and coated and treated paper manufacturing [322220],Number,223,units ,0,v1038257187
+2018-07,Canada,2016A000011124,"Total, with employees",Stationery product manufacturing [322230],Number,223,units ,0,v1038257188
+2018-07,Canada,2016A000011124,"Total, with employees",Sanitary paper product manufacturing [322291],Number,223,units ,0,v1038257189
+2018-07,Canada,2016A000011124,"Total, with employees",All other converted paper product manufacturing [322299],Number,223,units ,0,v1038257190
+2018-07,Canada,2016A000011124,"Total, with employees",Commercial screen printing [323113],Number,223,units ,0,v1038257191
+2018-07,Canada,2016A000011124,"Total, with employees",Quick printing [323114],Number,223,units ,0,v1038257192
+2018-07,Canada,2016A000011124,"Total, with employees",Digital printing [323115],Number,223,units ,0,v1038257193
+2018-07,Canada,2016A000011124,"Total, with employees",Manifold business forms printing [323116],Number,223,units ,0,v1038257194
+2018-07,Canada,2016A000011124,"Total, with employees",Other printing [323119],Number,223,units ,0,v1038257195
+2018-07,Canada,2016A000011124,"Total, with employees",Support activities for printing [323120],Number,223,units ,0,v1038257196
+2018-07,Canada,2016A000011124,"Total, with employees",Petroleum refineries [324110],Number,223,units ,0,v1038257197
+2018-07,Canada,2016A000011124,"Total, with employees",Asphalt paving mixture and block manufacturing [324121],Number,223,units ,0,v1038257198
+2018-07,Canada,2016A000011124,"Total, with employees",Asphalt shingle and coating material manufacturing [324122],Number,223,units ,0,v1038257199
+2018-07,Canada,2016A000011124,"Total, with employees",Other petroleum and coal product manufacturing [324190],Number,223,units ,0,v1038257200
+2018-07,Canada,2016A000011124,"Total, with employees",Petrochemical manufacturing [325110],Number,223,units ,0,v1038257201
+2018-07,Canada,2016A000011124,"Total, with employees",Industrial gas manufacturing [325120],Number,223,units ,0,v1038257202
+2018-07,Canada,2016A000011124,"Total, with employees",Synthetic dye and pigment manufacturing [325130],Number,223,units ,0,v1038257203
+2018-07,Canada,2016A000011124,"Total, with employees",Alkali and chlorine manufacturing [325181],Number,223,units ,0,v1038257204
+2018-07,Canada,2016A000011124,"Total, with employees",All other basic inorganic chemical manufacturing [325189],Number,223,units ,0,v1038257205
+2018-07,Canada,2016A000011124,"Total, with employees",Other basic organic chemical manufacturing [325190],Number,223,units ,0,v1038257206
+2018-07,Canada,2016A000011124,"Total, with employees",Resin and synthetic rubber manufacturing [325210],Number,223,units ,0,v1038257207
+2018-07,Canada,2016A000011124,"Total, with employees",Artificial and synthetic fibres and filaments manufacturing [325220],Number,223,units ,0,v1038257208
+2018-07,Canada,2016A000011124,"Total, with employees",Chemical fertilizer (except potash) manufacturing [325313],Number,223,units ,0,v1038257209
+2018-07,Canada,2016A000011124,"Total, with employees",Mixed fertilizer manufacturing [325314],Number,223,units ,0,v1038257210
+2018-07,Canada,2016A000011124,"Total, with employees",Pesticide and other agricultural chemical manufacturing [325320],Number,223,units ,0,v1038257211
+2018-07,Canada,2016A000011124,"Total, with employees",Pharmaceutical and medicine manufacturing [325410],Number,223,units ,0,v1038257212
+2018-07,Canada,2016A000011124,"Total, with employees",Paint and coating manufacturing [325510],Number,223,units ,0,v1038257213
+2018-07,Canada,2016A000011124,"Total, with employees",Adhesive manufacturing [325520],Number,223,units ,0,v1038257214
+2018-07,Canada,2016A000011124,"Total, with employees",Soap and cleaning compound manufacturing [325610],Number,223,units ,0,v1038257215
+2018-07,Canada,2016A000011124,"Total, with employees",Toilet preparation manufacturing [325620],Number,223,units ,0,v1038257216
+2018-07,Canada,2016A000011124,"Total, with employees",Printing ink manufacturing [325910],Number,223,units ,0,v1038257217
+2018-07,Canada,2016A000011124,"Total, with employees",Explosives manufacturing [325920],Number,223,units ,0,v1038257218
+2018-07,Canada,2016A000011124,"Total, with employees",Custom compounding of purchased resins [325991],Number,223,units ,0,v1038257219
+2018-07,Canada,2016A000011124,"Total, with employees",All other miscellaneous chemical product manufacturing [325999],Number,223,units ,0,v1038257220
+2018-07,Canada,2016A000011124,"Total, with employees",Plastic bag and pouch manufacturing [326111],Number,223,units ,0,v1038257221
+2018-07,Canada,2016A000011124,"Total, with employees",Plastic film and sheet manufacturing [326114],Number,223,units ,0,v1038257222
+2018-07,Canada,2016A000011124,"Total, with employees",Unlaminated plastic profile shape manufacturing [326121],Number,223,units ,0,v1038257223
+2018-07,Canada,2016A000011124,"Total, with employees",Plastic pipe and pipe fitting manufacturing [326122],Number,223,units ,0,v1038257224
+2018-07,Canada,2016A000011124,"Total, with employees","Laminated plastic plate, sheet (except packaging), and shape manufacturing [326130]",Number,223,units ,0,v1038257225
+2018-07,Canada,2016A000011124,"Total, with employees",Polystyrene foam product manufacturing [326140],Number,223,units ,0,v1038257226
+2018-07,Canada,2016A000011124,"Total, with employees",Urethane and other foam product (except polystyrene) manufacturing [326150],Number,223,units ,0,v1038257227
+2018-07,Canada,2016A000011124,"Total, with employees",Plastic bottle manufacturing [326160],Number,223,units ,0,v1038257228
+2018-07,Canada,2016A000011124,"Total, with employees",Plastic plumbing fixture manufacturing [326191],Number,223,units ,0,v1038257229
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle plastic parts manufacturing [326193],Number,223,units ,0,v1038257230
+2018-07,Canada,2016A000011124,"Total, with employees",Plastic window and door manufacturing [326196],Number,223,units ,0,v1038257231
+2018-07,Canada,2016A000011124,"Total, with employees",All other plastic product manufacturing [326198],Number,223,units ,0,v1038257232
+2018-07,Canada,2016A000011124,"Total, with employees",Tire manufacturing [326210],Number,223,units ,0,v1038257233
+2018-07,Canada,2016A000011124,"Total, with employees",Rubber and plastic hose and belting manufacturing [326220],Number,223,units ,0,v1038257234
+2018-07,Canada,2016A000011124,"Total, with employees",Other rubber product manufacturing [326290],Number,223,units ,0,v1038257235
+2018-07,Canada,2016A000011124,"Total, with employees","Pottery, ceramics and plumbing fixture manufacturing [327110]",Number,223,units ,0,v1038257236
+2018-07,Canada,2016A000011124,"Total, with employees",Clay building material and refractory manufacturing [327120],Number,223,units ,0,v1038257237
+2018-07,Canada,2016A000011124,"Total, with employees",Glass manufacturing [327214],Number,223,units ,0,v1038257238
+2018-07,Canada,2016A000011124,"Total, with employees",Glass product manufacturing from purchased glass [327215],Number,223,units ,0,v1038257239
+2018-07,Canada,2016A000011124,"Total, with employees",Cement manufacturing [327310],Number,223,units ,0,v1038257240
+2018-07,Canada,2016A000011124,"Total, with employees",Ready-mix concrete manufacturing [327320],Number,223,units ,0,v1038257241
+2018-07,Canada,2016A000011124,"Total, with employees","Concrete pipe, brick and block manufacturing [327330]",Number,223,units ,0,v1038257242
+2018-07,Canada,2016A000011124,"Total, with employees",Other concrete product manufacturing [327390],Number,223,units ,0,v1038257243
+2018-07,Canada,2016A000011124,"Total, with employees",Lime manufacturing [327410],Number,223,units ,0,v1038257244
+2018-07,Canada,2016A000011124,"Total, with employees",Gypsum product manufacturing [327420],Number,223,units ,0,v1038257245
+2018-07,Canada,2016A000011124,"Total, with employees",Abrasive product manufacturing [327910],Number,223,units ,0,v1038257246
+2018-07,Canada,2016A000011124,"Total, with employees",All other non-metallic mineral product manufacturing [327990],Number,223,units ,0,v1038257247
+2018-07,Canada,2016A000011124,"Total, with employees",Iron and steel mills and ferro-alloy manufacturing [331110],Number,223,units ,0,v1038257248
+2018-07,Canada,2016A000011124,"Total, with employees",Iron and steel pipes and tubes manufacturing from purchased steel [331210],Number,223,units ,0,v1038257249
+2018-07,Canada,2016A000011124,"Total, with employees",Cold-rolled steel shape manufacturing [331221],Number,223,units ,0,v1038257250
+2018-07,Canada,2016A000011124,"Total, with employees",Steel wire drawing [331222],Number,223,units ,0,v1038257251
+2018-07,Canada,2016A000011124,"Total, with employees",Primary production of alumina and aluminum [331313],Number,223,units ,0,v1038257252
+2018-07,Canada,2016A000011124,"Total, with employees","Aluminum rolling, drawing, extruding and alloying [331317]",Number,223,units ,0,v1038257253
+2018-07,Canada,2016A000011124,"Total, with employees",Non-ferrous metal (except aluminum) smelting and refining [331410],Number,223,units ,0,v1038257254
+2018-07,Canada,2016A000011124,"Total, with employees","Copper rolling, drawing, extruding and alloying [331420]",Number,223,units ,0,v1038257255
+2018-07,Canada,2016A000011124,"Total, with employees","Non-ferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying [331490]",Number,223,units ,0,v1038257256
+2018-07,Canada,2016A000011124,"Total, with employees",Iron foundries [331511],Number,223,units ,0,v1038257257
+2018-07,Canada,2016A000011124,"Total, with employees",Steel foundries [331514],Number,223,units ,0,v1038257258
+2018-07,Canada,2016A000011124,"Total, with employees",Non-ferrous metal die-casting foundries [331523],Number,223,units ,0,v1038257259
+2018-07,Canada,2016A000011124,"Total, with employees",Non-ferrous metal foundries (except die-casting) [331529],Number,223,units ,0,v1038257260
+2018-07,Canada,2016A000011124,"Total, with employees",Forging [332113],Number,223,units ,0,v1038257261
+2018-07,Canada,2016A000011124,"Total, with employees",Stamping [332118],Number,223,units ,0,v1038257262
+2018-07,Canada,2016A000011124,"Total, with employees",Cutlery and hand tool manufacturing [332210],Number,223,units ,0,v1038257263
+2018-07,Canada,2016A000011124,"Total, with employees",Prefabricated metal building and component manufacturing [332311],Number,223,units ,0,v1038257264
+2018-07,Canada,2016A000011124,"Total, with employees",Concrete reinforcing bar manufacturing [332314],Number,223,units ,0,v1038257265
+2018-07,Canada,2016A000011124,"Total, with employees",Other plate work and fabricated structural product manufacturing [332319],Number,223,units ,0,v1038257266
+2018-07,Canada,2016A000011124,"Total, with employees",Metal window and door manufacturing [332321],Number,223,units ,0,v1038257267
+2018-07,Canada,2016A000011124,"Total, with employees",Other ornamental and architectural metal product manufacturing [332329],Number,223,units ,0,v1038257268
+2018-07,Canada,2016A000011124,"Total, with employees",Power boiler and heat exchanger manufacturing [332410],Number,223,units ,0,v1038257269
+2018-07,Canada,2016A000011124,"Total, with employees",Metal tank (heavy gauge) manufacturing [332420],Number,223,units ,0,v1038257270
+2018-07,Canada,2016A000011124,"Total, with employees",Metal can manufacturing [332431],Number,223,units ,0,v1038257271
+2018-07,Canada,2016A000011124,"Total, with employees",Other metal container manufacturing [332439],Number,223,units ,0,v1038257272
+2018-07,Canada,2016A000011124,"Total, with employees",Hardware manufacturing [332510],Number,223,units ,0,v1038257273
+2018-07,Canada,2016A000011124,"Total, with employees",Spring (heavy gauge) manufacturing [332611],Number,223,units ,0,v1038257274
+2018-07,Canada,2016A000011124,"Total, with employees",Other fabricated wire product manufacturing [332619],Number,223,units ,0,v1038257275
+2018-07,Canada,2016A000011124,"Total, with employees",Machine shops [332710],Number,223,units ,0,v1038257276
+2018-07,Canada,2016A000011124,"Total, with employees","Turned product and screw, nut and bolt manufacturing [332720]",Number,223,units ,0,v1038257277
+2018-07,Canada,2016A000011124,"Total, with employees","Coating, engraving, cold and heat treating and allied activities [332810]",Number,223,units ,0,v1038257278
+2018-07,Canada,2016A000011124,"Total, with employees",Metal valve manufacturing [332910],Number,223,units ,0,v1038257279
+2018-07,Canada,2016A000011124,"Total, with employees",Ball and roller bearing manufacturing [332991],Number,223,units ,0,v1038257280
+2018-07,Canada,2016A000011124,"Total, with employees",All other miscellaneous fabricated metal product manufacturing [332999],Number,223,units ,0,v1038257281
+2018-07,Canada,2016A000011124,"Total, with employees",Agricultural implement manufacturing [333110],Number,223,units ,0,v1038257282
+2018-07,Canada,2016A000011124,"Total, with employees",Construction machinery manufacturing [333120],Number,223,units ,0,v1038257283
+2018-07,Canada,2016A000011124,"Total, with employees",Mining and oil and gas field machinery manufacturing [333130],Number,223,units ,0,v1038257284
+2018-07,Canada,2016A000011124,"Total, with employees",Sawmill and woodworking machinery manufacturing [333245],Number,223,units ,0,v1038257285
+2018-07,Canada,2016A000011124,"Total, with employees",Rubber and plastics industry machinery manufacturing [333246],Number,223,units ,0,v1038257286
+2018-07,Canada,2016A000011124,"Total, with employees",Paper industry machinery manufacturing [333247],Number,223,units ,0,v1038257287
+2018-07,Canada,2016A000011124,"Total, with employees",All other industrial machinery manufacturing [333248],Number,223,units ,0,v1038257288
+2018-07,Canada,2016A000011124,"Total, with employees",Commercial and service industry machinery manufacturing [333310],Number,223,units ,0,v1038257289
+2018-07,Canada,2016A000011124,"Total, with employees",Industrial and commercial fan and blower and air purification equipment manufacturing [333413],Number,223,units ,0,v1038257290
+2018-07,Canada,2016A000011124,"Total, with employees",Heating equipment and commercial refrigeration equipment manufacturing [333416],Number,223,units ,0,v1038257291
+2018-07,Canada,2016A000011124,"Total, with employees",Industrial mould manufacturing [333511],Number,223,units ,0,v1038257292
+2018-07,Canada,2016A000011124,"Total, with employees",Other metalworking machinery manufacturing [333519],Number,223,units ,0,v1038257293
+2018-07,Canada,2016A000011124,"Total, with employees",Turbine and turbine generator set unit manufacturing [333611],Number,223,units ,0,v1038257294
+2018-07,Canada,2016A000011124,"Total, with employees",Other engine and power transmission equipment manufacturing [333619],Number,223,units ,0,v1038257295
+2018-07,Canada,2016A000011124,"Total, with employees",Pump and compressor manufacturing [333910],Number,223,units ,0,v1038257296
+2018-07,Canada,2016A000011124,"Total, with employees",Material handling equipment manufacturing [333920],Number,223,units ,0,v1038257297
+2018-07,Canada,2016A000011124,"Total, with employees",All other general-purpose machinery manufacturing [333990],Number,223,units ,0,v1038257298
+2018-07,Canada,2016A000011124,"Total, with employees",Computer and peripheral equipment manufacturing [334110],Number,223,units ,0,v1038257299
+2018-07,Canada,2016A000011124,"Total, with employees",Telephone apparatus manufacturing [334210],Number,223,units ,0,v1038257300
+2018-07,Canada,2016A000011124,"Total, with employees",Radio and television broadcasting and wireless communications equipment manufacturing [334220],Number,223,units ,0,v1038257301
+2018-07,Canada,2016A000011124,"Total, with employees",Other communications equipment manufacturing [334290],Number,223,units ,0,v1038257302
+2018-07,Canada,2016A000011124,"Total, with employees",Audio and video equipment manufacturing [334310],Number,223,units ,0,v1038257303
+2018-07,Canada,2016A000011124,"Total, with employees",Semiconductor and other electronic component manufacturing [334410],Number,223,units ,0,v1038257304
+2018-07,Canada,2016A000011124,"Total, with employees",Navigational and guidance instruments manufacturing [334511],Number,223,units ,0,v1038257305
+2018-07,Canada,2016A000011124,"Total, with employees","Measuring, medical and controlling devices manufacturing [334512]",Number,223,units ,0,v1038257306
+2018-07,Canada,2016A000011124,"Total, with employees",Manufacturing and reproducing magnetic and optical media [334610],Number,223,units ,0,v1038257307
+2018-07,Canada,2016A000011124,"Total, with employees",Electric lamp bulb and parts manufacturing [335110],Number,223,units ,0,v1038257308
+2018-07,Canada,2016A000011124,"Total, with employees",Lighting fixture manufacturing [335120],Number,223,units ,0,v1038257309
+2018-07,Canada,2016A000011124,"Total, with employees",Small electrical appliance manufacturing [335210],Number,223,units ,0,v1038257310
+2018-07,Canada,2016A000011124,"Total, with employees",Major kitchen appliance manufacturing [335223],Number,223,units ,0,v1038257311
+2018-07,Canada,2016A000011124,"Total, with employees",Other major appliance manufacturing [335229],Number,223,units ,0,v1038257312
+2018-07,Canada,2016A000011124,"Total, with employees","Power, distribution and specialty transformers manufacturing [335311]",Number,223,units ,0,v1038257313
+2018-07,Canada,2016A000011124,"Total, with employees",Motor and generator manufacturing [335312],Number,223,units ,0,v1038257314
+2018-07,Canada,2016A000011124,"Total, with employees","Switchgear and switchboard, and relay and industrial control apparatus manufacturing [335315]",Number,223,units ,0,v1038257315
+2018-07,Canada,2016A000011124,"Total, with employees",Battery manufacturing [335910],Number,223,units ,0,v1038257316
+2018-07,Canada,2016A000011124,"Total, with employees",Communication and energy wire and cable manufacturing [335920],Number,223,units ,0,v1038257317
+2018-07,Canada,2016A000011124,"Total, with employees",Wiring device manufacturing [335930],Number,223,units ,0,v1038257318
+2018-07,Canada,2016A000011124,"Total, with employees",All other electrical equipment and component manufacturing [335990],Number,223,units ,0,v1038257319
+2018-07,Canada,2016A000011124,"Total, with employees",Automobile and light-duty motor vehicle manufacturing [336110],Number,223,units ,0,v1038257320
+2018-07,Canada,2016A000011124,"Total, with employees",Heavy-duty truck manufacturing [336120],Number,223,units ,0,v1038257321
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle body manufacturing [336211],Number,223,units ,0,v1038257322
+2018-07,Canada,2016A000011124,"Total, with employees",Truck trailer manufacturing [336212],Number,223,units ,0,v1038257323
+2018-07,Canada,2016A000011124,"Total, with employees","Motor home, travel trailer and camper manufacturing [336215]",Number,223,units ,0,v1038257324
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle gasoline engine and engine parts manufacturing [336310],Number,223,units ,0,v1038257325
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle electrical and electronic equipment manufacturing [336320],Number,223,units ,0,v1038257326
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle steering and suspension components (except spring) manufacturing [336330],Number,223,units ,0,v1038257327
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle brake system manufacturing [336340],Number,223,units ,0,v1038257328
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle transmission and power train parts manufacturing [336350],Number,223,units ,0,v1038257329
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle seating and interior trim manufacturing [336360],Number,223,units ,0,v1038257330
+2018-07,Canada,2016A000011124,"Total, with employees",Motor vehicle metal stamping [336370],Number,223,units ,0,v1038257331
+2018-07,Canada,2016A000011124,"Total, with employees",Other motor vehicle parts manufacturing [336390],Number,223,units ,0,v1038257332
+2018-07,Canada,2016A000011124,"Total, with employees",Aerospace product and parts manufacturing [336410],Number,223,units ,0,v1038257333
+2018-07,Canada,2016A000011124,"Total, with employees",Railroad rolling stock manufacturing [336510],Number,223,units ,0,v1038257334
+2018-07,Canada,2016A000011124,"Total, with employees",Ship building and repairing [336611],Number,223,units ,0,v1038257335
+2018-07,Canada,2016A000011124,"Total, with employees",Boat building [336612],Number,223,units ,0,v1038257336
+2018-07,Canada,2016A000011124,"Total, with employees",Other transportation equipment manufacturing [336990],Number,223,units ,0,v1038257337
+2018-07,Canada,2016A000011124,"Total, with employees",Wood kitchen cabinet and counter top manufacturing [337110],Number,223,units ,0,v1038257338
+2018-07,Canada,2016A000011124,"Total, with employees",Upholstered household furniture manufacturing [337121],Number,223,units ,0,v1038257339
+2018-07,Canada,2016A000011124,"Total, with employees",Other wood household furniture manufacturing [337123],Number,223,units ,0,v1038257340
+2018-07,Canada,2016A000011124,"Total, with employees",Household furniture (except wood and upholstered) manufacturing [337126],Number,223,units ,0,v1038257341
+2018-07,Canada,2016A000011124,"Total, with employees",Institutional furniture manufacturing [337127],Number,223,units ,0,v1038257342
+2018-07,Canada,2016A000011124,"Total, with employees","Wood office furniture, including custom architectural woodwork, manufacturing [337213]",Number,223,units ,0,v1038257343
+2018-07,Canada,2016A000011124,"Total, with employees",Office furniture (except wood) manufacturing [337214],Number,223,units ,0,v1038257344
+2018-07,Canada,2016A000011124,"Total, with employees","Showcase, partition, shelving and locker manufacturing [337215]",Number,223,units ,0,v1038257345
+2018-07,Canada,2016A000011124,"Total, with employees",Mattress manufacturing [337910],Number,223,units ,0,v1038257346
+2018-07,Canada,2016A000011124,"Total, with employees",Blind and shade manufacturing [337920],Number,223,units ,0,v1038257347
+2018-07,Canada,2016A000011124,"Total, with employees",Medical equipment and supplies manufacturing [339110],Number,223,units ,0,v1038257348
+2018-07,Canada,2016A000011124,"Total, with employees",Jewellery and silverware manufacturing [339910],Number,223,units ,0,v1038257349
+2018-07,Canada,2016A000011124,"Total, with employees",Sporting and athletic goods manufacturing [339920],Number,223,units ,0,v1038257350
+2018-07,Canada,2016A000011124,"Total, with employees","Doll, toy and game manufacturing [339930]",Number,223,units ,0,v1038257351
+2018-07,Canada,2016A000011124,"Total, with employees",Office supplies (except paper) manufacturing [339940],Number,223,units ,0,v1038257352
+2018-07,Canada,2016A000011124,"Total, with employees",Sign manufacturing [339950],Number,223,units ,0,v1038257353
+2018-07,Canada,2016A000011124,"Total, with employees",All other miscellaneous manufacturing [339990],Number,223,units ,0,v1038257354
+2018-07,Canada,2016A000011124,"Total, with employees",Live animal merchant wholesalers [411110],Number,223,units ,0,v1038257355
+2018-07,Canada,2016A000011124,"Total, with employees",Oilseed and grain merchant wholesalers [411120],Number,223,units ,0,v1038257356
+2018-07,Canada,2016A000011124,"Total, with employees",Nursery stock and plant merchant wholesalers [411130],Number,223,units ,0,v1038257357
+2018-07,Canada,2016A000011124,"Total, with employees",Other farm product merchant wholesalers [411190],Number,223,units ,0,v1038257358
+2018-07,Canada,2016A000011124,"Total, with employees",Petroleum and petroleum products merchant wholesalers [412110],Number,223,units ,0,v1038257359
+2018-07,Canada,2016A000011124,"Total, with employees",General-line food merchant wholesalers [413110],Number,223,units ,0,v1038257360
+2018-07,Canada,2016A000011124,"Total, with employees",Dairy and milk products merchant wholesalers [413120],Number,223,units ,0,v1038257361
+2018-07,Canada,2016A000011124,"Total, with employees",Poultry and egg merchant wholesalers [413130],Number,223,units ,0,v1038257362
+2018-07,Canada,2016A000011124,"Total, with employees",Fish and seafood product merchant wholesalers [413140],Number,223,units ,0,v1038257363
+2018-07,Canada,2016A000011124,"Total, with employees",Fresh fruit and vegetable merchant wholesalers [413150],Number,223,units ,0,v1038257364
+2018-07,Canada,2016A000011124,"Total, with employees",Red meat and meat product merchant wholesalers [413160],Number,223,units ,0,v1038257365
+2018-07,Canada,2016A000011124,"Total, with employees",Other specialty-line food merchant wholesalers [413190],Number,223,units ,0,v1038257366
+2018-07,Canada,2016A000011124,"Total, with employees",Non-alcoholic beverage merchant wholesalers [413210],Number,223,units ,0,v1038257367
+2018-07,Canada,2016A000011124,"Total, with employees",Alcoholic beverage merchant wholesalers [413220],Number,223,units ,0,v1038257368
+2018-07,Canada,2016A000011124,"Total, with employees",Cigarette and tobacco product merchant wholesalers [413310],Number,223,units ,0,v1038257369
+2018-07,Canada,2016A000011124,"Total, with employees",Clothing and clothing accessories merchant wholesalers [414110],Number,223,units ,0,v1038257371
+2018-07,Canada,2016A000011124,"Total, with employees",Footwear merchant wholesalers [414120],Number,223,units ,0,v1038257372
+2018-07,Canada,2016A000011124,"Total, with employees","Piece goods, notions and other dry goods merchant wholesalers [414130]",Number,223,units ,0,v1038257373
+2018-07,Canada,2016A000011124,"Total, with employees",Home entertainment equipment merchant wholesalers [414210],Number,223,units ,0,v1038257374
+2018-07,Canada,2016A000011124,"Total, with employees",Household appliance merchant wholesalers [414220],Number,223,units ,0,v1038257375
+2018-07,Canada,2016A000011124,"Total, with employees","China, glassware, crockery and pottery merchant wholesalers [414310]",Number,223,units ,0,v1038257376
+2018-07,Canada,2016A000011124,"Total, with employees",Floor covering merchant wholesalers [414320],Number,223,units ,0,v1038257377
+2018-07,Canada,2016A000011124,"Total, with employees","Linen, drapery and other textile furnishings merchant wholesalers [414330]",Number,223,units ,0,v1038257378
+2018-07,Canada,2016A000011124,"Total, with employees",Other home furnishings merchant wholesalers [414390],Number,223,units ,0,v1038257379
+2018-07,Canada,2016A000011124,"Total, with employees",Jewellery and watch merchant wholesalers [414410],Number,223,units ,0,v1038257380
+2018-07,Canada,2016A000011124,"Total, with employees","Book, periodical and newspaper merchant wholesalers [414420]",Number,223,units ,0,v1038257381
+2018-07,Canada,2016A000011124,"Total, with employees",Photographic equipment and supplies merchant wholesalers [414430],Number,223,units ,0,v1038257382
+2018-07,Canada,2016A000011124,"Total, with employees",Sound recording merchant wholesalers [414440],Number,223,units ,0,v1038257383
+2018-07,Canada,2016A000011124,"Total, with employees",Video recording merchant wholesalers [414450],Number,223,units ,0,v1038257384
+2018-07,Canada,2016A000011124,"Total, with employees",Toy and hobby goods merchant wholesalers [414460],Number,223,units ,0,v1038257385
+2018-07,Canada,2016A000011124,"Total, with employees",Amusement and sporting goods merchant wholesalers [414470],Number,223,units ,0,v1038257386
+2018-07,Canada,2016A000011124,"Total, with employees",Pharmaceuticals and pharmacy supplies merchant wholesalers [414510],Number,223,units ,0,v1038257387
+2018-07,Canada,2016A000011124,"Total, with employees","Toiletries, cosmetics and sundries merchant wholesalers [414520]",Number,223,units ,0,v1038257388
+2018-07,Canada,2016A000011124,"Total, with employees",New and used automobile and light-duty truck merchant wholesalers [415110],Number,223,units ,0,v1038257389
+2018-07,Canada,2016A000011124,"Total, with employees","Truck, truck tractor and bus merchant wholesalers [415120]",Number,223,units ,0,v1038257390
+2018-07,Canada,2016A000011124,"Total, with employees",Recreational and other motor vehicles merchant wholesalers [415190],Number,223,units ,0,v1038257391
+2018-07,Canada,2016A000011124,"Total, with employees",Tire merchant wholesalers [415210],Number,223,units ,0,v1038257392
+2018-07,Canada,2016A000011124,"Total, with employees",Other new motor vehicle parts and accessories merchant wholesalers [415290],Number,223,units ,0,v1038257393
+2018-07,Canada,2016A000011124,"Total, with employees",Used motor vehicle parts and accessories merchant wholesalers [415310],Number,223,units ,0,v1038257394
+2018-07,Canada,2016A000011124,"Total, with employees",Electrical wiring and construction supplies merchant wholesalers [416110],Number,223,units ,0,v1038257395
+2018-07,Canada,2016A000011124,"Total, with employees","Plumbing, heating and air-conditioning equipment and supplies merchant wholesalers [416120]",Number,223,units ,0,v1038257396
+2018-07,Canada,2016A000011124,"Total, with employees",Metal service centres [416210],Number,223,units ,0,v1038257397
+2018-07,Canada,2016A000011124,"Total, with employees",General-line building supplies merchant wholesalers [416310],Number,223,units ,0,v1038257398
+2018-07,Canada,2016A000011124,"Total, with employees","Lumber, plywood and millwork merchant wholesalers [416320]",Number,223,units ,0,v1038257399
+2018-07,Canada,2016A000011124,"Total, with employees",Hardware merchant wholesalers [416330],Number,223,units ,0,v1038257400
+2018-07,Canada,2016A000011124,"Total, with employees","Paint, glass and wallpaper merchant wholesalers [416340]",Number,223,units ,0,v1038257401
+2018-07,Canada,2016A000011124,"Total, with employees",Other specialty-line building supplies merchant wholesalers [416390],Number,223,units ,0,v1038257402
+2018-07,Canada,2016A000011124,"Total, with employees","Farm, lawn and garden machinery and equipment merchant wholesalers [417110]",Number,223,units ,0,v1038257403
+2018-07,Canada,2016A000011124,"Total, with employees","Construction and forestry machinery, equipment and supplies merchant wholesalers [417210]",Number,223,units ,0,v1038257404
+2018-07,Canada,2016A000011124,"Total, with employees","Mining and oil and gas well machinery, equipment and supplies merchant wholesalers [417220]",Number,223,units ,0,v1038257405
+2018-07,Canada,2016A000011124,"Total, with employees","Industrial machinery, equipment and supplies merchant wholesalers [417230]",Number,223,units ,0,v1038257406
+2018-07,Canada,2016A000011124,"Total, with employees","Computer, computer peripheral and pre-packaged software merchant wholesalers [417310]",Number,223,units ,0,v1038257407
+2018-07,Canada,2016A000011124,"Total, with employees","Electronic components, navigational and communications equipment and supplies merchant wholesalers [417320]",Number,223,units ,0,v1038257408
+2018-07,Canada,2016A000011124,"Total, with employees",Office and store machinery and equipment merchant wholesalers [417910],Number,223,units ,0,v1038257409
+2018-07,Canada,2016A000011124,"Total, with employees","Service establishment machinery, equipment and supplies merchant wholesalers [417920]",Number,223,units ,0,v1038257410
+2018-07,Canada,2016A000011124,"Total, with employees","Professional machinery, equipment and supplies merchant wholesalers [417930]",Number,223,units ,0,v1038257411
+2018-07,Canada,2016A000011124,"Total, with employees","All other machinery, equipment and supplies merchant wholesalers [417990]",Number,223,units ,0,v1038257412
+2018-07,Canada,2016A000011124,"Total, with employees",Recyclable metal merchant wholesalers [418110],Number,223,units ,0,v1038257413
+2018-07,Canada,2016A000011124,"Total, with employees",Recyclable paper and paperboard merchant wholesalers [418120],Number,223,units ,0,v1038257414
+2018-07,Canada,2016A000011124,"Total, with employees",Other recyclable material merchant wholesalers [418190],Number,223,units ,0,v1038257415
+2018-07,Canada,2016A000011124,"Total, with employees",Stationery and office supplies merchant wholesalers [418210],Number,223,units ,0,v1038257416
+2018-07,Canada,2016A000011124,"Total, with employees",Other paper and disposable plastic product merchant wholesalers [418220],Number,223,units ,0,v1038257417
+2018-07,Canada,2016A000011124,"Total, with employees",Agricultural feed merchant wholesalers [418310],Number,223,units ,0,v1038257418
+2018-07,Canada,2016A000011124,"Total, with employees",Seed merchant wholesalers [418320],Number,223,units ,0,v1038257419
+2018-07,Canada,2016A000011124,"Total, with employees",Agricultural chemical and other farm supplies merchant wholesalers [418390],Number,223,units ,0,v1038257420
+2018-07,Canada,2016A000011124,"Total, with employees",Chemical (except agricultural) and allied product merchant wholesalers [418410],Number,223,units ,0,v1038257421
+2018-07,Canada,2016A000011124,"Total, with employees",Log and wood chip merchant wholesalers [418910],Number,223,units ,0,v1038257422
+2018-07,Canada,2016A000011124,"Total, with employees","Mineral, ore and precious metal merchant wholesalers [418920]",Number,223,units ,0,v1038257423
+2018-07,Canada,2016A000011124,"Total, with employees",Second-hand goods (except machinery and automotive) merchant wholesalers [418930],Number,223,units ,0,v1038257424
+2018-07,Canada,2016A000011124,"Total, with employees",All other merchant wholesalers [418990],Number,223,units ,0,v1038257425
+2018-07,Canada,2016A000011124,"Total, with employees",Business-to-business electronic markets [419110],Number,223,units ,0,v1038257426
+2018-07,Canada,2016A000011124,"Total, with employees",Wholesale trade agents and brokers [419120],Number,223,units ,0,v1038257427
+2018-07,Canada,2016A000011124,"Total, with employees",New car dealers [441110],Number,223,units ,0,v1038257428
+2018-07,Canada,2016A000011124,"Total, with employees",Used car dealers [441120],Number,223,units ,0,v1038257429
+2018-07,Canada,2016A000011124,"Total, with employees",Recreational vehicle dealers [441210],Number,223,units ,0,v1038257430
+2018-07,Canada,2016A000011124,"Total, with employees","Motorcycle, boat and other motor vehicle dealers [441220]",Number,223,units ,0,v1038257431
+2018-07,Canada,2016A000011124,"Total, with employees",Automotive parts and accessories stores [441310],Number,223,units ,0,v1038257432
+2018-07,Canada,2016A000011124,"Total, with employees",Tire dealers [441320],Number,223,units ,0,v1038257433
+2018-07,Canada,2016A000011124,"Total, with employees",Furniture stores [442110],Number,223,units ,0,v1038257434
+2018-07,Canada,2016A000011124,"Total, with employees",Floor covering stores [442210],Number,223,units ,0,v1038257435
+2018-07,Canada,2016A000011124,"Total, with employees",Window treatment stores [442291],Number,223,units ,0,v1038257436
+2018-07,Canada,2016A000011124,"Total, with employees",Print and picture frame stores [442292],Number,223,units ,0,v1038257437
+2018-07,Canada,2016A000011124,"Total, with employees",All other home furnishings stores [442298],Number,223,units ,0,v1038257438
+2018-07,Canada,2016A000011124,"Total, with employees","Appliance, television and other electronics stores [443143]",Number,223,units ,0,v1038257439
+2018-07,Canada,2016A000011124,"Total, with employees",Computer and software stores [443144],Number,223,units ,0,v1038257440
+2018-07,Canada,2016A000011124,"Total, with employees",Camera and photographic supplies stores [443145],Number,223,units ,0,v1038257441
+2018-07,Canada,2016A000011124,"Total, with employees",Audio and video recordings stores [443146],Number,223,units ,0,v1038257442
+2018-07,Canada,2016A000011124,"Total, with employees",Home centres [444110],Number,223,units ,0,v1038257443
+2018-07,Canada,2016A000011124,"Total, with employees",Paint and wallpaper stores [444120],Number,223,units ,0,v1038257444
+2018-07,Canada,2016A000011124,"Total, with employees",Hardware stores [444130],Number,223,units ,0,v1038257445
+2018-07,Canada,2016A000011124,"Total, with employees",Other building material dealers [444190],Number,223,units ,0,v1038257446
+2018-07,Canada,2016A000011124,"Total, with employees",Outdoor power equipment stores [444210],Number,223,units ,0,v1038257447
+2018-07,Canada,2016A000011124,"Total, with employees",Nursery stores and garden centres [444220],Number,223,units ,0,v1038257448
+2018-07,Canada,2016A000011124,"Total, with employees",Supermarkets and other grocery (except convenience) stores [445110],Number,223,units ,0,v1038257449
+2018-07,Canada,2016A000011124,"Total, with employees",Convenience stores [445120],Number,223,units ,0,v1038257450
+2018-07,Canada,2016A000011124,"Total, with employees",Meat markets [445210],Number,223,units ,0,v1038257451
+2018-07,Canada,2016A000011124,"Total, with employees",Fish and seafood markets [445220],Number,223,units ,0,v1038257452
+2018-07,Canada,2016A000011124,"Total, with employees",Fruit and vegetable markets [445230],Number,223,units ,0,v1038257453
+2018-07,Canada,2016A000011124,"Total, with employees",Baked goods stores [445291],Number,223,units ,0,v1038257454
+2018-07,Canada,2016A000011124,"Total, with employees",Confectionery and nut stores [445292],Number,223,units ,0,v1038257455
+2018-07,Canada,2016A000011124,"Total, with employees",All other specialty food stores [445299],Number,223,units ,0,v1038257456
+2018-07,Canada,2016A000011124,"Total, with employees","Beer, wine and liquor stores [445310]",Number,223,units ,0,v1038257457
+2018-07,Canada,2016A000011124,"Total, with employees",Pharmacies and drug stores [446110],Number,223,units ,0,v1038257458
+2018-07,Canada,2016A000011124,"Total, with employees","Cosmetics, beauty supplies and perfume stores [446120]",Number,223,units ,0,v1038257459
+2018-07,Canada,2016A000011124,"Total, with employees",Optical goods stores [446130],Number,223,units ,0,v1038257460
+2018-07,Canada,2016A000011124,"Total, with employees",Food (health) supplement stores [446191],Number,223,units ,0,v1038257461
+2018-07,Canada,2016A000011124,"Total, with employees",All other health and personal care stores [446199],Number,223,units ,0,v1038257462
+2018-07,Canada,2016A000011124,"Total, with employees",Gasoline stations with convenience stores [447110],Number,223,units ,0,v1038257463
+2018-07,Canada,2016A000011124,"Total, with employees",Other gasoline stations [447190],Number,223,units ,0,v1038257464
+2018-07,Canada,2016A000011124,"Total, with employees",Men's clothing stores [448110],Number,223,units ,0,v1038257465
+2018-07,Canada,2016A000011124,"Total, with employees",Women's clothing stores [448120],Number,223,units ,0,v1038257466
+2018-07,Canada,2016A000011124,"Total, with employees",Children's and infants' clothing stores [448130],Number,223,units ,0,v1038257467
+2018-07,Canada,2016A000011124,"Total, with employees",Family clothing stores [448140],Number,223,units ,0,v1038257468
+2018-07,Canada,2016A000011124,"Total, with employees",Clothing accessories stores [448150],Number,223,units ,0,v1038257469
+2018-07,Canada,2016A000011124,"Total, with employees",Fur stores [448191],Number,223,units ,0,v1038257470
+2018-07,Canada,2016A000011124,"Total, with employees",All other clothing stores [448199],Number,223,units ,0,v1038257471
+2018-07,Canada,2016A000011124,"Total, with employees",Shoe stores [448210],Number,223,units ,0,v1038257472
+2018-07,Canada,2016A000011124,"Total, with employees",Jewellery stores [448310],Number,223,units ,0,v1038257473
+2018-07,Canada,2016A000011124,"Total, with employees",Luggage and leather goods stores [448320],Number,223,units ,0,v1038257474
+2018-07,Canada,2016A000011124,"Total, with employees",Golf equipment and supplies specialty stores [451111],Number,223,units ,0,v1038257475
+2018-07,Canada,2016A000011124,"Total, with employees",Ski equipment and supplies specialty stores [451112],Number,223,units ,0,v1038257476
+2018-07,Canada,2016A000011124,"Total, with employees",Cycling equipment and supplies specialty stores [451113],Number,223,units ,0,v1038257477
+2018-07,Canada,2016A000011124,"Total, with employees",All other sporting goods stores [451119],Number,223,units ,0,v1038257478
+2018-07,Canada,2016A000011124,"Total, with employees","Hobby, toy and game stores [451120]",Number,223,units ,0,v1038257479
+2018-07,Canada,2016A000011124,"Total, with employees","Sewing, needlework and piece goods stores [451130]",Number,223,units ,0,v1038257480
+2018-07,Canada,2016A000011124,"Total, with employees",Musical instrument and supplies stores [451140],Number,223,units ,0,v1038257481
+2018-07,Canada,2016A000011124,"Total, with employees",Book stores and news dealers [451310],Number,223,units ,0,v1038257482
+2018-07,Canada,2016A000011124,"Total, with employees",Department stores [452110],Number,223,units ,0,v1038257483
+2018-07,Canada,2016A000011124,"Total, with employees",Warehouse clubs [452910],Number,223,units ,0,v1038257484
+2018-07,Canada,2016A000011124,"Total, with employees",Home and auto supplies stores [452991],Number,223,units ,0,v1038257485
+2018-07,Canada,2016A000011124,"Total, with employees",All other miscellaneous general merchandise stores [452999],Number,223,units ,0,v1038257486
+2018-07,Canada,2016A000011124,"Total, with employees",Florists [453110],Number,223,units ,0,v1038257487
+2018-07,Canada,2016A000011124,"Total, with employees",Office supplies and stationery stores [453210],Number,223,units ,0,v1038257488
+2018-07,Canada,2016A000011124,"Total, with employees","Gift, novelty and souvenir stores [453220]",Number,223,units ,0,v1038257489
+2018-07,Canada,2016A000011124,"Total, with employees",Used merchandise stores [453310],Number,223,units ,0,v1038257490
+2018-07,Canada,2016A000011124,"Total, with employees",Pet and pet supplies stores [453910],Number,223,units ,0,v1038257491
+2018-07,Canada,2016A000011124,"Total, with employees",Art dealers [453920],Number,223,units ,0,v1038257492
+2018-07,Canada,2016A000011124,"Total, with employees",Mobile home dealers [453930],Number,223,units ,0,v1038257493
+2018-07,Canada,2016A000011124,"Total, with employees",Beer and wine-making supplies stores [453992],Number,223,units ,0,v1038257494
+2018-07,Canada,2016A000011124,"Total, with employees",Cannabis stores [453993],Number,223,units ,0,v1038257495
+2018-07,Canada,2016A000011124,"Total, with employees",All other miscellaneous store retailers (except beer and wine-making supplies stores) [453999],Number,223,units ,0,v1038257496
+2018-07,Canada,2016A000011124,"Total, with employees",Electronic shopping and mail-order houses [454110],Number,223,units ,0,v1038257497
+2018-07,Canada,2016A000011124,"Total, with employees",Vending machine operators [454210],Number,223,units ,0,v1038257498
+2018-07,Canada,2016A000011124,"Total, with employees",Heating oil dealers [454311],Number,223,units ,0,v1038257499
+2018-07,Canada,2016A000011124,"Total, with employees",Liquefied petroleum gas (bottled gas) dealers [454312],Number,223,units ,0,v1038257500
+2018-07,Canada,2016A000011124,"Total, with employees",Other fuel dealers [454319],Number,223,units ,0,v1038257501
+2018-07,Canada,2016A000011124,"Total, with employees",Other direct selling establishments [454390],Number,223,units ,0,v1038257502
+2018-07,Canada,2016A000011124,"Total, with employees",Scheduled air transportation [481110],Number,223,units ,0,v1038257503
+2018-07,Canada,2016A000011124,"Total, with employees",Non-scheduled chartered air transportation [481214],Number,223,units ,0,v1038257504
+2018-07,Canada,2016A000011124,"Total, with employees",Non-scheduled specialty flying services [481215],Number,223,units ,0,v1038257505
+2018-07,Canada,2016A000011124,"Total, with employees",Short-haul freight rail transportation [482112],Number,223,units ,0,v1038257506
+2018-07,Canada,2016A000011124,"Total, with employees",Mainline freight rail transportation [482113],Number,223,units ,0,v1038257507
+2018-07,Canada,2016A000011124,"Total, with employees",Passenger rail transportation [482114],Number,223,units ,0,v1038257508
+2018-07,Canada,2016A000011124,"Total, with employees","Deep sea, coastal and Great Lakes water transportation (except by ferries) [483115]",Number,223,units ,0,v1038257509
+2018-07,Canada,2016A000011124,"Total, with employees","Deep sea, coastal and Great Lakes water transportation by ferries [483116]",Number,223,units ,0,v1038257510
+2018-07,Canada,2016A000011124,"Total, with employees",Inland water transportation (except by ferries) [483213],Number,223,units ,0,v1038257511
+2018-07,Canada,2016A000011124,"Total, with employees",Inland water transportation by ferries [483214],Number,223,units ,0,v1038257512
+2018-07,Canada,2016A000011124,"Total, with employees","General freight trucking, local [484110]",Number,223,units ,0,v1038257513
+2018-07,Canada,2016A000011124,"Total, with employees","General freight trucking, long distance, truck-load [484121]",Number,223,units ,0,v1038257514
+2018-07,Canada,2016A000011124,"Total, with employees","General freight trucking, long distance, less than truck-load [484122]",Number,223,units ,0,v1038257515
+2018-07,Canada,2016A000011124,"Total, with employees",Used household and office goods moving [484210],Number,223,units ,0,v1038257516
+2018-07,Canada,2016A000011124,"Total, with employees","Bulk liquids trucking, local [484221]",Number,223,units ,0,v1038257517
+2018-07,Canada,2016A000011124,"Total, with employees","Dry bulk materials trucking, local [484222]",Number,223,units ,0,v1038257518
+2018-07,Canada,2016A000011124,"Total, with employees","Forest products trucking, local [484223]",Number,223,units ,0,v1038257519
+2018-07,Canada,2016A000011124,"Total, with employees","Other specialized freight (except used goods) trucking, local [484229]",Number,223,units ,0,v1038257520
+2018-07,Canada,2016A000011124,"Total, with employees","Bulk liquids trucking, long distance [484231]",Number,223,units ,0,v1038257521
+2018-07,Canada,2016A000011124,"Total, with employees","Dry bulk materials trucking, long distance [484232]",Number,223,units ,0,v1038257522
+2018-07,Canada,2016A000011124,"Total, with employees","Forest products trucking, long distance [484233]",Number,223,units ,0,v1038257523
+2018-07,Canada,2016A000011124,"Total, with employees","Other specialized freight (except used goods) trucking, long distance [484239]",Number,223,units ,0,v1038257524
+2018-07,Canada,2016A000011124,"Total, with employees",Urban transit systems [485110],Number,223,units ,0,v1038257525
+2018-07,Canada,2016A000011124,"Total, with employees",Interurban and rural bus transportation [485210],Number,223,units ,0,v1038257526
+2018-07,Canada,2016A000011124,"Total, with employees",Taxi service [485310],Number,223,units ,0,v1038257527
+2018-07,Canada,2016A000011124,"Total, with employees",Limousine service [485320],Number,223,units ,0,v1038257528
+2018-07,Canada,2016A000011124,"Total, with employees",School and employee bus transportation [485410],Number,223,units ,0,v1038257529
+2018-07,Canada,2016A000011124,"Total, with employees",Charter bus industry [485510],Number,223,units ,0,v1038257530
+2018-07,Canada,2016A000011124,"Total, with employees",Other transit and ground passenger transportation [485990],Number,223,units ,0,v1038257531
+2018-07,Canada,2016A000011124,"Total, with employees",Pipeline transportation of crude oil [486110],Number,223,units ,0,v1038257532
+2018-07,Canada,2016A000011124,"Total, with employees",Pipeline transportation of natural gas [486210],Number,223,units ,0,v1038257533
+2018-07,Canada,2016A000011124,"Total, with employees",Pipeline transportation of refined petroleum products [486910],Number,223,units ,0,v1038257534
+2018-07,Canada,2016A000011124,"Total, with employees",All other pipeline transportation [486990],Number,223,units ,0,v1038257535
+2018-07,Canada,2016A000011124,"Total, with employees","Scenic and sightseeing transportation, land [487110]",Number,223,units ,0,v1038257536
+2018-07,Canada,2016A000011124,"Total, with employees","Scenic and sightseeing transportation, water [487210]",Number,223,units ,0,v1038257537

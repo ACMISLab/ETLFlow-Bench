@@ -1,0 +1,1020 @@
+{
+  "node": [
+    {
+      "node_id": "input_cf802c9d_0",
+      "node_name": "input_cf802c9d_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_09590_0`"
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "setvalueconstant",
+      "operation_name": "SetValueConstant",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "country",
+              "value": "USA",
+              "mask": null,
+              "set_empty_string": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "address id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "address id",
+              "rename": "address id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_cf802c9d_1",
+      "node_name": "input_cf802c9d_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_09590_1`"
+      }
+    },
+    {
+      "node_id": "input_c8373679_0",
+      "node_name": "input_c8373679_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"address id\", \"line 1\", \"line 2\", \"city\", \"zip postcode\", \"state province county\", \"country\" FROM \"full_source_09590_2\""
+      }
+    },
+    {
+      "node_id": "input_c8373679_1",
+      "node_name": "input_c8373679_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"person address id\", \"person id\", \"address id\", \"date from\", \"date to\" FROM \"full_source_09590_3\""
+      }
+    },
+    {
+      "node_id": "branch_cf802c9d_0",
+      "node_name": "branch_cf802c9d_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "address id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_cf802c9d_1",
+      "node_name": "branch_cf802c9d_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "address id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_cf802c9d_2",
+      "node_name": "branch_cf802c9d_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "LEFT OUTER",
+        "transform1": "branch_cf802c9d_0",
+        "transform2": "branch_cf802c9d_1",
+        "keys_1": {
+          "key": [
+            "address id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "address id"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_cf802c9d_3",
+      "node_name": "branch_cf802c9d_3",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "address id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person address id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date from",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c8373679_0",
+      "node_name": "branch_c8373679_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "address id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c8373679_1",
+      "node_name": "branch_c8373679_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "address id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c8373679_2",
+      "node_name": "branch_c8373679_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "branch_c8373679_0",
+        "transform2": "branch_c8373679_1",
+        "keys_1": {
+          "key": [
+            "address id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "address id"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c8373679_3",
+      "node_name": "branch_c8373679_3",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  int cityIdx = getInputRowMeta().indexOfValue(\"city\");\n  int zipIdx = getInputRowMeta().indexOfValue(\"zip postcode\");\n  Object city = cityIdx >= 0 ? r[cityIdx] : null;\n  Object zip = zipIdx >= 0 ? r[zipIdx] : null;\n  if (city != null || zip != null) {\n    putRow(data.outputRowMeta, r);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_c8373679_4",
+      "node_name": "branch_c8373679_4",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private Boolean commaMode = null;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  int line1Idx = getInputRowMeta().indexOfValue(\"line 1\");\n  if (line1Idx < 0) { throw new org.apache.hop.core.exception.HopException(\"Missing field: line 1\"); }\n  Object line1 = r[line1Idx];\n  if (commaMode == null) {\n    commaMode = Boolean.valueOf(line1 instanceof String);\n  }\n  if (commaMode.booleanValue()) {\n    if (line1 == null) {\n      putRow(data.outputRowMeta, r);\n    } else {\n      String s = (String) line1;\n      String[] parts = s.split(\",\", -1);\n      for (int i = 0; i < parts.length; i++) {\n        Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n        out[data.outputRowMeta.indexOfValue(\"line 1\")] = parts[i];\n        putRow(data.outputRowMeta, out);\n      }\n    }\n  } else {\n    if (line1 == null) {\n      putRow(data.outputRowMeta, r);\n    } else {\n      putRow(data.outputRowMeta, r);\n      putRow(data.outputRowMeta, r);\n    }\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_c8373679_5",
+      "node_name": "branch_c8373679_5",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "address id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person address id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date from",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "address id",
+              "rename": "__pbf_r1_85de1aa1",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1",
+              "rename": "__pbf_r1_be98aa75",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 2",
+              "rename": "__pbf_r1_34b8b784",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city",
+              "rename": "__pbf_r1_291b3cce",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "__pbf_r1_dfdc6805",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "__pbf_r1_7687451f",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "__pbf_r1_ed8f5f1e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person address id",
+              "rename": "__pbf_r1_a68a49f5",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person id",
+              "rename": "__pbf_r1_b14df1ab",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date from",
+              "rename": "__pbf_r1_ebcc0223",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to",
+              "rename": "__pbf_r1_2e7c963b",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_nonnull_1",
+      "node_name": "left_nonnull_1",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "date from",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "date from",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_ebcc0223",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "date from"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_ebcc0223"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "address id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person address id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date from",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_85de1aa1",
+              "rename": "address id_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_be98aa75",
+              "rename": "line 1_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_34b8b784",
+              "rename": "line 2_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_291b3cce",
+              "rename": "city_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_dfdc6805",
+              "rename": "zip postcode_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_7687451f",
+              "rename": "state province county_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_ed8f5f1e",
+              "rename": "country_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a68a49f5",
+              "rename": "person address id_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_b14df1ab",
+              "rename": "person id_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_2e7c963b",
+              "rename": "date to_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "address id",
+              "rename": "`address id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1",
+              "rename": "`line 1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 2",
+              "rename": "`line 2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city",
+              "rename": "`city`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode",
+              "rename": "`zip postcode`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county",
+              "rename": "`state province county`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country",
+              "rename": "`country`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person address id",
+              "rename": "`person address id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person id",
+              "rename": "`person id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date from",
+              "rename": "`date from`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to",
+              "rename": "`date to`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "address id_2",
+              "rename": "`address id_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 1_2",
+              "rename": "`line 1_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "line 2_2",
+              "rename": "`line 2_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city_2",
+              "rename": "`city_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "zip postcode_2",
+              "rename": "`zip postcode_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "state province county_2",
+              "rename": "`state province county_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "country_2",
+              "rename": "`country_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person address id_2",
+              "rename": "`person address id_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "person id_2",
+              "rename": "`person id_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "date to_2",
+              "rename": "`date to_2`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_09590"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_cf802c9d_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_cf802c9d_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "input_cf802c9d_1",
+      "target_node_id": "branch_cf802c9d_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_cf802c9d_0",
+      "target_node_id": "branch_cf802c9d_2"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_cf802c9d_1",
+      "target_node_id": "branch_cf802c9d_2"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_cf802c9d_2",
+      "target_node_id": "branch_cf802c9d_3"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "input_c8373679_0",
+      "target_node_id": "branch_c8373679_0"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "input_c8373679_1",
+      "target_node_id": "branch_c8373679_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_c8373679_0",
+      "target_node_id": "branch_c8373679_2"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "branch_c8373679_1",
+      "target_node_id": "branch_c8373679_2"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "branch_c8373679_2",
+      "target_node_id": "branch_c8373679_3"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "branch_c8373679_3",
+      "target_node_id": "branch_c8373679_4"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "branch_c8373679_4",
+      "target_node_id": "branch_c8373679_5"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "branch_c8373679_5",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "branch_cf802c9d_3",
+      "target_node_id": "left_nonnull_1"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "left_nonnull_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "project_1",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "task_id": "task_012396",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Night Temp",
+          "type": "INT",
+          "description": "Monthly nighttime temperature, restricted to 22."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(14)",
+          "description": "Weather attribute represented by value: rainy days, month, sunshine hours, rainfall in millimetres, or daytime temperature; one monthly observation represents each attribute."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(3)",
+          "description": "Text representation of the weather attribute identified by variable in the representative eligible monthly observation."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "de6367e598e709a982fe80eb967db41c30f0e740bc5dd891eab912d5d911a238"
+      }
+    }
+  ]
+}

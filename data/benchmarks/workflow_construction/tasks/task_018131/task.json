@@ -1,0 +1,66 @@
+{
+  "task_id": "task_018131",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Site",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Date1",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "Date2",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Taxon",
+          "type": "VARCHAR(36)"
+        },
+        {
+          "name": "Cover1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Height1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Cover2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Height2",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 34,
+        "sha256": "e0d127c50c6a004c82cd72ae17ac964461e8d725c9fbcbfdc71a18402f94819b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "value",
+          "type": "DOUBLE",
+          "description": "Minimum non-null taxon cover per survey site on October 27, 2020; only minima equal to 0.1 are included, with each distinct cover value represented once."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "6b9d8144c3ae4a6896a0cc45b9054dee2df8e027fca71d8edadd4b0b32e37afe"
+      }
+    }
+  ]
+}

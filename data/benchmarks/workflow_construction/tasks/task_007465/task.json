@@ -1,0 +1,153 @@
+{
+  "task_id": "task_007465",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)",
+          "description": "Identifier of the release volume; repeated release observations retain their multiplicity."
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)",
+          "description": "Reported release date of the volume. This release observation has the season or box-set role identified by Season/Box Set."
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)",
+          "description": "Season or boxed-set designation of the release."
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)",
+          "description": "Reported episode identifiers or range included in the release. This release observation has the season or box-set role identified by Season/Box Set."
+        },
+        {
+          "name": "Release Date_2",
+          "type": "VARCHAR(18)",
+          "description": "Reported date of an additional release. This release observation has the season or box-set role identified by Season/Box Set_2."
+        },
+        {
+          "name": "Season/Box Set_2",
+          "type": "VARCHAR(15)",
+          "description": "Season or boxed-set designation of the additional release."
+        },
+        {
+          "name": "Episodes_2",
+          "type": "VARCHAR(15)",
+          "description": "Non-null reported episode identifiers or range for the additional release. This release observation has the season or box-set role identified by Season/Box Set_2."
+        },
+        {
+          "name": "Release Date_3",
+          "type": "VARCHAR(18)",
+          "description": "Non-null release date of the release-date summary."
+        },
+        {
+          "name": "Episodes_3",
+          "type": "INT",
+          "description": "Number of non-null reported episode entries for releases on Release Date_3."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Consecutive observation number starting at 1 in ascending case-sensitive lexical Volume order; equal-volume observations receive separate numbers."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "2a0828ac47959efc8ba3920b251eb879f0017c5233b5b315a16094a2049b415a"
+      }
+    }
+  ]
+}

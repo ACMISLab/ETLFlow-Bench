@@ -1,0 +1,99 @@
+{
+  "task_id": "task_002968",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "TEXT"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "6f8157b9f1838a1b503d06bd6a228f734824f44302241df66c81dc227c1fb7dc"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "e2eaa8e0bd130153fe41830b620045e6e5c16c2b8eded7904452534aa604fa32"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "6104fd672921ffd6280408371ff5df3734dde27e14d0c4730058fdf0bf73deb5"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Name of a field being assessed. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "DOUBLE",
+          "description": "Mean missing-value count associated with the field name. The mean is the sum of eligible non-null reported counts divided by the number of those reports."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "Number of missing entries for the named attribute in an individual completeness assessment; repeated observations are retained."
+        },
+        {
+          "name": "Missing_Count_3",
+          "type": "INT",
+          "description": "Number of missing entries for the named attribute in an individual completeness assessment; identical attribute-and-count observations are represented once."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "b6e42b5d3ba82b6ae924eb6a950677b82ff92d03b42f4e9421e7d94eb50b6ab3"
+      }
+    }
+  ]
+}

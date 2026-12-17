@@ -1,0 +1,132 @@
+{
+  "task_id": "task_020969",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "DGUID",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "Employment size",
+          "type": "VARCHAR(21)"
+        },
+        {
+          "name": "North American Industry Classification System (NAICS)",
+          "type": "VARCHAR(114)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(11)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "cda5352bdfc9279eaf7c91848a47e4fe180e6225cc1a6ab5c2df5d41f244e0f1"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "DGUID",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "Employment size",
+          "type": "VARCHAR(21)"
+        },
+        {
+          "name": "North American Industry Classification System (NAICS)",
+          "type": "VARCHAR(114)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(11)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "fb18c33f576e22b8343439c23be8cfad0e5ff0b6af7f99f580a2ffce217184d3"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Reference Date",
+          "type": "VARCHAR(7)",
+          "description": "Nonmissing reference period, formatted as YYYY-MM; one summary is reported per period."
+        },
+        {
+          "name": "Number",
+          "type": "DOUBLE",
+          "description": "Arithmetic mean of numeric unit identifiers for observations whose unit label is Number in the reference period; repeated observations contribute separately, and fractional means are retained."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "1f1d1131de8ff50b05b30e0cdf5bf0daf5a8b805b9936150a403c98a3b3d36a0"
+      }
+    }
+  ]
+}

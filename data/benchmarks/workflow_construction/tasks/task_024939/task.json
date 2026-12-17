@@ -1,0 +1,137 @@
+{
+  "task_id": "task_024939",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "average_covered_charges",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "average_medicare_payments",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "average_total_payments",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "drg_definition",
+          "type": "VARCHAR(74)"
+        },
+        {
+          "name": "hospital_referral_region_hrr_description",
+          "type": "VARCHAR(31)"
+        },
+        {
+          "name": "provider_city",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "provider_id",
+          "type": "INT"
+        },
+        {
+          "name": "provider_name",
+          "type": "VARCHAR(50)"
+        },
+        {
+          "name": "provider_state",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "provider_street_address",
+          "type": "VARCHAR(44)"
+        },
+        {
+          "name": "provider_zip_code",
+          "type": "INT"
+        },
+        {
+          "name": "total_discharges",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 100000,
+        "sha256": "09bfea4054016b9976792dc671925735ea9eac47a3b3bcb42a4921c1368c87ad"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "average_covered_charges",
+          "type": "DOUBLE",
+          "description": "Average covered charges per discharge for a provider and diagnosis-related group, in US dollars."
+        },
+        {
+          "name": "average_medicare_payments",
+          "type": "DOUBLE",
+          "description": "Average Medicare payment per discharge for a provider and diagnosis-related group, in US dollars."
+        },
+        {
+          "name": "mean total payments",
+          "type": "DOUBLE",
+          "description": "Mean total payment per discharge for a provider and diagnosis-related group, in US dollars."
+        },
+        {
+          "name": "drg_definition",
+          "type": "VARCHAR(72)",
+          "description": "Text description of the diagnosis-related group."
+        },
+        {
+          "name": "hospital referral region description",
+          "type": "VARCHAR(16)",
+          "description": "Name or description of the hospital referral region."
+        },
+        {
+          "name": "provider_city",
+          "type": "VARCHAR(11)",
+          "description": "City where the healthcare provider is located."
+        },
+        {
+          "name": "provider identifier",
+          "type": "INT",
+          "description": "Healthcare provider identifier for a provider-and-diagnosis-related-group observation; repeated qualifying observations are retained."
+        },
+        {
+          "name": "provider_name",
+          "type": "VARCHAR(49)",
+          "description": "Name of the healthcare provider."
+        },
+        {
+          "name": "provider_state",
+          "type": "VARCHAR(2)",
+          "description": "U.S. state where the healthcare provider is located."
+        },
+        {
+          "name": "provider_street_address",
+          "type": "VARCHAR(30)",
+          "description": "Street address of the healthcare provider."
+        },
+        {
+          "name": "provider_zip_code",
+          "type": "INT",
+          "description": "Postal code for the healthcare provider location."
+        },
+        {
+          "name": "total_discharges",
+          "type": "INT",
+          "description": "Number of discharges for the provider and diagnosis-related group; only observations with exactly 392 discharges qualify."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "777b5bf7530a41a1cb8476e8bc46103d46c60c16162bec129a2279d6eb0011b3"
+      }
+    }
+  ]
+}

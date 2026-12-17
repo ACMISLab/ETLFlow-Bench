@@ -1,0 +1,612 @@
+{
+  "task_id": "task_003858",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "__pbf_fb01393955",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "9e0a7bc46f56356a6e13117bde839a949d100bfd27773926db1a4c7444a85880"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "74bb99bdfa91c569efa18e49c6170eab224c8f80e231d8001e0d9bf0f49d25b3"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 50,
+        "sha256": "b09134e03ec2deab1e94ac1cde2c28ddefb76f99fca92cf6b0bc02ea112d2972"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)",
+          "description": "Ordinal-range label for the indexed numeric sequence in this observation; repeated observations are retained."
+        },
+        {
+          "name": "1",
+          "type": "INT",
+          "description": "Numeric sequence value at position 1 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "10",
+          "type": "INT",
+          "description": "Numeric sequence value at position 10 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "11",
+          "type": "INT",
+          "description": "Numeric sequence value at position 11 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "12",
+          "type": "INT",
+          "description": "Numeric sequence value at position 12 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "13",
+          "type": "INT",
+          "description": "Numeric sequence value at position 13 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "14",
+          "type": "INT",
+          "description": "Numeric sequence value at position 14 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "fifteen",
+          "type": "INT",
+          "description": "Numeric sequence value at position 15 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "16",
+          "type": "INT",
+          "description": "Numeric sequence value at position 16 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "17",
+          "type": "INT",
+          "description": "Numeric sequence value at position 17 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "eighteen",
+          "type": "INT",
+          "description": "Numeric sequence value at position 18 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "19",
+          "type": "INT",
+          "description": "Numeric sequence value at position 19 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 2 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "20",
+          "type": "INT",
+          "description": "Numeric sequence value at position 20 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 3 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "4",
+          "type": "INT",
+          "description": "Numeric sequence value at position 4 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "5",
+          "type": "INT",
+          "description": "Numeric sequence value at position 5 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "6",
+          "type": "INT",
+          "description": "Numeric sequence value at position 6 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "7",
+          "type": "INT",
+          "description": "Numeric sequence value at position 7 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "8",
+          "type": "INT",
+          "description": "Numeric sequence value at position 8 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "nine",
+          "type": "INT",
+          "description": "Numeric sequence value at position 9 within the associated ordinal range. The sequence block is identified by Unnamed: 0."
+        },
+        {
+          "name": "Unnamed: 0_2",
+          "type": "VARCHAR(8)",
+          "description": "Ordinal-range label for the associated indexed numeric sequence; repeated observations are retained."
+        },
+        {
+          "name": "10_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 10 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "11_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 11 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "12_2",
+          "type": "DOUBLE",
+          "description": "Numeric sequence value at position 12 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "13_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 13 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "14_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 14 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "15",
+          "type": "INT",
+          "description": "Numeric sequence value at position 15 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "16_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 16 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "17_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 17 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "18",
+          "type": "INT",
+          "description": "Numeric sequence value at position 18 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "19_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 19 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "2_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 2 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "20_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 20 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "3_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 3 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "4_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 4 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "5_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 5 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "6_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 6 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "7_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 7 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "8_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 8 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "9",
+          "type": "INT",
+          "description": "Numeric sequence value at position 9 within the associated ordinal range. The sequence block is identified by Unnamed: 0_2."
+        },
+        {
+          "name": "Unnamed: 0_3",
+          "type": "VARCHAR(8)",
+          "description": "Ordinal-range label for the associated indexed numeric sequence; for repeated values at position 11, only a representative observation qualifies."
+        },
+        {
+          "name": "10_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 10 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "11_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 11 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "12_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 12 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "13_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 13 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "14_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 14 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "15_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 15 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "16_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 16 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "17_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 17 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "18_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 18 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "19_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 19 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "2_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 2 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "20_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 20 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "3_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 3 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "4_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 4 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "5_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 5 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "6_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 6 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "7_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 7 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "8_3",
+          "type": "INT",
+          "description": "Numeric sequence value at position 8 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        },
+        {
+          "name": "9_2",
+          "type": "INT",
+          "description": "Numeric sequence value at position 9 within the associated ordinal range. The sequence block is identified by Unnamed: 0_3."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "65ef63993d5040b01f6f82206acfc96eba7ecfc089f245b9ae88b478af5d61bf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "task_010270",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "TEXT"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "1262fbb373945f73c55c0ac7a436701a09480e4ff427f20395aa8b89283aba3b"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "f869d9379c31d8a572b87e7cb60630e3f6f0b2b2f51f05c39a36924c0a9d51c0"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Field name identifying a completeness observation; each distinct field-name-and-count report is represented once. All completeness reports and summaries in the row assess this same data attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Reported number of missing entries for the field, in entries."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "Companion reported number of missing entries for the field, in entries; only counts at most 274 qualify, and repeated companion reports are retained."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "3add3c3d92a99bd1be41dade7777933447c582f852b1baab06abb04a6883f270"
+      }
+    }
+  ]
+}

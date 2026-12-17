@@ -1,0 +1,186 @@
+{
+  "task_id": "task_000513",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(3)",
+          "description": "Month abbreviation identifying the monthly weather summary."
+        },
+        {
+          "name": "value",
+          "type": "INT",
+          "description": "Number of non-null monthly measurements across sunshine hours, daytime temperature and nighttime temperature. This reported measure or summary concerns the month identified by Statistics."
+        },
+        {
+          "name": "Rain (mm)",
+          "type": "INT",
+          "description": "Monthly rainfall in millimetres."
+        },
+        {
+          "name": "Rain days",
+          "type": "INT",
+          "description": "Number of rainy days in the month."
+        },
+        {
+          "name": "Day Temp",
+          "type": "INT",
+          "description": "Reported daytime temperature for the month."
+        },
+        {
+          "name": "Night Temp",
+          "type": "INT",
+          "description": "Reported nighttime temperature for the month."
+        },
+        {
+          "name": "Sunshine hours",
+          "type": "INT",
+          "description": "Monthly sunshine hours."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Snapshot status: deleted when Rain (mm) is at most 72, and new otherwise."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "64a32f0523f1edfad8aa680a03192407577a9749483ba08f1da524684067b7af"
+      }
+    }
+  ]
+}

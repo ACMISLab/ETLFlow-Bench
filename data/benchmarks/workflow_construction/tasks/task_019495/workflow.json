@@ -1,0 +1,646 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain6",
+        "sql": "SELECT * FROM `source_1792208296575483400_0`"
+      }
+    },
+    {
+      "node_id": "input_1",
+      "node_name": "input_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain6",
+        "sql": "SELECT * FROM `source_1792208296575483400_1`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ï»¿contract-number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amendment_number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "award_date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "expiry-date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "contract-value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin-description_en",
+              "rename": "",
+              "length": 147,
+              "precision": -1
+            },
+            {
+              "name": "gsin-description_fr",
+              "rename": "",
+              "length": 176,
+              "precision": -1
+            },
+            {
+              "name": "competitive-tender_en",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competitive-tender_fr",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ï»¿contract-number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amendment_number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "award_date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "expiry-date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "contract-value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gsin-description_en",
+              "rename": "",
+              "length": 147,
+              "precision": -1
+            },
+            {
+              "name": "gsin-description_fr",
+              "rename": "",
+              "length": 176,
+              "precision": -1
+            },
+            {
+              "name": "competitive-tender_en",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competitive-tender_fr",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "append",
+      "operation_name": "Append",
+      "params": {
+        "head_name": "branch_original_0",
+        "tail_name": "branch_original_1"
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "clear_result_fields": false,
+        "fields": {
+          "field": []
+        },
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.LinkedHashMap kept = new java.util.LinkedHashMap();\nprivate int[] keyIndices;\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r=getRow();\n  if (r==null) {\n    for (Object rowObject : kept.values()) {\n      Object[] saved=(Object[])rowObject;\n      parrotEmitTypedRow(saved);\n    }\n    kept.clear(); setOutputDone(); return false;\n  }\n  if (keyIndices==null) {\n    String[] names=new String[] {};\n    int size=names.length==0 ? getInputRowMeta().size() : names.length;\n    keyIndices=new int[size];\n    for (int i=0;i<size;i++) {\n      keyIndices[i]=names.length==0 ? i : getInputRowMeta().indexOfValue(names[i]);\n      if (keyIndices[i]<0) throw new org.apache.hop.core.exception.HopException(\"Missing deduplication key\");\n    }\n  }\n  java.util.List key=new java.util.ArrayList();\n  for (int i=0;i<keyIndices.length;i++) {\n    Object v=r[keyIndices[i]];\n    if (v instanceof Number) v=new java.math.BigDecimal(v.toString()).stripTrailingZeros();\n    key.add(v);\n  }\n  kept.remove(key); kept.put(key, (Object[])r.clone());\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_4",
+      "node_name": "branch_original_4",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "expiry-date"
+            },
+            {
+              "name": "competitive-tender_en"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "contract-value",
+              "subject": "contract-value",
+              "type": "MAX"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_5",
+      "node_name": "branch_original_5",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "expiry-date",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "competitive-tender_en",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_6",
+      "node_name": "branch_original_6",
+      "operation_id": "denormaliser",
+      "operation_name": "Denormaliser",
+      "params": {
+        "key_field": "competitive-tender_en",
+        "group": {
+          "field": [
+            {
+              "name": "expiry-date"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "target_name": "No",
+              "key_value": "No",
+              "target_type": "Number",
+              "target_format": null,
+              "target_length": -1,
+              "target_precision": -1,
+              "target_decimal_symbol": null,
+              "target_grouping_symbol": null,
+              "target_currency_symbol": null,
+              "target_null_string": null,
+              "target_aggregation_type": "-",
+              "field_name": "contract-value"
+            },
+            {
+              "target_name": "Yes",
+              "key_value": "Yes",
+              "target_type": "Number",
+              "target_format": null,
+              "target_length": -1,
+              "target_precision": -1,
+              "target_decimal_symbol": null,
+              "target_grouping_symbol": null,
+              "target_currency_symbol": null,
+              "target_null_string": null,
+              "target_aggregation_type": "-",
+              "field_name": "contract-value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_7",
+      "node_name": "branch_original_7",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.Map cache = new java.util.LinkedHashMap();\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    java.util.Iterator it = cache.keySet().iterator();\n    while (it.hasNext()) {\n      Object key = it.next();\n      Object[] saved = (Object[]) cache.get(key);\n      parrotEmitTypedRow(saved);\n    }\n    setOutputDone();\n    return false;\n  }\n  java.util.List keyList = new java.util.ArrayList();\n  for (int i = 0; i < getInputRowMeta().size(); i++) {\n    keyList.add(r[i]);\n  }\n  java.util.List key = java.util.Collections.unmodifiableList(keyList);\n  if (cache.containsKey(key)) {\n    cache.remove(key);\n  }\n  cache.put(key, java.util.Arrays.copyOf(r, data.outputRowMeta.size()));\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_original_8",
+      "node_name": "branch_original_8",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__parrot_null_rank_13_0",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "Yes",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "__parrot_null_rank_13_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "No",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_9",
+      "node_name": "branch_original_9",
+      "operation_id": "samples",
+      "operation_name": "SampleRows",
+      "params": {
+        "linesrange": "1..7",
+        "linenumfield": ""
+      }
+    },
+    {
+      "node_id": "branch_original_10",
+      "node_name": "branch_original_10",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [
+            {
+              "name": "expiry-date",
+              "rename": "expiration date",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_pivot_float_types_11",
+      "node_name": "parrot_pivot_float_types_11",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "No",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Yes",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_pivot_nonempty_12",
+      "node_name": "parrot_pivot_nonempty_12",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  String[] names = new String[] {\"No\",\"Yes\"};\n  boolean keep = false;\n  for (int i = 0; i < names.length; i++) {\n    int index = getInputRowMeta().indexOfValue(names[i]);\n    if (index < 0) throw new org.apache.hop.core.exception.HopException(\"Missing pivot value field \" + names[i]);\n    if (r[index] != null) keep = true;\n  }\n  if (keep) parrotEmitTypedRow(r);\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "parrot_sort_nulls_13",
+      "node_name": "parrot_sort_nulls_13",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "clear_result_fields": false,
+        "fields": {
+          "field": [
+            {
+              "field_name": "__parrot_null_rank_13_0",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "__parrot_null_rank_13_1",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r=getRow();\n  if (r==null) { setOutputDone(); return false; }\n  Object[] out=java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  String[] keys=new String[] {\"Yes\",\"No\"};\n  String[] ranks=new String[] {\"__parrot_null_rank_13_0\",\"__parrot_null_rank_13_1\"};\n  for (int i=0;i<keys.length;i++) {\n    int key=getInputRowMeta().indexOfValue(keys[i]);\n    int rank=data.outputRowMeta.indexOfValue(ranks[i]);\n    if (key<0 || rank<0) throw new org.apache.hop.core.exception.HopException(\"Missing original sort field\");\n    out[rank]=Long.valueOf(r[key]==null ? 1 : 0);\n  }\n  parrotEmitTypedRow(out);\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sort_nulls_remove_14",
+      "node_name": "parrot_sort_nulls_remove_14",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "expiry-date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "No",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Yes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "expiration date",
+              "rename": "`expiration date`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "No",
+              "rename": "`No`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Yes",
+              "rename": "`Yes`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain6",
+        "schema": "",
+        "table": "target_1792208296575483400"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "input_1",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e4",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "edge_id": "e5",
+      "source_node_id": "branch_original_3",
+      "target_node_id": "branch_original_4"
+    },
+    {
+      "edge_id": "e6",
+      "source_node_id": "branch_original_4",
+      "target_node_id": "branch_original_5"
+    },
+    {
+      "edge_id": "e7",
+      "source_node_id": "branch_original_5",
+      "target_node_id": "branch_original_6"
+    },
+    {
+      "edge_id": "e8",
+      "source_node_id": "parrot_pivot_float_types_11",
+      "target_node_id": "branch_original_7"
+    },
+    {
+      "edge_id": "e9",
+      "source_node_id": "parrot_sort_nulls_13",
+      "target_node_id": "branch_original_8"
+    },
+    {
+      "edge_id": "e10",
+      "source_node_id": "parrot_sort_nulls_remove_14",
+      "target_node_id": "branch_original_9"
+    },
+    {
+      "edge_id": "e11",
+      "source_node_id": "branch_original_9",
+      "target_node_id": "branch_original_10"
+    },
+    {
+      "source_node_id": "parrot_pivot_nonempty_12",
+      "target_node_id": "parrot_pivot_float_types_11",
+      "edge_id": "e12"
+    },
+    {
+      "source_node_id": "branch_original_6",
+      "target_node_id": "parrot_pivot_nonempty_12",
+      "edge_id": "e13"
+    },
+    {
+      "source_node_id": "branch_original_7",
+      "target_node_id": "parrot_sort_nulls_13",
+      "edge_id": "e14"
+    },
+    {
+      "source_node_id": "branch_original_8",
+      "target_node_id": "parrot_sort_nulls_remove_14",
+      "edge_id": "e15"
+    },
+    {
+      "source_node_id": "branch_original_10",
+      "target_node_id": "chain_project",
+      "edge_id": "e16"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e17"
+    }
+  ]
+}

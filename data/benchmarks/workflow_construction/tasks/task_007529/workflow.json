@@ -1,0 +1,1855 @@
+{
+  "node": [
+    {
+      "node_id": "input_0a9c9768_0",
+      "node_name": "input_0a9c9768_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_01.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "customer id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "customer names",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_0a9c9768_1",
+      "node_name": "input_0a9c9768_1",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_02.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "_Customer ID",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Order Number",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Sales Channel",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Warehouse Code",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Procured Date",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Order Date",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Ship Date",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Delivery Date",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "Currency Code",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "_Sales Team ID",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_c554ab46_0",
+      "node_name": "input_c554ab46_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"customer id\", \"customer names\" FROM \"full_source_07529_2\""
+      }
+    },
+    {
+      "node_id": "input_c554ab46_1",
+      "node_name": "input_c554ab46_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"_Customer ID\", \"Order Number\", \"Sales Channel\", U&\"Warehouse\\0020Code\", \"Procured Date\", \"Order Date\", \"Ship Date\", \"Delivery Date\", \"Currency Code\", \"_Sales Team ID\" FROM \"full_source_07529_3\""
+      }
+    },
+    {
+      "node_id": "input_1374e53d_0",
+      "node_name": "input_1374e53d_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_05.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "customer id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['customer id']",
+              "repeat": false
+            },
+            {
+              "name": "customer names",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['customer names']",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_1374e53d_1",
+      "node_name": "input_1374e53d_1",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_06.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "_Customer ID",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['_Customer ID']",
+              "repeat": false
+            },
+            {
+              "name": "Order Number",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Order Number']",
+              "repeat": false
+            },
+            {
+              "name": "Sales Channel",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Sales Channel']",
+              "repeat": false
+            },
+            {
+              "name": "Warehouse Code",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Warehouse Code']",
+              "repeat": false
+            },
+            {
+              "name": "Procured Date",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Procured Date']",
+              "repeat": false
+            },
+            {
+              "name": "Order Date",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Order Date']",
+              "repeat": false
+            },
+            {
+              "name": "Ship Date",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Ship Date']",
+              "repeat": false
+            },
+            {
+              "name": "Delivery Date",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Delivery Date']",
+              "repeat": false
+            },
+            {
+              "name": "Currency Code",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Currency Code']",
+              "repeat": false
+            },
+            {
+              "name": "_Sales Team ID",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['_Sales Team ID']",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_0a9c9768_0",
+      "node_name": "branch_0a9c9768_0",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "FULL OUTER",
+        "transform1": "input_0a9c9768_0",
+        "transform2": "input_0a9c9768_1",
+        "keys_1": {
+          "key": [
+            "customer id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "_Customer ID"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_0a9c9768_1",
+      "node_name": "branch_0a9c9768_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "customer id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer names",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Customer ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sales Channel",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Warehouse Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Procured Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Ship Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Delivery Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Currency Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "_Customer ID",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_0",
+      "node_name": "branch_c554ab46_0",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "RIGHT OUTER",
+        "transform1": "input_c554ab46_0",
+        "transform2": "input_c554ab46_1",
+        "keys_1": {
+          "key": [
+            "customer id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "_Customer ID"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_1",
+      "node_name": "branch_c554ab46_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "customer id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer names",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Customer ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sales Channel",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Warehouse Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Procured Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Ship Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Delivery Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Currency Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_2",
+      "node_name": "branch_c554ab46_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  IRowMeta meta = getInputRowMeta();\n  int idxProcured = meta.indexOfValue(\"Procured Date\");\n  int idxSales = meta.indexOfValue(\"_Sales Team ID\");\n  Object procured = idxProcured >= 0 ? r[idxProcured] : null;\n  Object sales = idxSales >= 0 ? r[idxSales] : null;\n  boolean procuredMissing = procured == null || (procured instanceof String && ((String) procured).isEmpty());\n  boolean salesMissing = sales == null;\n  if (!(procuredMissing && salesMissing)) {\n    putRow(data.outputRowMeta, r);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_3",
+      "node_name": "branch_c554ab46_3",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Ship Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Currency Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_4",
+      "node_name": "branch_c554ab46_4",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Ship Date",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "Currency Code",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_5",
+      "node_name": "branch_c554ab46_5",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "Ship Date"
+            },
+            {
+              "name": "Currency Code"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "_Sales Team ID",
+              "subject": "_Sales Team ID",
+              "type": "MAX"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_6",
+      "node_name": "branch_c554ab46_6",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Ship Date",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_7",
+      "node_name": "branch_c554ab46_7",
+      "operation_id": "denormaliser",
+      "operation_name": "Denormaliser",
+      "params": {
+        "key_field": "Currency Code",
+        "group": {
+          "field": [
+            {
+              "name": "Ship Date"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "target_name": "USD",
+              "key_value": "USD",
+              "field_name": "_Sales Team ID",
+              "target_type": "Integer",
+              "target_format": null,
+              "target_length": -1,
+              "target_precision": -1,
+              "target_decimal_symbol": null,
+              "target_grouping_symbol": null,
+              "target_currency_symbol": null,
+              "target_null_string": null,
+              "target_aggregation_type": "-"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_8",
+      "node_name": "branch_c554ab46_8",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Ship Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "USD",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_9",
+      "node_name": "branch_c554ab46_9",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Ship Date",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_10",
+      "node_name": "branch_c554ab46_10",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Ship Date",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_11",
+      "node_name": "branch_c554ab46_11",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "Ship Date"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "USD",
+              "subject": "USD",
+              "type": "MAX"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_c554ab46_12",
+      "node_name": "branch_c554ab46_12",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "USD",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "Ship Date",
+              "ascending": false,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_1374e53d_0",
+      "node_name": "branch_1374e53d_0",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "FULL OUTER",
+        "transform1": "input_1374e53d_0",
+        "transform2": "input_1374e53d_1",
+        "keys_1": {
+          "key": [
+            "customer id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "_Customer ID"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_1374e53d_1",
+      "node_name": "branch_1374e53d_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "customer id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer names",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Customer ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sales Channel",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Warehouse Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Procured Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Ship Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Delivery Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Currency Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "_Customer ID",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Ship Date",
+              "rename": "__pbf_r1_cd493bc0",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "USD",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_nonnull_1",
+      "node_name": "left_nonnull_1",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Ship Date",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Ship Date",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_cd493bc0",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "Ship Date"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_cd493bc0"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "customer id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer names",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Customer ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sales Channel",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Warehouse Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Procured Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Ship Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Delivery Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Currency Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "USD",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "customer id",
+              "rename": "__pbf_r2_7e0099ee",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer names",
+              "rename": "__pbf_r2_6ea708a0",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Customer ID",
+              "rename": "__pbf_r2_45cdfbdd",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Number",
+              "rename": "__pbf_r2_51e7f19c",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sales Channel",
+              "rename": "__pbf_r2_9548a2f8",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Warehouse Code",
+              "rename": "__pbf_r2_4943d287",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Procured Date",
+              "rename": "__pbf_r2_edcaaab8",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Date",
+              "rename": "__pbf_r2_482a8b98",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Ship Date",
+              "rename": "__pbf_r2_e9ac0444",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Delivery Date",
+              "rename": "__pbf_r2_87be1ff9",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Currency Code",
+              "rename": "__pbf_r2_cd015369",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "__pbf_r2_b3d131d6",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_nonnull_2",
+      "node_name": "right_nonnull_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__pbf_r2_e9ac0444",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Ship Date",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r2_e9ac0444",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            "Ship Date"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r2_e9ac0444"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "customer id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer names",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Customer ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Number",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sales Channel",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Warehouse Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Procured Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Ship Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Delivery Date",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Currency Code",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "USD",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_7e0099ee",
+              "rename": "customer id_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_6ea708a0",
+              "rename": "customer names_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_45cdfbdd",
+              "rename": "_Customer ID_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_51e7f19c",
+              "rename": "Order Number_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_9548a2f8",
+              "rename": "Sales Channel_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_4943d287",
+              "rename": "Warehouse Code_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_edcaaab8",
+              "rename": "Procured Date_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_482a8b98",
+              "rename": "Order Date_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_87be1ff9",
+              "rename": "Delivery Date_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_cd015369",
+              "rename": "Currency Code_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_b3d131d6",
+              "rename": "_Sales Team ID_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "numberrange",
+      "operation_name": "NumberRange",
+      "params": {
+        "inputField": "customer id",
+        "outputField": "etl_derived_value",
+        "fallBackValue": "other",
+        "rules": {
+          "rule": [
+            {
+              "lower_bound": "4",
+              "upper_bound": "7.0",
+              "value": "low"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "customer id",
+              "rename": "`customer id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer names",
+              "rename": "`customer names`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Customer ID",
+              "rename": "`_Customer ID`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Number",
+              "rename": "`Order Number`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sales Channel",
+              "rename": "`Sales Channel`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Warehouse Code",
+              "rename": "`Warehouse Code`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Procured Date",
+              "rename": "`Procured Date`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Date",
+              "rename": "`Order Date`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Ship Date",
+              "rename": "`Ship Date`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Delivery Date",
+              "rename": "`Delivery Date`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Currency Code",
+              "rename": "`Currency Code`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID",
+              "rename": "`_Sales Team ID`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "USD",
+              "rename": "`USD`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer id_2",
+              "rename": "`customer id_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "customer names_2",
+              "rename": "`customer names_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Customer ID_2",
+              "rename": "`_Customer ID_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Number_2",
+              "rename": "`Order Number_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Sales Channel_2",
+              "rename": "`Sales Channel_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Warehouse Code_2",
+              "rename": "`Warehouse Code_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Procured Date_2",
+              "rename": "`Procured Date_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Order Date_2",
+              "rename": "`Order Date_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Delivery Date_2",
+              "rename": "`Delivery Date_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Currency Code_2",
+              "rename": "`Currency Code_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "_Sales Team ID_2",
+              "rename": "`_Sales Team ID_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_07529"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_0a9c9768_0",
+      "target_node_id": "branch_0a9c9768_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "input_0a9c9768_1",
+      "target_node_id": "branch_0a9c9768_0"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "branch_0a9c9768_0",
+      "target_node_id": "branch_0a9c9768_1"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "input_c554ab46_0",
+      "target_node_id": "branch_c554ab46_0"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "input_c554ab46_1",
+      "target_node_id": "branch_c554ab46_0"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_c554ab46_0",
+      "target_node_id": "branch_c554ab46_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_c554ab46_1",
+      "target_node_id": "branch_c554ab46_2"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_c554ab46_2",
+      "target_node_id": "branch_c554ab46_3"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_c554ab46_3",
+      "target_node_id": "branch_c554ab46_4"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_c554ab46_4",
+      "target_node_id": "branch_c554ab46_5"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "branch_c554ab46_5",
+      "target_node_id": "branch_c554ab46_6"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "branch_c554ab46_6",
+      "target_node_id": "branch_c554ab46_7"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "branch_c554ab46_7",
+      "target_node_id": "branch_c554ab46_8"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "branch_c554ab46_8",
+      "target_node_id": "branch_c554ab46_9"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "branch_c554ab46_9",
+      "target_node_id": "branch_c554ab46_10"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "branch_c554ab46_10",
+      "target_node_id": "branch_c554ab46_11"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "branch_c554ab46_11",
+      "target_node_id": "branch_c554ab46_12"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "input_1374e53d_0",
+      "target_node_id": "branch_1374e53d_0"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "input_1374e53d_1",
+      "target_node_id": "branch_1374e53d_0"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "branch_1374e53d_0",
+      "target_node_id": "branch_1374e53d_1"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "branch_c554ab46_12",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "branch_0a9c9768_1",
+      "target_node_id": "left_nonnull_1"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "left_nonnull_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e26",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e27",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e28",
+      "source_node_id": "branch_1374e53d_1",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e29",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_nonnull_2"
+    },
+    {
+      "edge_id": "auto_e30",
+      "source_node_id": "project_1",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e31",
+      "source_node_id": "right_nonnull_2",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e32",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e33",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e34",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e35",
+      "source_node_id": "project_2",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e36",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e37",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

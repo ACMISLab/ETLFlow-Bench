@@ -1,0 +1,96 @@
+{
+  "task_id": "task_007116",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "no of balls",
+          "type": "INT"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "c8cd5e96ed8ed6c97b27c050b87006e5482222215dc8e9ea1eac1bf6f2ded70b"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8a6bd2ff5cfd74345d15c789be1aac0584d95eaea6cae3fde55b16401f1010d4"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Batter name identifying the batting statistics. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "no of balls",
+          "type": "INT",
+          "description": "Number of balls faced by the batter in the reported batting record."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Runs credited to the batter in the reported batting record."
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE",
+          "description": "Reported batting strike rate in runs per 100 balls; records with a rate exactly equal to 172.093023255814 are excluded."
+        },
+        {
+          "name": "batsman_runs_2",
+          "type": "INT",
+          "description": "Runs credited to the batter in the associated batting record; exactly 1 run is excluded, and a representative observation is retained for each batter-and-run-count combination."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BOOLEAN",
+          "description": "Whether the batter name contains at least one ASCII digit (0 through 9)."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "61ee71f86ca293812ea979c742b11727e800ddde65a8ef05cc89aab40b06737b"
+      }
+    }
+  ]
+}

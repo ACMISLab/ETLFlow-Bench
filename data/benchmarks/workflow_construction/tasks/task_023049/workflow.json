@@ -1,0 +1,105 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain6",
+        "sql": "SELECT * FROM `source_1792300450233145500_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "strike",
+            "function": "<>",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Number",
+              "text": "172.093023255814",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "batsman",
+              "rename": "`batsman`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "no of balls",
+              "rename": "`no of balls`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "batsman_runs",
+              "rename": "`batsman_runs`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "strike",
+              "rename": "`strike`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain6",
+        "schema": "",
+        "table": "target_1792300450233145500"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "source_node_id": "branch_original_0",
+      "target_node_id": "chain_project",
+      "edge_id": "e1"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e2"
+    }
+  ]
+}

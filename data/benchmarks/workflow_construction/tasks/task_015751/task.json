@@ -1,0 +1,65 @@
+{
+  "task_id": "task_015751",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)",
+          "description": "Identifier for a volume in the release collection."
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(11)",
+          "description": "Individual comma-delimited component of the written release date, with surrounding whitespace preserved; one release observation represents each date component."
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)",
+          "description": "Identifier for the season or box set associated with the release."
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(5)",
+          "description": "Episode-range designation, fixed as the exact text 88–91."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "ef82e5e987d752c1e077a525bcd7952825c7f03f4d2164a0046f45853a71a73d"
+      }
+    }
+  ]
+}

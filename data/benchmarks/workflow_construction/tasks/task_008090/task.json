@@ -1,0 +1,143 @@
+{
+  "task_id": "task_008090",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 67,
+        "sha256": "3f7616636d9db30cd9fd842822dbdf27219e80e056652c3ead7fd6f1bf6083a1"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 67,
+        "sha256": "be0900802fc4016457a59584f8d7519e05c72eae195ba6c2f364a19d514bc622"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 67,
+        "sha256": "be0900802fc4016457a59584f8d7519e05c72eae195ba6c2f364a19d514bc622"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)",
+          "description": "Identifier of the project associated with the supply entry."
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)",
+          "description": "Item in a representative observation for each project-and-price combination."
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)",
+          "description": "Reported required quantity of the supply item. This attribute or summary concerns the business-observation role identified by PROJECT."
+        },
+        {
+          "name": "Price",
+          "type": "VARCHAR(5)",
+          "description": "Reported item price as text; an unavailable price is represented by the literal nan. This attribute or summary concerns the business-observation role identified by PROJECT."
+        },
+        {
+          "name": "Item_2",
+          "type": "VARCHAR(32)",
+          "description": "Additional supply item; a representative observation of each item is retained."
+        },
+        {
+          "name": "Quantity Required_2",
+          "type": "VARCHAR(22)",
+          "description": "Reported required quantity of the additional supply item."
+        },
+        {
+          "name": "Price_2",
+          "type": "DOUBLE",
+          "description": "Price associated with the additional supply item; entries are in scope only when this price is unavailable."
+        },
+        {
+          "name": "Price_3",
+          "type": "INT",
+          "description": "Number of non-null reported item prices for the project."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "71387d9ba311ef98a258938b7cfc7164a9b2270063fbc1570027a5af327804d1"
+      }
+    }
+  ]
+}

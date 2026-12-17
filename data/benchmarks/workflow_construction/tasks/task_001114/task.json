@@ -1,0 +1,103 @@
+{
+  "task_id": "task_001114",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        },
+        {
+          "name": "__etl_part_a",
+          "type": "TEXT"
+        },
+        {
+          "name": "__etl_part_b",
+          "type": "TEXT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "69125630bf9ff1ecd241314b65bf0f4e1376bac37b427b9f3d7a459688ecac4f"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 20,
+        "sha256": "54b58c5c01e46ef45877b59d1d95a10a786ef6d07af9e549a8f9fe00f63b47f2"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "e2eaa8e0bd130153fe41830b620045e6e5c16c2b8eded7904452534aa604fa32"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Name of the attribute assessed for missing values; each distinct attribute-and-missing-count observation is represented once in each assessment. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Number of missing entries for the named attribute in the associated completeness assessment."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "Number of missing entries for the named attribute in the associated completeness assessment."
+        },
+        {
+          "name": "Missing_Count_3",
+          "type": "INT",
+          "description": "Number of missing entries for the named attribute in the associated completeness assessment."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "891eb8442d3ad9039e634cca414ea96824b13de4a00b3906d93dd4f2c0491e31"
+      }
+    }
+  ]
+}

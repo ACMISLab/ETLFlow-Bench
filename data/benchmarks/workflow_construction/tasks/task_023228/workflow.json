@@ -1,0 +1,376 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain6",
+        "sql": "SELECT * FROM `source_1792213119189650300_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Region",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Province",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cust_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "Cust_id",
+              "rename": "",
+              "type": "String",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "normaliser",
+      "operation_name": "Normaliser",
+      "params": {
+        "typefield": "variable",
+        "fields": {
+          "field": [
+            {
+              "name": "Cust_id",
+              "value": "__parrot_melt_label_5_0",
+              "norm": "value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "value",
+            "function": "=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "Cust_1399",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "parrot_melt_projection_3",
+      "node_name": "parrot_melt_projection_3",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Region",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Province",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Cust_id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_melt_full_text_4",
+      "node_name": "parrot_melt_full_text_4",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "clear_result_fields": false,
+        "fields": {
+          "field": []
+        },
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean parrotTextFirst=true;\nprivate String parrotFloatText(double value) {\n  if (Double.isNaN(value)) return \"nan\";\n  if (Double.isInfinite(value)) return value<0 ? \"-inf\" : \"inf\";\n  double magnitude=Math.abs(value);\n  if (magnitude>=0.0001d && magnitude<10000000000000000.0d) {\n    String plain=java.math.BigDecimal.valueOf(value).stripTrailingZeros().toPlainString();\n    return plain.indexOf('.')<0 ? plain+\".0\" : plain;\n  }\n  String text=Double.toString(value).toLowerCase(java.util.Locale.ENGLISH);\n  int marker=text.indexOf('e');\n  if (marker<0) return text;\n  String mantissa=text.substring(0,marker);\n  if (mantissa.endsWith(\".0\")) mantissa=mantissa.substring(0,mantissa.length()-2);\n  int exponent=Integer.parseInt(text.substring(marker+1));\n  int digits=Math.abs(exponent);\n  return mantissa+\"e\"+(exponent<0 ? \"-\" : \"+\")+(digits<10 ? \"0\" : \"\")+digits;\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r=getRow();\n  if (r==null) { setOutputDone(); return false; }\n  String[] names=new String[] {\"Cust_id\"};\n  Object[] out=java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  for (int i=0;i<names.length;i++) {\n    int index=getInputRowMeta().indexOfValue(names[i]);\n    if (index<0) throw new org.apache.hop.core.exception.HopException(\"Missing melt subject \" + names[i]);\n    int output=data.outputRowMeta.indexOfValue(names[i]);\n    if (output<0) throw new org.apache.hop.core.exception.HopException(\"Missing melt output \" + names[i]);\n    int type=getInputRowMeta().getValueMeta(index).getType();\n    Object v=r[index];\n    if (v==null) out[output]=null;\n    else if (type==org.apache.hop.core.row.IValueMeta.TYPE_NUMBER\n             || type==org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER) {\n      out[output]=parrotFloatText(((Number)v).doubleValue());\n    } else if (v instanceof Boolean) out[output]=((Boolean)v).booleanValue() ? \"True\" : \"False\";\n    else out[output]=getInputRowMeta().getString(r, index);\n    if (parrotTextFirst) data.outputRowMeta.setValueMeta(output,\n      new org.apache.hop.core.row.value.ValueMetaString(names[i]));\n  }\n  parrotTextFirst=false; parrotEmitTypedRow(out); return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_melt_order_input_5",
+      "node_name": "parrot_melt_order_input_5",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "clear_result_fields": false,
+        "fields": {
+          "field": [
+            {
+              "field_name": "__parrot_melt_row_5",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private long parrotMeltRow=0L;\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r=getRow();\n  if (r==null) { setOutputDone(); return false; }\n  Object[] out=java.util.Arrays.copyOf(r,data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__parrot_melt_row_5\")]=Long.valueOf(parrotMeltRow++);\n  parrotEmitTypedRow(out); return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_melt_order_label_5",
+      "node_name": "parrot_melt_order_label_5",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "clear_result_fields": false,
+        "fields": {
+          "field": [
+            {
+              "field_name": "__parrot_melt_column_5",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r=getRow();\n  if (r==null) { setOutputDone(); return false; }\n  String[] tokens=new String[] {\"__parrot_melt_label_5_0\"};\n  String[] labels=new String[] {\"Cust_id\"};\n  int index=getInputRowMeta().indexOfValue(\"variable\");\n  String token=getInputRowMeta().getString(r,index);\n  int column=-1;\n  for (int i=0;i<tokens.length;i++) if (tokens[i].equals(token)) { column=i; break; }\n  if (column<0) throw new org.apache.hop.core.exception.HopException(\"Unknown melt label token\");\n  Object[] out=java.util.Arrays.copyOf(r,data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"variable\")]=labels[column];\n  out[data.outputRowMeta.indexOfValue(\"__parrot_melt_column_5\")]=Long.valueOf(column);\n  parrotEmitTypedRow(out); return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_melt_order_sort_5",
+      "node_name": "parrot_melt_order_sort_5",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__parrot_melt_column_5",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "__parrot_melt_row_5",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_melt_order_projection_5",
+      "node_name": "parrot_melt_order_projection_5",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Region",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Province",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Region",
+              "rename": "`Region`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Province",
+              "rename": "`Province`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "`variable`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "`value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain6",
+        "schema": "",
+        "table": "target_1792213119189650300"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "parrot_melt_full_text_4",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "parrot_melt_order_input_5",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "parrot_melt_order_projection_5",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "source_node_id": "branch_original_0",
+      "target_node_id": "parrot_melt_projection_3",
+      "edge_id": "e3"
+    },
+    {
+      "source_node_id": "input_0",
+      "target_node_id": "parrot_melt_full_text_4",
+      "edge_id": "e4"
+    },
+    {
+      "source_node_id": "parrot_melt_projection_3",
+      "target_node_id": "parrot_melt_order_input_5",
+      "edge_id": "e5"
+    },
+    {
+      "source_node_id": "branch_original_1",
+      "target_node_id": "parrot_melt_order_label_5",
+      "edge_id": "e6"
+    },
+    {
+      "source_node_id": "parrot_melt_order_label_5",
+      "target_node_id": "parrot_melt_order_sort_5",
+      "edge_id": "e7"
+    },
+    {
+      "source_node_id": "parrot_melt_order_sort_5",
+      "target_node_id": "parrot_melt_order_projection_5",
+      "edge_id": "e8"
+    },
+    {
+      "source_node_id": "branch_original_2",
+      "target_node_id": "chain_project",
+      "edge_id": "e9"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e10"
+    }
+  ]
+}

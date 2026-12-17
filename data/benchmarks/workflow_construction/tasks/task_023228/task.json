@@ -1,0 +1,69 @@
+{
+  "task_id": "task_023228",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Customer_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Province",
+          "type": "VARCHAR(21)"
+        },
+        {
+          "name": "Region",
+          "type": "VARCHAR(21)"
+        },
+        {
+          "name": "Customer_Segment",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "Cust_id",
+          "type": "VARCHAR(9)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1832,
+        "sha256": "ca3ace5f11a8db15df1a8aa7cf5c9bb761aab8b5b51643ffa327aee7630a675a"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Region",
+          "type": "VARCHAR(8)",
+          "description": "Region associated with the customer."
+        },
+        {
+          "name": "Province",
+          "type": "VARCHAR(13)",
+          "description": "Province associated with the customer."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(7)",
+          "description": "Customer attribute represented by value, fixed by definition as Cust_id."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(9)",
+          "description": "Customer identifier, restricted to the exact case-sensitive identifier Cust_1399."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "64d00eebfd731a8fa731aa7a50c7f3f09de8e64a205c4800c91c7737769229ec"
+      }
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain6",
+        "sql": "SELECT * FROM `source_1792292881456108300_0`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [
+            {
+              "name": "9",
+              "rename": "nine",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "15",
+              "rename": "fifteen",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "18",
+              "rename": "eighteen",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Unnamed: 0",
+              "rename": "`Unnamed: 0`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "1",
+              "rename": "`1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10",
+              "rename": "`10`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "11",
+              "rename": "`11`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "12",
+              "rename": "`12`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "13",
+              "rename": "`13`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "14",
+              "rename": "`14`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fifteen",
+              "rename": "`fifteen`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "16",
+              "rename": "`16`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "17",
+              "rename": "`17`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "eighteen",
+              "rename": "`eighteen`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "19",
+              "rename": "`19`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2",
+              "rename": "`2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20",
+              "rename": "`20`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "3",
+              "rename": "`3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "4",
+              "rename": "`4`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "5",
+              "rename": "`5`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "6",
+              "rename": "`6`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "7",
+              "rename": "`7`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "8",
+              "rename": "`8`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "nine",
+              "rename": "`nine`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain6",
+        "schema": "",
+        "table": "target_1792292881456108300"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "source_node_id": "branch_original_0",
+      "target_node_id": "chain_project",
+      "edge_id": "e1"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e2"
+    }
+  ]
+}

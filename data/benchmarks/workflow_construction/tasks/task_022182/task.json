@@ -1,0 +1,60 @@
+{
+  "task_id": "task_022182",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 67,
+        "sha256": "be0900802fc4016457a59584f8d7519e05c72eae195ba6c2f364a19d514bc622"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Product",
+          "type": "VARCHAR(11)",
+          "description": "Item name of the single observation priced at 2.48 with greatest item name in descending case-sensitive text order."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(6)",
+          "description": "Attribute category represented by value, fixed by definition as amount."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(5)",
+          "description": "Reported required quantity of the selected item, as text with any stated quantity unit."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "4014f21b021a3ea27fd9d17dccf5049b8ff5ccf962f94520c60e15e83394582e"
+      }
+    }
+  ]
+}

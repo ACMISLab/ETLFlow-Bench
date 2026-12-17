@@ -1,0 +1,634 @@
+{
+  "node": [
+    {
+      "node_id": "input_71084dd5_0",
+      "node_name": "input_71084dd5_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "optimization5_postgresql",
+        "sql": "SELECT \"admit\", \"gre\", CAST(CASE WHEN CAST(\"gpa\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"gpa\" AS TEXT) || '.0' ELSE CAST(\"gpa\" AS TEXT) END AS NUMERIC) AS \"gpa\", \"prestige\", \"__opt_row_id\", \"__opt_keep\" FROM \"source_905149101_0\""
+      }
+    },
+    {
+      "node_id": "input_25c7ef1e_0",
+      "node_name": "input_25c7ef1e_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "optimization5",
+        "sql": "SELECT * FROM `source_905149101_1`"
+      }
+    },
+    {
+      "node_id": "branch_71084dd5_0",
+      "node_name": "branch_71084dd5_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "prestige",
+              "rename": "",
+              "type": "String",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_25c7ef1e_0",
+      "node_name": "branch_25c7ef1e_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_type": "TRANSFORM_CLASS",
+              "class_name": "Processor",
+              "class_source": "import java.util.ArrayList;\nimport java.util.LinkedHashMap;\nimport java.util.List;\nimport java.util.Map;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    for (Object[] row : cache.values()) {\n      putRow(data.outputRowMeta, row);\n    }\n    setOutputDone();\n    return false;\n  }\n  int gpaIdx = data.outputRowMeta.indexOfValue(\"gpa\");\n  int prestigeIdx = data.outputRowMeta.indexOfValue(\"prestige\");\n  Object gpa = r[gpaIdx];\n  Object prestige = r[prestigeIdx];\n  String key = String.valueOf(gpa) + \"\\u0001\" + String.valueOf(prestige);\n  cache.put(key, (Object[]) r.clone());\n  return true;\n}\n\nprivate Map<String, Object[]> cache = new LinkedHashMap<String, Object[]>();"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_25c7ef1e_1",
+      "node_name": "branch_25c7ef1e_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "gre",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "prestige",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "admit",
+              "rename": "__pbf_r1_65c2e373",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gre",
+              "rename": "__pbf_r1_e2c25ccb",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gpa",
+              "rename": "__pbf_r1_083e05dc",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "prestige",
+              "rename": "__pbf_r1_a4291b75",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_1",
+      "node_name": "left_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "admit",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gre",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gpa",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "prestige",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gpa",
+              "rename": "__etl_numeric_left_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_left_1",
+              "rename": "__etl_numeric_left_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_1",
+      "node_name": "right_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_r1_65c2e373",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_e2c25ccb",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_083e05dc",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a4291b75",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_083e05dc",
+              "rename": "__etl_numeric_right_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_right_1",
+              "rename": "__etl_numeric_right_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_1"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_1"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "admit",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gre",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gpa",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "prestige",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_65c2e373",
+              "rename": "admit_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_e2c25ccb",
+              "rename": "gre_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_a4291b75",
+              "rename": "prestige_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "numberrange",
+      "operation_name": "NumberRange",
+      "params": {
+        "inputField": "admit",
+        "outputField": "etl_derived_value",
+        "fallBackValue": "other",
+        "rules": {
+          "rule": [
+            {
+              "lower_bound": "-1",
+              "upper_bound": "0.5",
+              "value": "low"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "admit",
+              "rename": "`admit`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gre",
+              "rename": "`gre`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gpa",
+              "rename": "`gpa`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "prestige",
+              "rename": "`prestige`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "admit_2",
+              "rename": "`admit_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gre_2",
+              "rename": "`gre_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "prestige_2",
+              "rename": "`prestige_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "optimization5",
+        "schema": "",
+        "table": "target_905149101"
+      }
+    },
+    {
+      "node_id": "rule_filterrows",
+      "node_name": "Recover seed FilterRows",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__opt_keep",
+            "function": "=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "1",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "rule_sortrows",
+      "node_name": "Recover seed SortRows",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__opt_row_id",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "rule_dedup",
+      "node_name": "Recover seed duplicates",
+      "operation_id": "unique",
+      "operation_name": "Unique",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__opt_row_id",
+              "case_insensitive": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "rule_selectvalues",
+      "node_name": "Recover seed SelectValues",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "admit",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gre",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "gpa",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "prestige",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "rule_selectvalues",
+      "target_node_id": "branch_71084dd5_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "input_25c7ef1e_0",
+      "target_node_id": "branch_25c7ef1e_0"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "branch_25c7ef1e_0",
+      "target_node_id": "branch_25c7ef1e_1"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_25c7ef1e_1",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_71084dd5_0",
+      "target_node_id": "left_key_type_1"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_key_type_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "left_key_type_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "right_key_type_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "project_1",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    },
+    {
+      "edge_id": "rule_recovery_edge",
+      "source_node_id": "input_71084dd5_0",
+      "target_node_id": "rule_filterrows"
+    },
+    {
+      "edge_id": "rule_recovery_edge_1",
+      "source_node_id": "rule_filterrows",
+      "target_node_id": "rule_sortrows"
+    },
+    {
+      "edge_id": "rule_recovery_edge_2",
+      "source_node_id": "rule_sortrows",
+      "target_node_id": "rule_dedup"
+    },
+    {
+      "edge_id": "rule_recovery_edge_3",
+      "source_node_id": "rule_dedup",
+      "target_node_id": "rule_selectvalues"
+    }
+  ]
+}

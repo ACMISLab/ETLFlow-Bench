@@ -1,0 +1,74 @@
+{
+  "task_id": "task_013530",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Desc",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "ID",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": "Size",
+          "type": "INT"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Colors",
+          "type": "VARCHAR(26)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 30,
+        "sha256": "ac5a4968f12bc051d919e0facaf51e13d3bb66202f040a5db0ab5eca93115719"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Desc",
+          "type": "VARCHAR(3)",
+          "description": "Description of the product."
+        },
+        {
+          "name": "ID",
+          "type": "VARCHAR(5)",
+          "description": "Identifier assigned to the product."
+        },
+        {
+          "name": "Size",
+          "type": "INT",
+          "description": "Size of the product."
+        },
+        {
+          "name": "Price",
+          "type": "INT",
+          "description": "Product price in whole monetary units, with fractional amounts truncated toward zero; missing or invalid amounts are represented as zero."
+        },
+        {
+          "name": "Colors",
+          "type": "VARCHAR(26)",
+          "description": "Available color options for the product."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "c99485c757f24fff92aabe877b1d0d69a2574dd3232891e2c44c5c70f3ad0c0c"
+      }
+    }
+  ]
+}

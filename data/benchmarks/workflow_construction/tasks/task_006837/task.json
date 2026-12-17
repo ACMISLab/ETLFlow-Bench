@@ -1,0 +1,91 @@
+{
+  "task_id": "task_006837",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8a6bd2ff5cfd74345d15c789be1aac0584d95eaea6cae3fde55b16401f1010d4"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "no of balls",
+          "type": "INT"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 177,
+        "sha256": "cd57be5b0653e721a7aa773bf6098a8a4eb8e6af2b67ea816ba1aa567b557b70"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Batter name; must be non-null. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Runs credited to the batter; records with exactly 1 run are excluded, and a representative observation is used for each batter-and-run-count combination."
+        },
+        {
+          "name": "no of balls",
+          "type": "INT",
+          "description": "Number of non-null ball-count observations recorded for the batter. Each qualifying non-null measure observation contributes one, including an observation whose reported value is zero."
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE",
+          "description": "Maximum reported batting strike rate for the batter, expressed as runs per 100 balls."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Twice the runs credited to the batter."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "c677c172a25625d7da04734ca9f0cef871184fcd43ff3924fcc7236772f7b085"
+      }
+    }
+  ]
+}

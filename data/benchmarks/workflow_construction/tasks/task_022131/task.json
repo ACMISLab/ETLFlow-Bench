@@ -1,0 +1,54 @@
+{
+  "task_id": "task_022131",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "No.",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "Title",
+          "type": "VARCHAR(33)"
+        },
+        {
+          "name": "Written by",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Storyboard by",
+          "type": "VARCHAR(154)"
+        },
+        {
+          "name": "Original air date",
+          "type": "VARCHAR(17)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 3,
+        "sha256": "74e15552f886d3de2d05bfd63e8dabb9912f3bb1de5b62c49b1c7a0c72490c81"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Authored by",
+          "type": "INT",
+          "description": "Number of non-null writer-credit observations per numbered episode titled \"D.W. and the Beastly Birthday\" (including literal surrounding quotation marks); each comma-delimited title-and-airdate component combination counts separately."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "dba5d1bc5f0fe988d752f0c0cb49e456989913533fe010eb2af6e4d9a6f30459"
+      }
+    }
+  ]
+}

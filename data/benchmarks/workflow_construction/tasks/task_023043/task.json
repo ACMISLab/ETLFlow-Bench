@@ -1,0 +1,47 @@
+{
+  "task_id": "task_023043",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "103416919ab5ae6cbfaa388efa7436f8bc950d6f82326bd4b68679fe204dbc75"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Attribute_Name",
+          "type": "VARCHAR(22)",
+          "description": "Non-null attribute name identifying the missing-value summary."
+        },
+        {
+          "name": "Absent_Total",
+          "type": "INT",
+          "description": "Sum of missing-entry counts for the named attribute, restricted to individual assessment counts at or below 5000; missing counts contribute zero and an all-missing total is zero."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "8fc7de7dedc903f985a2d08f6c71f5fd99801adaadadcb7f0ae28e2dab438e64"
+      }
+    }
+  ]
+}

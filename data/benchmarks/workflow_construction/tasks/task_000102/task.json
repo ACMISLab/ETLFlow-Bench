@@ -1,0 +1,288 @@
+{
+  "task_id": "task_000102",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "__pbf_c16098adf3",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 19,
+        "sha256": "6f3223f717f9417b310f59fde3203a8b50a435d9afd60a871a38a769df993c59"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "7abf9386c20624cbd938a036940e001b88559651f8d2788d66b40c8580812d46"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "7abf9386c20624cbd938a036940e001b88559651f8d2788d66b40c8580812d46"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)",
+          "description": "Farm demographic indicator for the observation with All Sizes; its label supplies any indicator-specific unit, and each distinct complete observation is retained once."
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 2 and less than 10 hectares in the Size (UAA-ha) observation."
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE",
+          "description": "Reported farm-demographic indicator value for holdings with 10 to under 20 hectares of utilised agricultural area (UAA). The measure is for the indicator identified by Size (UAA-ha), using that indicator's unit."
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 20 and less than 30 hectares in the Size (UAA-ha) observation."
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 30 and less than 50 hectares in the Size (UAA-ha) observation."
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 50 and less than 100 hectares in the Size (UAA-ha) observation."
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 100 hectares in the Size (UAA-ha) observation."
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for hill farms in the Size (UAA-ha) observation."
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE",
+          "description": "Reported indicator value across all farm sizes in the Size (UAA-ha) observation."
+        },
+        {
+          "name": "Size (UAA-ha)_2",
+          "type": "VARCHAR(29)",
+          "description": "Farm demographic indicator for the observation with All Sizes_2; repeated observations are retained."
+        },
+        {
+          "name": "2 -\n< 10_2",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 2 and less than 10 hectares in the Size (UAA-ha)_2 observation."
+        },
+        {
+          "name": "20 -\n< 30_2",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 20 and less than 30 hectares in the Size (UAA-ha)_2 observation."
+        },
+        {
+          "name": "30 -\n< 50_2",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 30 and less than 50 hectares in the Size (UAA-ha)_2 observation."
+        },
+        {
+          "name": "50 -\n< 100_2",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 50 and less than 100 hectares in the Size (UAA-ha)_2 observation."
+        },
+        {
+          "name": ">= 100_2",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 100 hectares in the Size (UAA-ha)_2 observation."
+        },
+        {
+          "name": "Hill Farms_2",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for hill farms in the Size (UAA-ha)_2 observation."
+        },
+        {
+          "name": "All Sizes_2",
+          "type": "DOUBLE",
+          "description": "Reported indicator value across all farm sizes in the Size (UAA-ha)_2 observation."
+        },
+        {
+          "name": "Size (UAA-ha)_3",
+          "type": "VARCHAR(29)",
+          "description": "Farm demographic indicator for the observation with All Sizes_3; each distinct complete observation is retained once."
+        },
+        {
+          "name": "2 -\n< 10_3",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 2 and less than 10 hectares in the Size (UAA-ha)_3 observation."
+        },
+        {
+          "name": "20 -\n< 30_3",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 20 and less than 30 hectares in the Size (UAA-ha)_3 observation."
+        },
+        {
+          "name": "30 -\n< 50_3",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 30 and less than 50 hectares in the Size (UAA-ha)_3 observation."
+        },
+        {
+          "name": "50 -\n< 100_3",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 50 and less than 100 hectares in the Size (UAA-ha)_3 observation."
+        },
+        {
+          "name": ">= 100_3",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for farms with UAA of at least 100 hectares in the Size (UAA-ha)_3 observation."
+        },
+        {
+          "name": "Hill Farms_3",
+          "type": "DOUBLE",
+          "description": "Reported indicator value for hill farms in the Size (UAA-ha)_3 observation."
+        },
+        {
+          "name": "All Sizes_3",
+          "type": "DOUBLE",
+          "description": "Reported indicator value across all farm sizes in the Size (UAA-ha)_3 observation."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "0ab4ead5adc86d596cc219ca88401d6ea63047c9b37384337f992014702ee17f"
+      }
+    }
+  ]
+}

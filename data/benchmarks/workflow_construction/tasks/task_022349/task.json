@@ -1,0 +1,56 @@
+{
+  "task_id": "task_022349",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "naics",
+          "type": "INT"
+        },
+        {
+          "name": "fips_code",
+          "type": "INT"
+        },
+        {
+          "name": "unions_count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1571,
+        "sha256": "191bc122eff9de49e4538079c4fa34710b2bb44e5253d05172e6c5fc7532fc10"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "factor",
+          "type": "VARCHAR(5)",
+          "description": "Industry-classification measure label naics."
+        },
+        {
+          "name": "fips_code",
+          "type": "INT",
+          "description": "Minimum NAICS industry code among geographic-code observations; missing industry codes do not contribute."
+        },
+        {
+          "name": "unions_count",
+          "type": "INT",
+          "description": "Minimum NAICS industry code among union-count observations; missing industry codes do not contribute."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "2f458f59b5ec98082cc224a603b22f6641c4e9799f1c61facad4ec3d5aeaa621"
+      }
+    }
+  ]
+}

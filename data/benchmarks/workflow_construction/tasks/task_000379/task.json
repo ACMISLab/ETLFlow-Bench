@@ -1,0 +1,96 @@
+{
+  "task_id": "task_000379",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "8510cd2385cd983e2eaad8511f3b46d6a4eeb052cfd250ff36bcde252b51a987"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "no of balls",
+          "type": "INT"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "c8cd5e96ed8ed6c97b27c050b87006e5482222215dc8e9ea1eac1bf6f2ded70b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Batsman associated with the run and batting-performance observations. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "total_runs",
+          "type": "INT",
+          "description": "Reported total runs for the batsman; each distinct batsman-and-total-runs observation is represented once for this role."
+        },
+        {
+          "name": "total balls",
+          "type": "INT",
+          "description": "Reported number of balls in the batting-performance observation; repeated observations are retained."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Reported batsman runs associated with total balls and strike."
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE",
+          "description": "Reported batting strike rate in runs per 100 balls faced."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Snapshot status: deleted for records present only in the earlier snapshot and new for records present only in the later snapshot. The earlier snapshot covers batsman names lexically at most M Ashwin; the later snapshot covers greater names."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "ab382f2ac3d506a7387cdec832226ce24b6c1d047dc37e43799bed3b9342d12e"
+      }
+    }
+  ]
+}

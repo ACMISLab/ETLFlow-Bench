@@ -1,0 +1,802 @@
+{
+  "node": [
+    {
+      "node_id": "input_af0b0ca8_0",
+      "node_name": "input_af0b0ca8_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT * FROM \"full_source_02891_0\""
+      }
+    },
+    {
+      "node_id": "input_af0b0ca8_1",
+      "node_name": "input_af0b0ca8_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT * FROM \"full_source_02891_1\""
+      }
+    },
+    {
+      "node_id": "input_33b8bdc3_0",
+      "node_name": "input_33b8bdc3_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_03.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "ssn",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.ssn",
+              "repeat": false
+            },
+            {
+              "name": "name",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.name",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_33b8bdc3_1",
+      "node_name": "input_33b8bdc3_1",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_04.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "scientist",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.scientist",
+              "repeat": false
+            },
+            {
+              "name": "project",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.project",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_af0b0ca8_0",
+      "node_name": "branch_af0b0ca8_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "ssn",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_af0b0ca8_1",
+      "node_name": "branch_af0b0ca8_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "scientist",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_af0b0ca8_2",
+      "node_name": "branch_af0b0ca8_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "LEFT OUTER",
+        "transform1": "branch_af0b0ca8_0",
+        "transform2": "branch_af0b0ca8_1",
+        "keys_1": {
+          "key": [
+            "ssn"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "scientist"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_33b8bdc3_0",
+      "node_name": "branch_33b8bdc3_0",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "ssn",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_33b8bdc3_1",
+      "node_name": "branch_33b8bdc3_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "scientist",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_33b8bdc3_2",
+      "node_name": "branch_33b8bdc3_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "RIGHT OUTER",
+        "transform1": "branch_33b8bdc3_0",
+        "transform2": "branch_33b8bdc3_1",
+        "keys_1": {
+          "key": [
+            "ssn"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "scientist"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ssn",
+              "rename": "__pbf_r1_4a054676",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name",
+              "rename": "__pbf_r1_9191666f",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "scientist",
+              "rename": "__pbf_r1_fd712d91",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "project",
+              "rename": "__pbf_r1_04de7070",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_1",
+      "node_name": "left_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ssn",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "scientist",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "project",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "scientist",
+              "rename": "__etl_numeric_left_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_left_1",
+              "rename": "__etl_numeric_left_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_1",
+      "node_name": "right_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_r1_4a054676",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_9191666f",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_fd712d91",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_04de7070",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_fd712d91",
+              "rename": "__etl_numeric_right_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_right_1",
+              "rename": "__etl_numeric_right_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_1"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_1"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ssn",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "scientist",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "project",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_4a054676",
+              "rename": "ssn_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_9191666f",
+              "rename": "name_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_04de7070",
+              "rename": "project_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "switchcase",
+      "operation_name": "SwitchCase",
+      "params": {
+        "fieldname": "name",
+        "case_value_type": "String",
+        "default_target_transform": "enhancement_aux_false",
+        "cases": {
+          "case": [
+            {
+              "value": "Michael Rogers",
+              "target_transform": "enhancement_aux_true"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_aux_true",
+      "node_name": "enhancement_aux_true",
+      "operation_id": "constant",
+      "operation_name": "Constant",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "etl_derived_value",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": "selected",
+              "set_empty_string": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_aux_false",
+      "node_name": "enhancement_aux_false",
+      "operation_id": "constant",
+      "operation_name": "Constant",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "etl_derived_value",
+              "type": "String",
+              "format": null,
+              "length": -1,
+              "precision": -1,
+              "currency": null,
+              "decimal": null,
+              "group": null,
+              "nullif": "other",
+              "set_empty_string": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_aux_union",
+      "node_name": "enhancement_aux_union",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ssn",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "scientist",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "project",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "ssn_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "project_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ssn",
+              "rename": "`ssn`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name",
+              "rename": "`name`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "scientist",
+              "rename": "`scientist`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "project",
+              "rename": "`project`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "ssn_2",
+              "rename": "`ssn_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_2",
+              "rename": "`name_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "project_2",
+              "rename": "`project_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_02891"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_af0b0ca8_0",
+      "target_node_id": "branch_af0b0ca8_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "input_af0b0ca8_1",
+      "target_node_id": "branch_af0b0ca8_1"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "branch_af0b0ca8_0",
+      "target_node_id": "branch_af0b0ca8_2"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_af0b0ca8_1",
+      "target_node_id": "branch_af0b0ca8_2"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "input_33b8bdc3_0",
+      "target_node_id": "branch_33b8bdc3_0"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "input_33b8bdc3_1",
+      "target_node_id": "branch_33b8bdc3_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_33b8bdc3_0",
+      "target_node_id": "branch_33b8bdc3_2"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_33b8bdc3_1",
+      "target_node_id": "branch_33b8bdc3_2"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_33b8bdc3_2",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_af0b0ca8_2",
+      "target_node_id": "left_key_type_1"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_key_type_1"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "left_key_type_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "right_key_type_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "project_1",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_aux_true"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_aux_false"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "enhancement_aux_true",
+      "target_node_id": "enhancement_aux_union"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "enhancement_aux_false",
+      "target_node_id": "enhancement_aux_union"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "enhancement_aux_union",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

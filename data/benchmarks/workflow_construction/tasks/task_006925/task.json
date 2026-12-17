@@ -1,0 +1,169 @@
+{
+  "task_id": "task_006925",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "__pbf_a47ac7cf62",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "be47fc2c4263bdecc9fd6e0d842d2f4f2e745ba168187b5e9f18fafe607da1d0"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "7abf9386c20624cbd938a036940e001b88559651f8d2788d66b40c8580812d46"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)",
+          "description": "农场人口与经营统计指标名称，指标标签注明相应单位；仅纳入名称及各面积档、丘陵农场和全体农场统计值均非空的完整观察。"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积 2 至不足 10 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积 10 至不足 20 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积 20 至不足 30 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积 30 至不足 50 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积 50 至不足 100 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE",
+          "description": "对应 UAA 面积不少于 100 公顷类别的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE",
+          "description": "丘陵农场对应的统计值。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE",
+          "description": "所有农场面积规模合计的统计值。"
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(6)",
+          "description": "配对统计值所对应的农场面积档标签，固定为>= 100。 该报告值对应Size (UAA-ha)所指的统计指标，单位随该指标的业务定义。"
+        },
+        {
+          "name": "value",
+          "type": "DOUBLE",
+          "description": "同一农场统计指标在农业利用面积不少于100公顷农场中的报告值合计；不包含值等于文本0.1的观察，完全相同的指标、面积档与合计值仅保留一次。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "345a5142dd94f4ee9394a315ff0097a7f25d47f6a9fe6120930d3d0ba20b834b"
+      }
+    }
+  ]
+}

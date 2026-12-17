@@ -1,0 +1,85 @@
+{
+  "task_id": "task_017264",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_74c8d9756be71000"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_018b5819b625f00e"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_77e35e8e9668aba3"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_0a1569d9151d2f0a"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_97eb6d43b94e6080"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "7abf9386c20624cbd938a036940e001b88559651f8d2788d66b40c8580812d46"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Mountain Agriculture",
+          "type": "DOUBLE",
+          "description": "按非空农场统计指标名称统计的丘陵农场数值合计；统计范围要求丘陵农场值不等于3.56、10至不足20公顷及不少于100公顷档值非空；重复观察分别计入，全部缺失的合计为0。"
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(9)",
+          "description": "统计值所属农场面积档标签，固定为30 -\n< 50，即农业利用面积30至不足50公顷。"
+        },
+        {
+          "name": "value",
+          "type": "INT",
+          "description": "同一农场统计指标在30至不足50公顷档中的非空报告值数量；统计范围与丘陵农场合计一致，缺失值不计入。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "4c76a8073cb2802dd3bd4a8ec51472605319d3cbfd346c959a1128ac5accd8c3"
+      }
+    }
+  ]
+}

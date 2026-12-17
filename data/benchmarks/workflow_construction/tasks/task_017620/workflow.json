@@ -1,0 +1,523 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain4",
+        "sql": "SELECT * FROM `source_1792194614544072300_0`"
+      }
+    },
+    {
+      "node_id": "input_1",
+      "node_name": "input_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain4",
+        "sql": "SELECT * FROM `source_1792194614544072300_1`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "LEFT OUTER",
+        "transform1": "parrot_sorted_input_8",
+        "transform2": "parrot_sorted_input_9",
+        "keys_1": {
+          "key": [
+            "city id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "host city id"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__parrot_null_rank_6_0",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": "population",
+              "ascending": false,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "uniquerowsbyhashset",
+      "operation_name": "UniqueRowsByHashSet",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "city id"
+            },
+            {
+              "name": "official name"
+            },
+            {
+              "name": "status"
+            },
+            {
+              "name": "area km 2"
+            },
+            {
+              "name": "population"
+            },
+            {
+              "name": "census ranking"
+            },
+            {
+              "name": "competition id"
+            },
+            {
+              "name": "year"
+            },
+            {
+              "name": "theme"
+            },
+            {
+              "name": "host city id"
+            },
+            {
+              "name": "hosts"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "samples",
+      "operation_name": "SampleRows",
+      "params": {
+        "linesrange": "1..5",
+        "linenumfield": ""
+      }
+    },
+    {
+      "node_id": "branch_original_4",
+      "node_name": "branch_original_4",
+      "operation_id": "splitfieldtorows",
+      "operation_name": "SplitFieldToRows3",
+      "params": {
+        "splitfield": "census ranking",
+        "delimiter": ",",
+        "newfield": "__split_value",
+        "delimiter_is_regex": false
+      }
+    },
+    {
+      "node_id": "branch_original_5",
+      "node_name": "branch_original_5",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "city id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "official name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "status",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "area km 2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__split_value",
+              "rename": "census ranking",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competition id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "year",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "theme",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "host city id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hosts",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sort_nulls_6",
+      "node_name": "parrot_sort_nulls_6",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "clear_result_fields": false,
+        "fields": {
+          "field": [
+            {
+              "field_name": "__parrot_null_rank_6_0",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "public boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r=getRow();\n  if (r==null) { setOutputDone(); return false; }\n  Object[] out=java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  String[] keys=new String[] {\"population\"};\n  String[] ranks=new String[] {\"__parrot_null_rank_6_0\"};\n  for (int i=0;i<keys.length;i++) {\n    int key=getInputRowMeta().indexOfValue(keys[i]);\n    int rank=data.outputRowMeta.indexOfValue(ranks[i]);\n    if (key<0 || rank<0) throw new org.apache.hop.core.exception.HopException(\"Missing original sort field\");\n    out[rank]=Long.valueOf(r[key]==null ? 1 : 0);\n  }\n  parrotEmitTypedRow(out);\n  return true;\n}\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sort_nulls_remove_7",
+      "node_name": "parrot_sort_nulls_remove_7",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "city id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "official name",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "status",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "area km 2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "census ranking",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competition id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "year",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "theme",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "host city id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hosts",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sorted_input_8",
+      "node_name": "parrot_sorted_input_8",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "city id",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_sorted_input_9",
+      "node_name": "parrot_sorted_input_9",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "host city id",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "city id",
+              "rename": "`city id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "official name",
+              "rename": "`official name`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "status",
+              "rename": "`status`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "area km 2",
+              "rename": "`area km 2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population",
+              "rename": "`population`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "census ranking",
+              "rename": "`census ranking`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "competition id",
+              "rename": "`competition id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "year",
+              "rename": "`year`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "theme",
+              "rename": "`theme`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "host city id",
+              "rename": "`host city id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hosts",
+              "rename": "`hosts`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain4",
+        "schema": "",
+        "table": "target_1792194614544072300"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "parrot_sorted_input_8",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "parrot_sorted_input_9",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "parrot_sort_nulls_6",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "parrot_sort_nulls_remove_7",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e4",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "edge_id": "e5",
+      "source_node_id": "branch_original_3",
+      "target_node_id": "branch_original_4"
+    },
+    {
+      "edge_id": "e6",
+      "source_node_id": "branch_original_4",
+      "target_node_id": "branch_original_5"
+    },
+    {
+      "source_node_id": "branch_original_0",
+      "target_node_id": "parrot_sort_nulls_6",
+      "edge_id": "e7"
+    },
+    {
+      "source_node_id": "branch_original_1",
+      "target_node_id": "parrot_sort_nulls_remove_7",
+      "edge_id": "e8"
+    },
+    {
+      "source_node_id": "input_0",
+      "target_node_id": "parrot_sorted_input_8",
+      "edge_id": "e9"
+    },
+    {
+      "source_node_id": "input_1",
+      "target_node_id": "parrot_sorted_input_9",
+      "edge_id": "e10"
+    },
+    {
+      "source_node_id": "branch_original_5",
+      "target_node_id": "chain_project",
+      "edge_id": "e11"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e12"
+    }
+  ]
+}

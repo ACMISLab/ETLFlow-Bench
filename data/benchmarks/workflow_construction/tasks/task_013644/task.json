@@ -1,0 +1,50 @@
+{
+  "task_id": "task_013644",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Seasonal Collection",
+          "type": "VARCHAR(15)",
+          "description": "Nonmissing season or box-set designation whose reported volume, episode and release-date attribute labels contribute exactly nine entries in total; repeated release observations contribute separately."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "a60804f7f3c3b817351390892d9da3fbb9621a4c6686cd54166888ef63eac39d"
+      }
+    }
+  ]
+}

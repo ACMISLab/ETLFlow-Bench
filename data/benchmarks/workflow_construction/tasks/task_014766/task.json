@@ -1,0 +1,127 @@
+{
+  "task_id": "task_014766",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "race id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(30)"
+        },
+        {
+          "name": "class",
+          "type": "VARCHAR(5)"
+        },
+        {
+          "name": "date",
+          "type": "VARCHAR(21)"
+        },
+        {
+          "name": "track id",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 7,
+        "sha256": "ae2702a5a2bb7a24e3d494f78dc74d3e3105ad33f8d32a32a4e901c8fae77190"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "track id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(31)"
+        },
+        {
+          "name": "location",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "seating",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "year opened",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 9,
+        "sha256": "8920ceba81b72ec50563d15efd7fc0c26508cee167bc666788a048a5ba5f115b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "race id",
+          "type": "INT",
+          "description": "赛事标识；仅纳入场地启用年份早于1959的赛事，完全相同的赛事与场地观察仅保留一次。"
+        },
+        {
+          "name": "name_left",
+          "type": "VARCHAR(30)",
+          "description": "赛事名称。"
+        },
+        {
+          "name": "class",
+          "type": "VARCHAR(5)",
+          "description": "赛事类别或级别。"
+        },
+        {
+          "name": "date",
+          "type": "VARCHAR(6)",
+          "description": "赛事日期，按报告的英文月日文本表示。"
+        },
+        {
+          "name": "track id",
+          "type": "INT",
+          "description": "赛事场地的标识编号。"
+        },
+        {
+          "name": "name_right",
+          "type": "VARCHAR(21)",
+          "description": "赛事场地名称。"
+        },
+        {
+          "name": "location",
+          "type": "VARCHAR(12)",
+          "description": "赛事场地所在地。"
+        },
+        {
+          "name": "seating",
+          "type": "DOUBLE",
+          "description": "赛事场地座席容量，单位为座。"
+        },
+        {
+          "name": "year opened",
+          "type": "DOUBLE",
+          "description": "赛事场地启用的公历年份，限早于1959年。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "4510716ebb0e683d42a3ad186bbdf8ee011cb87bbb309570015908ac9bd770b6"
+      }
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "task_id": "task_009280",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "TEXT"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "c54da4b34d29a0134e126f1256978147a93ed4eedc0392c335b4880ed106a29f"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "7abf9386c20624cbd938a036940e001b88559651f8d2788d66b40c8580812d46"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 19,
+        "sha256": "6f3223f717f9417b310f59fde3203a8b50a435d9afd60a871a38a769df993c59"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)",
+          "description": "Farm demographic indicator label, including any indicator-specific unit; only complete observations with every farm-size, hill-farm and all-size value specified are included."
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 2 hectares to less than 10 hectares."
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 10 hectares to less than 20 hectares."
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 20 hectares to less than 30 hectares."
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 30 hectares to less than 50 hectares."
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 50 hectares to less than 100 hectares."
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with at least 100 hectares of utilized agricultural area."
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms classified as hill farms."
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE",
+          "description": "Reported statistic across all farm-size categories."
+        },
+        {
+          "name": "20 -\n< 30_2",
+          "type": "INT",
+          "description": "Number of nonmissing indicator values for farms with at least 20 and less than 30 hectares within the hill-farm indicator-value class; one complete observation represents each all-farm-size value."
+        },
+        {
+          "name": ">= 100_2",
+          "type": "DOUBLE",
+          "description": "Sum of indicator values for farms with at least 100 hectares within the hill-farm indicator-value class; one complete observation represents each all-farm-size value."
+        },
+        {
+          "name": "Size (UAA-ha)_2",
+          "type": "VARCHAR(29)",
+          "description": "Farm demographic indicator label for the companion observation; each distinct complete companion observation is represented once."
+        },
+        {
+          "name": "2 -\n< 10_2",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 2 hectares to less than 10 hectares."
+        },
+        {
+          "name": "10 -\n< 20_2",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 10 hectares to less than 20 hectares."
+        },
+        {
+          "name": "20 -\n< 30_3",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 20 hectares to less than 30 hectares."
+        },
+        {
+          "name": "30 -\n< 50_2",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 30 hectares to less than 50 hectares."
+        },
+        {
+          "name": "50 -\n< 100_2",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with utilized agricultural area from 50 hectares to less than 100 hectares."
+        },
+        {
+          "name": ">= 100_3",
+          "type": "DOUBLE",
+          "description": "Reported statistic for farms with at least 100 hectares of utilized agricultural area."
+        },
+        {
+          "name": "All Sizes_2",
+          "type": "DOUBLE",
+          "description": "Reported statistic across all farm-size categories."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "cb0edc69096416f550a28e9312f9d5e8a1fa1c30661a1ad1d2039dbf548c5474"
+      }
+    }
+  ]
+}

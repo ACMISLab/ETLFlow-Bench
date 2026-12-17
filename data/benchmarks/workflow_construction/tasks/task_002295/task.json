@@ -1,0 +1,73 @@
+{
+  "task_id": "task_002295",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "__etl_packed",
+          "type": "TEXT"
+        },
+        {
+          "name": "tendercare",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 25,
+        "sha256": "6b69a215032dc47df29706ced7cd125006fd0ff3c2de31eab025a0028a4fff7a"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "start",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "tendercare",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 25,
+        "sha256": "f2308eaea1fdef4f1b4832a17fb7d6738064b7b1908526e43dbd6287511adaad"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "start",
+          "type": "VARCHAR(10)",
+          "description": "Start date of the Tendercare observation, in YYYY-MM-DD format. All Tendercare measure roles in the row concern this date."
+        },
+        {
+          "name": "tendercare",
+          "type": "INT",
+          "description": "Tendercare value for the start date, limited to values at or below 1."
+        },
+        {
+          "name": "tendercare_2",
+          "type": "INT",
+          "description": "Minimum Tendercare value for the start date."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "1038a12829837708578bd95740052748023185d47356cf40da3d1662c2a8144e"
+      }
+    }
+  ]
+}

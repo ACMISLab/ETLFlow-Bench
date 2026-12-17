@@ -1,0 +1,73 @@
+{
+  "task_id": "task_005601",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 178,
+        "sha256": "b3b9f00526713fcfd5594695d1e017d927fc966157cba58f86dc70122e364067"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "eb04a9a5cee6bec9eb96f548aef3492615a4510816f80effa73bb5b7777fdf33"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "击球手名称；姓名缺失的记录不纳入统计。 本行各项击球表现、跑分观测及统计量均针对该击球员。"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT",
+          "description": "按击球手统计的非空得分报告数；完全相同的击球手与得分报告仅计一次，缺失得分不计入。"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "按击球手统计的有效击球得分记录数，不计入缺失得分项。 每项符合条件的非空数值观测计1次；报告值为0的观测仍计1次。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "48314026ed5b5d6ebd6ab78fe6ac4fcf981622a64d5e034caeb448cf55d7c0e6"
+      }
+    }
+  ]
+}

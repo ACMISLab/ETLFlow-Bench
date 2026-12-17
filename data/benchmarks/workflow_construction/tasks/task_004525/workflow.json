@@ -1,0 +1,1872 @@
+{
+  "node": [
+    {
+      "node_id": "input_dfd22542_0",
+      "node_name": "input_dfd22542_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_01.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "county id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['county id']",
+              "repeat": false
+            },
+            {
+              "name": "name",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.name",
+              "repeat": false
+            },
+            {
+              "name": "population",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.population",
+              "repeat": false
+            },
+            {
+              "name": "police officers",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['police officers']",
+              "repeat": false
+            },
+            {
+              "name": "residents per officer",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['residents per officer']",
+              "repeat": false
+            },
+            {
+              "name": "case burden",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['case burden']",
+              "repeat": false
+            },
+            {
+              "name": "crime rate",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['crime rate']",
+              "repeat": false
+            },
+            {
+              "name": "police force",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['police force']",
+              "repeat": false
+            },
+            {
+              "name": "location",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.location",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_dfd22542_1",
+      "node_name": "input_dfd22542_1",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_02.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "city id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['city id']",
+              "repeat": false
+            },
+            {
+              "name": "county id",
+              "type": "Integer",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['county id']",
+              "repeat": false
+            },
+            {
+              "name": "name",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.name",
+              "repeat": false
+            },
+            {
+              "name": "white",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*.white",
+              "repeat": false
+            },
+            {
+              "name": "black",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*.black",
+              "repeat": false
+            },
+            {
+              "name": "amerindian",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*.amerindian",
+              "repeat": false
+            },
+            {
+              "name": "asian",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*.asian",
+              "repeat": false
+            },
+            {
+              "name": "multiracial",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*.multiracial",
+              "repeat": false
+            },
+            {
+              "name": "hispanic",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*.hispanic",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_11bbe1c8_0",
+      "node_name": "input_11bbe1c8_0",
+      "operation_id": "mongodbinput",
+      "operation_name": "MongoDbInput",
+      "params": {
+        "connection": "parrot_wc_v2_mongodb",
+        "collection": "full_source_04525_2",
+        "json_query": "[{\"$addFields\": {\"field_00000\": {\"$convert\": {\"input\": \"$field_00000\", \"to\": \"string\", \"onNull\": null}}, \"field_00002\": {\"$convert\": {\"input\": \"$field_00002\", \"to\": \"string\", \"onNull\": null}}, \"field_00003\": {\"$convert\": {\"input\": \"$field_00003\", \"to\": \"string\", \"onNull\": null}}, \"field_00004\": {\"$convert\": {\"input\": \"$field_00004\", \"to\": \"string\", \"onNull\": null}}, \"field_00005\": {\"$convert\": {\"input\": \"$field_00005\", \"to\": \"string\", \"onNull\": null}}}}]",
+        "output_json": false,
+        "query_is_pipeline": true,
+        "execute_for_each_row": false,
+        "fields_name": "",
+        "json_field_name": "json",
+        "mongo_fields": {
+          "mongo_field": [
+            {
+              "field_name": "county id",
+              "field_path": "field_00000",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "name",
+              "field_path": "field_00001",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "population",
+              "field_path": "field_00002",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "police officers",
+              "field_path": "field_00003",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "residents per officer",
+              "field_path": "field_00004",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "case burden",
+              "field_path": "field_00005",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "crime rate",
+              "field_path": "field_00006",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "police force",
+              "field_path": "field_00007",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "location",
+              "field_path": "field_00008",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_11bbe1c8_1",
+      "node_name": "input_11bbe1c8_1",
+      "operation_id": "mongodbinput",
+      "operation_name": "MongoDbInput",
+      "params": {
+        "connection": "parrot_wc_v2_mongodb",
+        "collection": "full_source_04525_3",
+        "json_query": "[{\"$addFields\": {\"field_00000\": {\"$convert\": {\"input\": \"$field_00000\", \"to\": \"string\", \"onNull\": null}}, \"field_00001\": {\"$convert\": {\"input\": \"$field_00001\", \"to\": \"string\", \"onNull\": null}}}}]",
+        "output_json": false,
+        "query_is_pipeline": true,
+        "execute_for_each_row": false,
+        "fields_name": "",
+        "json_field_name": "json",
+        "mongo_fields": {
+          "mongo_field": [
+            {
+              "field_name": "city id",
+              "field_path": "field_00000",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "county id",
+              "field_path": "field_00001",
+              "field_type": "Integer",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "name",
+              "field_path": "field_00002",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "white",
+              "field_path": "field_00003",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "black",
+              "field_path": "field_00004",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "amerindian",
+              "field_path": "field_00005",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "asian",
+              "field_path": "field_00006",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "multiracial",
+              "field_path": "field_00007",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "hispanic",
+              "field_path": "field_00008",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_dfd22542_0",
+      "node_name": "branch_dfd22542_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "county id",
+              "rename": "county id",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name",
+              "rename": "name_left",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population",
+              "rename": "population",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police officers",
+              "rename": "police officers",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "residents per officer",
+              "rename": "residents per officer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "case burden",
+              "rename": "case burden",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "crime rate",
+              "rename": "crime rate",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police force",
+              "rename": "police force",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "location",
+              "rename": "location",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_dfd22542_1",
+      "node_name": "branch_dfd22542_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "city id",
+              "rename": "city id",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "county id",
+              "rename": "county id",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name",
+              "rename": "name_right",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "white",
+              "rename": "white",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "black",
+              "rename": "black",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amerindian",
+              "rename": "amerindian",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "asian",
+              "rename": "asian",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "multiracial",
+              "rename": "multiracial",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hispanic",
+              "rename": "hispanic",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_dfd22542_2",
+      "node_name": "branch_dfd22542_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "county id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_dfd22542_3",
+      "node_name": "branch_dfd22542_3",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "county id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_dfd22542_4",
+      "node_name": "branch_dfd22542_4",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "RIGHT OUTER",
+        "transform1": "branch_dfd22542_2",
+        "transform2": "branch_dfd22542_3",
+        "keys_1": {
+          "key": [
+            "county id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "county id"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_dfd22542_5",
+      "node_name": "branch_dfd22542_5",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) { setOutputDone(); return false; }\n  IRowMeta meta = getInputRowMeta();\n  boolean allNull = true;\n  for (int i = 0; i < meta.size(); i++) {\n    if (r[i] != null) { allNull = false; break; }\n  }\n  if (!allNull) {\n    putRow(data.outputRowMeta, r);\n  }\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_11bbe1c8_0",
+      "node_name": "branch_11bbe1c8_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "county id",
+              "rename": "county id",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name",
+              "rename": "name_left",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population",
+              "rename": "population",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police officers",
+              "rename": "police officers",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "residents per officer",
+              "rename": "residents per officer",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "case burden",
+              "rename": "case burden",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "crime rate",
+              "rename": "crime rate",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police force",
+              "rename": "police force",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "location",
+              "rename": "location",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_11bbe1c8_1",
+      "node_name": "branch_11bbe1c8_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "city id",
+              "rename": "city id",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "county id",
+              "rename": "county id",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name",
+              "rename": "name_right",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "white",
+              "rename": "white",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "black",
+              "rename": "black",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amerindian",
+              "rename": "amerindian",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "asian",
+              "rename": "asian",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "multiracial",
+              "rename": "multiracial",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hispanic",
+              "rename": "hispanic",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_11bbe1c8_2",
+      "node_name": "branch_11bbe1c8_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "county id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_11bbe1c8_3",
+      "node_name": "branch_11bbe1c8_3",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "county id",
+              "ascending": true,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_11bbe1c8_4",
+      "node_name": "branch_11bbe1c8_4",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "FULL OUTER",
+        "transform1": "branch_11bbe1c8_2",
+        "transform2": "branch_11bbe1c8_3",
+        "keys_1": {
+          "key": [
+            "county id"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "county id"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "county id",
+              "rename": "__pbf_r1_cc676718",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_left",
+              "rename": "__pbf_r1_83741bb8",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population",
+              "rename": "__pbf_r1_5cde2de0",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police officers",
+              "rename": "__pbf_r1_c8ecd015",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "residents per officer",
+              "rename": "__pbf_r1_708f8134",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "case burden",
+              "rename": "__pbf_r1_15c2cbef",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "crime rate",
+              "rename": "__pbf_r1_d69865a1",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police force",
+              "rename": "__pbf_r1_6de4c76b",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "location",
+              "rename": "__pbf_r1_baf0b2e9",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city id",
+              "rename": "__pbf_r1_83b42913",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_right",
+              "rename": "__pbf_r1_7742d1ef",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "white",
+              "rename": "__pbf_r1_f6b3f04e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "black",
+              "rename": "__pbf_r1_85eea911",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amerindian",
+              "rename": "__pbf_r1_c68ccc85",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "asian",
+              "rename": "__pbf_r1_445d05a7",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "multiracial",
+              "rename": "__pbf_r1_36dd2c6c",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hispanic",
+              "rename": "__pbf_r1_3b38ad87",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_1",
+      "node_name": "left_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "county id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_left",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police officers",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "residents per officer",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "case burden",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "crime rate",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police force",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "location",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_right",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "white",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "black",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amerindian",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "asian",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "multiracial",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hispanic",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city id",
+              "rename": "__etl_numeric_left_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_left_1",
+              "rename": "__etl_numeric_left_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_1",
+      "node_name": "right_key_type_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_r1_cc676718",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_83741bb8",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_5cde2de0",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_c8ecd015",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_708f8134",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_15c2cbef",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_d69865a1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_6de4c76b",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_baf0b2e9",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_83b42913",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_7742d1ef",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_f6b3f04e",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_85eea911",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_c68ccc85",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_445d05a7",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_36dd2c6c",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_3b38ad87",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_83b42913",
+              "rename": "__etl_numeric_right_1",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "__etl_numeric_right_1",
+              "rename": "__etl_numeric_right_1",
+              "type": "BigNumber",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_1"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_1"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "county id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_left",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police officers",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "residents per officer",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "case burden",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "crime rate",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police force",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "location",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city id",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_right",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "white",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "black",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amerindian",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "asian",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "multiracial",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hispanic",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_cc676718",
+              "rename": "county id_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_83741bb8",
+              "rename": "name_left_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_5cde2de0",
+              "rename": "population_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_c8ecd015",
+              "rename": "police officers_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_708f8134",
+              "rename": "residents per officer_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_15c2cbef",
+              "rename": "case burden_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_d69865a1",
+              "rename": "crime rate_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_6de4c76b",
+              "rename": "police force_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_baf0b2e9",
+              "rename": "location_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_7742d1ef",
+              "rename": "name_right_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_f6b3f04e",
+              "rename": "white_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_85eea911",
+              "rename": "black_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_c68ccc85",
+              "rename": "amerindian_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_445d05a7",
+              "rename": "asian_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_36dd2c6c",
+              "rename": "multiracial_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_3b38ad87",
+              "rename": "hispanic_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_pre_sort",
+      "node_name": "enhancement_pre_sort",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "city id",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "analyticquery",
+      "operation_name": "AnalyticQuery",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "aggregate": "etl_derived_value",
+              "subject": "city id",
+              "type": "LEAD",
+              "valuefield": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "county id",
+              "rename": "`county id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_left",
+              "rename": "`name_left`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population",
+              "rename": "`population`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police officers",
+              "rename": "`police officers`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "residents per officer",
+              "rename": "`residents per officer`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "case burden",
+              "rename": "`case burden`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "crime rate",
+              "rename": "`crime rate`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police force",
+              "rename": "`police force`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "location",
+              "rename": "`location`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "city id",
+              "rename": "`city id`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_right",
+              "rename": "`name_right`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "white",
+              "rename": "`white`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "black",
+              "rename": "`black`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amerindian",
+              "rename": "`amerindian`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "asian",
+              "rename": "`asian`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "multiracial",
+              "rename": "`multiracial`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hispanic",
+              "rename": "`hispanic`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "county id_2",
+              "rename": "`county id_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_left_2",
+              "rename": "`name_left_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "population_2",
+              "rename": "`population_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police officers_2",
+              "rename": "`police officers_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "residents per officer_2",
+              "rename": "`residents per officer_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "case burden_2",
+              "rename": "`case burden_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "crime rate_2",
+              "rename": "`crime rate_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "police force_2",
+              "rename": "`police force_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "location_2",
+              "rename": "`location_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "name_right_2",
+              "rename": "`name_right_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "white_2",
+              "rename": "`white_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "black_2",
+              "rename": "`black_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "amerindian_2",
+              "rename": "`amerindian_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "asian_2",
+              "rename": "`asian_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "multiracial_2",
+              "rename": "`multiracial_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hispanic_2",
+              "rename": "`hispanic_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "etl_derived_value",
+              "rename": "`etl_derived_value`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_04525"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_dfd22542_0",
+      "target_node_id": "branch_dfd22542_0"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "input_dfd22542_1",
+      "target_node_id": "branch_dfd22542_1"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "branch_dfd22542_0",
+      "target_node_id": "branch_dfd22542_2"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_dfd22542_1",
+      "target_node_id": "branch_dfd22542_3"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_dfd22542_2",
+      "target_node_id": "branch_dfd22542_4"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_dfd22542_3",
+      "target_node_id": "branch_dfd22542_4"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_dfd22542_4",
+      "target_node_id": "branch_dfd22542_5"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "input_11bbe1c8_0",
+      "target_node_id": "branch_11bbe1c8_0"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "input_11bbe1c8_1",
+      "target_node_id": "branch_11bbe1c8_1"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_11bbe1c8_0",
+      "target_node_id": "branch_11bbe1c8_2"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "branch_11bbe1c8_1",
+      "target_node_id": "branch_11bbe1c8_3"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "branch_11bbe1c8_2",
+      "target_node_id": "branch_11bbe1c8_4"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "branch_11bbe1c8_3",
+      "target_node_id": "branch_11bbe1c8_4"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "branch_11bbe1c8_4",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "branch_dfd22542_5",
+      "target_node_id": "left_key_type_1"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_key_type_1"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "left_key_type_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "right_key_type_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "project_1",
+      "target_node_id": "enhancement_pre_sort"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "enhancement_pre_sort",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

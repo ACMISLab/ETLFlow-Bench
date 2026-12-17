@@ -1,0 +1,93 @@
+{
+  "task_id": "task_014165",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "movie_title",
+          "type": "VARCHAR(86)"
+        },
+        {
+          "name": "actor_1",
+          "type": "VARCHAR(27)"
+        },
+        {
+          "name": "actor_2",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "actor_3",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "fb_like_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "fb_like_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "fb_like_3",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 4916,
+        "sha256": "0ece02ff04310450e37f5a17f43b3b4a150aa45101c1333f743c45f9928c4880"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "film name",
+          "type": "VARCHAR(86)",
+          "description": "电影名称；全部影片与演员阵容观测均在范围内，每项观测一行，重复观测保留其次数，未报告的演员或点赞数保持为空。"
+        },
+        {
+          "name": "actor_1",
+          "type": "VARCHAR(27)",
+          "description": "第一位列示演员的姓名。"
+        },
+        {
+          "name": "actor_2",
+          "type": "VARCHAR(28)",
+          "description": "第二位列示演员的姓名。"
+        },
+        {
+          "name": "actor_3",
+          "type": "VARCHAR(29)",
+          "description": "第三位列示演员的姓名。"
+        },
+        {
+          "name": "fb_like_1",
+          "type": "DOUBLE",
+          "description": "与第一位列示演员关联的Facebook点赞数。"
+        },
+        {
+          "name": "fb_like_2",
+          "type": "DOUBLE",
+          "description": "与第二位列示演员关联的Facebook点赞数。"
+        },
+        {
+          "name": "fb_like_3",
+          "type": "DOUBLE",
+          "description": "与第三位列示演员关联的Facebook点赞数。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "526b2c052bb5ebb1c7989b473844edec12197b19742a804fd1a0666992aae92d"
+      }
+    }
+  ],
+  "preserve_mysql_varchar": true
+}

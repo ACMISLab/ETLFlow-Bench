@@ -1,0 +1,261 @@
+{
+  "task_id": "task_003434",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Site",
+          "type": "TEXT"
+        },
+        {
+          "name": "Date1",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "Date2",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Taxon",
+          "type": "VARCHAR(36)"
+        },
+        {
+          "name": "Cover1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Height1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Cover2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Height2",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 34,
+        "sha256": "ad145a8d04415fb5f517495a17cb8f44e5e628c761f40741671f190f71adb6ed"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Site",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Date1",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "Date2",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Taxon",
+          "type": "VARCHAR(36)"
+        },
+        {
+          "name": "Cover1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Height1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Cover2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Height2",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 34,
+        "sha256": "e0d127c50c6a004c82cd72ae17ac964461e8d725c9fbcbfdc71a18402f94819b"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Site",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Date1",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "Date2",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Taxon",
+          "type": "VARCHAR(36)"
+        },
+        {
+          "name": "Cover1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Height1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Cover2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Height2",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 34,
+        "sha256": "e0d127c50c6a004c82cd72ae17ac964461e8d725c9fbcbfdc71a18402f94819b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Site",
+          "type": "VARCHAR(6)",
+          "description": "Site of the vegetation observation; repeated observations retain their multiplicity."
+        },
+        {
+          "name": "Date1",
+          "type": "VARCHAR(10)",
+          "description": "Date of survey 1 in the Taxon observation at Site, in M/D/YYYY format."
+        },
+        {
+          "name": "Date2",
+          "type": "VARCHAR(9)",
+          "description": "Date of survey 2 in the Taxon observation at Site, in M/D/YYYY format."
+        },
+        {
+          "name": "Taxon",
+          "type": "VARCHAR(36)",
+          "description": "Plant taxon recorded in the vegetation survey. All survey-observation roles in this row concern this taxon."
+        },
+        {
+          "name": "Cover1",
+          "type": "DOUBLE",
+          "description": "Reported cover in the Taxon observation at Site on Date1."
+        },
+        {
+          "name": "Height1",
+          "type": "DOUBLE",
+          "description": "Reported height in the Taxon observation at Site on Date1."
+        },
+        {
+          "name": "Cover2",
+          "type": "DOUBLE",
+          "description": "Reported cover in the Taxon observation at Site on Date2."
+        },
+        {
+          "name": "Height2",
+          "type": "DOUBLE",
+          "description": "Reported height in the Taxon observation at Site on Date2."
+        },
+        {
+          "name": "Site_2",
+          "type": "VARCHAR(6)",
+          "description": "Site of a representative vegetation observation pair for each taxon."
+        },
+        {
+          "name": "Date1_2",
+          "type": "VARCHAR(10)",
+          "description": "Date of survey 1 in the Taxon observation at Site_2, in M/D/YYYY format."
+        },
+        {
+          "name": "Date2_2",
+          "type": "VARCHAR(9)",
+          "description": "Date of survey 2 in the Taxon observation at Site_2, in M/D/YYYY format."
+        },
+        {
+          "name": "Cover1_2",
+          "type": "DOUBLE",
+          "description": "Reported cover in the Taxon observation at Site_2 on Date1_2."
+        },
+        {
+          "name": "Height1_2",
+          "type": "DOUBLE",
+          "description": "Reported height in the Taxon observation at Site_2 on Date1_2."
+        },
+        {
+          "name": "Cover2_2",
+          "type": "DOUBLE",
+          "description": "Reported cover in the Taxon observation at Site_2 on Date2_2."
+        },
+        {
+          "name": "Height2_2",
+          "type": "DOUBLE",
+          "description": "Reported height in the Taxon observation at Site_2 on Date2_2."
+        },
+        {
+          "name": "Site_3",
+          "type": "VARCHAR(6)",
+          "description": "Non-null site of an additional vegetation observation; repeated observations retain their multiplicity."
+        },
+        {
+          "name": "Date1_3",
+          "type": "VARCHAR(10)",
+          "description": "Date of survey 1 in the Taxon observation at Site_3, in M/D/YYYY format."
+        },
+        {
+          "name": "Date2_3",
+          "type": "VARCHAR(9)",
+          "description": "Date of survey 2 in the Taxon observation at Site_3, in M/D/YYYY format. A reported date is required."
+        },
+        {
+          "name": "Cover1_3",
+          "type": "DOUBLE",
+          "description": "Reported cover in the Taxon observation at Site_3 on Date1_3."
+        },
+        {
+          "name": "Height1_3",
+          "type": "DOUBLE",
+          "description": "Reported height in the Taxon observation at Site_3 on Date1_3."
+        },
+        {
+          "name": "Cover2_3",
+          "type": "DOUBLE",
+          "description": "Reported cover in the Taxon observation at Site_3 on Date2_3."
+        },
+        {
+          "name": "Height2_3",
+          "type": "DOUBLE",
+          "description": "Reported height in the Taxon observation at Site_3 on Date2_3."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "3a657a222d7d960d023fcc73f64d346ecf5fb2c8380d07ad43bdccf1036f9026"
+      }
+    }
+  ]
+}

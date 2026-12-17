@@ -1,0 +1,217 @@
+{
+  "task_id": "task_005150",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 102,
+        "sha256": "a023e1d36708f38c6948dd36070085ef9028208f0113cc6e09f7db68515a4fc8"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 102,
+        "sha256": "a023e1d36708f38c6948dd36070085ef9028208f0113cc6e09f7db68515a4fc8"
+      },
+      "input_order_key": "ccdc_committee_id"
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 102,
+        "sha256": "43cc369e3dc71de2c96a56aa03c1187ff6d2a8e7a18b4ee074d4f5e424ff7b7f"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)",
+          "description": "Open Civic Data identifier of the ballot proposition."
+        },
+        {
+          "name": "OPPOSE",
+          "type": "DOUBLE",
+          "description": "Arithmetic mean of Cal-Access committee identifiers for committees opposing the proposition; null when there are no reported opposing identifiers. The mean equals the sum of eligible non-null identifier numbers divided by their observation count."
+        },
+        {
+          "name": "SUPPORT",
+          "type": "DOUBLE",
+          "description": "Arithmetic mean of Cal-Access committee identifiers for committees supporting the proposition; null when there are no reported supporting identifiers. The mean equals the sum of eligible non-null identifier numbers divided by their observation count."
+        },
+        {
+          "name": "OPPOSE_2",
+          "type": "DOUBLE",
+          "description": "Maximum Cal-Access committee identifier for committees opposing the proposition; null when none is reported."
+        },
+        {
+          "name": "SUPPORT_2",
+          "type": "DOUBLE",
+          "description": "Maximum Cal-Access committee identifier for committees supporting the proposition; null when none is reported."
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT",
+          "description": "Cal-Access identifier of the ballot proposition."
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT",
+          "description": "CCDC identifier of the ballot proposition."
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)",
+          "description": "Official name of the ballot proposition."
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT",
+          "description": "CCDC identifier of the committee."
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT",
+          "description": "Cal-Access identifier of the committee."
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)",
+          "description": "Reported name of the committee."
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)",
+          "description": "Reported committee position on the ballot proposition."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Composite proposition label consisting of the Open Civic Data proposition identifier, a literal | separator, and the proposition name."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "9365c9bc291d08ff90a0e5632995af5793c4ac48412e1d3842fcfe578da27973"
+      }
+    }
+  ]
+}

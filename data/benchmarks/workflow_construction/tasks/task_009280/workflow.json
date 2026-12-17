@@ -1,0 +1,1780 @@
+{
+  "node": [
+    {
+      "node_id": "input_92eb1dc0_0",
+      "node_name": "input_92eb1dc0_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_postgresql",
+        "sql": "SELECT \"Size (UAA-ha)\", CAST(CASE WHEN CAST(\"2 -\n< 10\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"2 -\n< 10\" AS TEXT) || '.0' ELSE CAST(\"2 -\n< 10\" AS TEXT) END AS NUMERIC) AS \"2 -\n< 10\", CAST(CASE WHEN CAST(\"10 -\n< 20\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"10 -\n< 20\" AS TEXT) || '.0' ELSE CAST(\"10 -\n< 20\" AS TEXT) END AS NUMERIC) AS \"10 -\n< 20\", CAST(CASE WHEN CAST(\"20 -\n< 30\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"20 -\n< 30\" AS TEXT) || '.0' ELSE CAST(\"20 -\n< 30\" AS TEXT) END AS NUMERIC) AS \"20 -\n< 30\", CAST(CASE WHEN CAST(\"30 -\n< 50\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"30 -\n< 50\" AS TEXT) || '.0' ELSE CAST(\"30 -\n< 50\" AS TEXT) END AS NUMERIC) AS \"30 -\n< 50\", CAST(CASE WHEN CAST(\"50 -\n< 100\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"50 -\n< 100\" AS TEXT) || '.0' ELSE CAST(\"50 -\n< 100\" AS TEXT) END AS NUMERIC) AS \"50 -\n< 100\", CAST(CASE WHEN CAST(\">= 100\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\">= 100\" AS TEXT) || '.0' ELSE CAST(\">= 100\" AS TEXT) END AS NUMERIC) AS \">= 100\", CAST(CASE WHEN CAST(\"Hill Farms\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"Hill Farms\" AS TEXT) || '.0' ELSE CAST(\"Hill Farms\" AS TEXT) END AS NUMERIC) AS \"Hill Farms\", CAST(CASE WHEN CAST(\"All Sizes\" AS TEXT) ~ '^[+-]?[0-9]+$' THEN CAST(\"All Sizes\" AS TEXT) || '.0' ELSE CAST(\"All Sizes\" AS TEXT) END AS NUMERIC) AS \"All Sizes\" FROM \"full_source_09280_0\""
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "replacestring",
+      "operation_name": "ReplaceString",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "in_stream_name": "Size (UAA-ha)",
+              "out_stream_name": "__pbf_repaired_a47ac7cf",
+              "use_regex": false,
+              "replace_string": "__pbf_25c5d1e37f__",
+              "replace_by_string": "",
+              "set_empty_string": false,
+              "replace_field_by_string": null,
+              "whole_word": false,
+              "case_sensitive": true,
+              "is_unicode": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "__pbf_repaired_a47ac7cf",
+              "rename": "Size (UAA-ha)",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "2 -\n< 10",
+              "rename": "2 -\n< 10",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "10 -\n< 20",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "20 -\n< 30",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "30 -\n< 50",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "50 -\n< 100",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": ">= 100",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "Hill Farms",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "All Sizes",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_6bfdc730_0",
+      "node_name": "input_6bfdc730_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_02.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*['Size (UAA-ha)']",
+              "repeat": false
+            },
+            {
+              "name": "2 -\n< 10",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['2 -\n< 10']",
+              "repeat": false
+            },
+            {
+              "name": "10 -\n< 20",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['10 -\n< 20']",
+              "repeat": false
+            },
+            {
+              "name": "20 -\n< 30",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['20 -\n< 30']",
+              "repeat": false
+            },
+            {
+              "name": "30 -\n< 50",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['30 -\n< 50']",
+              "repeat": false
+            },
+            {
+              "name": "50 -\n< 100",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['50 -\n< 100']",
+              "repeat": false
+            },
+            {
+              "name": ">= 100",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['>= 100']",
+              "repeat": false
+            },
+            {
+              "name": "Hill Farms",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['Hill Farms']",
+              "repeat": false
+            },
+            {
+              "name": "All Sizes",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*['All Sizes']",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_f03fce23_0",
+      "node_name": "input_f03fce23_0",
+      "operation_id": "csvinput",
+      "operation_name": "CSVInput",
+      "params": {
+        "filename": "source_tables/source_03.csv",
+        "encoding": "UTF-8",
+        "separator": ",",
+        "enclosure": "\"",
+        "header": false,
+        "lazy_conversion": false,
+        "newline_possible": true,
+        "buffer_size": "50000",
+        "parallel": false,
+        "include_filename": false,
+        "rownum_field": "",
+        "fields": {
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none"
+            },
+            {
+              "name": "2 -\n< 10",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################"
+            },
+            {
+              "name": "10 -\n< 20",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################"
+            },
+            {
+              "name": "20 -\n< 30",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################"
+            },
+            {
+              "name": "30 -\n< 50",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################"
+            },
+            {
+              "name": "50 -\n< 100",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################"
+            },
+            {
+              "name": ">= 100",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################"
+            },
+            {
+              "name": "Hill Farms",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################"
+            },
+            {
+              "name": "All Sizes",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_0",
+      "node_name": "branch_92eb1dc0_0",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Size (UAA-ha)",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_1",
+      "node_name": "branch_92eb1dc0_1",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "2 -\n< 10",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_2",
+      "node_name": "branch_92eb1dc0_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "10 -\n< 20",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_3",
+      "node_name": "branch_92eb1dc0_3",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "20 -\n< 30",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_4",
+      "node_name": "branch_92eb1dc0_4",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "30 -\n< 50",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_5",
+      "node_name": "branch_92eb1dc0_5",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "50 -\n< 100",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_6",
+      "node_name": "branch_92eb1dc0_6",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": ">= 100",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_7",
+      "node_name": "branch_92eb1dc0_7",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Hill Farms",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_92eb1dc0_8",
+      "node_name": "branch_92eb1dc0_8",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "All Sizes",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_6bfdc730_0",
+      "node_name": "branch_6bfdc730_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import java.util.*;\nimport org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    for (Object obj : rows) {\n      Object[] row = (Object[]) obj;\n      putRow(data.outputRowMeta, row);\n    }\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  int idx = inputRowMeta.indexOfValue(\"All Sizes\");\n  Object key = r[idx];\n  cache.put(key, r.clone());\n  rows.add(r.clone());\n  return true;\n}\n\nprivate java.util.List rows = new java.util.ArrayList();\nprivate java.util.Map cache = new java.util.LinkedHashMap();\nprivate String[] inputFieldNames;\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_6bfdc730_1",
+      "node_name": "branch_6bfdc730_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "2 -\n< 10",
+              "ascending": false,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            },
+            {
+              "name": ">= 100",
+              "ascending": false,
+              "case_sensitive": false,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_6bfdc730_2",
+      "node_name": "branch_6bfdc730_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Hill Farms",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_6bfdc730_3",
+      "node_name": "branch_6bfdc730_3",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Hill Farms",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_6bfdc730_4",
+      "node_name": "branch_6bfdc730_4",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "Hill Farms"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "20 -\n< 30",
+              "subject": "20 -\n< 30",
+              "type": "COUNT_ALL"
+            },
+            {
+              "aggregate": ">= 100",
+              "subject": ">= 100",
+              "type": "SUM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_6bfdc730_5",
+      "node_name": "branch_6bfdc730_5",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n  }\n  Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  int idx = data.outputRowMeta.indexOfValue(\">= 100\");\n  if (out[idx] == null) {\n    out[idx] = Double.valueOf(0.0d);\n  }\n  putRow(data.outputRowMeta, out);\n  return true;\n}\n\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_f03fce23_0",
+      "node_name": "branch_f03fce23_0",
+      "operation_id": "uniquerowsbyhashset",
+      "operation_name": "UniqueRowsByHashSet",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Size (UAA-ha)"
+            },
+            {
+              "name": "2 -\n< 10"
+            },
+            {
+              "name": "10 -\n< 20"
+            },
+            {
+              "name": "20 -\n< 30"
+            },
+            {
+              "name": "30 -\n< 50"
+            },
+            {
+              "name": "50 -\n< 100"
+            },
+            {
+              "name": ">= 100"
+            },
+            {
+              "name": "Hill Farms"
+            },
+            {
+              "name": "All Sizes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Hill Farms",
+              "rename": "__pbf_r1_f50068aa",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "__pbf_r1_fe2c6bbc",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "__pbf_r1_b086037b",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_1",
+      "node_name": "left_key_type_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"Hill Farms\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_left_1\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_left_1",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "left_key_type_1_nonnull",
+      "node_name": "left_key_type_1_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_left_1",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_1",
+      "node_name": "right_key_type_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"__pbf_r1_f50068aa\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_right_1\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_right_1",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "right_key_type_1_nonnull",
+      "node_name": "right_key_type_1_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_right_1",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_1",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_1"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_1"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_fe2c6bbc",
+              "rename": "20 -\n< 30_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_b086037b",
+              "rename": ">= 100_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "__pbf_r2_01d31233",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10",
+              "rename": "__pbf_r2_b7091797",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "__pbf_r2_3a36ac84",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "__pbf_r2_0b56056e",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "__pbf_r2_1aae620f",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "__pbf_r2_f0c80d52",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "__pbf_r2_cf69302d",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "__pbf_r2_649f597b",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "__pbf_r2_735b0276",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_key_type_2",
+      "node_name": "left_key_type_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"Hill Farms\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_left_2\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_left_2",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "left_key_type_2_nonnull",
+      "node_name": "left_key_type_2_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_left_2",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "right_key_type_2",
+      "node_name": "right_key_type_2",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private boolean keySpace(int ch) {\n  return Character.isWhitespace(ch) || Character.isSpaceChar(ch) || ch == 0x85;\n}\nprivate String keyTrim(String text) {\n  int start = 0; int end = text.length();\n  while (start < end && keySpace(text.codePointAt(start)))\n    start += Character.charCount(text.codePointAt(start));\n  while (end > start && keySpace(text.codePointBefore(end)))\n    end -= Character.charCount(text.codePointBefore(end));\n  return text.substring(start, end);\n}\nprivate String canonicalKey(Object value) throws org.apache.hop.core.exception.HopException {\n  if (value == null) return null;\n  String original = value.toString();\n  if (original.length() == 0 || original.equals(\"<null>\")) return null;\n  String trimmed = keyTrim(original);\n  StringBuilder digits = new StringBuilder();\n  for (int pos = 0; pos < trimmed.length();) {\n    int ch = trimmed.codePointAt(pos); pos += Character.charCount(ch);\n    if (ch == '_') continue;\n    if (Character.getType(ch) == Character.DECIMAL_DIGIT_NUMBER)\n      digits.append((char) ('0' + Character.digit(ch, 10)));\n    else digits.appendCodePoint(ch);\n  }\n  String text = digits.toString();\n  if (text.matches(\"(?i)[+-]?nan[0-9]*\")) return null;\n  if (text.matches(\"(?i)[+]?inf(?:inity)?\")) return \"N:+Infinity\";\n  if (text.matches(\"(?i)-inf(?:inity)?\")) return \"N:-Infinity\";\n  try {\n    java.math.BigDecimal number = new java.math.BigDecimal(text);\n    long adjusted = (long) number.precision() - number.scale() - 1;\n    java.math.BigDecimal normalized;\n    if (adjusted >= -999999L) {\n      normalized = number.round(new java.math.MathContext(28, java.math.RoundingMode.HALF_EVEN));\n      long roundedAdjusted = (long) normalized.precision() - normalized.scale() - 1;\n      if (roundedAdjusted > 999999L)\n        throw new org.apache.hop.core.exception.HopException(\"Canonical numeric key exceeds original Decimal context\");\n    } else if (adjusted < -1000026L) {\n      java.math.BigDecimal halfUnit = new java.math.BigDecimal(\"5E-1000027\");\n      normalized = number.abs().compareTo(halfUnit) <= 0 ? java.math.BigDecimal.ZERO\n        : new java.math.BigDecimal(number.signum() < 0 ? \"-1E-1000026\" : \"1E-1000026\");\n    } else {\n      normalized = number.setScale(1000026, java.math.RoundingMode.HALF_EVEN);\n    }\n    normalized = normalized.stripTrailingZeros();\n    return \"N:\" + (normalized.signum() == 0 ? \"0\" : normalized.toString());\n  } catch (NumberFormatException invalidNumericText) {\n    if (text.matches(\"[+-]?(?:[0-9]+(?:\\\\.[0-9]*)?|\\\\.[0-9]+)(?:[eE][+-]?[0-9]+)?\"))\n      throw new org.apache.hop.core.exception.HopException(\"Numeric join key exceeds backend Decimal representation\", invalidNumericText);\n    return \"T:\" + original;\n  }\n}\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] row = getRow();\n  if (row == null) { setOutputDone(); return false; }\n  int keyIndex = getInputRowMeta().indexOfValue(\"__pbf_r2_649f597b\");\n  if (keyIndex < 0) throw new org.apache.hop.core.exception.HopException(\"Missing original join key\");\n  String encoded = canonicalKey(row[keyIndex]);\n  Object[] out = java.util.Arrays.copyOf(row, data.outputRowMeta.size());\n  out[data.outputRowMeta.indexOfValue(\"__etl_numeric_right_2\")] = encoded;\n  putRow(data.outputRowMeta, out);\n  return true;\n}"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "__etl_numeric_right_2",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "right_key_type_2_nonnull",
+      "node_name": "right_key_type_2_nonnull",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "__etl_numeric_right_2",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_left_2",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__etl_numeric_right_2",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            "__etl_numeric_left_2"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__etl_numeric_right_2"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_01d31233",
+              "rename": "Size (UAA-ha)_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_b7091797",
+              "rename": "2 -\n< 10_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_3a36ac84",
+              "rename": "10 -\n< 20_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_0b56056e",
+              "rename": "20 -\n< 30_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_1aae620f",
+              "rename": "30 -\n< 50_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_f0c80d52",
+              "rename": "50 -\n< 100_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_cf69302d",
+              "rename": ">= 100_3",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r2_735b0276",
+              "rename": "All Sizes_2",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Size (UAA-ha)",
+              "rename": "`Size (UAA-ha)`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10",
+              "rename": "`2 -\n< 10`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20",
+              "rename": "`10 -\n< 20`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30",
+              "rename": "`20 -\n< 30`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50",
+              "rename": "`30 -\n< 50`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100",
+              "rename": "`50 -\n< 100`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100",
+              "rename": "`>= 100`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Hill Farms",
+              "rename": "`Hill Farms`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes",
+              "rename": "`All Sizes`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30_2",
+              "rename": "`20 -\n< 30_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100_2",
+              "rename": "`>= 100_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Size (UAA-ha)_2",
+              "rename": "`Size (UAA-ha)_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "2 -\n< 10_2",
+              "rename": "`2 -\n< 10_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "10 -\n< 20_2",
+              "rename": "`10 -\n< 20_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "20 -\n< 30_3",
+              "rename": "`20 -\n< 30_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "30 -\n< 50_2",
+              "rename": "`30 -\n< 50_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "50 -\n< 100_2",
+              "rename": "`50 -\n< 100_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": ">= 100_3",
+              "rename": "`>= 100_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "All Sizes_2",
+              "rename": "`All Sizes_2`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_09280"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_92eb1dc0_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_92eb1dc0_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_92eb1dc0_0",
+      "target_node_id": "branch_92eb1dc0_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "branch_92eb1dc0_1",
+      "target_node_id": "branch_92eb1dc0_2"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_92eb1dc0_2",
+      "target_node_id": "branch_92eb1dc0_3"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_92eb1dc0_3",
+      "target_node_id": "branch_92eb1dc0_4"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_92eb1dc0_4",
+      "target_node_id": "branch_92eb1dc0_5"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_92eb1dc0_5",
+      "target_node_id": "branch_92eb1dc0_6"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_92eb1dc0_6",
+      "target_node_id": "branch_92eb1dc0_7"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "branch_92eb1dc0_7",
+      "target_node_id": "branch_92eb1dc0_8"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "input_6bfdc730_0",
+      "target_node_id": "branch_6bfdc730_0"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "branch_6bfdc730_0",
+      "target_node_id": "branch_6bfdc730_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "branch_6bfdc730_1",
+      "target_node_id": "branch_6bfdc730_2"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "branch_6bfdc730_2",
+      "target_node_id": "branch_6bfdc730_3"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "branch_6bfdc730_3",
+      "target_node_id": "branch_6bfdc730_4"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "branch_6bfdc730_4",
+      "target_node_id": "branch_6bfdc730_5"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "input_f03fce23_0",
+      "target_node_id": "branch_f03fce23_0"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "branch_6bfdc730_5",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "branch_92eb1dc0_8",
+      "target_node_id": "left_key_type_1"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "left_key_type_1",
+      "target_node_id": "left_key_type_1_nonnull"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_key_type_1"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "right_key_type_1",
+      "target_node_id": "right_key_type_1_nonnull"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "left_key_type_1_nonnull",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "right_key_type_1_nonnull",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e26",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e27",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e28",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e29",
+      "source_node_id": "branch_f03fce23_0",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e30",
+      "source_node_id": "project_1",
+      "target_node_id": "left_key_type_2"
+    },
+    {
+      "edge_id": "auto_e31",
+      "source_node_id": "left_key_type_2",
+      "target_node_id": "left_key_type_2_nonnull"
+    },
+    {
+      "edge_id": "auto_e32",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_key_type_2"
+    },
+    {
+      "edge_id": "auto_e33",
+      "source_node_id": "right_key_type_2",
+      "target_node_id": "right_key_type_2_nonnull"
+    },
+    {
+      "edge_id": "auto_e34",
+      "source_node_id": "left_key_type_2_nonnull",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e35",
+      "source_node_id": "right_key_type_2_nonnull",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e36",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e37",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e38",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e39",
+      "source_node_id": "project_2",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e40",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

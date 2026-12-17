@@ -1,0 +1,55 @@
+{
+  "task_id": "task_011195",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "PROJECT",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "Item",
+          "type": "VARCHAR(96)"
+        },
+        {
+          "name": "Quantity Required",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "Price",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 67,
+        "sha256": "be0900802fc4016457a59584f8d7519e05c72eae195ba6c2f364a19d514bc622"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Initiative",
+          "type": "VARCHAR(24)",
+          "description": "Nonmissing initiative name; eligible initiatives have an item price below 3.75, and only the two lowest initiative-level minimum prices qualify, with ties resolved by initiative name descending."
+        },
+        {
+          "name": "Cost",
+          "type": "DOUBLE",
+          "description": "Number of nonmissing qualifying minimum-price entries for the initiative; exact duplicate item observations do not contribute more than once."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "ae826c5a6019e2f14fb621fa444fdfb4ec0f4158526659814c8a38d336eccc05"
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "task_id": "task_019495",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿contract-number",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "amendment_number",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "award_date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "expiry-date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "contract-value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "gsin",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "gsin-description_en",
+          "type": "VARCHAR(147)"
+        },
+        {
+          "name": "gsin-description_fr",
+          "type": "VARCHAR(176)"
+        },
+        {
+          "name": "competitive-tender_en",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "competitive-tender_fr",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "584d8bc3c06effc894e19012e4c1970e9dabf9faea540d6b9fb6204807c05c74"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿contract-number",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "amendment_number",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "award_date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "expiry-date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "contract-value",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "gsin",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "gsin-description_en",
+          "type": "VARCHAR(103)"
+        },
+        {
+          "name": "gsin-description_fr",
+          "type": "VARCHAR(176)"
+        },
+        {
+          "name": "competitive-tender_en",
+          "type": "VARCHAR(3)"
+        },
+        {
+          "name": "competitive-tender_fr",
+          "type": "VARCHAR(3)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "7757721a36055062a0c10be5a54bbbe3a596d74fa6a05be709cb2f72090e5d50"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "expiration date",
+          "type": "VARCHAR(10)",
+          "description": "Contract expiry date, in YYYY-MM-DD format; at most seven expiry-date summaries are selected by competitive-tender maximum ascending, with non-competitive maximum descending breaking ties."
+        },
+        {
+          "name": "No",
+          "type": "DOUBLE",
+          "description": "Maximum non-null contract value for non-competitive tenders expiring on the date; null when none is reported."
+        },
+        {
+          "name": "Yes",
+          "type": "DOUBLE",
+          "description": "Maximum non-null contract value for competitive tenders expiring on the date; null when none is reported."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "0aa3a5c7beaa983b798d2cb837506aa22b5cbca17641f311af104f449c33775c"
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "task_id": "task_014768",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "movie title",
+          "type": "VARCHAR(45)"
+        },
+        {
+          "name": "release date",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "hero",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "villian",
+          "type": "VARCHAR(36)"
+        },
+        {
+          "name": "song",
+          "type": "VARCHAR(34)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "ca787ab5d56f2751306ef14fd84c193dd5e98c9b441c6d744cbd69cc69c0af5a"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "character",
+          "type": "VARCHAR(26)"
+        },
+        {
+          "name": "voice-actor",
+          "type": "VARCHAR(27)"
+        },
+        {
+          "name": "movie",
+          "type": "VARCHAR(45)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "c7786d87bc3f408c3c453d0cb8478b68a68531ff131494e7f156a12b227c83fe"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "movie",
+          "type": "INT",
+          "description": "Number of non-null movie-title observations associated with the lead character, retaining repeated titles."
+        },
+        {
+          "name": "hero",
+          "type": "VARCHAR(26)",
+          "description": "Non-null lead-character name; one count per character."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "5f154b920115a48555a14cb8e8eb029e7b09f3750696ed0f6f9c3899f453e3a7"
+      }
+    }
+  ]
+}

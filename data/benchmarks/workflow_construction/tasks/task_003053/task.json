@@ -1,0 +1,96 @@
+{
+  "task_id": "task_003053",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "eb04a9a5cee6bec9eb96f548aef3492615a4510816f80effa73bb5b7777fdf33"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "no of balls",
+          "type": "INT"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "c8cd5e96ed8ed6c97b27c050b87006e5482222215dc8e9ea1eac1bf6f2ded70b"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Nonmissing batter name identifying a batting observation and its record-count summary; repeated batting observations are retained. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Number of batting records with a reported batter-run value for the batter; a missing batter-run value does not contribute."
+        },
+        {
+          "name": "no of balls",
+          "type": "INT",
+          "description": "Number of balls faced in a batting record."
+        },
+        {
+          "name": "strike",
+          "type": "DOUBLE",
+          "description": "Reported batting strike rate, expressed as batter runs per 100 balls faced."
+        },
+        {
+          "name": "batsman_runs_2",
+          "type": "INT",
+          "description": "Runs scored by the batsman in the associated batting record."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Twice the batting-record count associated with the batsman."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "f6b5ac676c61e0109bc1e333ef48838ee110b82d2d7c57847bb0efbfb6a5564c"
+      }
+    }
+  ]
+}

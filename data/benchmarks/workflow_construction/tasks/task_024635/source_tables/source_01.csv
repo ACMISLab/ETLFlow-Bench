@@ -1,0 +1,1001 @@
+Level,Code,Class title,Element Type Label English,Element Description English
+3,1001101,"Division No. 1, Subd. V",Localities,Back Shore 
+3,1001101,"Division No. 1, Subd. V",Localities,Cape Pine 
+3,1001101,"Division No. 1, Subd. V",Localities,Cape Race 
+3,1001101,"Division No. 1, Subd. V",Localities,Daniel's Point 
+3,1001101,"Division No. 1, Subd. V",Localities,Drook 
+3,1001101,"Division No. 1, Subd. V",Localities,East Landing 
+3,1001101,"Division No. 1, Subd. V",Localities,Halfway Tucks 
+3,1001101,"Division No. 1, Subd. V",Localities,Long Beach 
+3,1001101,"Division No. 1, Subd. V",Localities,Scrape Shore 
+3,1001101,"Division No. 1, Subd. V",Localities,St. Shores 
+3,1001101,"Division No. 1, Subd. V",Localities,Stage Shore 
+3,1001101,"Division No. 1, Subd. V",Localities,Tartan Lane 
+3,1001101,"Division No. 1, Subd. V",Localities,Trepassey Bay 
+3,1001101,"Division No. 1, Subd. V",Localities,West Landing 
+3,1001113,Trepassey,Localities,Daniel's Point 
+3,1001113,Trepassey,Localities,Lower Coast 
+3,1001113,Trepassey,Localities,Riverhead 
+3,1001113,Trepassey,Localities,Shoal Point 
+3,1001113,Trepassey,Localities,"Trepassey, Lower Coast "
+3,1001113,Trepassey,Localities,Valna Fad 
+3,1001120,St. Shott's,Localities,St. Shotts 
+3,1001124,"Division No. 1, Subd. U",Localities,Admiral's Cove 
+3,1001124,"Division No. 1, Subd. U",Localities,Bauline East 
+3,1001124,"Division No. 1, Subd. U",Localities,Brigus South 
+3,1001124,"Division No. 1, Subd. U",Localities,Burnt Cove 
+3,1001124,"Division No. 1, Subd. U",Localities,Calvert 
+3,1001124,"Division No. 1, Subd. U",Localities,Devils Kitchen 
+3,1001124,"Division No. 1, Subd. U",Localities,Gripes Nest 
+3,1001124,"Division No. 1, Subd. U",Localities,Hilldale 
+3,1001124,"Division No. 1, Subd. U",Localities,Kingman's 
+3,1001124,"Division No. 1, Subd. U",Localities,La Manche 
+3,1001124,"Division No. 1, Subd. U",Localities,Lower Pond 
+3,1001124,"Division No. 1, Subd. U",Localities,Mobile 
+3,1001124,"Division No. 1, Subd. U",Localities,North Side 
+3,1001124,"Division No. 1, Subd. U",Localities,Seal Cove 
+3,1001124,"Division No. 1, Subd. U",Localities,Southern Shore 
+3,1001124,"Division No. 1, Subd. U",Localities,St. Michaels 
+3,1001124,"Division No. 1, Subd. U",Localities,St. Michael's 
+3,1001124,"Division No. 1, Subd. U",Localities,Tors Cove 
+3,1001126,Cape Broyle,Localities,Shore's Cove 
+3,1001131,Renews,Localities,Cappahayden 
+3,1001131,Renews,Localities,Freshwater 
+3,1001131,Renews,Localities,Path End 
+3,1001131,Renews,Localities,Renews-Cappahayden 
+3,1001136,Fermeuse,Localities,Riverhead 
+3,1001144,Aquaforte,Localities,Flat Rock 
+3,1001149,Ferryland,Localities,Battery 
+3,1001149,Ferryland,Localities,Cornfield 
+3,1001149,Ferryland,Localities,Freshwater 
+3,1001149,Ferryland,Localities,The Groves 
+3,1001155,"Division No. 1, Subd. W",Localities,Coote's Pond 
+3,1001155,"Division No. 1, Subd. W",Localities,Forest Field 
+3,1001155,"Division No. 1, Subd. W",Localities,Forest Field-New Bridge 
+3,1001155,"Division No. 1, Subd. W",Localities,Gascoigne 
+3,1001155,"Division No. 1, Subd. W",Localities,Mall Bay 
+3,1001155,"Division No. 1, Subd. W",Localities,Mosquito 
+3,1001155,"Division No. 1, Subd. W",Localities,Mussel Pond 
+3,1001155,"Division No. 1, Subd. W",Localities,New Bridge 
+3,1001155,"Division No. 1, Subd. W",Localities,O'Donnells 
+3,1001155,"Division No. 1, Subd. W",Localities,Reginaville 
+3,1001155,"Division No. 1, Subd. W",Localities,St. Stephens 
+3,1001155,"Division No. 1, Subd. W",Localities,St. Vincent's 
+3,1001155,"Division No. 1, Subd. W",Localities,St. Vincent's-St. Stephen's-Peter's River 
+3,1001169,St. Vincent's-St. Stephen's-Peter's River,Localities,Middle Gut 
+3,1001169,St. Vincent's-St. Stephen's-Peter's River,Localities,Peter's River 
+3,1001169,St. Vincent's-St. Stephen's-Peter's River,Localities,The Flats 
+3,1001174,Gaskiers,Localities,Barachois 
+3,1001174,Gaskiers,Localities,Gaskiers-Point La Haye 
+3,1001178,St. Mary's,Localities,Gulch 
+3,1001178,St. Mary's,Localities,Path End 
+3,1001178,St. Mary's,Localities,Point La Haye 
+3,1001181,Riverhead,Localities,Coote Pond 
+3,1001181,Riverhead,Localities,Cootes Pond 
+3,1001181,Riverhead,Localities,Graven Bank 
+3,1001186,Admirals Beach,Localities,Admiral's Beach 
+3,1001197,Mount Carmel-Mitchells Brook-St. Catherines,Localities,Mitchells Brook 
+3,1001197,Mount Carmel-Mitchells Brook-St. Catherines,Localities,Mitchell's Brook 
+3,1001197,Mount Carmel-Mitchells Brook-St. Catherines,Localities,Mount Carmel 
+3,1001197,Mount Carmel-Mitchells Brook-St. Catherines,Localities,St. Catherine's 
+3,1001203,"Division No. 1, Subd. X",Localities,Cape Dog 
+3,1001203,"Division No. 1, Subd. X",Localities,Harricott 
+3,1001203,"Division No. 1, Subd. X",Localities,John's Pond 
+3,1001203,"Division No. 1, Subd. X",Localities,Markland 
+3,1001203,"Division No. 1, Subd. X",Localities,North Harbour 
+3,1001203,"Division No. 1, Subd. X",Localities,North Harbour South 
+3,1001203,"Division No. 1, Subd. X",Localities,Nuggetville 
+3,1001203,"Division No. 1, Subd. X",Localities,Ocean Pond 
+3,1001203,"Division No. 1, Subd. X",Localities,Tickles 
+3,1001214,"Division No. 1, Subd. C",Localities,Angels Cove 
+3,1001214,"Division No. 1, Subd. C",Localities,Angel's Cove 
+3,1001214,"Division No. 1, Subd. C",Localities,Cape St. Marys 
+3,1001214,"Division No. 1, Subd. C",Localities,Cape St. Mary's 
+3,1001214,"Division No. 1, Subd. C",Localities,Cuslett 
+3,1001214,"Division No. 1, Subd. C",Localities,Gooseberry Cove 
+3,1001214,"Division No. 1, Subd. C",Localities,Great Barasway 
+3,1001214,"Division No. 1, Subd. C",Localities,Great Barrisway 
+3,1001214,"Division No. 1, Subd. C",Localities,Lears Cove 
+3,1001214,"Division No. 1, Subd. C",Localities,Patrick's Cove 
+3,1001214,"Division No. 1, Subd. C",Localities,Patrick's Cove-Angels Cove 
+3,1001214,"Division No. 1, Subd. C",Localities,Ship Cove 
+3,1001214,"Division No. 1, Subd. C",Localities,St. Brides 
+3,1001214,"Division No. 1, Subd. C",Localities,St. Mary's Cape 
+3,1001214,"Division No. 1, Subd. C",Localities,Stoney House 
+3,1001214,"Division No. 1, Subd. C",Localities,Tilts 
+3,1001219,Branch,Localities,Beckfords 
+3,1001234,"Division No. 1, Subd. B",Localities,Argentia 
+3,1001234,"Division No. 1, Subd. B",Localities,Argentia Airport 
+3,1001234,"Division No. 1, Subd. B",Localities,Dunville 
+3,1001234,"Division No. 1, Subd. B",Localities,Freshwater 
+3,1001234,"Division No. 1, Subd. B",Localities,Iona 
+3,1001234,"Division No. 1, Subd. B",Localities,Little Barasway 
+3,1001234,"Division No. 1, Subd. B",Localities,Little Barrisway 
+3,1001234,"Division No. 1, Subd. B",Localities,Placentia 
+3,1001234,"Division No. 1, Subd. B",Localities,Point Verde 
+3,1001234,"Division No. 1, Subd. B",Localities,Point Verde-Little Barasway 
+3,1001234,"Division No. 1, Subd. B",Localities,Ship Harbour 
+3,1001234,"Division No. 1, Subd. B",Localities,Ships Harbour 
+3,1001240,Placentia,Localities,Dunville 
+3,1001240,Placentia,Localities,Ferndale 
+3,1001240,Placentia,Localities,Freshwater 
+3,1001240,Placentia,Localities,Gallardin Point 
+3,1001240,Placentia,Localities,"Jersey Side, Placentia Bay "
+3,1001240,Placentia,Localities,Jerseyside 
+3,1001240,Placentia,Localities,Marquise 
+3,1001240,Placentia,Localities,McAndrew 
+3,1001240,Placentia,Localities,Southeast Placentia 
+3,1001240,Placentia,Localities,Villa Marie 
+3,1001259,"Division No. 1, Subd. A",Localities,Arnold's Cove Station West 
+3,1001259,"Division No. 1, Subd. A",Localities,Bellevue 
+3,1001259,"Division No. 1, Subd. A",Localities,Bellevue Beach 
+3,1001259,"Division No. 1, Subd. A",Localities,Chapel Arm 
+3,1001259,"Division No. 1, Subd. A",Localities,Fair Haven 
+3,1001259,"Division No. 1, Subd. A",Localities,Garretts Cove 
+3,1001259,"Division No. 1, Subd. A",Localities,Goobies 
+3,1001259,"Division No. 1, Subd. A",Localities,Goobies Siding 
+3,1001259,"Division No. 1, Subd. A",Localities,Goobies Station 
+3,1001259,"Division No. 1, Subd. A",Localities,Isthmus of Avalon 
+3,1001259,"Division No. 1, Subd. A",Localities,La Manche 
+3,1001259,"Division No. 1, Subd. A",Localities,La Manche Siding 
+3,1001259,"Division No. 1, Subd. A",Localities,Lead Mines 
+3,1001259,"Division No. 1, Subd. A",Localities,Little Harbour East 
+3,1001259,"Division No. 1, Subd. A",Localities,Long Harbour Station 
+3,1001259,"Division No. 1, Subd. A",Localities,Northside 
+3,1001259,"Division No. 1, Subd. A",Localities,Rantem 
+3,1001259,"Division No. 1, Subd. A",Localities,Rantem Station 
+3,1001259,"Division No. 1, Subd. A",Localities,Reids Fishing Room 
+3,1001259,"Division No. 1, Subd. A",Localities,Southern Harbour 
+3,1001259,"Division No. 1, Subd. A",Localities,Sunnyside 
+3,1001259,"Division No. 1, Subd. A",Localities,Thornlea 
+3,1001259,"Division No. 1, Subd. A",Localities,Thornlea-Bellevue 
+3,1001259,"Division No. 1, Subd. A",Localities,Tickle Harbour 
+3,1001259,"Division No. 1, Subd. A",Localities,Tickle Harbour Station 
+3,1001259,"Division No. 1, Subd. A",Localities,Trinny Cove 
+3,1001259,"Division No. 1, Subd. A",Localities,Upshall 
+3,1001259,"Division No. 1, Subd. A",Localities,Wedgewood Park 
+3,1001263,Long Harbour-Mount Arlington Heights,Localities,Crawley Island 
+3,1001263,Long Harbour-Mount Arlington Heights,Localities,Long Harbour 
+3,1001263,Long Harbour-Mount Arlington Heights,Localities,Mount Arlington Heights 
+3,1001267,Southern Harbour,Localities,Southern Harbour Station 
+3,1001270,Arnold's Cove,Localities,Arnolds Cove Station 
+3,1001274,Come By Chance,Localities,Cobb 
+3,1001274,Come By Chance,Localities,Glenview 
+3,1001277,Sunnyside,Localities,Path End 
+3,1001285,Norman's Cove-Long Cove,Localities,Long Cove 
+3,1001285,Norman's Cove-Long Cove,Localities,Norman's Cove 
+3,1001285,Norman's Cove-Long Cove,Localities,The Mines 
+3,1001289,Chapel Arm,Localities,Chapple Arm 
+3,1001293,"Division No. 1, Subd. Y",Localities,Blaketown 
+3,1001293,"Division No. 1, Subd. Y",Localities,Holiday Hill 
+3,1001293,"Division No. 1, Subd. Y",Localities,Lodges 
+3,1001293,"Division No. 1, Subd. Y",Localities,Old Shop 
+3,1001293,"Division No. 1, Subd. Y",Localities,Placentia Junction 
+3,1001293,"Division No. 1, Subd. Y",Localities,South Dildo 
+3,1001293,"Division No. 1, Subd. Y",Localities,Spread Eagle 
+3,1001298,Whitbourne,Localities,Cross Roads 
+3,1001298,Whitbourne,Localities,Little Island Cove 
+3,1001304,"Division No. 1, Subd. E",Localities,Broad Cove 
+3,1001304,"Division No. 1, Subd. E",Localities,Cavendish 
+3,1001304,"Division No. 1, Subd. E",Localities,Dildo 
+3,1001304,"Division No. 1, Subd. E",Localities,Dildo-New Harbour 
+3,1001304,"Division No. 1, Subd. E",Localities,Green's Harbour 
+3,1001304,"Division No. 1, Subd. E",Localities,Harnum Point 
+3,1001304,"Division No. 1, Subd. E",Localities,Hopeall 
+3,1001304,"Division No. 1, Subd. E",Localities,Hopeall-Green's Harbour 
+3,1001304,"Division No. 1, Subd. E",Localities,New Harbour 
+3,1001304,"Division No. 1, Subd. E",Localities,"New Harbour, Trinity Bay "
+3,1001304,"Division No. 1, Subd. E",Localities,Reids Room 
+3,1001308,Whiteway,Localities,Eastern Corner 
+3,1001312,Heart's Delight-Islington,Localities,Heart's Delight 
+3,1001312,Heart's Delight-Islington,Localities,Islington 
+3,1001321,"Division No. 1, Subd. F",Localities,Brownsdale 
+3,1001321,"Division No. 1, Subd. F",Localities,Brownsdale-Sibleys Cove 
+3,1001321,"Division No. 1, Subd. F",Localities,Fitter's Cove 
+3,1001321,"Division No. 1, Subd. F",Localities,Lead Cove 
+3,1001321,"Division No. 1, Subd. F",Localities,New Chelsea 
+3,1001321,"Division No. 1, Subd. F",Localities,New Chelsea-New Melbourne-Brownsdale-Sibley's Cove-Lead Cove 
+3,1001321,"Division No. 1, Subd. F",Localities,New Melbourne 
+3,1001321,"Division No. 1, Subd. F",Localities,New Melbourne-New Chelsea 
+3,1001321,"Division No. 1, Subd. F",Localities,New Perlican Winterton 
+3,1001321,"Division No. 1, Subd. F",Localities,Sibleys Cove 
+3,1001321,"Division No. 1, Subd. F",Localities,Sibley's Cove 
+3,1001321,"Division No. 1, Subd. F",Localities,Torquay 
+3,1001321,"Division No. 1, Subd. F",Localities,Turks Cove 
+3,1001321,"Division No. 1, Subd. F",Localities,Turk's Cove 
+3,1001321,"Division No. 1, Subd. F",Localities,Vitter's Cove 
+3,1001321,"Division No. 1, Subd. F",Localities,Whales Brook 
+3,1001325,Heart's Content,Localities,Butchers 
+3,1001325,Heart's Content,Localities,Crossroads 
+3,1001325,Heart's Content,Localities,Watering Chute 
+3,1001325,Heart's Content,Localities,Woodfords Cut 
+3,1001328,New Perlican,Localities,Vitters Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Baccalieu 
+3,1001339,"Division No. 1, Subd. G",Localities,Baccalieu Island 
+3,1001339,"Division No. 1, Subd. G",Localities,Besom Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Bradleys Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Bradley's Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Broad Cove North 
+3,1001339,"Division No. 1, Subd. G",Localities,Burnt Point 
+3,1001339,"Division No. 1, Subd. G",Localities,Burnt Point-Gull Island 
+3,1001339,"Division No. 1, Subd. G",Localities,Caplin Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Daniel's Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Grates Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Grate's Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Gull Island 
+3,1001339,"Division No. 1, Subd. G",Localities,Job's Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Job's Cove-Lower Island Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Kingston 
+3,1001339,"Division No. 1, Subd. G",Localities,Long Beach 
+3,1001339,"Division No. 1, Subd. G",Localities,Low Point 
+3,1001339,"Division No. 1, Subd. G",Localities,Lower Island Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Mulley's Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,North Shore of Conception Bay 
+3,1001339,"Division No. 1, Subd. G",Localities,Northern Bay 
+3,1001339,"Division No. 1, Subd. G",Localities,Ochre Pit Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Ochre Pit Cove-Smooth Cove-Northern Bay-Long Beach 
+3,1001339,"Division No. 1, Subd. G",Localities,Old Perlican 
+3,1001339,"Division No. 1, Subd. G",Localities,Red Head Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Red Head Cove-Grates Cove-Daniel's Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Riverhead 
+3,1001339,"Division No. 1, Subd. G",Localities,Smooth Cove 
+3,1001339,"Division No. 1, Subd. G",Localities,Western Bay 
+3,1001339,"Division No. 1, Subd. G",Localities,Western Bay-Bradley's Cove 
+3,1001352,Small Point-Adam's Cove-Blackhead-Broad Cove,Localities,Adams Cove 
+3,1001352,Small Point-Adam's Cove-Blackhead-Broad Cove,Localities,Adam's Cove 
+3,1001352,Small Point-Adam's Cove-Blackhead-Broad Cove,Localities,Blackhead 
+3,1001352,Small Point-Adam's Cove-Blackhead-Broad Cove,Localities,Broad Cove 
+3,1001352,Small Point-Adam's Cove-Blackhead-Broad Cove,Localities,Gussetts Cove 
+3,1001352,Small Point-Adam's Cove-Blackhead-Broad Cove,Localities,Small Point 
+3,1001352,Small Point-Adam's Cove-Blackhead-Broad Cove,Localities,Small Point-Broad Cove-Blackhead-Adams Cove 
+3,1001357,"Division No. 1, Subd. H",Localities,Clowns Cove 
+3,1001357,"Division No. 1, Subd. H",Localities,Clown's Cove 
+3,1001357,"Division No. 1, Subd. H",Localities,English Hill 
+3,1001357,"Division No. 1, Subd. H",Localities,Flatrock 
+3,1001357,"Division No. 1, Subd. H",Localities,Flatrock-Clown's Cove-Freshwater 
+3,1001357,"Division No. 1, Subd. H",Localities,Freshwater 
+3,1001357,"Division No. 1, Subd. H",Localities,Gaden's Marsh 
+3,1001357,"Division No. 1, Subd. H",Localities,Halfway House 
+3,1001357,"Division No. 1, Subd. H",Localities,Lilly Pond 
+3,1001357,"Division No. 1, Subd. H",Localities,Perry's Cove 
+3,1001357,"Division No. 1, Subd. H",Localities,Spout Cove 
+3,1001365,Victoria,Localities,Swansea 
+3,1001370,Carbonear,Localities,Crockers Cove 
+3,1001374,"Division No. 1, Subd. I",Localities,Bears Cove 
+3,1001374,"Division No. 1, Subd. I",Localities,Bristol's Hope 
+3,1001374,"Division No. 1, Subd. I",Localities,Harbour Grace Airport 
+3,1001374,"Division No. 1, Subd. I",Localities,Pond Side 
+3,1001374,"Division No. 1, Subd. I",Localities,Riverhead Harbour Grace 
+3,1001374,"Division No. 1, Subd. I",Localities,Saddle Hill 
+3,1001374,"Division No. 1, Subd. I",Localities,Spare Point 
+3,1001379,Harbour Grace,Localities,Cooperage 
+3,1001379,Harbour Grace,Localities,Harbour Grace South 
+3,1001379,Harbour Grace,Localities,Otterbury 
+3,1001379,Harbour Grace,Localities,Riverhead 
+3,1001379,Harbour Grace,Localities,Stevensons Village 
+3,1001379,Harbour Grace,Localities,The Thicket 
+3,1001385,Upper Island Cove,Localities,Spoon Cove 
+3,1001396,Spaniard's Bay,Localities,Goddenville 
+3,1001396,Spaniard's Bay,Localities,Gullies 
+3,1001396,Spaniard's Bay,Localities,Tilton 
+3,1001405,"Division No. 1, Subd. K",Localities,Coley's Point North 
+3,1001405,"Division No. 1, Subd. K",Localities,Hibbs Hole 
+3,1001405,"Division No. 1, Subd. K",Localities,North Valley 
+3,1001405,"Division No. 1, Subd. K",Localities,Running Brook 
+3,1001409,Bay Roberts,Localities,Bay Roberts East 
+3,1001409,Bay Roberts,Localities,Beachy Cove 
+3,1001409,Bay Roberts,Localities,Birch Hills 
+3,1001409,Bay Roberts,Localities,Bishops Beach 
+3,1001409,Bay Roberts,Localities,Butlerville 
+3,1001409,Bay Roberts,Localities,Coley's Point 
+3,1001409,Bay Roberts,Localities,Country Road 
+3,1001409,Bay Roberts,Localities,French Cove 
+3,1001409,Bay Roberts,Localities,Frenchs Cove 
+3,1001409,Bay Roberts,Localities,Mercer's Cove 
+3,1001409,Bay Roberts,Localities,North West Arm 
+3,1001409,Bay Roberts,Localities,Shearstown 
+3,1001415,"Division No. 1, Subd. L",Localities,Bareneed 
+3,1001415,"Division No. 1, Subd. L",Localities,Black Duck Pond 
+3,1001415,"Division No. 1, Subd. L",Localities,Blow Me Down 
+3,1001415,"Division No. 1, Subd. L",Localities,Bussey's Hill 
+3,1001415,"Division No. 1, Subd. L",Localities,Coley's Point South 
+3,1001415,"Division No. 1, Subd. L",Localities,Dock 
+3,1001415,"Division No. 1, Subd. L",Localities,Hibbs Cove 
+3,1001415,"Division No. 1, Subd. L",Localities,Hibb's Cove 
+3,1001415,"Division No. 1, Subd. L",Localities,Hussey's Cove 
+3,1001415,"Division No. 1, Subd. L",Localities,Pick Eyes 
+3,1001415,"Division No. 1, Subd. L",Localities,Port de Grave 
+3,1001415,"Division No. 1, Subd. L",Localities,Port de Grave-Ship Cove-Blow Me Down-Pick-Eyes-Hibbs Cove 
+3,1001415,"Division No. 1, Subd. L",Localities,Ship Cove 
+3,1001415,"Division No. 1, Subd. L",Localities,Ship Cove Pond 
+3,1001415,"Division No. 1, Subd. L",Localities,The Dock 
+3,1001421,"Division No. 1, Subd. M",Localities,Foley's Hill 
+3,1001421,"Division No. 1, Subd. M",Localities,Fox Marsh 
+3,1001421,"Division No. 1, Subd. M",Localities,Goulds Road 
+3,1001421,"Division No. 1, Subd. M",Localities,Hodgewater 
+3,1001421,"Division No. 1, Subd. M",Localities,Juniper Stump 
+3,1001421,"Division No. 1, Subd. M",Localities,Mahers 
+3,1001421,"Division No. 1, Subd. M",Localities,Makinsons 
+3,1001421,"Division No. 1, Subd. M",Localities,Makinson's 
+3,1001421,"Division No. 1, Subd. M",Localities,Riverside Mills 
+3,1001421,"Division No. 1, Subd. M",Localities,Roaches Line 
+3,1001421,"Division No. 1, Subd. M",Localities,Roches Line 
+3,1001421,"Division No. 1, Subd. M",Localities,Turk's Water 
+3,1001429,Clarke's Beach,Localities,Emerald Vale 
+3,1001429,Clarke's Beach,Localities,Halls Town 
+3,1001429,Clarke's Beach,Localities,The Motion 
+3,1001434,South River,Localities,Otterbury 
+3,1001434,South River,Localities,Salmon Cove 
+3,1001434,South River,Localities,Springfield 
+3,1001434,South River,Localities,The Broads 
+3,1001437,Cupids,Localities,Cupids Crossing 
+3,1001437,Cupids,Localities,Greenland 
+3,1001437,Cupids,Localities,Sandy Beach 
+3,1001437,Cupids,Localities,Sharks Cove 
+3,1001437,Cupids,Localities,Southside 
+3,1001441,"Division No. 1, Subd. N",Localities,Burnt Head 
+3,1001441,"Division No. 1, Subd. N",Localities,Cemetery Road 
+3,1001441,"Division No. 1, Subd. N",Localities,Georgetown 
+3,1001441,"Division No. 1, Subd. N",Localities,Three Isle Pond 
+3,1001446,Brigus,Localities,Brigus Gullies 
+3,1001446,Brigus,Localities,Frog Marsh 
+3,1001446,Brigus,Localities,Riverhead 
+3,1001446,Brigus,Localities,The Battery 
+3,1001452,"Division No. 1, Subd. O",Localities,Brigus Junction 
+3,1001452,"Division No. 1, Subd. O",Localities,Colliers 
+3,1001452,"Division No. 1, Subd. O",Localities,Collier's Riverhead 
+3,1001452,"Division No. 1, Subd. O",Localities,English Cove 
+3,1001452,"Division No. 1, Subd. O",Localities,Head of Conception Bay 
+3,1001452,"Division No. 1, Subd. O",Localities,Healey's Pond 
+3,1001452,"Division No. 1, Subd. O",Localities,Holyrood Valley 
+3,1001452,"Division No. 1, Subd. O",Localities,Lakeview 
+3,1001452,"Division No. 1, Subd. O",Localities,Little Indian Pond 
+3,1001452,"Division No. 1, Subd. O",Localities,Marysvale 
+3,1001452,"Division No. 1, Subd. O",Localities,Salmonier Line 
+3,1001452,"Division No. 1, Subd. O",Localities,Silver Spring 
+3,1001452,"Division No. 1, Subd. O",Localities,St. Mary's Harbour 
+3,1001456,Colliers,Localities,Burke's Cove 
+3,1001456,Colliers,Localities,James Cove 
+3,1001461,Conception Harbour,Localities,Bacon Cove 
+3,1001461,Conception Harbour,Localities,Kitchuses 
+3,1001464,Avondale,Localities,Ballyhack 
+3,1001464,Avondale,Localities,Middle Arm 
+3,1001469,Harbour Main-Chapel's Cove-Lakeview,Localities,Chapel Cove 
+3,1001469,Harbour Main-Chapel's Cove-Lakeview,Localities,Chapel's Cove 
+3,1001469,Harbour Main-Chapel's Cove-Lakeview,Localities,Gallows Cove 
+3,1001469,Harbour Main-Chapel's Cove-Lakeview,Localities,Gasters 
+3,1001469,Harbour Main-Chapel's Cove-Lakeview,Localities,Harbour Main 
+3,1001469,Harbour Main-Chapel's Cove-Lakeview,Localities,Harbour Main-Chapel Cove-Lakeview 
+3,1001469,Harbour Main-Chapel's Cove-Lakeview,Localities,Lac Jerry 
+3,1001469,Harbour Main-Chapel's Cove-Lakeview,Localities,Lake View 
+3,1001469,Harbour Main-Chapel's Cove-Lakeview,Localities,Skibbereen 
+3,1001472,Holyrood,Localities,Briens 
+3,1001472,Holyrood,Localities,Burnt Stump 
+3,1001472,Holyrood,Localities,Duffs 
+3,1001472,Holyrood,Localities,Duff's 
+3,1001472,Holyrood,Localities,Holyrood South 
+3,1001472,Holyrood,Localities,Newtown 
+3,1001472,Holyrood,Localities,North Arm 
+3,1001472,Holyrood,Localities,Woodford Station 
+3,1001472,Holyrood,Localities,Woodford's 
+3,1001485,Conception Bay South,Localities,Chamberlains 
+3,1001485,Conception Bay South,Localities,"Division No. 1, Subd. P "
+3,1001485,Conception Bay South,Localities,"Division No. 1, Subd. Q "
+3,1001485,Conception Bay South,Localities,Foxtrap 
+3,1001485,Conception Bay South,Localities,Greeleytown 
+3,1001485,Conception Bay South,Localities,Hopewell 
+3,1001485,Conception Bay South,Localities,Indian Pond 
+3,1001485,Conception Bay South,Localities,Kelligrews 
+3,1001485,Conception Bay South,Localities,Lance Cove 
+3,1001485,Conception Bay South,Localities,Lawrence Pond 
+3,1001485,Conception Bay South,Localities,Long Pond 
+3,1001485,Conception Bay South,Localities,Manuels 
+3,1001485,Conception Bay South,Localities,Peachytown 
+3,1001485,Conception Bay South,Localities,Riverdale 
+3,1001485,Conception Bay South,Localities,Seal Cove 
+3,1001485,Conception Bay South,Localities,Talcville 
+3,1001485,Conception Bay South,Localities,Topsail 
+3,1001485,Conception Bay South,Localities,Upper Gullies 
+3,1001490,"Division No. 1, Subd. R",Localities,Bell Island Airport 
+3,1001490,"Division No. 1, Subd. R",Localities,Codner 
+3,1001490,"Division No. 1, Subd. R",Localities,Freshwater 
+3,1001490,"Division No. 1, Subd. R",Localities,Lance Cove 
+3,1001490,"Division No. 1, Subd. R",Localities,Parsonsville 
+3,1001494,Wabana,Localities,Bell Island 
+3,1001494,Wabana,Localities,Bell Island Front 
+3,1001494,Wabana,Localities,The Front 
+3,1001494,Wabana,Localities,The Green 
+3,1001494,Wabana,Localities,West Mines 
+3,1001504,Portugal Cove-St. Philip's,Localities,Dogberry Hill Subdivision 
+3,1001504,Portugal Cove-St. Philip's,Localities,Hogan's Pond 
+3,1001504,Portugal Cove-St. Philip's,Localities,Portugal Cove 
+3,1001504,Portugal Cove-St. Philip's,Localities,St. Phillips 
+3,1001504,Portugal Cove-St. Philip's,Localities,Thorburn Road 
+3,1001504,Portugal Cove-St. Philip's,Localities,Windsor Heights 
+3,1001505,Pouch Cove,Localities,Biscayan Cove 
+3,1001505,Pouch Cove,Localities,Shoe Cove 
+3,1001509,Torbay,Localities,Birchy Nap 
+3,1001509,Torbay,Localities,Newton 
+3,1001509,Torbay,Localities,North Pond Heights 
+3,1001511,Logy Bay-Middle Cove-Outer Cove,Localities,Logy Bay 
+3,1001511,Logy Bay-Middle Cove-Outer Cove,Localities,Middle Cove 
+3,1001511,Logy Bay-Middle Cove-Outer Cove,Localities,Outer Cove 
+3,1001512,Bauline,Localities,Flatrock 
+3,1001517,Paradise,Localities,Donovans 
+3,1001517,Paradise,Localities,Evergreen Village 
+3,1001517,Paradise,Localities,Irvine 
+3,1001517,Paradise,Localities,Otterbury 
+3,1001517,Paradise,Localities,Saint Annes Industrial Park 
+3,1001517,Paradise,Localities,St. Thomas 
+3,1001517,Paradise,Localities,Woodstock 
+3,1001519,St. John's,Localities,Bally Haly 
+3,1001519,St. John's,Localities,Bay Bulls -Big Pond 
+3,1001519,St. John's,Localities,Bay Bulls Road 
+3,1001519,St. John's,Localities,Big Pond 
+3,1001519,St. John's,Localities,Blackhead 
+3,1001519,St. John's,Localities,Blackhead Road 
+3,1001519,St. John's,Localities,Bowring Park 
+3,1001519,St. John's,Localities,Cahill Point 
+3,1001519,St. John's,Localities,Cape Spear 
+3,1001519,St. John's,Localities,Cape St. Francis 
+3,1001519,St. John's,Localities,Churchill Park 
+3,1001519,St. John's,Localities,Cuckold Cove 
+3,1001519,St. John's,Localities,Doyles 
+3,1001519,St. John's,Localities,Doyles Bridge 
+3,1001519,St. John's,Localities,Dunn's Hill 
+3,1001519,St. John's,Localities,East Meadows 
+3,1001519,St. John's,Localities,First Pond 
+3,1001519,St. John's,Localities,Forest Pond 
+3,1001519,St. John's,Localities,Fort Pepperell 
+3,1001519,St. John's,Localities,Fort Townshend 
+3,1001519,St. John's,Localities,Fort William 
+3,1001519,St. John's,Localities,George's Pond 
+3,1001519,St. John's,Localities,Georgestown 
+3,1001519,St. John's,Localities,Glenridge 
+3,1001519,St. John's,Localities,Glenridge Crescent 
+3,1001519,St. John's,Localities,Glenvilla Court 
+3,1001519,St. John's,Localities,Goulds 
+3,1001519,St. John's,Localities,Horse Cove Line 
+3,1001519,St. John's,Localities,Hoylestown 
+3,1001519,St. John's,Localities,Kenmount Road 
+3,1001519,St. John's,Localities,Kilbride 
+3,1001519,St. John's,Localities,Knights Rest 
+3,1001519,St. John's,Localities,Middle Bight 
+3,1001519,St. John's,Localities,Middle Pond 
+3,1001519,St. John's,Localities,Mount Cashel 
+3,1001519,St. John's,Localities,Mount Pearl 
+3,1001519,St. John's,Localities,Mount Scio 
+3,1001519,St. John's,Localities,Mundy Pond 
+3,1001519,St. John's,Localities,Neary's Pond 
+3,1001519,St. John's,Localities,Octagon Heights 
+3,1001519,St. John's,Localities,Old Broad Cove Road 
+3,1001519,St. John's,Localities,Old Placentia Road 
+3,1001519,St. John's,Localities,Peachtown 
+3,1001519,St. John's,Localities,Penetanguishene 
+3,1001519,St. John's,Localities,Petty Harbour Pond 
+3,1001519,St. John's,Localities,Pleasantville 
+3,1001519,St. John's,Localities,Portugal Cove Road 
+3,1001519,St. John's,Localities,Quidi Vidi 
+3,1001519,St. John's,Localities,Rabbit Town 
+3,1001519,St. John's,Localities,Raymonds Bridge 
+3,1001519,St. John's,Localities,Ricketts Bridge 
+3,1001519,St. John's,Localities,Ryans Bridge 
+3,1001519,St. John's,Localities,Sand Pits 
+3,1001519,St. John's,Localities,Shea Heights 
+3,1001519,St. John's,Localities,Signal Hill 
+3,1001519,St. John's,Localities,Squires Hill 
+3,1001519,St. John's,Localities,St. John's Metropolitan Area 
+3,1001519,St. John's,Localities,St. John's West 
+3,1001519,St. John's,Localities,Sugar Loaf 
+3,1001519,St. John's,Localities,Tanguishene 
+3,1001519,St. John's,Localities,The Battery 
+3,1001519,St. John's,Localities,Topsail Road 
+3,1001519,St. John's,Localities,Torbay Airport 
+3,1001519,St. John's,Localities,Virginia Park 
+3,1001519,St. John's,Localities,Waterford Bridge 
+3,1001519,St. John's,Localities,Waterford Heights 
+3,1001519,St. John's,Localities,Wedgewood Park 
+3,1001519,St. John's,Localities,White Hills 
+3,1001519,St. John's,Localities,Williams 
+3,1001519,St. John's,Localities,Wishingwell Park 
+3,1001542,Mount Pearl,Localities,Glendale 
+3,1001542,Mount Pearl,Localities,Mount Pearl Park 
+3,1001542,Mount Pearl,Localities,Mount Pearl Park-Glendale 
+3,1001551,Petty Harbour-Maddox Cove,Localities,Petty Harbour 
+3,1001557,Bay Bulls,Localities,Bread and Cheese 
+3,1001557,Bay Bulls,Localities,"Division No. 1, Subd. T "
+3,1001557,Bay Bulls,Localities,Gunridge 
+3,1001557,Bay Bulls,Localities,Irishtown 
+3,1001557,Bay Bulls,Localities,The Keys 
+3,1001559,Witless Bay,Localities,"Division No. 1, Subd. Z "
+3,1001559,Witless Bay,Localities,The Houser 
+3,1001565,"Division No. 1, Subd. D",Localities,Maddox Cove 
+3,1001565,"Division No. 1, Subd. D",Localities,Neils Pond 
+3,1001565,"Division No. 1, Subd. D",Localities,Stopperside 
+3,1002001,"Division No. 2, Subd. E",Localities,Big Salmonier 
+3,1002001,"Division No. 2, Subd. E",Localities,Bull Cove 
+3,1002001,"Division No. 2, Subd. E",Localities,Burin 
+3,1002001,"Division No. 2, Subd. E",Localities,Burin North 
+3,1002001,"Division No. 2, Subd. E",Localities,Corbin 
+3,1002001,"Division No. 2, Subd. E",Localities,Epworth 
+3,1002001,"Division No. 2, Subd. E",Localities,Epworth and Great Salmonier 
+3,1002001,"Division No. 2, Subd. E",Localities,Great Burin 
+3,1002001,"Division No. 2, Subd. E",Localities,Great Salmonier 
+3,1002001,"Division No. 2, Subd. E",Localities,L'Anse-à-l'Eau 
+3,1002001,"Division No. 2, Subd. E",Localities,Loon's Cove 
+3,1002001,"Division No. 2, Subd. E",Localities,Pardy Island 
+3,1002001,"Division No. 2, Subd. E",Localities,Salmonier 
+3,1002001,"Division No. 2, Subd. E",Localities,Shalloway 
+3,1002001,"Division No. 2, Subd. E",Localities,St. Joseph's Salmonier 
+3,1002001,"Division No. 2, Subd. E",Localities,Stepaside 
+3,1002001,"Division No. 2, Subd. E",Localities,Wandsworth 
+3,1002002,Lewin's Cove,Localities,Bay View 
+3,1002004,Burin,Localities,Black Duck Cove 
+3,1002004,Burin,Localities,Bulls Cove 
+3,1002004,Burin,Localities,Bull's Cove 
+3,1002004,Burin,Localities,Burin Bay 
+3,1002004,Burin,Localities,Burin Bay Arm 
+3,1002004,Burin,Localities,Collins Cove 
+3,1002004,Burin,Localities,Kirby's Cove 
+3,1002004,Burin,Localities,Little Salmonier 
+3,1002004,Burin,Localities,Long Cove 
+3,1002004,Burin,Localities,Lunes Cove 
+3,1002004,Burin,Localities,Path End 
+3,1002004,Burin,Localities,Salt Pond 
+3,1002004,Burin,Localities,Sandy Point 
+3,1002004,Burin,Localities,Ship Cove 
+3,1002004,Burin,Localities,The Droke 
+3,1002004,Burin,Localities,Whale Cove 
+3,1002006,"Division No. 2, Subd. F",Localities,Little St. Lawrence 
+3,1002009,"Division No. 2, Subd. G",Localities,Green Island 
+3,1002009,"Division No. 2, Subd. G",Localities,Lamaline East 
+3,1002009,"Division No. 2, Subd. G",Localities,Lamaline North 
+3,1002009,"Division No. 2, Subd. G",Localities,Lamaline West 
+3,1002009,"Division No. 2, Subd. G",Localities,Lawn 
+3,1002009,"Division No. 2, Subd. G",Localities,Point aux Gaul 
+3,1002009,"Division No. 2, Subd. G",Localities,Roundabout 
+3,1002009,"Division No. 2, Subd. G",Localities,Taylor's Bay 
+3,1002009,"Division No. 2, Subd. G",Localities,Webbers 
+3,1002012,Lamaline,Localities,Allan's Island 
+3,1002014,Point May,Localities,Calmer 
+3,1002014,Point May,Localities,High Beach 
+3,1002014,Point May,Localities,Lories 
+3,1002014,Point May,Localities,Point Crewe 
+3,1002015,Point au Gaul,Localities,Pointe au Gaul 
+3,1002016,"Division No. 2, Subd. H",Localities,Crouse 
+3,1002016,"Division No. 2, Subd. H",Localities,Fortune Grand Bank 
+3,1002016,"Division No. 2, Subd. H",Localities,Frenchman's Cove Airport 
+3,1002016,"Division No. 2, Subd. H",Localities,Grand Bank Fortune 
+3,1002016,"Division No. 2, Subd. H",Localities,Grand Beach 
+3,1002016,"Division No. 2, Subd. H",Localities,L'Anse-au-Loup 
+3,1002016,"Division No. 2, Subd. H",Localities,Molliers 
+3,1002016,"Division No. 2, Subd. H",Localities,Riverside East 
+3,1002016,"Division No. 2, Subd. H",Localities,Swabs Dock 
+3,1002022,"Division No. 2, Subd. D",Localities,Beau Bois 
+3,1002022,"Division No. 2, Subd. D",Localities,Jean de Baie 
+3,1002022,"Division No. 2, Subd. D",Localities,Mortier Bay 
+3,1002022,"Division No. 2, Subd. D",Localities,Rock Harbour 
+3,1002022,"Division No. 2, Subd. D",Localities,Spanish Room 
+3,1002022,"Division No. 2, Subd. D",Localities,Tide's Cove Point 
+3,1002024,Marystown,Localities,Creston 
+3,1002024,Marystown,Localities,Creston North 
+3,1002024,Marystown,Localities,Creston South 
+3,1002024,Marystown,Localities,Little Bay 
+3,1002024,Marystown,Localities,Mooring Cove 
+3,1002025,Fox Cove-Mortier,Localities,Duricle 
+3,1002025,Fox Cove-Mortier,Localities,Fox Cove 
+3,1002025,Fox Cove-Mortier,Localities,Garnish 
+3,1002025,Fox Cove-Mortier,Localities,Mortier 
+3,1002026,"Division No. 2, Subd. I",Localities,Barasway de Plate 
+3,1002026,"Division No. 2, Subd. I",Localities,Bay L'Argent 
+3,1002026,"Division No. 2, Subd. I",Localities,Bay l'Argentia 
+3,1002026,"Division No. 2, Subd. I",Localities,Grand John 
+3,1002026,"Division No. 2, Subd. I",Localities,Great Jervais 
+3,1002026,"Division No. 2, Subd. I",Localities,Great Jervais Harbour 
+3,1002026,"Division No. 2, Subd. I",Localities,Harbour Mille 
+3,1002026,"Division No. 2, Subd. I",Localities,Harbour Mille-Little Harbour East 
+3,1002026,"Division No. 2, Subd. I",Localities,Little Bay de l'Eau 
+3,1002026,"Division No. 2, Subd. I",Localities,Point Enragee 
+3,1002026,"Division No. 2, Subd. I",Localities,Point Enragée 
+3,1002026,"Division No. 2, Subd. I",Localities,Point Rosie 
+3,1002026,"Division No. 2, Subd. I",Localities,St. Bernard's 
+3,1002029,"Division No. 2, Subd. J",Localities,Bay de l'Eau 
+3,1002029,"Division No. 2, Subd. J",Localities,Femme 
+3,1002029,"Division No. 2, Subd. J",Localities,Jim Myles Garden 
+3,1002029,"Division No. 2, Subd. J",Localities,Little Harbour East 
+3,1002029,"Division No. 2, Subd. J",Localities,New Harbour 
+3,1002029,"Division No. 2, Subd. J",Localities,Terrenceville 
+3,1002031,"Division No. 2, Subd. C",Localities,Boat Harbour 
+3,1002031,"Division No. 2, Subd. C",Localities,Boat Harbour West 
+3,1002031,"Division No. 2, Subd. C",Localities,Bond Path 
+3,1002031,"Division No. 2, Subd. C",Localities,Brookside 
+3,1002031,"Division No. 2, Subd. C",Localities,Burnt Island 
+3,1002031,"Division No. 2, Subd. C",Localities,Cashel Cove 
+3,1002031,"Division No. 2, Subd. C",Localities,Darbys Harbour 
+3,1002031,"Division No. 2, Subd. C",Localities,Davis Island 
+3,1002031,"Division No. 2, Subd. C",Localities,Flat Island 
+3,1002031,"Division No. 2, Subd. C",Localities,Flat Islands 
+3,1002031,"Division No. 2, Subd. C",Localities,Garnish Pond 
+3,1002031,"Division No. 2, Subd. C",Localities,Great Paradise 
+3,1002031,"Division No. 2, Subd. C",Localities,John The Bay 
+3,1002031,"Division No. 2, Subd. C",Localities,Jude Island 
+3,1002031,"Division No. 2, Subd. C",Localities,Little Burnt Bay 
+3,1002031,"Division No. 2, Subd. C",Localities,Little Harbour 
+3,1002031,"Division No. 2, Subd. C",Localities,Little Harbour West 
+3,1002031,"Division No. 2, Subd. C",Localities,Monkstown 
+3,1002031,"Division No. 2, Subd. C",Localities,Oderin 
+3,1002031,"Division No. 2, Subd. C",Localities,Petit Forte 
+3,1002031,"Division No. 2, Subd. C",Localities,Placentia Bay W Centre 
+3,1002031,"Division No. 2, Subd. C",Localities,Port Anne 
+3,1002031,"Division No. 2, Subd. C",Localities,Port Elizabeth 
+3,1002031,"Division No. 2, Subd. C",Localities,Rushoom 
+3,1002031,"Division No. 2, Subd. C",Localities,South East Bight 
+3,1002031,"Division No. 2, Subd. C",Localities,Southeast Bight 
+3,1002031,"Division No. 2, Subd. C",Localities,St. Joseph's 
+3,1002034,Parkers Cove,Localities,Burns Cove 
+3,1002041,St. Bernard's-Jacques Fontaine,Localities,Jacques Fontaine 
+3,1002041,St. Bernard's-Jacques Fontaine,Localities,St. Bernard's 
+3,1002044,"Division No. 2, Subd. L",Localities,Baker Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Bar Haven 
+3,1002044,"Division No. 2, Subd. L",Localities,Best's Harbour 
+3,1002044,"Division No. 2, Subd. L",Localities,Brewley 
+3,1002044,"Division No. 2, Subd. L",Localities,Broad Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Brule 
+3,1002044,"Division No. 2, Subd. L",Localities,Clattice Harbour 
+3,1002044,"Division No. 2, Subd. L",Localities,Clattice South West 
+3,1002044,"Division No. 2, Subd. L",Localities,Cochrane's Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Coffin Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Cooper's Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Davis Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Deep Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Glendon Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Great Bona 
+3,1002044,"Division No. 2, Subd. L",Localities,Great Brule 
+3,1002044,"Division No. 2, Subd. L",Localities,Harbour Buffett 
+3,1002044,"Division No. 2, Subd. L",Localities,Harbour Buffett N E 
+3,1002044,"Division No. 2, Subd. L",Localities,Harbour Island 
+3,1002044,"Division No. 2, Subd. L",Localities,Haystack 
+3,1002044,"Division No. 2, Subd. L",Localities,Indian Harbour 
+3,1002044,"Division No. 2, Subd. L",Localities,Isle Valen 
+3,1002044,"Division No. 2, Subd. L",Localities,Jean de Gaunt Island 
+3,1002044,"Division No. 2, Subd. L",Localities,Kingwell 
+3,1002044,"Division No. 2, Subd. L",Localities,Little Bona 
+3,1002044,"Division No. 2, Subd. L",Localities,Little Brule 
+3,1002044,"Division No. 2, Subd. L",Localities,Little Paradise 
+3,1002044,"Division No. 2, Subd. L",Localities,Margery Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Marticot Island 
+3,1002044,"Division No. 2, Subd. L",Localities,Merasheen 
+3,1002044,"Division No. 2, Subd. L",Localities,Murphys Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Murphy's Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,New Orleans 
+3,1002044,"Division No. 2, Subd. L",Localities,Northeast Harbour Buffett 
+3,1002044,"Division No. 2, Subd. L",Localities,Peaches Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Port Royal 
+3,1002044,"Division No. 2, Subd. L",Localities,Presque 
+3,1002044,"Division No. 2, Subd. L",Localities,Prowseton 
+3,1002044,"Division No. 2, Subd. L",Localities,Red Island 
+3,1002044,"Division No. 2, Subd. L",Localities,Rose au Rue 
+3,1002044,"Division No. 2, Subd. L",Localities,Rosiru 
+3,1002044,"Division No. 2, Subd. L",Localities,Sandy Harbour 
+3,1002044,"Division No. 2, Subd. L",Localities,Soldier's Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Spencers Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Spencer's Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,St. Annes 
+3,1002044,"Division No. 2, Subd. L",Localities,St. Kyran's 
+3,1002044,"Division No. 2, Subd. L",Localities,St. Leonards 
+3,1002044,"Division No. 2, Subd. L",Localities,St. Leonard's 
+3,1002044,"Division No. 2, Subd. L",Localities,Ste. Anne's 
+3,1002044,"Division No. 2, Subd. L",Localities,Tacks Beach 
+3,1002044,"Division No. 2, Subd. L",Localities,The Tickles 
+3,1002044,"Division No. 2, Subd. L",Localities,Toslow 
+3,1002044,"Division No. 2, Subd. L",Localities,Tossello 
+3,1002044,"Division No. 2, Subd. L",Localities,Valen Island 
+3,1002044,"Division No. 2, Subd. L",Localities,Vardyville 
+3,1002044,"Division No. 2, Subd. L",Localities,Western Channel P. B. 
+3,1002044,"Division No. 2, Subd. L",Localities,Western Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Whiffin's Cove 
+3,1002044,"Division No. 2, Subd. L",Localities,Woody Island 
+3,1002044,"Division No. 2, Subd. L",Localities,Yawl's Cove 
+3,1002048,"Division No. 2, Subd. K",Localities,Black River 
+3,1002048,"Division No. 2, Subd. K",Localities,Garden Cove 
+3,1002048,"Division No. 2, Subd. K",Localities,Goose Cove 
+3,1002048,"Division No. 2, Subd. K",Localities,North Harbour 
+3,1002048,"Division No. 2, Subd. K",Localities,Swift Current 
+3,1002048,"Division No. 2, Subd. K",Localities,Swift Current-Black River 
+3,1003001,"Division No. 3, Subd. A",Localities,Anderson's Cove 
+3,1003001,"Division No. 3, Subd. A",Localities,Bande de l'Arier Harbour 
+3,1003001,"Division No. 3, Subd. A",Localities,Bay du Nord 
+3,1003001,"Division No. 3, Subd. A",Localities,Belle Bay 
+3,1003001,"Division No. 3, Subd. A",Localities,Belleoram 
+3,1003001,"Division No. 3, Subd. A",Localities,Coomb's Cove 
+3,1003001,"Division No. 3, Subd. A",Localities,Corbin 
+3,1003001,"Division No. 3, Subd. A",Localities,Doctors Harbour 
+3,1003001,"Division No. 3, Subd. A",Localities,Hare Harbour 
+3,1003001,"Division No. 3, Subd. A",Localities,Hoop Cove 
+3,1003001,"Division No. 3, Subd. A",Localities,Lally Cove 
+3,1003001,"Division No. 3, Subd. A",Localities,Salmonier Village 
+3,1003001,"Division No. 3, Subd. A",Localities,Stone's Cove 
+3,1003001,"Division No. 3, Subd. A",Localities,"Tyron, Lower "
+3,1003003,St. Jacques-Coomb's Cove,Localities,Boxey 
+3,1003003,St. Jacques-Coomb's Cove,Localities,English Harbour West 
+3,1003003,St. Jacques-Coomb's Cove,Localities,Mose Ambrose 
+3,1003003,St. Jacques-Coomb's Cove,Localities,St. Jacques 
+3,1003003,St. Jacques-Coomb's Cove,Localities,St. John's Bay 
+3,1003003,St. Jacques-Coomb's Cove,Localities,Tibbos Hill 
+3,1003003,St. Jacques-Coomb's Cove,Localities,Wreck Cove 
+3,1003005,Pool's Cove,Localities,Turnip Cove 
+3,1003006,"Division No. 3, Subd. B",Localities,Great Harbour 
+3,1003006,"Division No. 3, Subd. B",Localities,Harbour Breton 
+3,1003006,"Division No. 3, Subd. B",Localities,Jersey Harbour 
+3,1003006,"Division No. 3, Subd. B",Localities,Little Bay West 
+3,1003006,"Division No. 3, Subd. B",Localities,Mercer's Cove 
+3,1003006,"Division No. 3, Subd. B",Localities,Miller's Passage 
+3,1003006,"Division No. 3, Subd. B",Localities,Red Cove 
+3,1003006,"Division No. 3, Subd. B",Localities,Sagona Island 
+3,1003009,"Division No. 3, Subd. C",Localities,Barachoix 
+3,1003009,"Division No. 3, Subd. C",Localities,Furby's Cove 
+3,1003009,"Division No. 3, Subd. C",Localities,Gaultois 
+3,1003009,"Division No. 3, Subd. C",Localities,Grole 
+3,1003009,"Division No. 3, Subd. C",Localities,Hardy's Cove 
+3,1003009,"Division No. 3, Subd. C",Localities,Hermitage Bay 
+3,1003009,"Division No. 3, Subd. C",Localities,Little Bay 
+3,1003009,"Division No. 3, Subd. C",Localities,Pass Island 
+3,1003009,"Division No. 3, Subd. C",Localities,Patricks Harbour 
+3,1003009,"Division No. 3, Subd. C",Localities,Patrick's Harbour 
+3,1003009,"Division No. 3, Subd. C",Localities,Picarre 
+3,1003009,"Division No. 3, Subd. C",Localities,Piccaire 
+3,1003009,"Division No. 3, Subd. C",Localities,Raymond Point 
+3,1003009,"Division No. 3, Subd. C",Localities,Round Cove 
+3,1003009,"Division No. 3, Subd. C",Localities,Round Harbour 
+3,1003009,"Division No. 3, Subd. C",Localities,Stone Valley 
+3,1003010,Seal Cove (Fortune Bay),Localities,Seal Cove 
+3,1003010,Seal Cove (Fortune Bay),Localities,Seal Cove-White Bay 
+3,1003011,Hermitage,Localities,Dawson's Cove 
+3,1003011,Hermitage,Localities,Hermitage-Sandyville 
+3,1003014,"Division No. 3, Subd. D",Localities,Baie d'Espoir Airport 
+3,1003014,"Division No. 3, Subd. D",Localities,Bay d'Espoir 
+3,1003014,"Division No. 3, Subd. D",Localities,Camp Boggy 
+3,1003014,"Division No. 3, Subd. D",Localities,Conne River 
+3,1003014,"Division No. 3, Subd. D",Localities,Goblin 
+3,1003014,"Division No. 3, Subd. D",Localities,Great Jervis Harbour 
+3,1003014,"Division No. 3, Subd. D",Localities,McCallum 
+3,1003014,"Division No. 3, Subd. D",Localities,Pushthrough 
+3,1003014,"Division No. 3, Subd. D",Localities,St. Joseph's Cove 
+3,1003014,"Division No. 3, Subd. D",Localities,St. Joseph's Cove-St. Veronica's 
+3,1003014,"Division No. 3, Subd. D",Localities,St. Veronica's 
+3,1003014,"Division No. 3, Subd. D",Localities,Stanley Cove 
+3,1003018,Milltown-Head of Bay d'Espoir,Localities,"Bay d'Espoir, Head of "
+3,1003018,Milltown-Head of Bay d'Espoir,Localities,Head of Bay D'Espoir 
+3,1003018,Milltown-Head of Bay d'Espoir,Localities,Milltown 
+3,1003019,St. Alban's,Localities,Swanger Cove 
+3,1003019,St. Alban's,Localities,Swanger's Cove 
+3,1003021,"Division No. 3, Subd. E",Localities,Cape la Hune 
+3,1003021,"Division No. 3, Subd. E",Localities,Cul de Sac West 
+3,1003021,"Division No. 3, Subd. E",Localities,François 
+3,1003021,"Division No. 3, Subd. E",Localities,Locks Cove 
+3,1003021,"Division No. 3, Subd. E",Localities,Mitchell Cove 
+3,1003021,"Division No. 3, Subd. E",Localities,Muddy Hole 
+3,1003021,"Division No. 3, Subd. E",Localities,New Bay 
+3,1003021,"Division No. 3, Subd. E",Localities,New Harbour 
+3,1003021,"Division No. 3, Subd. E",Localities,Parsons Harbour 
+3,1003021,"Division No. 3, Subd. E",Localities,Rencontre West 
+3,1003021,"Division No. 3, Subd. E",Localities,Richard's Harbour 
+3,1003024,"Division No. 3, Subd. F",Localities,Bay de Loup 
+3,1003024,"Division No. 3, Subd. F",Localities,Bonalds Island 
+3,1003024,"Division No. 3, Subd. F",Localities,Coppett 
+3,1003024,"Division No. 3, Subd. F",Localities,Deer Island 
+3,1003024,"Division No. 3, Subd. F",Localities,Dog Cove 
+3,1003024,"Division No. 3, Subd. F",Localities,Fox Island 
+3,1003024,"Division No. 3, Subd. F",Localities,Fox Island Harbour 
+3,1003024,"Division No. 3, Subd. F",Localities,Grey River 
+3,1003024,"Division No. 3, Subd. F",Localities,Hunt's Island 
+3,1003024,"Division No. 3, Subd. F",Localities,Little River 
+3,1003024,"Division No. 3, Subd. F",Localities,Ramea 
+3,1003024,"Division No. 3, Subd. F",Localities,Red Island 
+3,1003024,"Division No. 3, Subd. F",Localities,Upper Burgeo 
+3,1003028,Burgeo,Localities,Ellis River 
+3,1003028,Burgeo,Localities,Our Harbour 
+3,1003031,"Division No. 3, Subd. H",Localities,Cape Ray 
+3,1003031,"Division No. 3, Subd. H",Localities,Cape Ray Cove 
+3,1003031,"Division No. 3, Subd. H",Localities,Cape Ray-Osmond 
+3,1003031,"Division No. 3, Subd. H",Localities,Fox Roost 
+3,1003031,"Division No. 3, Subd. H",Localities,Fox Roost-Margaree 
+3,1003031,"Division No. 3, Subd. H",Localities,Isle aux Morts 
+3,1003031,"Division No. 3, Subd. H",Localities,Long Grade 
+3,1003031,"Division No. 3, Subd. H",Localities,Margaree 
+3,1003031,"Division No. 3, Subd. H",Localities,Margaree-Fox Roost 
+3,1003031,"Division No. 3, Subd. H",Localities,Osmond 
+3,1003031,"Division No. 3, Subd. H",Localities,Port Aux Basques 
+3,1003034,Channel-Port aux Basques,Localities,Channel 
+3,1003034,Channel-Port aux Basques,Localities,Dennis Hill 
+3,1003034,Channel-Port aux Basques,Localities,Grand Bay East 
+3,1003034,Channel-Port aux Basques,Localities,Grand Bay West 
+3,1003034,Channel-Port aux Basques,Localities,Mouse Island 
+3,1003038,"Division No. 3, Subd. I",Localities,Doctors Harbour 
+3,1003038,"Division No. 3, Subd. I",Localities,East Bay 
+3,1003038,"Division No. 3, Subd. I",Localities,Grand Bruit 
+3,1003038,"Division No. 3, Subd. I",Localities,Indian Harbour 
+3,1003038,"Division No. 3, Subd. I",Localities,La Poile 
+3,1003038,"Division No. 3, Subd. I",Localities,La Poile Bay 
+3,1003038,"Division No. 3, Subd. I",Localities,North Bay 
+3,1003038,"Division No. 3, Subd. I",Localities,Otter's Point 
+3,1003038,"Division No. 3, Subd. I",Localities,West Point 
+3,1003042,"Division No. 3, Subd. J",Localities,Caine's Island 
+3,1003042,"Division No. 3, Subd. J",Localities,Cains Island 
+3,1003042,"Division No. 3, Subd. J",Localities,Diamond Cove 
+3,1003042,"Division No. 3, Subd. J",Localities,Petites 
+3,1003045,Rose Blanche-Harbour le Cou,Localities,Harbour Le Cou 
+3,1003045,Rose Blanche-Harbour le Cou,Localities,Rose Blanche 
+3,1004001,"Division No. 4, Subd. A",Localities,Benoits Siding 
+3,1004001,"Division No. 4, Subd. A",Localities,Cape Anguille 
+3,1004001,"Division No. 4, Subd. A",Localities,Coal Brook 
+3,1004001,"Division No. 4, Subd. A",Localities,Codroy 
+3,1004001,"Division No. 4, Subd. A",Localities,Codroy Pond 
+3,1004001,"Division No. 4, Subd. A",Localities,Codroy Valley 
+3,1004001,"Division No. 4, Subd. A",Localities,Codroy-Milville-Woodville-Cape Anguille-Shoal Point 
+3,1004001,"Division No. 4, Subd. A",Localities,Doyles 
+3,1004001,"Division No. 4, Subd. A",Localities,Doyle's 
+3,1004001,"Division No. 4, Subd. A",Localities,Great Codroy 
+3,1004001,"Division No. 4, Subd. A",Localities,Great Codroy-O'Regan's 
+3,1004001,"Division No. 4, Subd. A",Localities,Loch Lomond 
+3,1004001,"Division No. 4, Subd. A",Localities,McDougall's Gulch 
+3,1004001,"Division No. 4, Subd. A",Localities,Millville 
+3,1004001,"Division No. 4, Subd. A",Localities,Oregans 
+3,1004001,"Division No. 4, Subd. A",Localities,O'Regan's 
+3,1004001,"Division No. 4, Subd. A",Localities,Red Rocks 
+3,1004001,"Division No. 4, Subd. A",Localities,Searston 
+3,1004001,"Division No. 4, Subd. A",Localities,Shoal Point 
+3,1004001,"Division No. 4, Subd. A",Localities,South Branch 
+3,1004001,"Division No. 4, Subd. A",Localities,South Branch-Coal Brook 
+3,1004001,"Division No. 4, Subd. A",Localities,St. Andrew's 
+3,1004001,"Division No. 4, Subd. A",Localities,St.Andrew's-Tompkins-Doyles 
+3,1004001,"Division No. 4, Subd. A",Localities,The Block 
+3,1004001,"Division No. 4, Subd. A",Localities,Tompkins 
+3,1004001,"Division No. 4, Subd. A",Localities,Upper Ferry 
+3,1004001,"Division No. 4, Subd. A",Localities,Upper Ferry-Searston-The Block 
+3,1004001,"Division No. 4, Subd. A",Localities,Woodville 
+3,1004006,"Division No. 4, Subd. B",Localities,Bay St. George South 
+3,1004006,"Division No. 4, Subd. B",Localities,Cartyville 
+3,1004006,"Division No. 4, Subd. B",Localities,Crabbes River 
+3,1004006,"Division No. 4, Subd. B",Localities,Heatherton 
+3,1004006,"Division No. 4, Subd. B",Localities,Highlands 
+3,1004006,"Division No. 4, Subd. B",Localities,Jeffrey's 
+3,1004006,"Division No. 4, Subd. B",Localities,Jeffrey's-McKay-Cartyville 
+3,1004006,"Division No. 4, Subd. B",Localities,Loch Leven 
+3,1004006,"Division No. 4, Subd. B",Localities,Maidstone 
+3,1004006,"Division No. 4, Subd. B",Localities,McKay's 
+3,1004006,"Division No. 4, Subd. B",Localities,Pike Siding 
+3,1004006,"Division No. 4, Subd. B",Localities,River Brook 
+3,1004006,"Division No. 4, Subd. B",Localities,Robinsons 
+3,1004006,"Division No. 4, Subd. B",Localities,Robinson's 
+3,1004006,"Division No. 4, Subd. B",Localities,Robinsons Junction 
+3,1004006,"Division No. 4, Subd. B",Localities,Robinsons Station 
+3,1004006,"Division No. 4, Subd. B",Localities,Robinsons-Robinsons Station 
+3,1004006,"Division No. 4, Subd. B",Localities,St. Davids 
+3,1004006,"Division No. 4, Subd. B",Localities,St. David's 
+3,1004006,"Division No. 4, Subd. B",Localities,St. David's-St. Fintan's-Maidstone 
+3,1004006,"Division No. 4, Subd. B",Localities,St. Fintan's 
+3,1004006,"Division No. 4, Subd. B",Localities,The Gravels 
+3,1004006,"Division No. 4, Subd. B",Localities,Upper Crabbes River 
+3,1004011,"Division No. 4, Subd. C",Localities,Barachois Brook 
+3,1004011,"Division No. 4, Subd. C",Localities,Barachoix Brook 
+3,1004011,"Division No. 4, Subd. C",Localities,Barry's Brook 
+3,1004011,"Division No. 4, Subd. C",Localities,Birch Brook 
+3,1004011,"Division No. 4, Subd. C",Localities,Fischells 
+3,1004011,"Division No. 4, Subd. C",Localities,Fishels 
+3,1004011,"Division No. 4, Subd. C",Localities,Flat Bay 
+3,1004011,"Division No. 4, Subd. C",Localities,Flat Bay Ballast Pit 
+3,1004011,"Division No. 4, Subd. C",Localities,Flat Bay Brook 
+3,1004011,"Division No. 4, Subd. C",Localities,Flat Bay West 
+3,1004011,"Division No. 4, Subd. C",Localities,Flat Bay-Youngs Cove 
+3,1004011,"Division No. 4, Subd. C",Localities,Gypsom 
+3,1004011,"Division No. 4, Subd. C",Localities,Gypsumville 
+3,1004011,"Division No. 4, Subd. C",Localities,Journois 
+3,1004011,"Division No. 4, Subd. C",Localities,Journois Brook 
+3,1004011,"Division No. 4, Subd. C",Localities,Joyce 
+3,1004011,"Division No. 4, Subd. C",Localities,Lookout Brook 
+3,1004011,"Division No. 4, Subd. C",Localities,Mattis Point 
+3,1004011,"Division No. 4, Subd. C",Localities,Matt's Point 
+3,1004011,"Division No. 4, Subd. C",Localities,Sandy Point 
+3,1004011,"Division No. 4, Subd. C",Localities,Seal Rock's 
+3,1004011,"Division No. 4, Subd. C",Localities,St. Georges 
+3,1004011,"Division No. 4, Subd. C",Localities,St. George's 
+3,1004011,"Division No. 4, Subd. C",Localities,St. Teresa 
+3,1004011,"Division No. 4, Subd. C",Localities,St. Teresa Station 
+3,1004011,"Division No. 4, Subd. C",Localities,Stephenville Crossing 
+3,1004011,"Division No. 4, Subd. C",Localities,Young's Cove 
+3,1004013,St. George's,Localities,Seal Rocks 
+3,1004013,St. George's,Localities,Shallop Cove 
+3,1004016,"Division No. 4, Subd. D",Localities,Barry Head 
+3,1004016,"Division No. 4, Subd. D",Localities,Beaver 
+3,1004016,"Division No. 4, Subd. D",Localities,Beaver Pond 
+3,1004016,"Division No. 4, Subd. D",Localities,Berry Head 
+3,1004016,"Division No. 4, Subd. D",Localities,Black Duck 
+3,1004016,"Division No. 4, Subd. D",Localities,Black Duck Siding 
+3,1004016,"Division No. 4, Subd. D",Localities,Boswarlos 
+3,1004016,"Division No. 4, Subd. D",Localities,Cold Brook 
+3,1004016,"Division No. 4, Subd. D",Localities,Dump Pool 
+3,1004016,"Division No. 4, Subd. D",Localities,Fox Island River 
+3,1004016,"Division No. 4, Subd. D",Localities,Fox Island River-Point au Mal 
+3,1004016,"Division No. 4, Subd. D",Localities,Gallant Station 
+3,1004016,"Division No. 4, Subd. D",Localities,Georges Lake 
+3,1004016,"Division No. 4, Subd. D",Localities,Harrys Brook 
+3,1004016,"Division No. 4, Subd. D",Localities,Harry's Brook 
+3,1004016,"Division No. 4, Subd. D",Localities,Island Pool 
+3,1004016,"Division No. 4, Subd. D",Localities,Noels Pond 
+3,1004016,"Division No. 4, Subd. D",Localities,Point au Mal 
+3,1004016,"Division No. 4, Subd. D",Localities,Point au Mall 
+3,1004016,"Division No. 4, Subd. D",Localities,Port au Port 
+3,1004016,"Division No. 4, Subd. D",Localities,Serpentine 
+3,1004016,"Division No. 4, Subd. D",Localities,Spruce Brook 
+3,1004016,"Division No. 4, Subd. D",Localities,Stephenville Airport 
+3,1004016,"Division No. 4, Subd. D",Localities,Whites 
+3,1004018,Stephenville Crossing,Localities,Whites Road 
+3,1004019,Stephenville,Localities,Gull Pond 
+3,1004019,Stephenville,Localities,Port Harmon 
+3,1004020,Kippens,Localities,Kippens West 
+3,1004021,Port au Port East,Localities,Bellman's Cove 
+3,1004021,Port au Port East,Localities,Romaines 
+3,1004022,"Division No. 4, Subd. E",Localities,Abrahams Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,Abraham's Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,Big Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,Black Duck Brook 
+3,1004022,"Division No. 4, Subd. E",Localities,Black Duck Brook-Winterhouse 
+3,1004022,"Division No. 4, Subd. E",Localities,Blue Beach 
+3,1004022,"Division No. 4, Subd. E",Localities,Campbells Creek 
+3,1004022,"Division No. 4, Subd. E",Localities,Cape St. George-Petit Jardin-Grand Jardin-De Grau-Marches Point-Loretto 
+3,1004022,"Division No. 4, Subd. E",Localities,Degras 
+3,1004022,"Division No. 4, Subd. E",Localities,Grand Jardin 
+3,1004022,"Division No. 4, Subd. E",Localities,Green Head 
+3,1004022,"Division No. 4, Subd. E",Localities,Jerrys Nose 
+3,1004022,"Division No. 4, Subd. E",Localities,Jerry's Nose 
+3,1004022,"Division No. 4, Subd. E",Localities,Long Point 
+3,1004022,"Division No. 4, Subd. E",Localities,Lower Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,Mainland 
+3,1004022,"Division No. 4, Subd. E",Localities,Marcees Point 
+3,1004022,"Division No. 4, Subd. E",Localities,March's Point 
+3,1004022,"Division No. 4, Subd. E",Localities,Petit Jardin 
+3,1004022,"Division No. 4, Subd. E",Localities,Picadilly 
+3,1004022,"Division No. 4, Subd. E",Localities,Picadilly Head 
+3,1004022,"Division No. 4, Subd. E",Localities,Piccadilly 
+3,1004022,"Division No. 4, Subd. E",Localities,Piccadilly Head 
+3,1004022,"Division No. 4, Subd. E",Localities,Piccadilly Slant 
+3,1004022,"Division No. 4, Subd. E",Localities,Piccadilly Slant-Abrahams Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,Port Au Port Peninsula 
+3,1004022,"Division No. 4, Subd. E",Localities,Sheaves Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,Ship Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,Ship Cove-Abrahams Cove-Campbells Creek 
+3,1004022,"Division No. 4, Subd. E",Localities,Ship Cove-Lower Cove-Jerry's Nose 
+3,1004022,"Division No. 4, Subd. E",Localities,Tea Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,Three Rock Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,Tower Cove 
+3,1004022,"Division No. 4, Subd. E",Localities,West Bay 
+3,1004022,"Division No. 4, Subd. E",Localities,West Bay Centre 
+3,1004022,"Division No. 4, Subd. E",Localities,West Bay Centre-West Bay 
+3,1004022,"Division No. 4, Subd. E",Localities,Winterhouse 
+3,1004033,Cape St. George,Localities,De Grau 
+3,1004033,Cape St. George,Localities,Loretto 
+3,1004033,Cape St. George,Localities,Marches Point 
+3,1004033,Cape St. George,Localities,Red Brook 
+3,1004042,Port au Port West-Aguathuna-Felix Cove,Localities,Aguathuna 
+3,1004042,Port au Port West-Aguathuna-Felix Cove,Localities,Bellmans Cove 
+3,1004042,Port au Port West-Aguathuna-Felix Cove,Localities,Felix Cove 
+3,1004042,Port au Port West-Aguathuna-Felix Cove,Localities,Man of War Cove 
+3,1004042,Port au Port West-Aguathuna-Felix Cove,Localities,Port au Port West 
+3,1004042,Port au Port West-Aguathuna-Felix Cove,Localities,West Gravels 
+3,1005001,"Division No. 5, Subd. A",Localities,Kitty's Brook 
+3,1005001,"Division No. 5, Subd. A",Localities,Lake Siding 
+3,1005001,"Division No. 5, Subd. A",Localities,Little Harbour 
+3,1005001,"Division No. 5, Subd. A",Localities,North Siding 
+3,1005001,"Division No. 5, Subd. A",Localities,Northern Siding 
+3,1005001,"Division No. 5, Subd. A",Localities,Power House Siding 
+3,1005001,"Division No. 5, Subd. A",Localities,St. Judes 
+3,1005003,"Division No. 5, Subd. G",Localities,Browns Cove 
+3,1005003,"Division No. 5, Subd. G",Localities,Coney Arm 
+3,1005003,"Division No. 5, Subd. G",Localities,Hannah Cove 
+3,1005003,"Division No. 5, Subd. G",Localities,Pollards Point 
+3,1005003,"Division No. 5, Subd. G",Localities,Sop's Arm 
+3,1005003,"Division No. 5, Subd. G",Localities,"Sop's Arm, White Bay "
+3,1005003,"Division No. 5, Subd. G",Localities,Sops Island 
+3,1005003,"Division No. 5, Subd. G",Localities,"Sop's Island, E and W "
+3,1005003,"Division No. 5, Subd. G",Localities,Sprucy Cove 

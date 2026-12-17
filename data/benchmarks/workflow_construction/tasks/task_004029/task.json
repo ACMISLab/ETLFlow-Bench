@@ -1,0 +1,196 @@
+{
+  "task_id": "task_004029",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Night Temp",
+          "type": "INT",
+          "description": "Nighttime temperature associated with the month's weather measurements."
+        },
+        {
+          "name": "Rain (mm)",
+          "type": "INT",
+          "description": "Monthly rainfall amount, measured in millimeters."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(9)",
+          "description": "Weather measure label for the value, fixed as Rain days."
+        },
+        {
+          "name": "value",
+          "type": "INT",
+          "description": "Number of rainy days in the month."
+        },
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(3)",
+          "description": "Month represented by the weather measurements."
+        },
+        {
+          "name": "Rain days",
+          "type": "INT",
+          "description": "Number of days with rainfall in the month. This reported measure or summary concerns the month identified by Statistics."
+        },
+        {
+          "name": "Day Temp",
+          "type": "INT",
+          "description": "Daytime temperature associated with the month. This reported measure or summary concerns the month identified by Statistics."
+        },
+        {
+          "name": "Night Temp_2",
+          "type": "INT",
+          "description": "Nighttime temperature associated with the month's weather measurements. This reported measure or summary concerns the month identified by Statistics."
+        },
+        {
+          "name": "Sunshine hours",
+          "type": "INT",
+          "description": "Duration of sunshine during the month, measured in hours. This reported measure or summary concerns the month identified by Statistics."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Twice the nighttime temperature recorded in Night Temp."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "1319826390f4e66aac79f6dfb6aae2932755549c32900db9545a7242ef2f5c02"
+      }
+    }
+  ]
+}

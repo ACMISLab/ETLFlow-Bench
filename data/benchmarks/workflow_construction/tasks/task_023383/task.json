@@ -1,0 +1,116 @@
+{
+  "task_id": "task_023383",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿SUBJECT_EN",
+          "type": "VARCHAR(35)"
+        },
+        {
+          "name": "TERM_EN",
+          "type": "VARCHAR(308)"
+        },
+        {
+          "name": "TERM_EN_PARAMETER",
+          "type": "VARCHAR(42)"
+        },
+        {
+          "name": "TEXTUAL_SUPPORT_1_EN",
+          "type": "VARCHAR(1101)"
+        },
+        {
+          "name": "DOMAINE_FR",
+          "type": "VARCHAR(36)"
+        },
+        {
+          "name": "TERME_FR",
+          "type": "VARCHAR(412)"
+        },
+        {
+          "name": "TERME_FR_PARAMETRE",
+          "type": "VARCHAR(51)"
+        },
+        {
+          "name": "JUSTIFICATION_1_FR",
+          "type": "VARCHAR(939)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "80451370fa7382627a0b0f2c1cc81bbb7b729cef019e2580fc60a5b4c9655169"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿SUBJECT_EN",
+          "type": "VARCHAR(32)"
+        },
+        {
+          "name": "TERM_EN",
+          "type": "VARCHAR(134)"
+        },
+        {
+          "name": "TERM_EN_PARAMETER",
+          "type": "VARCHAR(45)"
+        },
+        {
+          "name": "TEXTUAL_SUPPORT_1_EN",
+          "type": "VARCHAR(1382)"
+        },
+        {
+          "name": "DOMAINE_FR",
+          "type": "VARCHAR(38)"
+        },
+        {
+          "name": "TERME_FR",
+          "type": "VARCHAR(221)"
+        },
+        {
+          "name": "TERME_FR_PARAMETRE",
+          "type": "VARCHAR(59)"
+        },
+        {
+          "name": "JUSTIFICATION_1_FR",
+          "type": "VARCHAR(1815)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "507b188d9019107772a64dc232ef42ac4f8b1cc46902c0a25b4d2ecbdacd9fbe"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "French Domain",
+          "type": "VARCHAR(38)",
+          "description": "Nonmissing French-language terminology domain; one summary is reported per domain."
+        },
+        {
+          "name": "English Term Parameter",
+          "type": "INT",
+          "description": "Number of nonmissing English-term-parameter entries in the domain, with one contribution per comma-delimited supporting-text item; each complete supporting-text designation has one eligible terminology observation, and repeated or empty-text items count separately."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "58cc7c428dafd0a5e88469933439c83ff0d6619b3dd1b7a171bbf8cd4c5d7bf8"
+      }
+    }
+  ]
+}

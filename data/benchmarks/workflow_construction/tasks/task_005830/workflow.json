@@ -1,0 +1,1161 @@
+{
+  "node": [
+    {
+      "node_id": "input_906525fe_0",
+      "node_name": "input_906525fe_0",
+      "operation_id": "mongodbinput",
+      "operation_name": "MongoDbInput",
+      "params": {
+        "connection": "parrot_wc_v2_mongodb",
+        "collection": "full_source_05830_0",
+        "json_query": "{}",
+        "output_json": false,
+        "query_is_pipeline": false,
+        "execute_for_each_row": false,
+        "fields_name": "",
+        "json_field_name": "json",
+        "mongo_fields": {
+          "mongo_field": [
+            {
+              "field_name": "movie_title",
+              "field_path": "field_00000",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "actor_1",
+              "field_path": "field_00001",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "actor_2",
+              "field_path": "field_00002",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "actor_3",
+              "field_path": "field_00003",
+              "field_type": "String",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "actor_facebook_likes_1",
+              "field_path": "field_00004",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "actor_facebook_likes_2",
+              "field_path": "field_00005",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            },
+            {
+              "field_name": "actor_facebook_likes_3",
+              "field_path": "field_00006",
+              "field_type": "BigNumber",
+              "indexed_vals": "",
+              "arrayIndex": "",
+              "occur": "",
+              "disparateType": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_repair",
+      "node_name": "enhancement_repair",
+      "operation_id": "nullif",
+      "operation_name": "NullIf",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "actor_1",
+              "value": "__pbf_3c136b107b__"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "enhancement_output",
+      "node_name": "enhancement_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "movie_title",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ],
+          "meta": [
+            {
+              "name": "actor_facebook_likes_1",
+              "rename": "actor_facebook_likes_1",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_2",
+              "rename": "actor_facebook_likes_2",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_3",
+              "rename": "actor_facebook_likes_3",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_525fb505_0",
+      "node_name": "input_525fb505_0",
+      "operation_id": "jsoninput",
+      "operation_name": "JsonInput",
+      "params": {
+        "file": {
+          "fileObject": [
+            {
+              "name": "source_tables/source_02.json",
+              "filemask": "",
+              "exclude_filemask": "",
+              "file_required": "Y",
+              "include_subfolders": "N"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "name": "movie_title",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.movie_title",
+              "repeat": false
+            },
+            {
+              "name": "actor_1",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.actor_1",
+              "repeat": false
+            },
+            {
+              "name": "actor_2",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.actor_2",
+              "repeat": false
+            },
+            {
+              "name": "actor_3",
+              "type": "String",
+              "length": -1,
+              "precision": -1,
+              "trim_type": "none",
+              "path": "$.*.actor_3",
+              "repeat": false
+            },
+            {
+              "name": "fb_like_1",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*.fb_like_1",
+              "repeat": false
+            },
+            {
+              "name": "fb_like_2",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*.fb_like_2",
+              "repeat": false
+            },
+            {
+              "name": "fb_like_3",
+              "type": "BigNumber",
+              "length": 22,
+              "precision": -1,
+              "trim_type": "none",
+              "format": "######0.0###################;-######0.0###################",
+              "path": "$.*.fb_like_3",
+              "repeat": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "input_22d4cf43_0",
+      "node_name": "input_22d4cf43_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "sql": "SELECT * FROM `full_source_05830_2`"
+      }
+    },
+    {
+      "node_id": "branch_906525fe_0",
+      "node_name": "branch_906525fe_0",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\nimport org.apache.hop.pipeline.Pipeline;\nimport org.apache.hop.pipeline.transform.BaseTransformData;\nimport org.apache.hop.pipeline.transform.ITransformData;\nimport org.apache.hop.pipeline.transform.ITransform;\nimport org.apache.hop.pipeline.transform.TransformMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  if (first) {\n    first = false;\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  int idxMovie = inputRowMeta.indexOfValue(\"movie_title\");\n  int idxActor1 = inputRowMeta.indexOfValue(\"actor_1\");\n  int idxActor2 = inputRowMeta.indexOfValue(\"actor_2\");\n  int idxActor3 = inputRowMeta.indexOfValue(\"actor_3\");\n  int idxLikes1 = inputRowMeta.indexOfValue(\"actor_facebook_likes_1\");\n  int idxLikes2 = inputRowMeta.indexOfValue(\"actor_facebook_likes_2\");\n  int idxLikes3 = inputRowMeta.indexOfValue(\"actor_facebook_likes_3\");\n  Object movie = r[idxMovie];\n  Object actor1 = r[idxActor1];\n  Object actor2 = r[idxActor2];\n  Object actor3 = r[idxActor3];\n  Object likes1 = r[idxLikes1];\n  Object likes2 = r[idxLikes2];\n  Object likes3 = r[idxLikes3];\n  String[] textSuffixes = new String[]{\"1\", \"2\", \"3\", \"facebook_likes_1\", \"facebook_likes_2\", \"facebook_likes_3\"};\n  for (int i = 0; i < textSuffixes.length; i++) {\n    String suffix = textSuffixes[i];\n    Object actorVal = null;\n    Object likesVal = null;\n    if (\"1\".equals(suffix)) {\n      actorVal = actor1;\n      likesVal = null;\n    } else if (\"2\".equals(suffix)) {\n      actorVal = actor2;\n      likesVal = null;\n    } else if (\"3\".equals(suffix)) {\n      actorVal = actor3;\n      likesVal = null;\n    } else if (\"facebook_likes_1\".equals(suffix)) {\n      actorVal = likes1;\n      likesVal = null;\n    } else if (\"facebook_likes_2\".equals(suffix)) {\n      actorVal = likes2;\n      likesVal = null;\n    } else if (\"facebook_likes_3\".equals(suffix)) {\n      actorVal = likes3;\n      likesVal = null;\n    }\n    Object[] out = new Object[data.outputRowMeta.size()];\n    out[data.outputRowMeta.indexOfValue(\"movie_title\")] = movie;\n    out[data.outputRowMeta.indexOfValue(\"var\")] = suffix;\n    out[data.outputRowMeta.indexOfValue(\"actor\")] = actorVal == null ? null : actorVal.toString();\n    out[data.outputRowMeta.indexOfValue(\"actor_facebook_likes\")] = likesVal == null ? null : likesVal.toString();\n    putRow(data.outputRowMeta, out);\n  }\n  int[] numericSuffixes = new int[]{1, 2, 3};\n  for (int i = 0; i < numericSuffixes.length; i++) {\n    int suffix = numericSuffixes[i];\n    Object actorVal = null;\n    Object likesVal = null;\n    if (suffix == 1) {\n      likesVal = likes1;\n    } else if (suffix == 2) {\n      likesVal = likes2;\n    } else if (suffix == 3) {\n      likesVal = likes3;\n    }\n    Object[] out = new Object[data.outputRowMeta.size()];\n    out[data.outputRowMeta.indexOfValue(\"movie_title\")] = movie;\n    out[data.outputRowMeta.indexOfValue(\"var\")] = String.valueOf(suffix);\n    out[data.outputRowMeta.indexOfValue(\"actor\")] = null;\n    out[data.outputRowMeta.indexOfValue(\"actor_facebook_likes\")] = likesVal == null ? null : likesVal.toString();\n    putRow(data.outputRowMeta, out);\n  }\n  return true;\n}\n\nprivate boolean first = true;\nprivate IRowMeta inputRowMeta;\nprivate String[] inputFieldNames;"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "movie_title",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "var",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "actor",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "actor_facebook_likes",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_906525fe_1",
+      "node_name": "branch_906525fe_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": true,
+          "field": [],
+          "meta": [
+            {
+              "name": "actor_facebook_likes",
+              "rename": "",
+              "type": "Number",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_525fb505_0",
+      "node_name": "branch_525fb505_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "fb_like_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fb_like_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "movie_title",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "fb_like_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_525fb505_1",
+      "node_name": "branch_525fb505_1",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\nimport org.apache.hop.pipeline.Pipeline;\nimport org.apache.hop.pipeline.transform.BaseTransformData;\nimport org.apache.hop.pipeline.transform.ITransformData;\nimport org.apache.hop.pipeline.transform.ITransform;\nimport org.apache.hop.pipeline.transform.TransformMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  if (first) {\n    first = false;\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  int idxMovie = inputRowMeta.indexOfValue(\"movie_title\");\n  int idxFb1 = inputRowMeta.indexOfValue(\"fb_like_1\");\n  int idxFb2 = inputRowMeta.indexOfValue(\"fb_like_2\");\n  int idxFb3 = inputRowMeta.indexOfValue(\"fb_like_3\");\n  int idxActor1 = inputRowMeta.indexOfValue(\"actor_1\");\n  int idxActor2 = inputRowMeta.indexOfValue(\"actor_2\");\n  int idxActor3 = inputRowMeta.indexOfValue(\"actor_3\");\n  Object movie = r[idxMovie];\n  Object fb1 = r[idxFb1];\n  Object fb2 = r[idxFb2];\n  Object fb3 = r[idxFb3];\n  Object actor1 = r[idxActor1];\n  Object actor2 = r[idxActor2];\n  Object actor3 = r[idxActor3];\n  int[] suffixes = new int[]{3, 1, 2};\n  for (int i = 0; i < suffixes.length; i++) {\n    int suffix = suffixes[i];\n    Object fbVal = null;\n    Object actorVal = null;\n    if (suffix == 1) {\n      fbVal = fb1;\n      actorVal = actor1;\n    } else if (suffix == 2) {\n      fbVal = fb2;\n      actorVal = actor2;\n    } else if (suffix == 3) {\n      fbVal = fb3;\n      actorVal = actor3;\n    }\n    Object[] out = new Object[data.outputRowMeta.size()];\n    out[data.outputRowMeta.indexOfValue(\"movie_title\")] = movie;\n    out[data.outputRowMeta.indexOfValue(\"var\")] = Long.valueOf(suffix);\n    out[data.outputRowMeta.indexOfValue(\"fb_like\")] = fbVal == null ? null : fbVal.toString();\n    out[data.outputRowMeta.indexOfValue(\"actor\")] = actorVal == null ? null : actorVal.toString();\n    putRow(data.outputRowMeta, out);\n  }\n  return true;\n}\n\nprivate boolean first = true;\nprivate IRowMeta inputRowMeta;\nprivate String[] inputFieldNames;"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "field_name": "movie_title",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "var",
+              "field_type": "Integer",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "fb_like",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            },
+            {
+              "field_name": "actor",
+              "field_type": "String",
+              "field_length": -1,
+              "field_precision": -1
+            }
+          ]
+        },
+        "clear_result_fields": true
+      }
+    },
+    {
+      "node_id": "branch_525fb505_2",
+      "node_name": "branch_525fb505_2",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "var",
+            "function": "<=",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "3",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_525fb505_3",
+      "node_name": "branch_525fb505_3",
+      "operation_id": "normaliser",
+      "operation_name": "Normaliser",
+      "params": {
+        "typefield": "variable",
+        "fields": {
+          "field": [
+            {
+              "name": "actor",
+              "value": "actor",
+              "norm": "value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_525fb505_4",
+      "node_name": "branch_525fb505_4",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "var",
+            "function": "<",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "Integer",
+              "text": "2",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "N"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_525fb505_5",
+      "node_name": "branch_525fb505_5",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "import org.apache.hop.core.exception.HopException;\nimport org.apache.hop.core.row.IRowMeta;\nimport org.apache.hop.pipeline.Pipeline;\nimport org.apache.hop.pipeline.transform.BaseTransformData;\nimport org.apache.hop.pipeline.transform.ITransformData;\nimport org.apache.hop.pipeline.transform.ITransform;\nimport org.apache.hop.pipeline.transform.TransformMeta;\n\npublic boolean processRow() throws HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  if (first) {\n    first = false;\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  int idxValue = inputRowMeta.indexOfValue(\"value\");\n  int idxMovie = inputRowMeta.indexOfValue(\"movie_title\");\n  Object value = r[idxValue];\n  Object movie = r[idxMovie];\n  if (value == null && movie == null) {\n    return true;\n  }\n  Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  putRow(data.outputRowMeta, out);\n  return true;\n}\n\nprivate boolean first = true;\nprivate IRowMeta inputRowMeta;\nprivate String[] inputFieldNames;"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_22d4cf43_0",
+      "node_name": "branch_22d4cf43_0",
+      "operation_id": "uniquerowsbyhashset",
+      "operation_name": "UniqueRowsByHashSet",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "movie_title"
+            },
+            {
+              "name": "actor_1"
+            },
+            {
+              "name": "actor_2"
+            },
+            {
+              "name": "actor_3"
+            },
+            {
+              "name": "actor_facebook_likes_1"
+            },
+            {
+              "name": "actor_facebook_likes_2"
+            },
+            {
+              "name": "actor_facebook_likes_3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_1",
+      "node_name": "alias_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "movie_title",
+              "rename": "__pbf_r1_82d42054",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "__pbf_r1_052e2077",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_1",
+      "node_name": "left_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "movie_title",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_1",
+      "node_name": "right_sort_1",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r1_82d42054",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_1",
+      "node_name": "join_1",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_1",
+        "transform2": "right_sort_1",
+        "keys_1": {
+          "key": [
+            "movie_title"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r1_82d42054"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_1",
+      "node_name": "project_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "movie_title",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "__pbf_r1_052e2077",
+              "rename": "var_2",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "alias_2",
+      "node_name": "alias_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "movie_title",
+              "rename": "__pbf_r2_389667d5",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "left_sort_2",
+      "node_name": "left_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "movie_title",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "right_sort_2",
+      "node_name": "right_sort_2",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "__pbf_r2_389667d5",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "join_2",
+      "node_name": "join_2",
+      "operation_id": "rowsjoin",
+      "operation_name": "MergeJoin",
+      "params": {
+        "join_type": "INNER",
+        "transform1": "left_sort_2",
+        "transform2": "right_sort_2",
+        "keys_1": {
+          "key": [
+            "movie_title"
+          ]
+        },
+        "keys_2": {
+          "key": [
+            "__pbf_r2_389667d5"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "project_2",
+      "node_name": "project_2",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "movie_title",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_1",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_2",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_3",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "quote_output",
+      "node_name": "quote_output",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "movie_title",
+              "rename": "`movie_title`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var",
+              "rename": "`var`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor",
+              "rename": "`actor`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes",
+              "rename": "`actor_facebook_likes`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "var_2",
+              "rename": "`var_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "variable",
+              "rename": "`variable`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "value",
+              "rename": "`value`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_1",
+              "rename": "`actor_1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_2",
+              "rename": "`actor_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_3",
+              "rename": "`actor_3`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_1",
+              "rename": "`actor_facebook_likes_1`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_2",
+              "rename": "`actor_facebook_likes_2`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "actor_facebook_likes_3",
+              "rename": "`actor_facebook_likes_3`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "load",
+      "node_name": "load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot_wc_v2_mysql",
+        "schema": "",
+        "table": "full_target_05830"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "auto_e1",
+      "source_node_id": "input_906525fe_0",
+      "target_node_id": "enhancement_repair"
+    },
+    {
+      "edge_id": "auto_e2",
+      "source_node_id": "enhancement_repair",
+      "target_node_id": "enhancement_output"
+    },
+    {
+      "edge_id": "auto_e3",
+      "source_node_id": "enhancement_output",
+      "target_node_id": "branch_906525fe_0"
+    },
+    {
+      "edge_id": "auto_e4",
+      "source_node_id": "branch_906525fe_0",
+      "target_node_id": "branch_906525fe_1"
+    },
+    {
+      "edge_id": "auto_e5",
+      "source_node_id": "input_525fb505_0",
+      "target_node_id": "branch_525fb505_0"
+    },
+    {
+      "edge_id": "auto_e6",
+      "source_node_id": "branch_525fb505_0",
+      "target_node_id": "branch_525fb505_1"
+    },
+    {
+      "edge_id": "auto_e7",
+      "source_node_id": "branch_525fb505_1",
+      "target_node_id": "branch_525fb505_2"
+    },
+    {
+      "edge_id": "auto_e8",
+      "source_node_id": "branch_525fb505_2",
+      "target_node_id": "branch_525fb505_3"
+    },
+    {
+      "edge_id": "auto_e9",
+      "source_node_id": "branch_525fb505_3",
+      "target_node_id": "branch_525fb505_4"
+    },
+    {
+      "edge_id": "auto_e10",
+      "source_node_id": "branch_525fb505_4",
+      "target_node_id": "branch_525fb505_5"
+    },
+    {
+      "edge_id": "auto_e11",
+      "source_node_id": "input_22d4cf43_0",
+      "target_node_id": "branch_22d4cf43_0"
+    },
+    {
+      "edge_id": "auto_e12",
+      "source_node_id": "branch_525fb505_5",
+      "target_node_id": "alias_1"
+    },
+    {
+      "edge_id": "auto_e13",
+      "source_node_id": "branch_906525fe_1",
+      "target_node_id": "left_sort_1"
+    },
+    {
+      "edge_id": "auto_e14",
+      "source_node_id": "alias_1",
+      "target_node_id": "right_sort_1"
+    },
+    {
+      "edge_id": "auto_e15",
+      "source_node_id": "left_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e16",
+      "source_node_id": "right_sort_1",
+      "target_node_id": "join_1"
+    },
+    {
+      "edge_id": "auto_e17",
+      "source_node_id": "join_1",
+      "target_node_id": "project_1"
+    },
+    {
+      "edge_id": "auto_e18",
+      "source_node_id": "branch_22d4cf43_0",
+      "target_node_id": "alias_2"
+    },
+    {
+      "edge_id": "auto_e19",
+      "source_node_id": "project_1",
+      "target_node_id": "left_sort_2"
+    },
+    {
+      "edge_id": "auto_e20",
+      "source_node_id": "alias_2",
+      "target_node_id": "right_sort_2"
+    },
+    {
+      "edge_id": "auto_e21",
+      "source_node_id": "left_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e22",
+      "source_node_id": "right_sort_2",
+      "target_node_id": "join_2"
+    },
+    {
+      "edge_id": "auto_e23",
+      "source_node_id": "join_2",
+      "target_node_id": "project_2"
+    },
+    {
+      "edge_id": "auto_e24",
+      "source_node_id": "project_2",
+      "target_node_id": "quote_output"
+    },
+    {
+      "edge_id": "auto_e25",
+      "source_node_id": "quote_output",
+      "target_node_id": "load"
+    }
+  ]
+}

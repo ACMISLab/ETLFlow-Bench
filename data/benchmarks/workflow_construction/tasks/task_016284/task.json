@@ -1,0 +1,127 @@
+{
+  "task_id": "task_016284",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Commodities",
+          "type": "VARCHAR(61)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "COORDINATE",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "VALUE",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "77e1e2ef5818f039e00fd339e0910d130fd60e3326311caf979ba400eec1826d"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ï»¿\"REF_DATE\"",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "GEO",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "Commodities",
+          "type": "VARCHAR(56)"
+        },
+        {
+          "name": "UOM",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "UOM_ID",
+          "type": "INT"
+        },
+        {
+          "name": "SCALAR_FACTOR",
+          "type": "VARCHAR(6)"
+        },
+        {
+          "name": "SCALAR_ID",
+          "type": "INT"
+        },
+        {
+          "name": "VECTOR",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "COORDINATE",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "VALUE",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 1000,
+        "sha256": "debbf0b5dcd182dad037fb7085c1e9208476ca4b275e98449eb168a8a84c7ede"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Great White North",
+          "type": "DOUBLE",
+          "description": "Sum of reported Canadian commodity-index values for each reporting month, in index points with 1997=100; repeated reports contribute separately, and a total equal to 980362.5 is excluded."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "33cc421d09496704a23388471759b9477532b605bbdf2095a859741ca6bacfc0"
+      }
+    }
+  ]
+}

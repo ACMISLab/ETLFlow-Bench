@@ -1,0 +1,143 @@
+{
+  "task_id": "task_005594",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "TEXT"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 50,
+        "sha256": "fea3548a3d17bf679e97aa0fe6afc9ef2815b4045d818dba58e8336d04be23df"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)",
+          "description": "Media release volume designation; null when the volume is unspecified."
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)",
+          "description": "Media release date as a written calendar date; must be non-null. This release observation has the season or box-set role identified by Season/Box Set."
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)",
+          "description": "Season or box-set designation for the release."
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)",
+          "description": "Episode range included in the release. This release observation has the season or box-set role identified by Season/Box Set."
+        },
+        {
+          "name": "Episodes_2",
+          "type": "INT",
+          "description": "Number of non-null episode-range observations for the release date."
+        },
+        {
+          "name": "Volume_2",
+          "type": "VARCHAR(9)",
+          "description": "Volume designation for the associated release; null when unspecified."
+        },
+        {
+          "name": "Season/Box Set_2",
+          "type": "VARCHAR(15)",
+          "description": "Season or box-set designation for the associated release."
+        },
+        {
+          "name": "Episodes_3",
+          "type": "VARCHAR(15)",
+          "description": "Episode range for the associated release; must be non-null. This release observation has the season or box-set role identified by Season/Box Set_2."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "df884ba468ca3c043ca04b9b0eb96354a40e2db5cd9035ef22149d123f6c9b49"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+address id,line 1,line 2,city,zip postcode,state province county,country,person address id,person id,date from,date to,address id_2,line 1_2,line 2_2,city_2,zip postcode_2,state province county_2,country_2,person address id_2,person id_2,date to_2
+5,"0900 Roderick Oval
+New Albina, WA 19200-7914",Suite 096,Linnealand,862,Montana,USA,257.0,121.0,2008-07-31 02:17:25,2018-03-09 02:11:12,5,"0900 Roderick Oval
+New Albina",Suite 096,Linnealand,862,Montana,USA,257,121,2018-03-09 02:11:12
+5,"0900 Roderick Oval
+New Albina, WA 19200-7914",Suite 096,Linnealand,862,Montana,USA,257.0,121.0,2008-07-31 02:17:25,2018-03-09 02:11:12,5, WA 19200-7914,Suite 096,Linnealand,862,Montana,USA,257,121,2018-03-09 02:11:12
+9,"966 Dach Ports Apt. 322
+Lake Harmonyhaven, VA 65235",Apt. 163,South Minnie,716,Texas,USA,122.0,111.0,2012-09-26 13:21:00,2018-03-21 09:46:30,9,"966 Dach Ports Apt. 322
+Lake Harmonyhaven",Apt. 163,South Minnie,716,Texas,USA,122,111,2018-03-21 09:46:30
+9,"966 Dach Ports Apt. 322
+Lake Harmonyhaven, VA 65235",Apt. 163,South Minnie,716,Texas,USA,122.0,111.0,2012-09-26 13:21:00,2018-03-21 09:46:30,9, VA 65235,Apt. 163,South Minnie,716,Texas,USA,122,111,2018-03-21 09:46:30
+45,"242 Pacocha Streets
+East Isabellashire, ND 03506",Suite 370,O'Connellview,514,NewMexico,USA,340.0,161.0,2017-05-01 17:32:26,2018-03-09 08:45:06,45,"242 Pacocha Streets
+East Isabellashire",Suite 370,O'Connellview,514,NewMexico,USA,340,161,2018-03-09 08:45:06
+45,"242 Pacocha Streets
+East Isabellashire, ND 03506",Suite 370,O'Connellview,514,NewMexico,USA,340.0,161.0,2017-05-01 17:32:26,2018-03-09 08:45:06,45, ND 03506,Suite 370,O'Connellview,514,NewMexico,USA,340,161,2018-03-09 08:45:06
+55,"801 Modesto Island Suite 306
+Lacyville, VT 34059",Suite 764,New Alta,176,Mississippi,USA,363.0,171.0,2015-05-24 16:14:12,2018-02-23 22:44:18,55,"801 Modesto Island Suite 306
+Lacyville",Suite 764,New Alta,176,Mississippi,USA,363,171,2018-02-23 22:44:18
+55,"801 Modesto Island Suite 306
+Lacyville, VT 34059",Suite 764,New Alta,176,Mississippi,USA,363.0,171.0,2015-05-24 16:14:12,2018-02-23 22:44:18,55, VT 34059,Suite 764,New Alta,176,Mississippi,USA,363,171,2018-02-23 22:44:18
+82,"228 Fahey Land
+Baileymouth, FL 06297-5606",Suite 087,South Naomibury,079,Ohio,USA,396.0,181.0,2013-12-26 16:57:01,2018-03-03 16:06:17,82,"228 Fahey Land
+Baileymouth",Suite 087,South Naomibury,079,Ohio,USA,396,181,2018-03-03 16:06:17
+82,"228 Fahey Land
+Baileymouth, FL 06297-5606",Suite 087,South Naomibury,079,Ohio,USA,396.0,181.0,2013-12-26 16:57:01,2018-03-03 16:06:17,82, FL 06297-5606,Suite 087,South Naomibury,079,Ohio,USA,396,181,2018-03-03 16:06:17
+88,"1770 Adriel Ramp Apt. 397
+West Ashlynnchester, UT 91968",Apt. 617,East Tavaresburgh,179,SouthDakota,USA,269.0,131.0,2008-05-26 20:43:41,2018-03-11 20:26:41,88,"1770 Adriel Ramp Apt. 397
+West Ashlynnchester",Apt. 617,East Tavaresburgh,179,SouthDakota,USA,269,131,2018-03-11 20:26:41
+88,"1770 Adriel Ramp Apt. 397
+West Ashlynnchester, UT 91968",Apt. 617,East Tavaresburgh,179,SouthDakota,USA,269.0,131.0,2008-05-26 20:43:41,2018-03-11 20:26:41,88, UT 91968,Apt. 617,East Tavaresburgh,179,SouthDakota,USA,269,131,2018-03-11 20:26:41
+92,"8760 Eldon Squares Suite 260
+Marquisestad, GA 38537",Apt. 435,Lake Devon,244,SouthDakota,USA,281.0,151.0,2010-11-26 05:21:12,2018-03-12 21:10:02,92,"8760 Eldon Squares Suite 260
+Marquisestad",Apt. 435,Lake Devon,244,SouthDakota,USA,281,151,2018-03-12 21:10:02
+92,"8760 Eldon Squares Suite 260
+Marquisestad, GA 38537",Apt. 435,Lake Devon,244,SouthDakota,USA,281.0,151.0,2010-11-26 05:21:12,2018-03-12 21:10:02,92, GA 38537,Apt. 435,Lake Devon,244,SouthDakota,USA,281,151,2018-03-12 21:10:02
+99,"521 Paucek Field
+North Oscartown, WI 31527",Apt. 849,Terencetown,979,Michigan,USA,276.0,141.0,2014-05-10 00:32:31,2018-03-08 06:16:47,99,"521 Paucek Field
+North Oscartown",Apt. 849,Terencetown,979,Michigan,USA,276,141,2018-03-08 06:16:47
+99,"521 Paucek Field
+North Oscartown, WI 31527",Apt. 849,Terencetown,979,Michigan,USA,276.0,141.0,2014-05-10 00:32:31,2018-03-08 06:16:47,99, WI 31527,Apt. 849,Terencetown,979,Michigan,USA,276,141,2018-03-08 06:16:47

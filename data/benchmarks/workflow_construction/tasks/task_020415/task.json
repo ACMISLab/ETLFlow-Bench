@@ -1,0 +1,95 @@
+{
+  "task_id": "task_020415",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "League",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "Season",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Date",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "game_id",
+          "type": "INT"
+        },
+        {
+          "name": "Team_Home",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Goal_Home",
+          "type": "INT"
+        },
+        {
+          "name": "Win_Home",
+          "type": "INT"
+        },
+        {
+          "name": "o_rating_Home",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "d_rating_Home",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Team_Away",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Goal_Away",
+          "type": "INT"
+        },
+        {
+          "name": "Win_Away",
+          "type": "INT"
+        },
+        {
+          "name": "o_rating_Away",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "d_rating_Away",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 6979,
+        "sha256": "c45a2a2e44ff935bd9473b4a816ef831bf4158a9c13b178b05f96ed4a3ad840e"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Home Team",
+          "type": "VARCHAR(12)",
+          "description": "Nonmissing home-team name; retain two teams with the lowest home-offensive-rating total, then lowest away-offensive-rating minimum, then ascending team name, placing missing minima last."
+        },
+        {
+          "name": "variable",
+          "type": "INT",
+          "description": "Number of away-offensive-rating attribute entries for the team summary; an entry contributes even when its rating value is missing."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "8083a7baf94e06cd20197c1e54420dd484daa93a28dbeeefcb7b3c610d404b4a"
+      }
+    }
+  ]
+}

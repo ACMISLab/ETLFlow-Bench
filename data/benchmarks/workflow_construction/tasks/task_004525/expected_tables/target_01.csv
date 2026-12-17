@@ -1,0 +1,18 @@
+county id,name_left,population,police officers,residents per officer,case burden,crime rate,police force,location,city id,name_right,white,black,amerindian,asian,multiracial,hispanic,county id_2,name_left_2,population_2,police officers_2,residents per officer_2,case burden_2,crime rate_2,police force_2,location_2,name_right_2,white_2,black_2,amerindian_2,asian_2,multiracial_2,hispanic_2,etl_derived_value
+1,Abbotsford,128165,187,685,81,118.0,Abbotsford Police Department,East,1,Adjuntas,93.1,3.1,0.3,0.0,3.4,99.6,1,Abbotsford,128165,187,685,81,118.0,Abbotsford Police Department,East,Adjuntas,93.1,3.1,0.3,0.0,3.4,99.6,2
+1,Abbotsford,128165,187,685,81,118.0,Abbotsford Police Department,East,2,Aguada,86.6,5.3,0.3,0.1,7.7,99.4,1,Abbotsford,128165,187,685,81,118.0,Abbotsford Police Department,East,Aguada,86.6,5.3,0.3,0.1,7.7,99.4,3
+1,Abbotsford,128165,187,685,81,118.0,Abbotsford Police Department,East,3,Aguadilla,83.0,7.4,0.3,0.2,8.2,98.5,1,Abbotsford,128165,187,685,81,118.0,Abbotsford Police Department,East,Aguadilla,83.0,7.4,0.3,0.2,8.2,98.5,4
+2,Burnaby,204320,253,808,100,123.0,RCMP,East,4,Aguas Buenas,72.5,12.6,0.6,0.1,14.2,99.5,2,Burnaby,204320,253,808,100,123.0,RCMP,East,Aguas Buenas,72.5,12.6,0.6,0.1,14.2,99.5,5
+2,Burnaby,204320,253,808,100,123.0,RCMP,East,5,Aibonito,83.5,7.3,0.2,0.0,9.0,99.3,2,Burnaby,204320,253,808,100,123.0,RCMP,East,Aibonito,83.5,7.3,0.2,0.0,9.0,99.3,6
+3,Campbell River,30810,40,770,137,178.0,RCMP,West,6,Añasco,82.0,7.2,0.4,0.1,10.3,99.2,3,Campbell River,30810,40,770,137,178.0,RCMP,West,Añasco,82.0,7.2,0.4,0.1,10.3,99.2,7
+3,Campbell River,30810,40,770,137,178.0,RCMP,West,7,Arecibo,84.5,6.1,0.4,0.1,7.9,99.2,3,Campbell River,30810,40,770,137,178.0,RCMP,West,Arecibo,84.5,6.1,0.4,0.1,7.9,99.2,8
+3,Campbell River,30810,40,770,137,178.0,RCMP,West,8,Arroyo,53.5,32.5,0.9,0.2,13.0,99.1,3,Campbell River,30810,40,770,137,178.0,RCMP,West,Arroyo,53.5,32.5,0.9,0.2,13.0,99.1,9
+3,Campbell River,30810,40,770,137,178.0,RCMP,West,9,Barceloneta,80.7,7.6,0.3,0.1,11.2,99.4,3,Campbell River,30810,40,770,137,178.0,RCMP,West,Barceloneta,80.7,7.6,0.3,0.1,11.2,99.4,10
+3,Campbell River,30810,40,770,137,178.0,RCMP,West,10,Barranquitas,86.0,5.4,0.3,0.0,8.3,99.3,3,Campbell River,30810,40,770,137,178.0,RCMP,West,Barranquitas,86.0,5.4,0.3,0.0,8.3,99.3,11
+3,Campbell River,30810,40,770,137,178.0,RCMP,West,11,Bayamón,78.3,10.3,0.6,0.2,10.7,99.0,3,Campbell River,30810,40,770,137,178.0,RCMP,West,Bayamón,78.3,10.3,0.6,0.2,10.7,99.0,12
+4,Castlegar,7821,11,711,107,150.0,RCMP,North,12,Cabo Rojo,84.1,5.4,0.3,0.1,10.1,98.9,4,Castlegar,7821,11,711,107,150.0,RCMP,North,Cabo Rojo,84.1,5.4,0.3,0.1,10.1,98.9,13
+4,Castlegar,7821,11,711,107,150.0,RCMP,North,13,Caguas,76.1,11.0,0.6,0.2,12.1,99.1,4,Castlegar,7821,11,711,107,150.0,RCMP,North,Caguas,76.1,11.0,0.6,0.2,12.1,99.1,14
+5,Central Saanich,16821,21,801,39,49.0,Central Saanich Police,East,14,Camuy,87.9,4.1,0.3,0.1,7.6,99.4,5,Central Saanich,16821,21,801,39,49.0,Central Saanich Police,East,Camuy,87.9,4.1,0.3,0.1,7.6,99.4,15
+5,Central Saanich,16821,21,801,39,49.0,Central Saanich Police,East,15,Canóvanas,61.2,21.6,0.9,0.2,16.1,99.2,5,Central Saanich,16821,21,801,39,49.0,Central Saanich Police,East,Canóvanas,61.2,21.6,0.9,0.2,16.1,99.2,16
+6,Chilliwack,73066,91,803,140,174.0,RCMP,West,16,Carolina,64.3,22.8,0.9,0.4,11.7,98.6,6,Chilliwack,73066,91,803,140,174.0,RCMP,West,Carolina,64.3,22.8,0.9,0.4,11.7,98.6,17
+6,Chilliwack,73066,91,803,140,174.0,RCMP,West,17,Cataño,70.7,14.4,1.0,0.3,13.7,99.0,6,Chilliwack,73066,91,803,140,174.0,RCMP,West,Cataño,70.7,14.4,1.0,0.3,13.7,99.0,

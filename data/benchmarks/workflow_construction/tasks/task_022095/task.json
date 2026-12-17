@@ -1,0 +1,76 @@
+{
+  "task_id": "task_022095",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 102,
+        "sha256": "a023e1d36708f38c6948dd36070085ef9028208f0113cc6e09f7db68515a4fc8"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)",
+          "description": "Name of a ballot proposition."
+        },
+        {
+          "name": "OPPOSE",
+          "type": "DOUBLE",
+          "description": "Number of opposition-position observations with a non-null CCDC proposition identifier; only propositions with counts of at least 2 are included."
+        },
+        {
+          "name": "SUPPORT",
+          "type": "DOUBLE",
+          "description": "Number of support-position observations with a non-null CCDC proposition identifier; null when there are no support-position observations."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "94006f7e2d8d95dbb89da9e6dad0e710ae624dc2345bd7479b4cf8fd0d817cf4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "task_id": "task_020986",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)",
+          "description": "作品或出版物的卷册编号。"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)",
+          "description": "发行日期，以英文月份名称、日和四位年份表示。"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)",
+          "description": "所属剧集季次或套装标识。"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)",
+          "description": "该发行卷册包含的剧集编号或编号范围。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "0fd330f0d2a5cbbb9772e7958b27e94f899503f95ab3a39507daece088c4df9f"
+      }
+    }
+  ]
+}

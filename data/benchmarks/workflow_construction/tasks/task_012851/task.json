@@ -1,0 +1,218 @@
+{
+  "task_id": "task_012851",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)"
+        },
+        {
+          "name": "1",
+          "type": "INT"
+        },
+        {
+          "name": "10",
+          "type": "INT"
+        },
+        {
+          "name": "11",
+          "type": "INT"
+        },
+        {
+          "name": "12",
+          "type": "INT"
+        },
+        {
+          "name": "13",
+          "type": "INT"
+        },
+        {
+          "name": "14",
+          "type": "INT"
+        },
+        {
+          "name": "15",
+          "type": "INT"
+        },
+        {
+          "name": "16",
+          "type": "INT"
+        },
+        {
+          "name": "17",
+          "type": "INT"
+        },
+        {
+          "name": "18",
+          "type": "INT"
+        },
+        {
+          "name": "19",
+          "type": "INT"
+        },
+        {
+          "name": "2",
+          "type": "INT"
+        },
+        {
+          "name": "20",
+          "type": "INT"
+        },
+        {
+          "name": "3",
+          "type": "INT"
+        },
+        {
+          "name": "4",
+          "type": "INT"
+        },
+        {
+          "name": "5",
+          "type": "INT"
+        },
+        {
+          "name": "6",
+          "type": "INT"
+        },
+        {
+          "name": "7",
+          "type": "INT"
+        },
+        {
+          "name": "8",
+          "type": "INT"
+        },
+        {
+          "name": "9",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "74bb99bdfa91c569efa18e49c6170eab224c8f80e231d8001e0d9bf0f49d25b3"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Unnamed: 0",
+          "type": "VARCHAR(8)",
+          "description": "Ordinal range of consecutive prime numbers represented by the observation."
+        },
+        {
+          "name": "1",
+          "type": "INT",
+          "description": "Prime number at position 1 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "10",
+          "type": "INT",
+          "description": "Prime number at position 10 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "11",
+          "type": "INT",
+          "description": "Prime number at position 11 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "12",
+          "type": "INT",
+          "description": "Prime number at position 12 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "13",
+          "type": "INT",
+          "description": "Prime number at position 13 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "14",
+          "type": "INT",
+          "description": "Prime number at position 14 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "fifteen",
+          "type": "INT",
+          "description": "Prime number at position 15 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "16",
+          "type": "INT",
+          "description": "Prime number at position 16 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "17",
+          "type": "INT",
+          "description": "Prime number at position 17 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "eighteen",
+          "type": "INT",
+          "description": "Prime number at position 18 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "19",
+          "type": "INT",
+          "description": "Prime number at position 19 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "2",
+          "type": "INT",
+          "description": "Prime number at position 2 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "20",
+          "type": "INT",
+          "description": "Prime number at position 20 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "3",
+          "type": "INT",
+          "description": "Prime number at position 3 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "4",
+          "type": "INT",
+          "description": "Prime number at position 4 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "5",
+          "type": "INT",
+          "description": "Prime number at position 5 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "6",
+          "type": "INT",
+          "description": "Prime number at position 6 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "7",
+          "type": "INT",
+          "description": "Prime number at position 7 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "8",
+          "type": "INT",
+          "description": "Prime number at position 8 within the ordinal range identified by the observation."
+        },
+        {
+          "name": "nine",
+          "type": "INT",
+          "description": "Prime number at position 9 within the ordinal range identified by the observation."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "09807fa93fa91464a308dd8e6ee582b35a793976e8fd5f9341e1c1a7f9bcdbcf"
+      }
+    }
+  ]
+}

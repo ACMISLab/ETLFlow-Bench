@@ -1,0 +1,55 @@
+{
+  "task_id": "task_013662",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Volume",
+          "type": "VARCHAR(9)"
+        },
+        {
+          "name": "Release Date",
+          "type": "VARCHAR(18)"
+        },
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "Episodes",
+          "type": "VARCHAR(15)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 50,
+        "sha256": "55ec825dc7bb850f1d3e6216bec0c397d3f0e01e26c451ece63c5ca402bf2f89"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Season/Box Set",
+          "type": "VARCHAR(10)",
+          "description": "Non-null season or boxed-set designation; one summary per designation."
+        },
+        {
+          "name": "Release Date",
+          "type": "INT",
+          "description": "Number of non-null reported release dates for the season or boxed-set designation; only counts at or below 1 are included."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "042d76ceeb0b00a6ae6f9011fb8946158ee073c26c6b05297fb397fc7db1da03"
+      }
+    }
+  ]
+}

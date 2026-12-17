@@ -1,0 +1,1001 @@
+Level,Code,Class title,Element Type Label English,Element Description English
+1,111,Live animals,Exclusion(s),eggs in shell for hatcheries  (See 1161112 Eggs in shell for hatcheries)
+1,111,Live animals,Exclusion(s),"live fish, crustaceans and shellfish  (See 121111 Live fish, crustaceans and shellfish)"
+4,1111111,Cattle,Illustrative example(s),live beef cows 
+4,1111111,Cattle,Illustrative example(s),"live beef heifers for herd replacement, 1 year and over "
+4,1111111,Cattle,Illustrative example(s),live beef heifers for slaughter 
+4,1111111,Cattle,Illustrative example(s),live dairy cattle for slaughter 
+4,1111111,Cattle,Illustrative example(s),live dairy cows 
+4,1111111,Cattle,Illustrative example(s),"live dairy heifers for herd replacement, 1 year and over "
+4,1111111,Cattle,Illustrative example(s),live feeder cattle 
+4,1111111,Cattle,Illustrative example(s),live steers 
+4,1111111,Cattle,Illustrative example(s),pure-bred beef cattle for breeding 
+4,1111111,Cattle,Illustrative example(s),pure-bred dairy cattle for breeding 
+4,1111111,Cattle,All examples,live steers for feeding 
+4,1111111,Cattle,All examples,live bulls for slaughter 
+4,1111111,Cattle,All examples,live heifers for feeding 
+4,1111111,Cattle,All examples,pure-bred beef cattle for breeding 
+4,1111111,Cattle,All examples,live steers 
+4,1111111,Cattle,All examples,"live dairy bulls for breeding, 1 year and over "
+4,1111111,Cattle,All examples,cattle 
+4,1111111,Cattle,All examples,live steers for slaughter 
+4,1111111,Cattle,All examples,live heifers for slaughter 
+4,1111111,Cattle,All examples,live cattle 
+4,1111111,Cattle,All examples,dual purpose cattle breeds if main production is for dairy 
+4,1111111,Cattle,All examples,pure-bred dairy cattle for breeding 
+4,1111111,Cattle,All examples,live dairy cattle 
+4,1111111,Cattle,All examples,live dairy cattle for slaughter 
+4,1111111,Cattle,All examples,other live cattle 
+4,1111111,Cattle,All examples,dual purpose cattle breeds if main production is for meat 
+4,1111111,Cattle,All examples,live cattle for feeding 
+4,1111111,Cattle,All examples,"live beef bulls for breeding, 1 year and over "
+4,1111111,Cattle,All examples,other live cattle for feeding 
+4,1111111,Cattle,All examples,live cattle for slaughter 
+4,1111111,Cattle,All examples,live dairy cows 
+4,1111111,Cattle,All examples,"live dairy heifers for herd replacement, 1 year and over "
+4,1111111,Cattle,All examples,live beef cattle 
+4,1111111,Cattle,All examples,live cows for slaughter 
+4,1111111,Cattle,All examples,live beef cows 
+4,1111111,Cattle,All examples,live feeder cattle 
+4,1111111,Cattle,All examples,"live beef heifers for herd replacement, 1 year and over "
+4,1111111,Cattle,All examples,live beef heifers for slaughter 
+4,1111111,Cattle,Exclusion(s),"buffalo, beefalo and cattalo  (See 1111431 Other live animals for meat and for hair)"
+4,1111112,Calves,Illustrative example(s),live beef calves under 1 year 
+4,1111112,Calves,Illustrative example(s),live dairy calves under 1 year 
+4,1111112,Calves,All examples,calves 
+4,1111112,Calves,All examples,live beef calves under 1 year 
+4,1111112,Calves,All examples,live calves 
+4,1111112,Calves,All examples,live calves for feeding 
+4,1111112,Calves,All examples,live calves for slaughter 
+4,1111112,Calves,All examples,live dairy calves under 1 year 
+4,1111112,Calves,All examples,other live calves 
+4,1111211,Hogs for breeding,Illustrative example(s),live boars for breeding 
+4,1111211,Hogs for breeding,Illustrative example(s),live gilts for breeding 
+4,1111211,Hogs for breeding,Illustrative example(s),live pure-bred hogs for breeding 
+4,1111211,Hogs for breeding,Illustrative example(s),live sows for breeding 
+4,1111211,Hogs for breeding,All examples,hogs for breeding 
+4,1111211,Hogs for breeding,All examples,live boars for breeding 
+4,1111211,Hogs for breeding,All examples,live gilts for breeding 
+4,1111211,Hogs for breeding,All examples,live hogs for breeding 
+4,1111211,Hogs for breeding,All examples,live pure-bred hogs for breeding 
+4,1111211,Hogs for breeding,All examples,live sows for breeding 
+4,1111212,Nursing and weaner hogs,Illustrative example(s),live nursery pigs 
+4,1111212,Nursing and weaner hogs,Illustrative example(s),live starter pigs 
+4,1111212,Nursing and weaner hogs,Illustrative example(s),live suckling pigs 
+4,1111212,Nursing and weaner hogs,Illustrative example(s),live weanling pigs 
+4,1111212,Nursing and weaner hogs,All examples,live nursery pigs 
+4,1111212,Nursing and weaner hogs,All examples,live nursing and weaner hogs 
+4,1111212,Nursing and weaner hogs,All examples,live nursing hogs 
+4,1111212,Nursing and weaner hogs,All examples,live starter pigs 
+4,1111212,Nursing and weaner hogs,All examples,live suckling pigs 
+4,1111212,Nursing and weaner hogs,All examples,"live suckling, weanling and starter pigs "
+4,1111212,Nursing and weaner hogs,All examples,live weaner hogs 
+4,1111212,Nursing and weaner hogs,All examples,live weanling pigs 
+4,1111213,Market hogs,Illustrative example(s),live market hogs 
+4,1111213,Market hogs,All examples,live market hogs 
+4,1111213,Market hogs,All examples,live market pigs 
+4,1111213,Market hogs,All examples,live market pigs weighting between 54 kg to 81 kg 
+4,1111213,Market hogs,All examples,live market pigs weighting less than 54 kg 
+4,1111213,Market hogs,All examples,live market pigs weighting over 81 kg 
+4,1111213,Market hogs,All examples,live pigs for slaughter 
+2,11113,Poultry,Exclusion(s),eggs in shell for hatcheries  (See 1161112 Eggs in shell for hatcheries)
+3,111131,Chickens,Exclusion(s),eggs in shell for hatcheries  (See 1161112 Eggs in shell for hatcheries)
+3,111131,Chickens,Exclusion(s),live chicks  (See 1111331 Chicks)
+4,1111311,Chickens for breeding,Illustrative example(s),live breeder hens 
+4,1111311,Chickens for breeding,Illustrative example(s),live breeders for broiler chickens 
+4,1111311,Chickens for breeding,Illustrative example(s),live breeders for layer chickens 
+4,1111311,Chickens for breeding,Illustrative example(s),live cock for breeding 
+4,1111311,Chickens for breeding,Illustrative example(s),live cockerel for breeding 
+4,1111311,Chickens for breeding,All examples,chickens for breeding 
+4,1111311,Chickens for breeding,All examples,live breeder hens 
+4,1111311,Chickens for breeding,All examples,live breeders for broiler chickens 
+4,1111311,Chickens for breeding,All examples,live breeders for layer chickens 
+4,1111311,Chickens for breeding,All examples,live chickens for breeding 
+4,1111311,Chickens for breeding,All examples,live cock for breeding 
+4,1111311,Chickens for breeding,All examples,live cockerel for breeding 
+4,1111311,Chickens for breeding,Exclusion(s),eggs in shell for hatcheries  (See 1161112 Eggs in shell for hatcheries)
+4,1111311,Chickens for breeding,Exclusion(s),live chicks  (See 1111331 Chicks)
+4,1111312,Hens and pullets for laying eggs,All examples,hens and pullets for laying eggs 
+4,1111312,Hens and pullets for laying eggs,All examples,live hens and pullets for laying eggs 
+4,1111312,Hens and pullets for laying eggs,Exclusion(s),live chicks  (See 1111331 Chicks)
+4,1111312,Hens and pullets for laying eggs,Exclusion(s),live laying hens for breeding  (See 1111311 Chickens for breeding)
+4,1111313,Chickens for meat,Illustrative example(s),live broilers for meat 
+4,1111313,Chickens for meat,Illustrative example(s),live capons for meat 
+4,1111313,Chickens for meat,Illustrative example(s),live cocks and live roosters for meat 
+4,1111313,Chickens for meat,Illustrative example(s),live hens for meat 
+4,1111313,Chickens for meat,All examples,chickens for meat 
+4,1111313,Chickens for meat,All examples,live broilers for meat 
+4,1111313,Chickens for meat,All examples,live capons for meat 
+4,1111313,Chickens for meat,All examples,live chickens for meat 
+4,1111313,Chickens for meat,All examples,live cocks and live roosters for meat 
+4,1111313,Chickens for meat,All examples,live Cornish hens for meat 
+4,1111313,Chickens for meat,All examples,live heavies for meat 
+4,1111313,Chickens for meat,All examples,live hens for meat 
+4,1111313,Chickens for meat,All examples,live roasters for meat 
+4,1111313,Chickens for meat,All examples,live stewing hens 
+4,1111313,Chickens for meat,All examples,stewing hens 
+4,1111313,Chickens for meat,Inclusion(s),stewing hens 
+4,1111313,Chickens for meat,Exclusion(s),live chicks  (See 1111331 Chicks)
+4,1111313,Chickens for meat,Exclusion(s),live meat-producing chickens for breeding  (See 1111311 Chickens for breeding)
+3,111132,Turkeys,Exclusion(s),eggs in shell for hatcheries  (See 1161112 Eggs in shell for hatcheries)
+3,111132,Turkeys,Exclusion(s),live poults  (See 1111332 Poults)
+4,1111321,Turkeys for breeding,All examples,live turkeys for breeding 
+4,1111321,Turkeys for breeding,All examples,turkeys for breeding 
+4,1111321,Turkeys for breeding,Exclusion(s),eggs in shell for hatcheries  (See 1161112 Eggs in shell for hatcheries)
+4,1111321,Turkeys for breeding,Exclusion(s),live poults  (See 1111332 Poults)
+4,1111322,Turkeys for meat,All examples,live turkeys for meat 
+4,1111322,Turkeys for meat,All examples,turkeys for meat 
+4,1111322,Turkeys for meat,Exclusion(s),live poults  (See 1111332 Poults)
+4,1111331,Chicks,Illustrative example(s),day-old chicks 
+4,1111331,Chicks,Illustrative example(s),live chicks 
+4,1111331,Chicks,All examples,chicks 
+4,1111331,Chicks,All examples,day-old chicks 
+4,1111331,Chicks,All examples,live baby chicks 
+4,1111331,Chicks,All examples,live chicks 
+4,1111332,Poults,Illustrative example(s),day-old poults 
+4,1111332,Poults,All examples,day-old poults 
+4,1111332,Poults,All examples,live turkey poults 
+4,1111332,Poults,All examples,poults 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live ducklings 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live ducks 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live geese 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live goslings 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live guinea fowl 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live guinea poults 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live partridges 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live pigeons for meat 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live quails 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Illustrative example(s),live squabs for meat 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live pheasants 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live ducklings 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live pigeons for meat 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live ducks 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,"live poultry (except chickens, turkeys, chicks and poults) "
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live emus 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live poultry of ratite type 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live geese 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live poultry of the aquatic type 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live quails 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live goslings 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live squabs for meat 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live guinea fowl 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,poultry (except turkeys and chickens) 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live guinea poults 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live ostriches 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",All examples,live partridges 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Inclusion(s),live emus 
+4,1111341,"Poultry (except chickens, turkeys, chicks and poults)",Inclusion(s),live ostriches 
+2,11114,Other live animals,Exclusion(s),"live fish, crustaceans and shellfish  (See 121111 Live fish, crustaceans and shellfish)"
+4,1111411,Sheep and lambs,Illustrative example(s),live ewes 
+4,1111411,Sheep and lambs,Illustrative example(s),live market lambs 
+4,1111411,Sheep and lambs,Illustrative example(s),"live rams, 1 year and over "
+4,1111411,Sheep and lambs,Illustrative example(s),live replacement lambs 
+4,1111411,Sheep and lambs,All examples,lambs 
+4,1111411,Sheep and lambs,All examples,live ewes 
+4,1111411,Sheep and lambs,All examples,live ewes for meat 
+4,1111411,Sheep and lambs,All examples,live ewes for milk 
+4,1111411,Sheep and lambs,All examples,live lambs 
+4,1111411,Sheep and lambs,All examples,live lambs for slaughter 
+4,1111411,Sheep and lambs,All examples,live market lambs 
+4,1111411,Sheep and lambs,All examples,"live rams, 1 year and over "
+4,1111411,Sheep and lambs,All examples,live replacement lambs 
+4,1111411,Sheep and lambs,All examples,live sheep 
+4,1111411,Sheep and lambs,All examples,live sheep and lambs 
+4,1111411,Sheep and lambs,All examples,other live lambs 
+4,1111411,Sheep and lambs,All examples,sheep 
+4,1111411,Sheep and lambs,All examples,sheep and lambs 
+4,1111412,Goats,Illustrative example(s),live kids 
+4,1111412,Goats,All examples,goats 
+4,1111412,Goats,All examples,goats for meat 
+4,1111412,Goats,All examples,goats for milk 
+4,1111412,Goats,All examples,live goats 
+4,1111412,Goats,All examples,live kids 
+4,1111421,Fur-bearing animals,Illustrative example(s),live chinchillas 
+4,1111421,Fur-bearing animals,Illustrative example(s),live foxes 
+4,1111421,Fur-bearing animals,Illustrative example(s),live fur-bearing rabbits 
+4,1111421,Fur-bearing animals,Illustrative example(s),live minks 
+4,1111421,Fur-bearing animals,All examples,fur-bearing animals 
+4,1111421,Fur-bearing animals,All examples,live chinchillas 
+4,1111421,Fur-bearing animals,All examples,live foxes 
+4,1111421,Fur-bearing animals,All examples,live fur-bearing animals 
+4,1111421,Fur-bearing animals,All examples,live fur-bearing rabbits 
+4,1111421,Fur-bearing animals,All examples,live minks 
+4,1111421,Fur-bearing animals,Exclusion(s),pets and laboratory animals  (See 1111432 Pets and laboratory animals)
+4,1111431,Other live animals for meat and for hair,Illustrative example(s),live beefalo 
+4,1111431,Other live animals for meat and for hair,Illustrative example(s),live cattalo 
+4,1111431,Other live animals for meat and for hair,Illustrative example(s),live deer 
+4,1111431,Other live animals for meat and for hair,Illustrative example(s),live elks 
+4,1111431,Other live animals for meat and for hair,Illustrative example(s),live frogs for meat 
+4,1111431,Other live animals for meat and for hair,Illustrative example(s),live llamas 
+4,1111431,Other live animals for meat and for hair,Illustrative example(s),live wild boars 
+4,1111431,Other live animals for meat and for hair,All examples,live alpacas 
+4,1111431,Other live animals for meat and for hair,All examples,live beefalo 
+4,1111431,Other live animals for meat and for hair,All examples,live bovid (except cattle) 
+4,1111431,Other live animals for meat and for hair,All examples,live buffalo 
+4,1111431,Other live animals for meat and for hair,All examples,"live buffalo, pure-bread breeding animals "
+4,1111431,Other live animals for meat and for hair,All examples,live cattalo 
+4,1111431,Other live animals for meat and for hair,All examples,live deer 
+4,1111431,Other live animals for meat and for hair,All examples,live elks 
+4,1111431,Other live animals for meat and for hair,All examples,live frogs for meat 
+4,1111431,Other live animals for meat and for hair,All examples,live llamas 
+4,1111431,Other live animals for meat and for hair,All examples,live wild boars 
+4,1111431,Other live animals for meat and for hair,All examples,other live animals for meat and for hair 
+4,1111432,Pets and laboratory animals,Illustrative example(s),live domestic cats 
+4,1111432,Pets and laboratory animals,Illustrative example(s),live domestic dogs 
+4,1111432,Pets and laboratory animals,Illustrative example(s),live laboratory mice 
+4,1111432,Pets and laboratory animals,Illustrative example(s),live pet birds 
+4,1111432,Pets and laboratory animals,Illustrative example(s),live pet rabbits 
+4,1111432,Pets and laboratory animals,Illustrative example(s),live pet turtles 
+4,1111432,Pets and laboratory animals,All examples,"live aquatic animals, for pets and for laboratory "
+4,1111432,Pets and laboratory animals,All examples,"live birds, for pets and for laboratory "
+4,1111432,Pets and laboratory animals,All examples,live domestic cats 
+4,1111432,Pets and laboratory animals,All examples,live domestic dogs 
+4,1111432,Pets and laboratory animals,All examples,live laboratory frog 
+4,1111432,Pets and laboratory animals,All examples,live laboratory mice 
+4,1111432,Pets and laboratory animals,All examples,"live mammals, for pets and for laboratory "
+4,1111432,Pets and laboratory animals,All examples,live pet birds 
+4,1111432,Pets and laboratory animals,All examples,live pet rabbits 
+4,1111432,Pets and laboratory animals,All examples,live pet turtles 
+4,1111432,Pets and laboratory animals,All examples,live pets and laboratory animals 
+4,1111432,Pets and laboratory animals,All examples,"live reptiles, for pets and for laboratory "
+4,1111432,Pets and laboratory animals,All examples,pets and laboratory animals 
+4,1111432,Pets and laboratory animals,Exclusion(s),fur-bearing animals  (See 1111421 Fur-bearing animals)
+4,1111433,Bees and pollinating insects,Illustrative example(s),live bees for pollination purpose only 
+4,1111433,Bees and pollinating insects,Illustrative example(s),live honey bees 
+4,1111433,Bees and pollinating insects,Illustrative example(s),live insects for pollination purpose only 
+4,1111433,Bees and pollinating insects,All examples,bees 
+4,1111433,Bees and pollinating insects,All examples,bees and pollinating insects 
+4,1111433,Bees and pollinating insects,All examples,live bees 
+4,1111433,Bees and pollinating insects,All examples,live bees and pollinating insects 
+4,1111433,Bees and pollinating insects,All examples,live bees for pollination purpose only 
+4,1111433,Bees and pollinating insects,All examples,live honey bees 
+4,1111433,Bees and pollinating insects,All examples,live insects for pollination purpose only 
+4,1111434,"Other live animals, n.e.c.",Illustrative example(s),live donkeys 
+4,1111434,"Other live animals, n.e.c.",Illustrative example(s),"live frogs, for bait "
+4,1111434,"Other live animals, n.e.c.",Illustrative example(s),live horses 
+4,1111434,"Other live animals, n.e.c.",Illustrative example(s),live mules 
+4,1111434,"Other live animals, n.e.c.",Illustrative example(s),live pigeons (except for meat) 
+4,1111434,"Other live animals, n.e.c.",Illustrative example(s),live ponies 
+4,1111434,"Other live animals, n.e.c.",Illustrative example(s),live silk-worms 
+4,1111434,"Other live animals, n.e.c.",Illustrative example(s),live turtles (except pet) 
+4,1111434,"Other live animals, n.e.c.",All examples,donkeys 
+4,1111434,"Other live animals, n.e.c.",All examples,horses 
+4,1111434,"Other live animals, n.e.c.",All examples,live donkeys 
+4,1111434,"Other live animals, n.e.c.",All examples,live draft horses 
+4,1111434,"Other live animals, n.e.c.",All examples,"live frogs, for bait "
+4,1111434,"Other live animals, n.e.c.",All examples,live gaited horses 
+4,1111434,"Other live animals, n.e.c.",All examples,live hinnies 
+4,1111434,"Other live animals, n.e.c.",All examples,live horses 
+4,1111434,"Other live animals, n.e.c.",All examples,live light horses 
+4,1111434,"Other live animals, n.e.c.",All examples,live mules 
+4,1111434,"Other live animals, n.e.c.",All examples,live pigeons (except for meat) 
+4,1111434,"Other live animals, n.e.c.",All examples,live ponies 
+4,1111434,"Other live animals, n.e.c.",All examples,live silk-worms 
+4,1111434,"Other live animals, n.e.c.",All examples,live turtles (except pet) 
+4,1111434,"Other live animals, n.e.c.",All examples,"live worms, for bait "
+4,1111434,"Other live animals, n.e.c.",All examples,mules 
+4,1111434,"Other live animals, n.e.c.",All examples,"other live animals, n.e.c. "
+4,1111434,"Other live animals, n.e.c.",All examples,ponies 
+4,1111434,"Other live animals, n.e.c.",All examples,silk-worm cocoons suitable for reeling 
+4,1111434,"Other live animals, n.e.c.",Inclusion(s),silk-worm cocoons suitable for reeling 
+4,1111435,Semen,Illustrative example(s),fresh bovine semen 
+4,1111435,Semen,Illustrative example(s),fresh hog semen 
+4,1111435,Semen,Illustrative example(s),frozen bovine semen 
+4,1111435,Semen,Illustrative example(s),frozen hog semen 
+4,1111435,Semen,All examples,fresh bovine semen 
+4,1111435,Semen,All examples,fresh hog semen 
+4,1111435,Semen,All examples,fresh live semen 
+4,1111435,Semen,All examples,frozen bovine semen 
+4,1111435,Semen,All examples,frozen hog semen 
+4,1111435,Semen,All examples,frozen live semen 
+4,1111435,Semen,All examples,live semen 
+4,1111435,Semen,All examples,semen 
+4,1111436,Animal embryos,Illustrative example(s),live cattle embryos 
+4,1111436,Animal embryos,Illustrative example(s),live hog embryos 
+4,1111436,Animal embryos,All examples,animal embryos 
+4,1111436,Animal embryos,All examples,fresh animal embryos 
+4,1111436,Animal embryos,All examples,frozen animal embryos 
+4,1111436,Animal embryos,All examples,live animal embryos 
+4,1111436,Animal embryos,All examples,live cattle embryos 
+4,1111436,Animal embryos,All examples,live hog embryos 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled extra strong spring wheat 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled feed wheat 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled hard red spring wheat 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled hard red winter wheat 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled hard white spring wheat 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled hard white winter wheat 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled soft red spring wheat 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled soft red winter wheat 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled soft white spring wheat 
+4,1121111,Wheat (except durum wheat),Illustrative example(s),unmilled soft white winter wheat 
+4,1121111,Wheat (except durum wheat),All examples,Canadian Western extra strong spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,extra strong spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,hard red spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,hard white spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,Northern hard red spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,other spring wheat (except durum wheat) 
+4,1121111,Wheat (except durum wheat),All examples,other unmilled spring wheat (except durum wheat) 
+4,1121111,Wheat (except durum wheat),All examples,Prairie spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,soft white spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,special purpose spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,spring wheat (except durum wheat) 
+4,1121111,Wheat (except durum wheat),All examples,unmilled Canadian Western extra strong spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled extra strong spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled feed wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled hard red spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled hard red winter wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled hard white spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled hard white winter wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled Northern hard red spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled Prairie spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled red spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled soft red spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled soft red winter wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled soft white spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled soft white winter wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled special purpose spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled spring wheat (except durum wheat) 
+4,1121111,Wheat (except durum wheat),All examples,unmilled white spring wheat 
+4,1121111,Wheat (except durum wheat),All examples,unmilled winter wheat 
+4,1121111,Wheat (except durum wheat),All examples,wheat (except durum wheat) 
+4,1121111,Wheat (except durum wheat),All examples,winter wheat 
+4,1121111,Wheat (except durum wheat),Exclusion(s),durum wheat  (See 1121112 Durum wheat)
+4,1121111,Wheat (except durum wheat),Exclusion(s),kamut and spelt wheat  (See 1151155 Other miscellaneous grains)
+4,1121112,Durum wheat,Illustrative example(s),unmilled amber durum wheat 
+4,1121112,Durum wheat,All examples,durum wheat 
+4,1121112,Durum wheat,All examples,unmilled amber durum wheat 
+4,1121112,Durum wheat,All examples,unmilled durum wheat 
+4,1131111,Canola,Illustrative example(s),canola seeds 
+4,1131111,Canola,Illustrative example(s),genetically modified canola 
+4,1131111,Canola,Illustrative example(s),genetically modified canola seeds 
+4,1131111,Canola,Illustrative example(s),non-genetically modified canola 
+4,1131111,Canola,Illustrative example(s),non-genetically modified canola seeds 
+4,1131111,Canola,All examples,canola 
+4,1131111,Canola,All examples,canola seeds 
+4,1131111,Canola,All examples,genetically modified canola 
+4,1131111,Canola,All examples,genetically modified canola seeds 
+4,1131111,Canola,All examples,non-genetically modified canola 
+4,1131111,Canola,All examples,non-genetically modified canola seeds 
+4,1131112,Rapeseed (except canola),Illustrative example(s),colza seeds 
+4,1131112,Rapeseed (except canola),All examples,colza seeds 
+4,1131112,Rapeseed (except canola),All examples,rapeseed (except canola) 
+4,1131112,Rapeseed (except canola),Exclusion(s),canola  (See 1131111 Canola)
+1,114,"Fresh fruit, nuts and vegetables, and pulse crops",Exclusion(s),"cut, peeled, polished or sliced fresh fruit and vegetables  (See 1836121 Perishable prepared food)"
+1,114,"Fresh fruit, nuts and vegetables, and pulse crops",Exclusion(s),frozen whole fruit  (See 1835221 Frozen fruit)
+2,11411,Fresh fruit and nuts,Exclusion(s),"cut, peeled, polished or sliced fresh fruit  (See 1836121 Perishable prepared food)"
+2,11411,Fresh fruit and nuts,Exclusion(s),fresh melons  (See 1142214 Fresh melons)
+2,11411,Fresh fruit and nuts,Exclusion(s),frozen whole fruit  (See 1835221 Frozen fruit)
+3,114111,Fresh berries,Exclusion(s),"cut, peeled, polished or sliced fresh berries  (See 1836121 Perishable prepared food)"
+3,114111,Fresh berries,Exclusion(s),frozen whole berries  (See 1835221 Frozen fruit)
+4,1141111,Fresh strawberries,Illustrative example(s),chilled strawberries 
+4,1141111,Fresh strawberries,All examples,chilled strawberries 
+4,1141111,Fresh strawberries,All examples,fresh strawberries 
+4,1141111,Fresh strawberries,Exclusion(s),berries for vegetable dyes and leather tanning  (See 1151397 Other crude vegetable materials)
+4,1141111,Fresh strawberries,Exclusion(s),cut or sliced fresh strawberries  (See 1836121 Perishable prepared food)
+4,1141111,Fresh strawberries,Exclusion(s),frozen whole strawberries  (See 1835221 Frozen fruit)
+4,1141112,Fresh raspberries,Illustrative example(s),fresh black raspberries 
+4,1141112,Fresh raspberries,Illustrative example(s),chilled raspberries 
+4,1141112,Fresh raspberries,All examples,fresh black raspberries 
+4,1141112,Fresh raspberries,All examples,chilled black raspberries 
+4,1141112,Fresh raspberries,All examples,fresh raspberries 
+4,1141112,Fresh raspberries,All examples,chilled raspberries 
+4,1141112,Fresh raspberries,Exclusion(s),berries for vegetable dyes and leather tanning  (See 1151397 Other crude vegetable materials)
+4,1141112,Fresh raspberries,Exclusion(s),frozen whole raspberries  (See 1835221 Frozen fruit)
+4,1141113,Fresh cranberries,Illustrative example(s),chilled cranberries 
+4,1141113,Fresh cranberries,All examples,chilled cranberries 
+4,1141113,Fresh cranberries,All examples,fresh cranberries 
+4,1141113,Fresh cranberries,Exclusion(s),berries for vegetable dyes and leather tanning  (See 1151397 Other crude vegetable materials)
+4,1141113,Fresh cranberries,Exclusion(s),frozen whole cranberries  (See 1835221 Frozen fruit)
+4,1141114,Fresh blueberries,Illustrative example(s),chilled blueberries 
+4,1141114,Fresh blueberries,Illustrative example(s),chilled cultivated blueberries 
+4,1141114,Fresh blueberries,Illustrative example(s),chilled highbush blueberries 
+4,1141114,Fresh blueberries,Illustrative example(s),chilled lowbush blueberries 
+4,1141114,Fresh blueberries,Illustrative example(s),chilled wild blueberries 
+4,1141114,Fresh blueberries,Illustrative example(s),fresh cultivated blueberries 
+4,1141114,Fresh blueberries,Illustrative example(s),fresh highbush blueberries 
+4,1141114,Fresh blueberries,Illustrative example(s),fresh lowbush blueberries 
+4,1141114,Fresh blueberries,Illustrative example(s),fresh wild blueberries 
+4,1141114,Fresh blueberries,All examples,chilled bilberries 
+4,1141114,Fresh blueberries,All examples,chilled blueberries 
+4,1141114,Fresh blueberries,All examples,chilled cultivated blueberries 
+4,1141114,Fresh blueberries,All examples,chilled highbush blueberries 
+4,1141114,Fresh blueberries,All examples,chilled lowbush blueberries 
+4,1141114,Fresh blueberries,All examples,chilled wild blueberries 
+4,1141114,Fresh blueberries,All examples,fresh bilberries 
+4,1141114,Fresh blueberries,All examples,fresh blueberries 
+4,1141114,Fresh blueberries,All examples,fresh cultivated blueberries 
+4,1141114,Fresh blueberries,All examples,fresh highbush blueberries 
+4,1141114,Fresh blueberries,All examples,fresh lowbush blueberries 
+4,1141114,Fresh blueberries,All examples,fresh wild blueberries 
+4,1141114,Fresh blueberries,Inclusion(s),chilled bilberries 
+4,1141114,Fresh blueberries,Inclusion(s),fresh bilberries 
+4,1141114,Fresh blueberries,Exclusion(s),berries for vegetable dyes and leather tanning  (See 1151397 Other crude vegetable materials)
+4,1141114,Fresh blueberries,Exclusion(s),frozen whole blueberries  (See 1835221 Frozen fruit)
+4,1141115,Other fresh berries,Illustrative example(s),chilled bramble blackberries 
+4,1141115,Other fresh berries,Illustrative example(s),chilled gooseberries 
+4,1141115,Other fresh berries,Illustrative example(s),chilled loganberries 
+4,1141115,Other fresh berries,Illustrative example(s),chilled red currants (gadelles) 
+4,1141115,Other fresh berries,Illustrative example(s),chilled saskatoon berries 
+4,1141115,Other fresh berries,Illustrative example(s),fresh bramble blackberries 
+4,1141115,Other fresh berries,Illustrative example(s),fresh gooseberries 
+4,1141115,Other fresh berries,Illustrative example(s),fresh loganberries 
+4,1141115,Other fresh berries,Illustrative example(s),fresh red currants (gadelles) 
+4,1141115,Other fresh berries,Illustrative example(s),fresh saskatoon berries 
+4,1141115,Other fresh berries,All examples,chilled black currants (cassis) 
+4,1141115,Other fresh berries,All examples,chilled black currants (gadelles) 
+4,1141115,Other fresh berries,All examples,chilled blackberries 
+4,1141115,Other fresh berries,All examples,chilled bramble blackberries 
+4,1141115,Other fresh berries,All examples,chilled currants (gadelles) 
+4,1141115,Other fresh berries,All examples,chilled gooseberries 
+4,1141115,Other fresh berries,All examples,chilled haskap 
+4,1141115,Other fresh berries,All examples,chilled huckleberries 
+4,1141115,Other fresh berries,All examples,chilled kiwis 
+4,1141115,Other fresh berries,All examples,chilled lingonberries 
+4,1141115,Other fresh berries,All examples,chilled loganberries 
+4,1141115,Other fresh berries,All examples,chilled mulberries 
+4,1141115,Other fresh berries,All examples,chilled red and white currants (gadelles) 
+4,1141115,Other fresh berries,All examples,chilled red currants (gadelles) 
+4,1141115,Other fresh berries,All examples,chilled rose hips 
+4,1141115,Other fresh berries,All examples,chilled saskatoon berries 
+4,1141115,Other fresh berries,All examples,chilled white currants (gadelles) 
+4,1141115,Other fresh berries,All examples,fresh black currants (cassis) 
+4,1141115,Other fresh berries,All examples,fresh black currants (gadelles) 
+4,1141115,Other fresh berries,All examples,fresh blackberries 
+4,1141115,Other fresh berries,All examples,fresh bramble blackberries 
+4,1141115,Other fresh berries,All examples,fresh currants (gadelles) 
+4,1141115,Other fresh berries,All examples,fresh gooseberries 
+4,1141115,Other fresh berries,All examples,fresh haskap 
+4,1141115,Other fresh berries,All examples,fresh huckleberries 
+4,1141115,Other fresh berries,All examples,fresh kiwis 
+4,1141115,Other fresh berries,All examples,fresh lingonberries 
+4,1141115,Other fresh berries,All examples,fresh loganberries 
+4,1141115,Other fresh berries,All examples,fresh mulberries 
+4,1141115,Other fresh berries,All examples,fresh red and white currants (gadelles) 
+4,1141115,Other fresh berries,All examples,fresh red currants (gadelles) 
+4,1141115,Other fresh berries,All examples,fresh rose hips 
+4,1141115,Other fresh berries,All examples,fresh saskatoon berries 
+4,1141115,Other fresh berries,All examples,fresh white currants (gadelles) 
+4,1141115,Other fresh berries,All examples,"other chilled berries, n.e.c. "
+4,1141115,Other fresh berries,All examples,"other fresh berries, n.e.c. "
+4,1141115,Other fresh berries,Inclusion(s),chilled kiwis 
+4,1141115,Other fresh berries,Inclusion(s),fresh kiwis 
+4,1141115,Other fresh berries,Exclusion(s),berries for vegetable dyes and leather tanning  (See 1151397 Other crude vegetable materials)
+4,1141115,Other fresh berries,Exclusion(s),frozen whole berries  (See 1835221 Frozen fruit)
+3,114112,Fresh citrus fruit,Exclusion(s),"cut, peeled, polished or sliced fresh citrus fruit  (See 1836121 Perishable prepared food)"
+4,1141121,Fresh oranges,Illustrative example(s),chilled oranges 
+4,1141121,Fresh oranges,All examples,chilled clementines 
+4,1141121,Fresh oranges,All examples,chilled mandarins 
+4,1141121,Fresh oranges,All examples,chilled oranges 
+4,1141121,Fresh oranges,All examples,"chilled oranges (except tangerines, clementines and mandarins) "
+4,1141121,Fresh oranges,All examples,chilled tangerines 
+4,1141121,Fresh oranges,All examples,fresh clementines 
+4,1141121,Fresh oranges,All examples,fresh mandarins 
+4,1141121,Fresh oranges,All examples,fresh oranges 
+4,1141121,Fresh oranges,All examples,"fresh oranges (except tangerines, clementines and mandarins) "
+4,1141121,Fresh oranges,All examples,fresh tangerines 
+4,1141121,Fresh oranges,Inclusion(s),chilled clementines 
+4,1141121,Fresh oranges,Inclusion(s),chilled mandarins 
+4,1141121,Fresh oranges,Inclusion(s),chilled tangerines 
+4,1141121,Fresh oranges,Inclusion(s),fresh clementines 
+4,1141121,Fresh oranges,Inclusion(s),fresh mandarins 
+4,1141121,Fresh oranges,Inclusion(s),fresh tangerines 
+4,1141121,Fresh oranges,Exclusion(s),"cut, peeled or sliced fresh oranges  (See 1836121 Perishable prepared food)"
+4,1141122,Other fresh citrus fruit,Illustrative example(s),chilled grapefruit 
+4,1141122,Other fresh citrus fruit,Illustrative example(s),chilled lemons 
+4,1141122,Other fresh citrus fruit,Illustrative example(s),chilled limes 
+4,1141122,Other fresh citrus fruit,Illustrative example(s),chilled pomelos 
+4,1141122,Other fresh citrus fruit,Illustrative example(s),fresh grapefruit 
+4,1141122,Other fresh citrus fruit,Illustrative example(s),fresh lemons 
+4,1141122,Other fresh citrus fruit,Illustrative example(s),fresh limes 
+4,1141122,Other fresh citrus fruit,Illustrative example(s),fresh pomelos 
+4,1141122,Other fresh citrus fruit,All examples,chilled grapefruit 
+4,1141122,Other fresh citrus fruit,All examples,chilled lemons 
+4,1141122,Other fresh citrus fruit,All examples,chilled limes 
+4,1141122,Other fresh citrus fruit,All examples,chilled pomelos 
+4,1141122,Other fresh citrus fruit,All examples,fresh grapefruit 
+4,1141122,Other fresh citrus fruit,All examples,fresh lemons 
+4,1141122,Other fresh citrus fruit,All examples,fresh limes 
+4,1141122,Other fresh citrus fruit,All examples,fresh pomelos 
+4,1141122,Other fresh citrus fruit,All examples,"other chilled citrus fruit, n.e.c. "
+4,1141122,Other fresh citrus fruit,All examples,"other fresh citrus fruit, n.e.c. "
+4,1141122,Other fresh citrus fruit,Exclusion(s),"cut, peeled or sliced fresh citrus fruit  (See 1836121 Perishable prepared food)"
+3,114113,Fresh tropical and semitropical fruit (except citrus fruit),Exclusion(s),"cut, peeled, polished or sliced fresh tropical and semitropical fruit  (See 1836121 Perishable prepared food)"
+4,1141131,Fresh bananas,Illustrative example(s),chilled bananas 
+4,1141131,Fresh bananas,All examples,chilled bananas 
+4,1141131,Fresh bananas,All examples,chilled plantains 
+4,1141131,Fresh bananas,All examples,fresh bananas 
+4,1141131,Fresh bananas,All examples,fresh plantains 
+4,1141131,Fresh bananas,Inclusion(s),chilled plantains 
+4,1141131,Fresh bananas,Inclusion(s),fresh plantains 
+4,1141131,Fresh bananas,Exclusion(s),"cut, peeled or sliced fresh bananas  (See 1836121 Perishable prepared food)"
+4,1141132,Fresh pineapples,Illustrative example(s),chilled pineapples 
+4,1141132,Fresh pineapples,All examples,chilled pineapples 
+4,1141132,Fresh pineapples,All examples,fresh pineapples 
+4,1141132,Fresh pineapples,Exclusion(s),"cut, peeled or sliced fresh pineapples  (See 1836121 Perishable prepared food)"
+4,1141133,Fresh olives,Illustrative example(s),chilled olives 
+4,1141133,Fresh olives,All examples,chilled olives 
+4,1141133,Fresh olives,All examples,fresh olives 
+4,1141133,Fresh olives,All examples,provisionally preserved olives 
+4,1141133,Fresh olives,Inclusion(s),provisionally preserved olives 
+4,1141133,Fresh olives,Exclusion(s),olives in vinegar or acetic acid  (See 1835112 Pickled vegetables and fruit)
+4,1141133,Fresh olives,Exclusion(s),processed or preserved olives  (See 1835151 Canned fruit (except infant foods))
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),chilled avocados 
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),chilled dates 
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),chilled guavas 
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),chilled mangoes 
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),chilled pomegranates 
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),fresh avocados 
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),fresh dates 
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),fresh guavas 
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),fresh mangoes 
+4,1141134,Other fresh tropical and semitropical fruit,Illustrative example(s),fresh pomegranates 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled avocados 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled dates 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled figs 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled guavas 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled lychees 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled mangoes 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled papayas 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled passion fruit 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled pomegranates 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,chilled sapodilla 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh avocados 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh dates 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh figs 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh guavas 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh lychees 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh mangoes 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh papayas 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh passion fruit 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh pomegranates 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,fresh sapodilla 
+4,1141134,Other fresh tropical and semitropical fruit,All examples,"other chilled tropical and semitropical fruit, n.e.c. "
+4,1141134,Other fresh tropical and semitropical fruit,All examples,"other fresh tropical and semitropical fruit, n.e.c. "
+4,1141134,Other fresh tropical and semitropical fruit,Exclusion(s),"cut, peeled, polished or sliced fresh tropical and semitropical fruit  (See 1836121 Perishable prepared food)"
+3,114114,Other fresh fruit,Exclusion(s),"cut, peeled, polished or sliced fresh fruit  (See 1836121 Perishable prepared food)"
+4,1141141,Fresh apples,Illustrative example(s),chilled apples 
+4,1141141,Fresh apples,All examples,apple pulp produced at the farm for feed 
+4,1141141,Fresh apples,All examples,chilled apples 
+4,1141141,Fresh apples,All examples,fresh apples 
+4,1141141,Fresh apples,Inclusion(s),apple pulp produced at the farm for feed 
+4,1141141,Fresh apples,Exclusion(s),apple pulp  (See 1835151 Canned fruit (except infant foods))
+4,1141141,Fresh apples,Exclusion(s),"cut, peeled, polished or sliced fresh apples  (See 1836121 Perishable prepared food)"
+4,1141142,Fresh pears,Illustrative example(s),chilled pears 
+4,1141142,Fresh pears,All examples,chilled pears 
+4,1141142,Fresh pears,All examples,fresh pears 
+4,1141142,Fresh pears,Exclusion(s),"cut, peeled, polished or sliced fresh pears  (See 1836121 Perishable prepared food)"
+4,1141143,Fresh plums and prune plums,Illustrative example(s),chilled plums 
+4,1141143,Fresh plums and prune plums,Illustrative example(s),chilled prune plums 
+4,1141143,Fresh plums and prune plums,Illustrative example(s),chilled sloes 
+4,1141143,Fresh plums and prune plums,Illustrative example(s),fresh sloes 
+4,1141143,Fresh plums and prune plums,All examples,chilled plums 
+4,1141143,Fresh plums and prune plums,All examples,chilled plums (except prune plums) 
+4,1141143,Fresh plums and prune plums,All examples,chilled plums and prune plums 
+4,1141143,Fresh plums and prune plums,All examples,chilled prune plums 
+4,1141143,Fresh plums and prune plums,All examples,chilled sloes 
+4,1141143,Fresh plums and prune plums,All examples,fresh plums 
+4,1141143,Fresh plums and prune plums,All examples,fresh plums (except prune plums) 
+4,1141143,Fresh plums and prune plums,All examples,fresh plums and prune plums 
+4,1141143,Fresh plums and prune plums,All examples,fresh prune plums 
+4,1141143,Fresh plums and prune plums,All examples,fresh sloes 
+4,1141143,Fresh plums and prune plums,Exclusion(s),"cut, peeled, polished or sliced fresh plums and prune plums  (See 1836121 Perishable prepared food)"
+4,1141144,"Fresh peaches, nectarines and apricots",Illustrative example(s),chilled apricots 
+4,1141144,"Fresh peaches, nectarines and apricots",Illustrative example(s),chilled nectarines 
+4,1141144,"Fresh peaches, nectarines and apricots",Illustrative example(s),chilled peaches 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,chilled apricots 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,chilled clingstone nectarines 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,chilled clingstone peaches 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,chilled freestone nectarines 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,chilled freestone peaches 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,chilled nectarines 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,chilled peaches 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,chilled semi-freestone peaches 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,fresh apricots 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,fresh clingstone nectarines 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,fresh clingstone peaches 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,fresh freestone nectarines 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,fresh freestone peaches 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,fresh nectarines 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,fresh peaches 
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,"fresh peaches, nectarines and apricots "
+4,1141144,"Fresh peaches, nectarines and apricots",All examples,fresh semi-freestone peaches 
+4,1141144,"Fresh peaches, nectarines and apricots",Exclusion(s),"cut, stoned, polished or sliced fresh peaches, nectarines and apricots  (See 1836121 Perishable prepared food)"
+4,1141145,Fresh cherries,Illustrative example(s),chilled sour cherries 
+4,1141145,Fresh cherries,Illustrative example(s),chilled sweet cherries 
+4,1141145,Fresh cherries,Illustrative example(s),fresh sour cherries 
+4,1141145,Fresh cherries,Illustrative example(s),fresh sweet cherries 
+4,1141145,Fresh cherries,All examples,chilled sour cherries 
+4,1141145,Fresh cherries,All examples,chilled sweet cherries 
+4,1141145,Fresh cherries,All examples,fresh and chilled cherries 
+4,1141145,Fresh cherries,All examples,fresh cherries 
+4,1141145,Fresh cherries,All examples,fresh sour cherries 
+4,1141145,Fresh cherries,All examples,fresh sweet cherries 
+4,1141145,Fresh cherries,Exclusion(s),"cut, stoned or sliced fresh cherries  (See 1836121 Perishable prepared food)"
+4,1141146,Other fresh pome and stone fruit,Illustrative example(s),chilled quinces 
+4,1141146,Other fresh pome and stone fruit,Illustrative example(s),fresh quinces 
+4,1141146,Other fresh pome and stone fruit,All examples,chilled quinces 
+4,1141146,Other fresh pome and stone fruit,All examples,fresh quinces 
+4,1141146,Other fresh pome and stone fruit,All examples,other chilled pome and stone fruit 
+4,1141146,Other fresh pome and stone fruit,All examples,other fresh pome and stone fruit 
+4,1141146,Other fresh pome and stone fruit,Exclusion(s),"cut, peeled, polished or sliced fresh pome and stone fruit  (See 1836121 Perishable prepared food)"
+4,1141147,Fresh grapes,Illustrative example(s),chilled table grapes 
+4,1141147,Fresh grapes,Illustrative example(s),chilled wine grapes 
+4,1141147,Fresh grapes,Illustrative example(s),fresh table grapes 
+4,1141147,Fresh grapes,Illustrative example(s),fresh wine grapes 
+4,1141147,Fresh grapes,All examples,chilled Labrusca grapes 
+4,1141147,Fresh grapes,All examples,chilled table grapes 
+4,1141147,Fresh grapes,All examples,"chilled vinifera, fresh French hybrid grapes "
+4,1141147,Fresh grapes,All examples,chilled wine grapes 
+4,1141147,Fresh grapes,All examples,fresh grapes 
+4,1141147,Fresh grapes,All examples,fresh Labrusca grapes 
+4,1141147,Fresh grapes,All examples,fresh table grapes 
+4,1141147,Fresh grapes,All examples,"fresh vinifera, fresh French hybrid grapes "
+4,1141147,Fresh grapes,All examples,fresh wine grapes 
+4,1141147,Fresh grapes,All examples,other chilled grapes 
+4,1141147,Fresh grapes,All examples,other fresh grapes 
+4,1141147,Fresh grapes,Exclusion(s),frozen whole grapes  (See 1835221 Frozen fruit)
+4,1141148,"Other fresh fruit, n.e.c.",Illustrative example(s),chilled prickly pears 
+4,1141148,"Other fresh fruit, n.e.c.",Illustrative example(s),fresh prickly pears 
+4,1141148,"Other fresh fruit, n.e.c.",All examples,chilled prickly pears 
+4,1141148,"Other fresh fruit, n.e.c.",All examples,fresh prickly pears 
+4,1141148,"Other fresh fruit, n.e.c.",All examples,"other chilled fruit, n.e.c. "
+4,1141148,"Other fresh fruit, n.e.c.",All examples,"other fresh fruit, n.e.c. "
+4,1141148,"Other fresh fruit, n.e.c.",Exclusion(s),"cut, peeled, polished or sliced fresh fruit  (See 1836121 Perishable prepared food)"
+3,114115,Nuts,Exclusion(s),roasted nuts  (See 1833121 Processed nuts and seeds)
+4,1141151,Peanuts,Illustrative example(s),dried peanuts in shell 
+4,1141151,Peanuts,Illustrative example(s),dried shelled peanuts 
+4,1141151,Peanuts,All examples,dried peanuts in shell 
+4,1141151,Peanuts,All examples,dried shelled peanuts 
+4,1141151,Peanuts,All examples,green peanuts in shell 
+4,1141151,Peanuts,All examples,green shelled peanuts 
+4,1141151,Peanuts,All examples,peanuts 
+4,1141151,Peanuts,All examples,peanuts in shell 
+4,1141151,Peanuts,All examples,shelled peanuts 
+4,1141151,Peanuts,Exclusion(s),roasted peanuts  (See 1833121 Processed nuts and seeds)
+4,1141152,Hazelnuts,All examples,hazelnuts 
+4,1141152,Hazelnuts,All examples,hazelnuts in shell 
+4,1141152,Hazelnuts,All examples,shelled hazelnuts 
+4,1141152,Hazelnuts,Exclusion(s),roasted hazelnuts  (See 1833121 Processed nuts and seeds)
+4,1141153,Other nuts,Illustrative example(s),almonds in shell 
+4,1141153,Other nuts,Illustrative example(s),Brazil nuts in shell 
+4,1141153,Other nuts,Illustrative example(s),cashew nuts in shell 
+4,1141153,Other nuts,Illustrative example(s),pecans in shell 
+4,1141153,Other nuts,Illustrative example(s),shelled almonds 
+4,1141153,Other nuts,Illustrative example(s),shelled Brazil nuts 
+4,1141153,Other nuts,Illustrative example(s),shelled cashew nuts 
+4,1141153,Other nuts,Illustrative example(s),shelled pecans 
+4,1141153,Other nuts,Illustrative example(s),shelled walnuts 
+4,1141153,Other nuts,Illustrative example(s),walnuts in shell 
+4,1141153,Other nuts,All examples,almonds in shell 
+4,1141153,Other nuts,All examples,apricot kernels 
+4,1141153,Other nuts,All examples,apricot stones 
+4,1141153,Other nuts,All examples,Brazil nuts in shell 
+4,1141153,Other nuts,All examples,cashew nuts in shell 
+4,1141153,Other nuts,All examples,coconuts in shell 
+4,1141153,Other nuts,All examples,filberts in shell 
+4,1141153,Other nuts,All examples,other nuts in shell 
+4,1141153,Other nuts,All examples,other shelled nuts 
+4,1141153,Other nuts,All examples,peach kernels 
+4,1141153,Other nuts,All examples,peach stones 
+4,1141153,Other nuts,All examples,pecans in shell 
+4,1141153,Other nuts,All examples,pistachio nuts in shell 
+4,1141153,Other nuts,All examples,plum kernels 
+4,1141153,Other nuts,All examples,plum stones 
+4,1141153,Other nuts,All examples,shelled almonds 
+4,1141153,Other nuts,All examples,shelled Brazil nuts 
+4,1141153,Other nuts,All examples,shelled cashew nuts 
+4,1141153,Other nuts,All examples,shelled filberts 
+4,1141153,Other nuts,All examples,shelled pecans 
+4,1141153,Other nuts,All examples,shelled pistachio nuts 
+4,1141153,Other nuts,All examples,shelled walnuts 
+4,1141153,Other nuts,All examples,walnuts in shell 
+4,1141153,Other nuts,Inclusion(s),coconuts in shell 
+4,1141153,Other nuts,Exclusion(s),nuts for vegetable dyes and leather tanning  (See 1151397 Other crude vegetable materials)
+4,1141153,Other nuts,Exclusion(s),roasted nuts  (See 1833121 Processed nuts and seeds)
+4,1141153,Other nuts,Exclusion(s),vegetable ivory  (See 1151397 Other crude vegetable materials)
+2,11421,Fresh potatoes,Exclusion(s),"cut, peeled, polished or sliced fresh potatoes  (See 1836121 Perishable prepared food)"
+2,11421,Fresh potatoes,Exclusion(s),"fresh sweet potatoes  (See 1142218 Other fresh vegetables, n.e.c.)"
+3,114211,Fresh potatoes,Exclusion(s),"cut, peeled, polished or sliced fresh potatoes  (See 1836121 Perishable prepared food)"
+3,114211,Fresh potatoes,Exclusion(s),"fresh sweet potatoes  (See 1142218 Other fresh vegetables, n.e.c.)"
+4,1142111,Fresh potatoes for table consumption,Illustrative example(s),chilled potatoes for table consumption 
+4,1142111,Fresh potatoes for table consumption,All examples,chilled potatoes for table consumption 
+4,1142111,Fresh potatoes for table consumption,All examples,fresh potatoes for table consumption 
+4,1142111,Fresh potatoes for table consumption,Exclusion(s),"cut, peeled, polished or sliced fresh potatoes  (See 1836121 Perishable prepared food)"
+4,1142111,Fresh potatoes for table consumption,Exclusion(s),"fresh sweet potatoes  (See 1142218 Other fresh vegetables, n.e.c.)"
+4,1142112,Fresh potatoes for processing,Illustrative example(s),chilled potatoes for processing 
+4,1142112,Fresh potatoes for processing,All examples,chilled potatoes for processing 
+4,1142112,Fresh potatoes for processing,All examples,fresh potatoes for processing 
+4,1142112,Fresh potatoes for processing,Exclusion(s),"cut, peeled, polished or sliced fresh potatoes  (See 1836121 Perishable prepared food)"
+4,1142112,Fresh potatoes for processing,Exclusion(s),"fresh sweet potatoes  (See 1142218 Other fresh vegetables, n.e.c.)"
+4,1142113,Fresh potatoes for seed,Illustrative example(s),chilled potatoes for seed 
+4,1142113,Fresh potatoes for seed,All examples,chilled potatoes for seed 
+4,1142113,Fresh potatoes for seed,All examples,fresh potatoes for seed 
+2,11422,Fresh vegetables (except potatoes and pulse crops),Exclusion(s),"cut, peeled, polished or sliced fresh vegetables  (See 1836121 Perishable prepared food)"
+2,11422,Fresh vegetables (except potatoes and pulse crops),Exclusion(s),fresh potatoes  (See 114211 Fresh potatoes)
+2,11422,Fresh vegetables (except potatoes and pulse crops),Exclusion(s),pulse crops  (See 11431 Pulse crops (except soybeans))
+3,114221,Fresh vegetables (except potatoes and pulse crops),Exclusion(s),"cut, peeled, polished or sliced fresh vegetables  (See 1836121 Perishable prepared food)"
+3,114221,Fresh vegetables (except potatoes and pulse crops),Exclusion(s),fresh potatoes  (See 114211 Fresh potatoes)
+3,114221,Fresh vegetables (except potatoes and pulse crops),Exclusion(s),pulse crops  (See 11431 Pulse crops (except soybeans))
+4,1142211,Fresh root type vegetables,Illustrative example(s),chilled manioc 
+4,1142211,Fresh root type vegetables,Illustrative example(s),fresh beets 
+4,1142211,Fresh root type vegetables,Illustrative example(s),fresh manioc 
+4,1142211,Fresh root type vegetables,Illustrative example(s),chilled sweet potatoes 
+4,1142211,Fresh root type vegetables,Illustrative example(s),chilled beets 
+4,1142211,Fresh root type vegetables,Illustrative example(s),fresh parsnips 
+4,1142211,Fresh root type vegetables,Illustrative example(s),fresh sweet potatoes 
+4,1142211,Fresh root type vegetables,Illustrative example(s),chilled parsnips 
+4,1142211,Fresh root type vegetables,Illustrative example(s),chilled radishes 
+4,1142211,Fresh root type vegetables,Illustrative example(s),fresh carrots 
+4,1142211,Fresh root type vegetables,Illustrative example(s),fresh radishes 
+4,1142211,Fresh root type vegetables,Illustrative example(s),chilled carrots 
+4,1142211,Fresh root type vegetables,Illustrative example(s),fresh horseradish 
+4,1142211,Fresh root type vegetables,Illustrative example(s),chilled horseradish 
+4,1142211,Fresh root type vegetables,All examples,chilled arrowroot 
+4,1142211,Fresh root type vegetables,All examples,chilled manioc 
+4,1142211,Fresh root type vegetables,All examples,chilled sweet potatoes 
+4,1142211,Fresh root type vegetables,All examples,chilled taro 
+4,1142211,Fresh root type vegetables,All examples,chilled yams 
+4,1142211,Fresh root type vegetables,All examples,fresh dasheen 
+4,1142211,Fresh root type vegetables,All examples,fresh manioc 
+4,1142211,Fresh root type vegetables,All examples,fresh sweet potatoes 
+4,1142211,Fresh root type vegetables,All examples,fresh taro 
+4,1142211,Fresh root type vegetables,All examples,fresh tuberous type vegetables 
+4,1142211,Fresh root type vegetables,All examples,fresh yams 
+4,1142211,Fresh root type vegetables,All examples,other chilled root type vegetables 
+4,1142211,Fresh root type vegetables,All examples,chilled parsnips 
+4,1142211,Fresh root type vegetables,All examples,fresh arrowroot 
+4,1142211,Fresh root type vegetables,All examples,fresh horseradish 
+4,1142211,Fresh root type vegetables,All examples,fresh parsnips 
+4,1142211,Fresh root type vegetables,All examples,fresh turnips 
+4,1142211,Fresh root type vegetables,All examples,chilled Asian radishes 
+4,1142211,Fresh root type vegetables,All examples,chilled tuberous type vegetables 
+4,1142211,Fresh root type vegetables,All examples,other fresh root type vegetables 
+4,1142211,Fresh root type vegetables,All examples,chilled radishes 
+4,1142211,Fresh root type vegetables,All examples,fresh radishes 
+4,1142211,Fresh root type vegetables,All examples,fresh lo bok 
+4,1142211,Fresh root type vegetables,All examples,fresh Asian radishes 
+4,1142211,Fresh root type vegetables,All examples,chilled baby carrots 
+4,1142211,Fresh root type vegetables,All examples,chilled radishes (except Asian radishes) 
+4,1142211,Fresh root type vegetables,All examples,chilled turnips 
+4,1142211,Fresh root type vegetables,All examples,fresh radishes (except Asian radishes) 
+4,1142211,Fresh root type vegetables,All examples,fresh baby carrots 
+4,1142211,Fresh root type vegetables,All examples,fresh beets 
+4,1142211,Fresh root type vegetables,All examples,chilled beets 
+4,1142211,Fresh root type vegetables,All examples,chilled regular size carrots 
+4,1142211,Fresh root type vegetables,All examples,fresh regular size carrots 
+4,1142211,Fresh root type vegetables,All examples,fresh root type vegetables 
+4,1142211,Fresh root type vegetables,All examples,chilled root type vegetables 
+4,1142211,Fresh root type vegetables,All examples,chilled carrots 
+4,1142211,Fresh root type vegetables,All examples,fresh carrots 
+4,1142211,Fresh root type vegetables,All examples,fresh rutabagas 
+4,1142211,Fresh root type vegetables,All examples,fresh celeriac 
+4,1142211,Fresh root type vegetables,All examples,chilled rutabagas 
+4,1142211,Fresh root type vegetables,All examples,chilled celeriac 
+4,1142211,Fresh root type vegetables,All examples,fresh daikon 
+4,1142211,Fresh root type vegetables,All examples,chilled rutabagas and turnips 
+4,1142211,Fresh root type vegetables,All examples,chilled daikon 
+4,1142211,Fresh root type vegetables,All examples,fresh rutabagas and turnips 
+4,1142211,Fresh root type vegetables,All examples,chilled dasheen 
+4,1142211,Fresh root type vegetables,All examples,chilled horseradish 
+4,1142211,Fresh root type vegetables,All examples,chilled lo bok 
+4,1142211,Fresh root type vegetables,Exclusion(s),"cut, peeled, polished or sliced fresh root type vegetables  (See 1836121 Perishable prepared food)"
+4,1142211,Fresh root type vegetables,Exclusion(s),"fresh sweet potatoes  (See 1142218 Other fresh vegetables, n.e.c.)"
+4,1142211,Fresh root type vegetables,Exclusion(s),sugar beets  (See 1151322 Sugar beets)
+4,1142212,Fresh bulb type vegetables,Illustrative example(s),chilled garlic 
+4,1142212,Fresh bulb type vegetables,Illustrative example(s),chilled leeks 
+4,1142212,Fresh bulb type vegetables,Illustrative example(s),chilled onions 
+4,1142212,Fresh bulb type vegetables,Illustrative example(s),chilled shallots 
+4,1142212,Fresh bulb type vegetables,Illustrative example(s),fresh garlic 
+4,1142212,Fresh bulb type vegetables,Illustrative example(s),fresh leeks 
+4,1142212,Fresh bulb type vegetables,Illustrative example(s),fresh onions 
+4,1142212,Fresh bulb type vegetables,Illustrative example(s),fresh shallots 
+4,1142212,Fresh bulb type vegetables,All examples,chilled alliaceous vegetables 
+4,1142212,Fresh bulb type vegetables,All examples,chilled bulb type vegetables 
+4,1142212,Fresh bulb type vegetables,All examples,chilled dry onions (except green onions) 
+4,1142212,Fresh bulb type vegetables,All examples,chilled garlic 
+4,1142212,Fresh bulb type vegetables,All examples,chilled green onions 
+4,1142212,Fresh bulb type vegetables,All examples,chilled green shallots 
+4,1142212,Fresh bulb type vegetables,All examples,chilled leeks 
+4,1142212,Fresh bulb type vegetables,All examples,chilled onions 
+4,1142212,Fresh bulb type vegetables,All examples,chilled shallots 
+4,1142212,Fresh bulb type vegetables,All examples,chilled shallots and green onions 
+4,1142212,Fresh bulb type vegetables,All examples,fresh alliaceous vegetables 
+4,1142212,Fresh bulb type vegetables,All examples,fresh bulb type vegetables 
+4,1142212,Fresh bulb type vegetables,All examples,fresh dry onions (except green onions) 
+4,1142212,Fresh bulb type vegetables,All examples,fresh garlic 
+4,1142212,Fresh bulb type vegetables,All examples,fresh green onions 
+4,1142212,Fresh bulb type vegetables,All examples,fresh green shallots 
+4,1142212,Fresh bulb type vegetables,All examples,fresh leeks 
+4,1142212,Fresh bulb type vegetables,All examples,fresh onions 
+4,1142212,Fresh bulb type vegetables,All examples,fresh shallots 
+4,1142212,Fresh bulb type vegetables,All examples,fresh shallots and green onions 
+4,1142212,Fresh bulb type vegetables,All examples,other chilled bulb type vegetables 
+4,1142212,Fresh bulb type vegetables,All examples,other fresh bulb type vegetables 
+4,1142212,Fresh bulb type vegetables,All examples,provisionally preserved onions 
+4,1142212,Fresh bulb type vegetables,Inclusion(s),provisionally preserved onions 
+4,1142212,Fresh bulb type vegetables,Exclusion(s),"cut, peeled, polished or sliced fresh bulb type vegetables  (See 1836121 Perishable prepared food)"
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),chilled asparagus 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),chilled Brussels sprouts 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),chilled celery 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),chilled endives 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),chilled lettuce 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),chilled spinach 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),fresh asparagus 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),fresh Brussels sprouts 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),fresh cabbage 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),fresh celery 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),fresh lettuce 
+4,1142213,Fresh leaf and stem type vegetables,Illustrative example(s),fresh spinach 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled asparagus 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled bok choy 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled Brussels sprouts 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled cabbage turnip (kohlrabi) 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled celery 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled Chinese cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled endives 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled fiddleheads 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled fine herbs 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled head lettuce 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled kale 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled leaf and stem type vegetables 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled leaf lettuce 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled leaf lettuce (except mixed lettuce) 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled lettuce 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled mixed lettuce 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled parsley 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled rapini 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled regular cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled regular green cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled regular red cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled regular Savoy cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled regular white cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled rhubarb 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled spinach 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled watercress 
+4,1142213,Fresh leaf and stem type vegetables,All examples,chilled yu choy 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh asparagus 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh bok choy 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh Brussels sprouts 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh cabbage turnip (kohlrabi) 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh celery 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh Chinese cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh endives 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh fiddleheads 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh fine herbs 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh head lettuce 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh kale 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh leaf and stem type vegetables 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh leaf lettuce (except mixed lettuce) 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh lettuce 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh mixed lettuce 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh parsley 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh rapini 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh regular cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh regular green cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh regular red cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh regular Savoy cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh regular white cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh rhubarb 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh spinach 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh watercress 
+4,1142213,Fresh leaf and stem type vegetables,All examples,fresh yu choy 
+4,1142213,Fresh leaf and stem type vegetables,All examples,other chilled fine herbs 
+4,1142213,Fresh leaf and stem type vegetables,All examples,other chilled leaf and stem type vegetables 
+4,1142213,Fresh leaf and stem type vegetables,All examples,other chilled non regular cabbage 
+4,1142213,Fresh leaf and stem type vegetables,All examples,other fresh fine herbs 
+4,1142213,Fresh leaf and stem type vegetables,All examples,other fresh leaf and stem type vegetables 
+4,1142213,Fresh leaf and stem type vegetables,All examples,other fresh non regular cabbage 
+4,1142213,Fresh leaf and stem type vegetables,Inclusion(s),chilled fine herbs 
+4,1142213,Fresh leaf and stem type vegetables,Inclusion(s),fresh fine herbs 
+4,1142213,Fresh leaf and stem type vegetables,Exclusion(s),"cut, peeled, polished or sliced fresh leaf and stem type vegetables  (See 1836121 Perishable prepared food)"
+4,1142213,Fresh leaf and stem type vegetables,Exclusion(s),"fresh flower type vegetables  (See 1142218 Other fresh vegetables, n.e.c.)"
+4,1142214,Fresh melons,Illustrative example(s),chilled anguria 
+4,1142214,Fresh melons,Illustrative example(s),chilled cantaloupes 
+4,1142214,Fresh melons,Illustrative example(s),chilled casaba melons 
+4,1142214,Fresh melons,Illustrative example(s),chilled muskmelons 
+4,1142214,Fresh melons,Illustrative example(s),chilled watermelons 
+4,1142214,Fresh melons,Illustrative example(s),chilled winter melons 
+4,1142214,Fresh melons,Illustrative example(s),fresh anguria 
+4,1142214,Fresh melons,Illustrative example(s),fresh cantaloupes 
+4,1142214,Fresh melons,Illustrative example(s),fresh casaba melons 
+4,1142214,Fresh melons,Illustrative example(s),fresh muskmelons 
+4,1142214,Fresh melons,Illustrative example(s),fresh watermelons 
+4,1142214,Fresh melons,Illustrative example(s),fresh winter melons 
+4,1142214,Fresh melons,All examples,chilled anguria 
+4,1142214,Fresh melons,All examples,chilled cantaloupes 
+4,1142214,Fresh melons,All examples,chilled casaba melons 
+4,1142214,Fresh melons,All examples,chilled honeydew melons 
+4,1142214,Fresh melons,All examples,chilled melons 
+4,1142214,Fresh melons,All examples,chilled muskmelons 
+4,1142214,Fresh melons,All examples,chilled watermelons 
+4,1142214,Fresh melons,All examples,chilled winter melons 
+4,1142214,Fresh melons,All examples,fresh anguria 
+4,1142214,Fresh melons,All examples,fresh cantaloupes 
+4,1142214,Fresh melons,All examples,fresh casaba melons 
+4,1142214,Fresh melons,All examples,fresh honeydew melons 
+4,1142214,Fresh melons,All examples,fresh melons 
+4,1142214,Fresh melons,All examples,fresh muskmelons 
+4,1142214,Fresh melons,All examples,fresh watermelons 
+4,1142214,Fresh melons,All examples,fresh winter melons 
+4,1142214,Fresh melons,All examples,other chilled melons 
+4,1142214,Fresh melons,All examples,other fresh melons 
+4,1142214,Fresh melons,Exclusion(s),"cut, peeled or sliced fresh melons  (See 1836121 Perishable prepared food)"
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),chilled cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),chilled eggplant 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),chilled peppers 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),chilled squash 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),chilled tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),fresh cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),fresh eggplant 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),fresh gherkins 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),fresh peppers 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),fresh pumpkins 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),fresh squash 
+4,1142215,Fresh fruit type vegetables (except melons),Illustrative example(s),fresh tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled Beefsteak tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled cherry and grape tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled Chinese eggplants 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled eggplant 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled eggplants (except Chinese eggplants) 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled English cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled fruit type vegetables (except melons) 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled gherkins 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled Lebanese cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled mini cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled peppers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled pumpkins 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled squash 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled squash and zucchini 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled tomatoes on the vine 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,chilled zucchini 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh Beefsteak tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh cherry and grape tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh Chinese eggplants 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh eggplant 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh eggplants (except Chinese eggplants) 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh English cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh fruit type vegetables (except melons) 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh gherkins 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh Lebanese cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh mini cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh peppers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh pumpkins 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh squash 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh squash and zucchini 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh tomatoes on the vine 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,fresh zucchini 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,other chilled cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,other chilled fruit type vegetables (except melons) 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,other chilled tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,other fresh cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,other fresh fruit type vegetables (except melons) 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,other fresh tomatoes 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,provisionally preserved cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),All examples,provisionally preserved gherkins 
+4,1142215,Fresh fruit type vegetables (except melons),Inclusion(s),provisionally preserved cucumbers 
+4,1142215,Fresh fruit type vegetables (except melons),Inclusion(s),provisionally preserved gherkins 
+4,1142215,Fresh fruit type vegetables (except melons),Exclusion(s),"cut, peeled, polished or sliced fresh fruit type vegetables  (See 1836121 Perishable prepared food)"
+4,1142215,Fresh fruit type vegetables (except melons),Exclusion(s),fresh melons  (See 1142214 Fresh melons)
+4,1142216,Green leguminous vegetables,Illustrative example(s),chilled beans 
+4,1142216,Green leguminous vegetables,Illustrative example(s),chilled green peas 
+4,1142216,Green leguminous vegetables,Illustrative example(s),chilled shelled snap beans 
+4,1142216,Green leguminous vegetables,Illustrative example(s),fresh beans 
+4,1142216,Green leguminous vegetables,Illustrative example(s),fresh green peas 
+4,1142216,Green leguminous vegetables,Illustrative example(s),fresh shelled snap beans 
+4,1142216,Green leguminous vegetables,All examples,chilled bean sprouts 
+4,1142216,Green leguminous vegetables,All examples,chilled beans 
+4,1142216,Green leguminous vegetables,All examples,chilled green and wax beans 
+4,1142216,Green leguminous vegetables,All examples,chilled green beans 
+4,1142216,Green leguminous vegetables,All examples,chilled green leguminous vegetables 
+4,1142216,Green leguminous vegetables,All examples,chilled green peas 
+4,1142216,Green leguminous vegetables,All examples,chilled guar beans 
+4,1142216,Green leguminous vegetables,All examples,chilled seed type vegetables 
+4,1142216,Green leguminous vegetables,All examples,chilled shelled snap beans 
+4,1142216,Green leguminous vegetables,All examples,chilled unshelled snap beans 
+4,1142216,Green leguminous vegetables,All examples,chilled wax beans 

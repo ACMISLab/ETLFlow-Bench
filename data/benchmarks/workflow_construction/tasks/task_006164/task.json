@@ -1,0 +1,275 @@
+{
+  "task_id": "task_006164",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(255)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        },
+        {
+          "name": "__pbf_backup_7f4c82b0",
+          "type": "VARCHAR(14)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "e974b210b1802dd637e94fd4541a0e73cc888f4384e8d38ceaf2b44cafd93c6f"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    },
+    {
+      "table_id": "source_03",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_03.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 5,
+        "sha256": "f9c63113c6c6face326ecd3f07947faabf3734ff28b76963beb0a3fe3cf74670"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(3)",
+          "description": "Calendar month of the weather observation, represented by its three-letter uppercase English abbreviation."
+        },
+        {
+          "name": "Rain (mm)",
+          "type": "INT",
+          "description": "Rainfall amount measured in millimetres."
+        },
+        {
+          "name": "Rain days",
+          "type": "INT",
+          "description": "Number of rainy days in the calendar month."
+        },
+        {
+          "name": "Day Temp",
+          "type": "INT",
+          "description": "Daytime temperature measure."
+        },
+        {
+          "name": "Night Temp",
+          "type": "INT",
+          "description": "Night-time temperature measure."
+        },
+        {
+          "name": "Sunshine hours",
+          "type": "INT",
+          "description": "Monthly sunshine duration, in hours."
+        },
+        {
+          "name": "Hours of Sunshine",
+          "type": "INT",
+          "description": "Monthly sunshine duration in hours; eligible sunshine reports have a July value greater than 29."
+        },
+        {
+          "name": "Rain (mm)_2",
+          "type": "INT",
+          "description": "Rainfall amount in millimetres from an additional report."
+        },
+        {
+          "name": "Rain days_2",
+          "type": "INT",
+          "description": "Number of rainy days in an additional observation for the calendar month."
+        },
+        {
+          "name": "Day Temp_2",
+          "type": "INT",
+          "description": "Daytime temperature measure from an additional report."
+        },
+        {
+          "name": "Night Temp_2",
+          "type": "INT",
+          "description": "Night-time temperature measure from an additional report."
+        },
+        {
+          "name": "Sunshine hours_2",
+          "type": "INT",
+          "description": "Monthly sunshine duration in an additional observation, in hours."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "acb4e4a9a3f0f88f0f043b52e88db806083019a7585f3102e4b0aeb9f78b0c83"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "task_002845",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "TEXT"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "6438c26506a7f8bcd4bbea0676565d097d47c39aeba278080c24a06602aa9ef0"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 20,
+        "sha256": "a7a3dbe0dec663abdc2267dcbdb0b0fafa3a83f2de9f7ea2a03a2bd00a36f156"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Field name identifying a pair of completeness summaries; wholly unspecified reports are excluded. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Number of reported missing-count entries for the field, in entries; missing counts do not contribute."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "INT",
+          "description": "Reported number of missing values for the field, in entries; each distinct field-name-and-count report is represented once."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "7bd1938715c5b09915ded581a1381c0b43515b2c5e160d9d327df01ad620217a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "task_005679",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "eb04a9a5cee6bec9eb96f548aef3492615a4510816f80effa73bb5b7777fdf33"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)"
+        },
+        {
+          "name": "total_runs",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 177,
+        "sha256": "997ec25faf92e687d53b3db67abb400a77d8201c1e706ef20b2cbb79370e7235"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "batsman",
+          "type": "VARCHAR(17)",
+          "description": "Non-null cricket batter name, excluding the exact name YS Chahal; eligibility requires a non-null reported total-runs observation. Every batting-performance observation, run observation and summary in this row concerns this batter."
+        },
+        {
+          "name": "batsman_runs",
+          "type": "INT",
+          "description": "Number of non-null reported batter-run observations for the batter. Each qualifying non-null measure observation contributes one, including an observation whose reported value is zero."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "BIGINT",
+          "description": "Character length of the batter name."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "15bc4edf3cdca033aeb9240d5bf445cb603a811f0aef6500b80773a88bee5e44"
+      }
+    }
+  ]
+}

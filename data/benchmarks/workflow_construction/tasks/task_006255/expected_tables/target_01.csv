@@ -1,0 +1,55 @@
+Title,Runtime,Netflix exclusive region,variable,value,etl_derived_value
+The 101-Year-Old Man Who Skipped Out on the Bill and Disappeared,1 hour,"Worldwide except Nordics, DACH, Japan and Luxembourg",Runtime,"1 hour, 48 min",True
+The 101-Year-Old Man Who Skipped Out on the Bill and Disappeared, 48 min,"Worldwide except Nordics, DACH, Japan and Luxembourg",Runtime,"1 hour, 48 min",True
+6 Days,TBA,"Germany, France, Japan, Latin America, Benelux, Scandinavia, Eastern Europe, Italy, Switzerland",Runtime,TBA,True
+Bad Moms,1 hour,Japan,Runtime,"1 hour, 40 min.",False
+Bad Moms, 40 min.,Japan,Runtime,"1 hour, 40 min.",False
+Before I Fall,1 hour,Japan,Runtime,"1 hour, 38 min.",False
+Before I Fall, 38 min.,Japan,Runtime,"1 hour, 38 min.",False
+Before I Wake,1 hour,"United Kingdom, Ireland, France and Nordics",Runtime,"1 hour, 37 min.",False
+Before I Wake, 37 min.,"United Kingdom, Ireland, France and Nordics",Runtime,"1 hour, 37 min.",False
+Bushwick,1 hour,"France, South Korea",Runtime,"1 hour, 34 min.",False
+Bushwick, 34 min.,"France, South Korea",Runtime,"1 hour, 34 min.",False
+Cargo,TBA,Worldwide except Australia,Runtime,TBA,False
+David Brent: Life on the Road,1 hour,"Worldwide except United Kingdom, Ireland, Australia, and New Zealand",Runtime,"1 hour, 36 min.",False
+David Brent: Life on the Road, 36 min.,"Worldwide except United Kingdom, Ireland, Australia, and New Zealand",Runtime,"1 hour, 36 min.",False
+Divines,1 hour,Worldwide except France,Runtime,"1 hour, 45 min.",False
+Divines, 45 min.,Worldwide except France,Runtime,"1 hour, 45 min.",False
+El Faro De Las Orcas (The Lighthouse of the Orcas),1 hour,Wordwide except Spain and Argentina,Runtime,"1 hour, 50 min.",False
+El Faro De Las Orcas (The Lighthouse of the Orcas), 50 min.,Wordwide except Spain and Argentina,Runtime,"1 hour, 50 min.",False
+Good Time,1 hour,"Spain, Italy, United Kingdom, Ireland, Scandinavia, Israel, Portugal, Bulgaria, Russia, CIS, the Baltics, ex-Yugoslavia, Hungary, Poland, Czech Republic, Romania, South Korea, Singapore, Malaysia, Thailand, Japan, Australia, New Zealand",Runtime,"1 hour, 50 min",False
+Good Time, 50 min,"Spain, Italy, United Kingdom, Ireland, Scandinavia, Israel, Portugal, Bulgaria, Russia, CIS, the Baltics, ex-Yugoslavia, Hungary, Poland, Czech Republic, Romania, South Korea, Singapore, Malaysia, Thailand, Japan, Australia, New Zealand",Runtime,"1 hour, 50 min",False
+Hell or High Water,1 hour,"Italy, San Marino, Vatican City, Japan",Runtime,"1 hour, 43 min.",False
+Hell or High Water, 43 min.,"Italy, San Marino, Vatican City, Japan",Runtime,"1 hour, 43 min.",False
+In the Shadow of Iris,1 hour,Worldwide except France,Runtime,"1 hour, 38 min.",False
+In the Shadow of Iris, 38 min.,Worldwide except France,Runtime,"1 hour, 38 min.",False
+Journey to Greenland,1 hour,Worldwide except France,Runtime,"1 hour, 38 min.",False
+Journey to Greenland, 38 min.,Worldwide except France,Runtime,"1 hour, 38 min.",False
+Kevin Hart: What Now?,1 hour,Worldwide except United States,Runtime,"1 hour, 36 min.",False
+Kevin Hart: What Now?, 36 min.,Worldwide except United States,Runtime,"1 hour, 36 min.",False
+Kung Fu Panda 3,1 hour,Japan,Runtime,"1 hour, 34 min.",True
+Kung Fu Panda 3, 34 min.,Japan,Runtime,"1 hour, 34 min.",True
+The Little Prince,1 hour,"United States, United Kingdom, Ireland, Australia, New Zealand",Runtime,"1 hour, 46 min.",False
+The Little Prince, 46 min.,"United States, United Kingdom, Ireland, Australia, New Zealand",Runtime,"1 hour, 46 min.",False
+Lucid Dream,1 hour,Worldwide except South Korea,Runtime,"1 hour, 41 min",False
+Lucid Dream, 41 min,Worldwide except South Korea,Runtime,"1 hour, 41 min",False
+Mercenary,1 hour,Multiple territories,Runtime,"1 hour, 38 min.",False
+Mercenary, 38 min.,Multiple territories,Runtime,"1 hour, 38 min.",False
+Message from the King,TBA,United States and some foreign territories,Runtime,TBA,False
+Middle School: The Worst Years of My Life,1 hour,"United Kingdom, Ireland, Benelux, DACH, Italy, Spain, Japan, India",Runtime,"1 hour, 32 min.",False
+Middle School: The Worst Years of My Life, 32 min.,"United Kingdom, Ireland, Benelux, DACH, Italy, Spain, Japan, India",Runtime,"1 hour, 32 min.",False
+Mindhorn,1 hour,Worldwide except the United Kingdom and Ireland,Runtime,"1 hour, 28 min.",False
+Mindhorn, 28 min.,Worldwide except the United Kingdom and Ireland,Runtime,"1 hour, 28 min.",False
+Mudbound,2 hours,United States and select other territories,Runtime,2 hours,False
+My Happy Family,2 hours,Worldwide except France,Runtime,2 hours,False
+Pandora,2 hours,Worldwide except South Korea,Runtime,"2 hours, 16 min.",False
+Pandora, 16 min.,Worldwide except South Korea,Runtime,"2 hours, 16 min.",False
+Sahara,1 hour,"Canada, United States, and United Kingdom, Germany",Runtime,"1 hour, 24 min.",False
+Sahara, 24 min.,"Canada, United States, and United Kingdom, Germany",Runtime,"1 hour, 24 min.",False
+Sand Storm,1 hour,Worldwide except Israel,Runtime,"1 hour, 28 min.",False
+Sand Storm, 28 min.,Worldwide except Israel,Runtime,"1 hour, 28 min.",False
+Seven Sisters,TBA,United States,Runtime,TBA,False
+Slam,1 hour,Worldwide except Italy,Runtime,"1 hour, 40 min.",False
+Slam, 40 min.,Worldwide except Italy,Runtime,"1 hour, 40 min.",False
+The Space Between Us,2 hours,Japan,Runtime,2 hours,False
+Strange Weather,TBA,Worldwide except Japan,Runtime,TBA,False

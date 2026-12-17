@@ -1,0 +1,80 @@
+{
+  "task_id": "task_023095",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Size (UAA-ha)",
+          "type": "VARCHAR(29)"
+        },
+        {
+          "name": "2 -\n< 10",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_74c8d9756be71000"
+        },
+        {
+          "name": "10 -\n< 20",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_018b5819b625f00e"
+        },
+        {
+          "name": "20 -\n< 30",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_77e35e8e9668aba3"
+        },
+        {
+          "name": "30 -\n< 50",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_0a1569d9151d2f0a"
+        },
+        {
+          "name": "50 -\n< 100",
+          "type": "DOUBLE",
+          "stream_name": "__parrot_col_97eb6d43b94e6080"
+        },
+        {
+          "name": ">= 100",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Hill Farms",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "All Sizes",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 19,
+        "sha256": "7abf9386c20624cbd938a036940e001b88559651f8d2788d66b40c8580812d46"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "at least one hundred",
+          "type": "VARCHAR(10)",
+          "description": "Farm-statistic attribute label whose reported value is represented by 0.0; eligible indicator observations have a hill-farm value equal to 3.56."
+        },
+        {
+          "name": "0.0",
+          "type": "DOUBLE",
+          "description": "Reported value of the farm-statistic attribute identified by at least one hundred for the eligible farm indicator observation."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "5cfe9313b30527f80b5cf9f636875d10b22aa4163e1512671e5d3842054b2c8c"
+      }
+    }
+  ]
+}

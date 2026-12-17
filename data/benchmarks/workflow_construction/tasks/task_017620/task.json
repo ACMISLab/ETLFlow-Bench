@@ -1,0 +1,141 @@
+{
+  "task_id": "task_017620",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "INT"
+        },
+        {
+          "name": "official name",
+          "type": "VARCHAR(23)"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "area km 2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "population",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "census ranking",
+          "type": "VARCHAR(13)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "7b2cacd5d8b110eb1f204e53e7908213211a43d17d4e71dbee80ed7a08c0a637"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "competition id",
+          "type": "INT"
+        },
+        {
+          "name": "year",
+          "type": "INT"
+        },
+        {
+          "name": "theme",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "host city id",
+          "type": "INT"
+        },
+        {
+          "name": "hosts",
+          "type": "VARCHAR(36)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 6,
+        "sha256": "0d589e77b9569e5a81b78a6c5fee93e117c48a97416af5cd6c1c51ff9a7d8290"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "INT",
+          "description": "City identifier for a city-and-competition observation; scope is the five highest-population distinct complete observations, with cities lacking competitions retained."
+        },
+        {
+          "name": "official name",
+          "type": "VARCHAR(23)",
+          "description": "Official name of the city."
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR(7)",
+          "description": "Administrative status of the city."
+        },
+        {
+          "name": "area km 2",
+          "type": "DOUBLE",
+          "description": "Area of the city in square kilometres."
+        },
+        {
+          "name": "population",
+          "type": "DOUBLE",
+          "description": "Reported city population in residents; selection concerns city-and-competition observations, so multiple competitions may represent the same city."
+        },
+        {
+          "name": "census ranking",
+          "type": "VARCHAR(12)",
+          "description": "One comma-delimited census-ranking item, preserving whitespace, repeated items and empty items; a missing ranking remains missing."
+        },
+        {
+          "name": "competition id",
+          "type": "INT",
+          "description": "Identifier for the competition."
+        },
+        {
+          "name": "year",
+          "type": "INT",
+          "description": "Calendar year of the competition."
+        },
+        {
+          "name": "theme",
+          "type": "VARCHAR(19)",
+          "description": "Theme associated with the competition."
+        },
+        {
+          "name": "host city id",
+          "type": "INT",
+          "description": "Identifier for the host city."
+        },
+        {
+          "name": "hosts",
+          "type": "VARCHAR(36)",
+          "description": "Host name or names associated with the competition."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "5bbe04fb393183bd7f484179e3a2d3fa2c773729e752dc44f1f61d11d0123416"
+      }
+    }
+  ]
+}

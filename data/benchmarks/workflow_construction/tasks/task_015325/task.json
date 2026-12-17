@@ -1,0 +1,51 @@
+{
+  "task_id": "task_015325",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Title",
+          "type": "VARCHAR(64)"
+        },
+        {
+          "name": "Runtime",
+          "type": "VARCHAR(16)"
+        },
+        {
+          "name": "Netflix exclusive region",
+          "type": "VARCHAR(236)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 32,
+        "sha256": "108cc2a62cb87ed6f36edfd0e9f794ab4726a968d44a12720edc82405ed0b554"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Duration",
+          "type": "VARCHAR(16)",
+          "description": "非空作品时长，保留报告中的小时与分钟文本格式；每种时长一行。"
+        },
+        {
+          "name": "Name",
+          "type": "INT",
+          "description": "相同时长的非空作品标题观测数；每个逗号分隔独占地区条目分别贡献，重复及空文本条目保留；仅纳入计数不等于13的时长。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "52b0d3ec82e961a7ebc11a2f94e2444edaa9155c42d4e83ca7543a70d2752860"
+      }
+    }
+  ]
+}

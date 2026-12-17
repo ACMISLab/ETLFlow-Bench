@@ -1,0 +1,211 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain3",
+        "sql": "SELECT * FROM `source_1792203211008298400_0`"
+      }
+    },
+    {
+      "node_id": "input_1",
+      "node_name": "input_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "construction_chain3",
+        "sql": "SELECT * FROM `source_1792203211008298400_1`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "dummy",
+      "operation_name": "Dummy",
+      "params": {}
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "dummy",
+      "operation_name": "Dummy",
+      "params": {}
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "append",
+      "operation_name": "Append",
+      "params": {
+        "head_name": "branch_original_0",
+        "tail_name": "branch_original_1"
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "uniquerowsbyhashset",
+      "operation_name": "UniqueRowsByHashSet",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "ï»¿year"
+            },
+            {
+              "name": "mandate_description_en"
+            },
+            {
+              "name": "mandate_description_fr"
+            },
+            {
+              "name": "operational_activities_kdollars"
+            },
+            {
+              "name": "key_stakeholders_kdollars"
+            },
+            {
+              "name": "training_kdollars"
+            },
+            {
+              "name": "other_kdollars"
+            },
+            {
+              "name": "internal_governance_kdollars"
+            },
+            {
+              "name": "hospitality_kdollars"
+            },
+            {
+              "name": "conference_fees_kdollars"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ï»¿year",
+              "rename": "`ï»¿year`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "mandate_description_en",
+              "rename": "`mandate_description_en`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "mandate_description_fr",
+              "rename": "`mandate_description_fr`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "operational_activities_kdollars",
+              "rename": "`operational_activities_kdollars`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "key_stakeholders_kdollars",
+              "rename": "`key_stakeholders_kdollars`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "training_kdollars",
+              "rename": "`training_kdollars`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "other_kdollars",
+              "rename": "`other_kdollars`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "internal_governance_kdollars",
+              "rename": "`internal_governance_kdollars`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "hospitality_kdollars",
+              "rename": "`hospitality_kdollars`",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "conference_fees_kdollars",
+              "rename": "`conference_fees_kdollars`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "construction_chain3",
+        "schema": "",
+        "table": "target_1792203211008298400"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "input_1",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e4",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "source_node_id": "branch_original_3",
+      "target_node_id": "chain_project",
+      "edge_id": "e5"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e6"
+    }
+  ]
+}

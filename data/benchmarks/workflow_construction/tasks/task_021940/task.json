@@ -1,0 +1,97 @@
+{
+  "task_id": "task_021940",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "pilot id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(25)"
+        },
+        {
+          "name": "age",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 12,
+        "sha256": "e4457de15f200771e91126ca59ba4bcbd1aa2c22229c7aa23eff71776ab0b2cd"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "round",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "location",
+          "type": "VARCHAR(31)"
+        },
+        {
+          "name": "country",
+          "type": "VARCHAR(20)"
+        },
+        {
+          "name": "date",
+          "type": "VARCHAR(11)"
+        },
+        {
+          "name": "fastest qualifying",
+          "type": "VARCHAR(13)"
+        },
+        {
+          "name": "winning pilot",
+          "type": "INT"
+        },
+        {
+          "name": "winning aircraft",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 7,
+        "sha256": "f6749826e49d9512a59685b65bfed3fb205b2bbb2a1f7c22b5f9cfb10fa235d8"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "fastest qualifying",
+          "type": "VARCHAR(13)",
+          "description": "Name of the fastest qualifying pilot or reported qualification-status label; one summary per non-null label among the five oldest listed pilot-event observations, with missing ages last and only observations with non-null event place and date in scope."
+        },
+        {
+          "name": "pilot id",
+          "type": "DOUBLE",
+          "description": "Maximum pilot identifier among qualifying observations for the fastest-qualifier label; missing identifiers do not contribute."
+        },
+        {
+          "name": "age",
+          "type": "INT",
+          "description": "Minimum pilot age, in years, among qualifying observations for the fastest-qualifier label; missing ages do not contribute."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "f882b9d9bbafe9c015d237cd0c2ed3ab5c613f4cf4e7041cb7a197f31e6a1d17"
+      }
+    }
+  ]
+}

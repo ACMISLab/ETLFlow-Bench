@@ -1,0 +1,171 @@
+{
+  "task_id": "task_008833",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mongodb",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "postgresql",
+      "columns": [
+        {
+          "name": "Statistics",
+          "type": "VARCHAR(14)"
+        },
+        {
+          "name": "JAN",
+          "type": "INT"
+        },
+        {
+          "name": "OCT",
+          "type": "INT"
+        },
+        {
+          "name": "NOV",
+          "type": "INT"
+        },
+        {
+          "name": "DEC",
+          "type": "INT"
+        },
+        {
+          "name": "FEB",
+          "type": "INT"
+        },
+        {
+          "name": "MAR",
+          "type": "INT"
+        },
+        {
+          "name": "APR",
+          "type": "INT"
+        },
+        {
+          "name": "MAY",
+          "type": "INT"
+        },
+        {
+          "name": "JUN",
+          "type": "INT"
+        },
+        {
+          "name": "JUL",
+          "type": "INT"
+        },
+        {
+          "name": "AUG",
+          "type": "INT"
+        },
+        {
+          "name": "SEP",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 5,
+        "sha256": "f97b00b8b83c647781c68d90e2783cda24274e0d98262840125bb19b14824c11"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Sunshine hours",
+          "type": "INT",
+          "description": "Sunshine duration for a monthly weather observation, in hours; observations with daytime temperature equal to 31 are excluded, and repeated qualifying observations are retained."
+        },
+        {
+          "name": "Day Temp",
+          "type": "INT",
+          "description": "Daytime temperature statistic for the reporting month."
+        },
+        {
+          "name": "Rain days",
+          "type": "INT",
+          "description": "Number of rainy days in the reporting month."
+        },
+        {
+          "name": "Sunshine hours_2",
+          "type": "INT",
+          "description": "Number of nonmissing sunshine-duration observations with the same rainy-day count; the counting scope excludes nighttime temperature equal to 19 and requires a specified rainfall amount and rainy-day count."
+        },
+        {
+          "name": "etl_derived_value",
+          "type": "TEXT",
+          "description": "Sunshine-duration category: low for duration at least 206 and less than 209 hours, and other otherwise."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "9670d3e66efda2324905354786559dd8d36c765b858aab5ca974bf33c2e7f99f"
+      }
+    }
+  ]
+}

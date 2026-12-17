@@ -1,0 +1,97 @@
+{
+  "task_id": "task_021955",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "company id",
+          "type": "INT"
+        },
+        {
+          "name": "company type",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "company name",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "company address",
+          "type": "VARCHAR(30)"
+        },
+        {
+          "name": "other company details",
+          "type": "VARCHAR(21)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "abcfb2bf4a3fd9803eb115634ed768971443887ebf1ba2515c6fef3fc8fd0b43"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "maintenance contract id",
+          "type": "INT"
+        },
+        {
+          "name": "maintenance contract company id",
+          "type": "INT"
+        },
+        {
+          "name": "contract start date",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "contract end date",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "other contract details",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "e86920c81cb3f64dae139926053b248c731534b2d7cc4a67bacc3b5850adcaf7"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "company type",
+          "type": "VARCHAR(22)",
+          "description": "Nonmissing company-type category; one summary is reported per case-sensitive category."
+        },
+        {
+          "name": "maintenance contract company id",
+          "type": "INT",
+          "description": "Sum of maintenance-contract company identifier numbers across company-and-contract observations in the category; repeated observations contribute separately, missing identifiers do not contribute, and an all-missing group totals zero."
+        },
+        {
+          "name": "maintenance contract id",
+          "type": "INT",
+          "description": "Sum of maintenance-contract identifier numbers across company-and-contract observations in the category; repeated observations contribute separately, missing identifiers do not contribute, and an all-missing group totals zero."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "7bcb3e996808beef9e3a36584ef9e51acfaecd913dc22c48e238880616e8013e"
+      }
+    }
+  ]
+}

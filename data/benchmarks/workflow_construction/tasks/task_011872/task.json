@@ -1,0 +1,47 @@
+{
+  "task_id": "task_011872",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "start",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "tendercare",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 25,
+        "sha256": "f2308eaea1fdef4f1b4832a17fb7d6738064b7b1908526e43dbd6287511adaad"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "start",
+          "type": "VARCHAR(10)",
+          "description": "Non-null start date of the tendercare observation, in YYYY-MM-DD format; one minimum per date."
+        },
+        {
+          "name": "tendercare",
+          "type": "INT",
+          "description": "Minimum non-null reported tendercare measure for the start date."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "f2308eaea1fdef4f1b4832a17fb7d6738064b7b1908526e43dbd6287511adaad"
+      }
+    }
+  ]
+}

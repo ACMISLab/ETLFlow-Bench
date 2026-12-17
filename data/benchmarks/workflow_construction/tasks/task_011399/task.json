@@ -1,0 +1,129 @@
+{
+  "task_id": "task_011399",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "county id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(15)"
+        },
+        {
+          "name": "population",
+          "type": "INT"
+        },
+        {
+          "name": "police officers",
+          "type": "INT"
+        },
+        {
+          "name": "residents per officer",
+          "type": "INT"
+        },
+        {
+          "name": "case burden",
+          "type": "INT"
+        },
+        {
+          "name": "crime rate",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "police force",
+          "type": "VARCHAR(28)"
+        },
+        {
+          "name": "location",
+          "type": "VARCHAR(5)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 6,
+        "sha256": "79e1f33f8f4123f4547c3a98b4377040f6b86fa18ae7785688b0b861e6198fcb"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "city id",
+          "type": "INT"
+        },
+        {
+          "name": "county id",
+          "type": "INT"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR(12)"
+        },
+        {
+          "name": "white",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "black",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "amerindian",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "asian",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "multiracial",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "hispanic",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 17,
+        "sha256": "6f3a70c340c8c8febd697f7c346005ced990cfb4ddb1c97614cc266e7e250952"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "police force",
+          "type": "VARCHAR(28)",
+          "description": "Nonmissing police-force name; one summary per force, limited to three summaries with the lowest Northern Region total, then lowest Eastern Region total, then ascending force name, with missing totals last."
+        },
+        {
+          "name": "Northern Region",
+          "type": "DOUBLE",
+          "description": "Sum of reported county-population figures for the police force in the North region, in residents; absent coverage remains missing."
+        },
+        {
+          "name": "Eastern Region",
+          "type": "DOUBLE",
+          "description": "Sum of reported county-population figures for the police force in the East region, in residents; absent coverage remains missing."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "2b06310664f6cc058b70997015fc9d8abf56f97f07453bbd9bc7d66e1963ca74"
+      }
+    }
+  ]
+}

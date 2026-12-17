@@ -1,0 +1,515 @@
+{
+  "node": [
+    {
+      "node_id": "input_0",
+      "node_name": "input_0",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot",
+        "sql": "SELECT * FROM `source_230004082_0`"
+      }
+    },
+    {
+      "node_id": "input_1",
+      "node_name": "input_1",
+      "operation_id": "tableinput",
+      "operation_name": "TableInput",
+      "params": {
+        "connection": "parrot",
+        "sql": "SELECT * FROM `source_230004082_1`"
+      }
+    },
+    {
+      "node_id": "branch_original_0",
+      "node_name": "branch_original_0",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ï»¿\"REF_DATE\"",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "GEO",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Commodities",
+              "rename": "",
+              "length": 66,
+              "precision": -1
+            },
+            {
+              "name": "UOM",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "UOM_ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SCALAR_FACTOR",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SCALAR_ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "VECTOR",
+              "rename": "",
+              "length": 8,
+              "precision": -1
+            },
+            {
+              "name": "COORDINATE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "VALUE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_1",
+      "node_name": "branch_original_1",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "ï»¿\"REF_DATE\"",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "GEO",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "Commodities",
+              "rename": "",
+              "length": 66,
+              "precision": -1
+            },
+            {
+              "name": "UOM",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "UOM_ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SCALAR_FACTOR",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "SCALAR_ID",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "VECTOR",
+              "rename": "",
+              "length": 8,
+              "precision": -1
+            },
+            {
+              "name": "COORDINATE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            },
+            {
+              "name": "VALUE",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_2",
+      "node_name": "branch_original_2",
+      "operation_id": "append",
+      "operation_name": "Append",
+      "params": {
+        "head_name": "branch_original_0",
+        "tail_name": "branch_original_1"
+      }
+    },
+    {
+      "node_id": "branch_original_3",
+      "node_name": "branch_original_3",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private java.util.LinkedHashMap cache = new java.util.LinkedHashMap();\nprivate org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate String[] inputFieldNames;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    if (inputRowMeta != null) {\n      java.util.Iterator it = cache.keySet().iterator();\n      while (it.hasNext()) {\n        Object key = it.next();\n        Object[] saved = (Object[]) cache.get(key);\n        parrotEmitTypedRow(saved);\n      }\n    }\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n    inputFieldNames = inputRowMeta.getFieldNames();\n  }\n  java.util.List keyParts = new java.util.ArrayList();\n  for (int i = 0; i < inputFieldNames.length; i++) {\n    Object v = r[i];\n    keyParts.add(v == null ? \"\\u0000NULL\" : v.toString());\n  }\n  String key = keyParts.toString();\n  Object[] copy = java.util.Arrays.copyOf(r, r.length);\n  if (cache.containsKey(key)) {\n    cache.remove(key);\n  }\n  cache.put(key, copy);\n  return true;\n}\n\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_original_4",
+      "node_name": "branch_original_4",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate int uomIndex = -1;\nprivate boolean commaMode = false;\nprivate boolean modeDecided = false;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n    uomIndex = inputRowMeta.indexOfValue(\"UOM\");\n  }\n  if (!modeDecided) {\n    modeDecided = true;\n    Object first = r[uomIndex];\n    commaMode = (first instanceof String);\n  }\n  if (commaMode) {\n    Object val = r[uomIndex];\n    if (val == null) {\n      Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n      out[data.outputRowMeta.indexOfValue(\"UOM\")] = null;\n      parrotEmitTypedRow(out);\n    } else {\n      String s = (String) val;\n      String[] parts = s.split(\",\", -1);\n      for (int i = 0; i < parts.length; i++) {\n        Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n        out[data.outputRowMeta.indexOfValue(\"UOM\")] = parts[i];\n        parrotEmitTypedRow(out);\n      }\n    }\n  } else {\n    Object val = r[uomIndex];\n    if (val == null) {\n      Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n      out[data.outputRowMeta.indexOfValue(\"UOM\")] = null;\n      parrotEmitTypedRow(out);\n    } else {\n      Object[] out1 = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n      parrotEmitTypedRow(out1);\n      Object[] out2 = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n      parrotEmitTypedRow(out2);\n    }\n  }\n  return true;\n}\n\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_original_5",
+      "node_name": "branch_original_5",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Commodities",
+            "function": "IS NOT NULL",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_6",
+      "node_name": "branch_original_6",
+      "operation_id": "memorygroupby",
+      "operation_name": "MemoryGroupBy",
+      "params": {
+        "group": {
+          "field": [
+            {
+              "name": "Commodities"
+            }
+          ]
+        },
+        "fields": {
+          "field": [
+            {
+              "aggregate": "SCALAR_ID",
+              "subject": "SCALAR_ID",
+              "type": "MIN"
+            },
+            {
+              "aggregate": "COORDINATE",
+              "subject": "COORDINATE",
+              "type": "SUM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_7",
+      "node_name": "branch_original_7",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate int sumIndex = -1;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n    sumIndex = inputRowMeta.indexOfValue(\"COORDINATE\");\n  }\n  Object[] out = java.util.Arrays.copyOf(r, data.outputRowMeta.size());\n  if (out[sumIndex] == null) {\n    int type = data.outputRowMeta.getValueMeta(sumIndex).getType();\n    if (type == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER) {\n      out[sumIndex] = java.math.BigDecimal.ZERO;\n    } else if (type == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER) {\n      out[sumIndex] = Long.valueOf(0L);\n    } else {\n      out[sumIndex] = Double.valueOf(0.0d);\n    }\n  }\n  parrotEmitTypedRow(out);\n  return true;\n}\n\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_original_8",
+      "node_name": "branch_original_8",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Commodities",
+              "rename": "",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "branch_original_9",
+      "node_name": "branch_original_9",
+      "operation_id": "userdefinedjavaclass",
+      "operation_name": "UserDefinedJavaClass",
+      "params": {
+        "definitions": {
+          "definition": [
+            {
+              "class_name": "Processor",
+              "class_type": "TRANSFORM_CLASS",
+              "class_source": "private org.apache.hop.core.row.IRowMeta inputRowMeta;\nprivate int commIndex = -1;\n\npublic boolean processRow() throws org.apache.hop.core.exception.HopException {\n  Object[] r = getRow();\n  if (r == null) {\n    setOutputDone();\n    return false;\n  }\n  if (inputRowMeta == null) {\n    inputRowMeta = getInputRowMeta();\n    commIndex = inputRowMeta.indexOfValue(\"Commodities\");\n  }\n  if (r[commIndex] != null) {\n    parrotEmitTypedRow(r);\n  }\n  return true;\n}\n\nprivate void parrotEmitTypedRow(Object[] row) throws org.apache.hop.core.exception.HopException {\n  if (row.length < data.outputRowMeta.size()) {\n    throw new org.apache.hop.core.exception.HopException(\"Output row is shorter than declared metadata\");\n  }\n  for (int i = 0; i < data.outputRowMeta.size(); i++) {\n    Object v = row[i];\n    if (v == null || !(v instanceof Number)) continue;\n    int t = data.outputRowMeta.getValueMeta(i).getType();\n    if (t == org.apache.hop.core.row.IValueMeta.TYPE_NUMBER && !(v instanceof Double)) {\n      row[i] = Double.valueOf(((Number)v).doubleValue());\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_INTEGER && !(v instanceof Long)) {\n      try { row[i] = Long.valueOf(new java.math.BigDecimal(v.toString()).longValueExact()); }\n      catch (ArithmeticException ex) { throw new org.apache.hop.core.exception.HopException(\"Nonintegral or overflowing Integer output\", ex); }\n    } else if (t == org.apache.hop.core.row.IValueMeta.TYPE_BIGNUMBER && !(v instanceof java.math.BigDecimal)) {\n      row[i] = new java.math.BigDecimal(v.toString());\n    }\n  }\n  putRow(data.outputRowMeta, row);\n}\n"
+            }
+          ]
+        },
+        "fields": {
+          "field": []
+        },
+        "clear_result_fields": false
+      }
+    },
+    {
+      "node_id": "branch_original_10",
+      "node_name": "branch_original_10",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Commodities",
+              "rename": "Goods and Products",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "parrot_group_nonnull_11",
+      "node_name": "parrot_group_nonnull_11",
+      "operation_id": "filterrows",
+      "operation_name": "FilterRows",
+      "params": {
+        "compare": {
+          "condition": {
+            "negated": "N",
+            "leftvalue": "Commodities",
+            "function": "<>",
+            "operator": "-",
+            "rightvalue": null,
+            "value": {
+              "name": null,
+              "type": "String",
+              "text": "",
+              "mask": null,
+              "length": -1,
+              "precision": -1,
+              "isnull": "Y"
+            }
+          }
+        }
+      }
+    },
+    {
+      "node_id": "parrot_group_output_order_12",
+      "node_name": "parrot_group_output_order_12",
+      "operation_id": "sortrows",
+      "operation_name": "SortRows",
+      "params": {
+        "fields": {
+          "field": [
+            {
+              "name": "Commodities",
+              "ascending": true,
+              "case_sensitive": true,
+              "collator_enabled": false,
+              "collator_strength": 0,
+              "presorted": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_project",
+      "node_name": "chain_project",
+      "operation_id": "selectvalues",
+      "operation_name": "SelectValues",
+      "params": {
+        "fields": {
+          "select_unspecified": false,
+          "field": [
+            {
+              "name": "Goods and Products",
+              "rename": "`Goods and Products`",
+              "length": -1,
+              "precision": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "chain_load",
+      "node_name": "chain_load",
+      "operation_id": "tableoutput",
+      "operation_name": "TableOutput",
+      "params": {
+        "connection": "parrot",
+        "schema": "",
+        "table": "target_230004082"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e0",
+      "source_node_id": "input_0",
+      "target_node_id": "branch_original_0"
+    },
+    {
+      "edge_id": "e1",
+      "source_node_id": "input_1",
+      "target_node_id": "branch_original_1"
+    },
+    {
+      "edge_id": "e2",
+      "source_node_id": "branch_original_0",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e3",
+      "source_node_id": "branch_original_1",
+      "target_node_id": "branch_original_2"
+    },
+    {
+      "edge_id": "e4",
+      "source_node_id": "branch_original_2",
+      "target_node_id": "branch_original_3"
+    },
+    {
+      "edge_id": "e5",
+      "source_node_id": "branch_original_3",
+      "target_node_id": "branch_original_4"
+    },
+    {
+      "edge_id": "e6",
+      "source_node_id": "branch_original_4",
+      "target_node_id": "branch_original_5"
+    },
+    {
+      "edge_id": "e7",
+      "source_node_id": "parrot_group_nonnull_11",
+      "target_node_id": "branch_original_6"
+    },
+    {
+      "edge_id": "e8",
+      "source_node_id": "parrot_group_output_order_12",
+      "target_node_id": "branch_original_7"
+    },
+    {
+      "edge_id": "e9",
+      "source_node_id": "branch_original_7",
+      "target_node_id": "branch_original_8"
+    },
+    {
+      "edge_id": "e10",
+      "source_node_id": "branch_original_8",
+      "target_node_id": "branch_original_9"
+    },
+    {
+      "edge_id": "e11",
+      "source_node_id": "branch_original_9",
+      "target_node_id": "branch_original_10"
+    },
+    {
+      "source_node_id": "branch_original_5",
+      "target_node_id": "parrot_group_nonnull_11",
+      "edge_id": "e12"
+    },
+    {
+      "source_node_id": "branch_original_6",
+      "target_node_id": "parrot_group_output_order_12",
+      "edge_id": "e13"
+    },
+    {
+      "source_node_id": "branch_original_10",
+      "target_node_id": "chain_project",
+      "edge_id": "e14"
+    },
+    {
+      "source_node_id": "chain_project",
+      "target_node_id": "chain_load",
+      "edge_id": "e15"
+    }
+  ]
+}

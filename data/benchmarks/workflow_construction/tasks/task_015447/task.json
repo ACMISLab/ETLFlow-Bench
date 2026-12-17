@@ -1,0 +1,92 @@
+{
+  "task_id": "task_015447",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "Model",
+          "type": "VARCHAR(38)"
+        },
+        {
+          "name": "iPod touch (1st generation)",
+          "type": "VARCHAR(151)"
+        },
+        {
+          "name": "iPod touch (2nd generation)",
+          "type": "VARCHAR(151)"
+        },
+        {
+          "name": "iPod touch (3rd generation)",
+          "type": "VARCHAR(151)"
+        },
+        {
+          "name": "iPod touch (4th generation)",
+          "type": "VARCHAR(153)"
+        },
+        {
+          "name": "iPod touch (5th generation) Left: 32 and 64GB version and 16GB version for 2014 Right: 16GB version for 2013",
+          "type": "VARCHAR(117)"
+        },
+        {
+          "name": "iPod touch (6th generation)",
+          "type": "VARCHAR(184)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 33,
+        "sha256": "b3af79fe5efe0de4ec89cc2a20faa2aba140e8bdca42ec7b7fe5bf1acf31abd4"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Model",
+          "type": "VARCHAR(38)",
+          "description": "Feature or specification label for an iPod touch comparison."
+        },
+        {
+          "name": "iPod touch (1st generation)",
+          "type": "VARCHAR(151)",
+          "description": "Reported feature specification or capability for the iPod touch generation and variant named by this field; units and qualifications are included in the specification text."
+        },
+        {
+          "name": "iPod touch (2nd generation)",
+          "type": "VARCHAR(151)",
+          "description": "Reported feature specification or capability for the iPod touch generation and variant named by this field; units and qualifications are included in the specification text."
+        },
+        {
+          "name": "iPod touch (3rd generation)",
+          "type": "VARCHAR(151)",
+          "description": "Reported feature specification or capability for the iPod touch generation and variant named by this field; units and qualifications are included in the specification text."
+        },
+        {
+          "name": "iPod touch (4th generation)",
+          "type": "VARCHAR(153)",
+          "description": "Reported feature specification or capability for the iPod touch generation and variant named by this field; units and qualifications are included in the specification text."
+        },
+        {
+          "name": "iPod touch (5th generation) Left: 32 and 64GB version and 16GB version for 2014 Right: 16GB version for 2013",
+          "type": "VARCHAR(117)",
+          "description": "Reported feature specification or capability for the iPod touch generation and variant named by this field; units and qualifications are included in the specification text."
+        },
+        {
+          "name": "iPod touch (6th generation)",
+          "type": "VARCHAR(184)",
+          "description": "Reported feature specification or capability for the iPod touch generation and variant named by this field; units and qualifications are included in the specification text."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "7713b5a192da444b8d30e3c5425ca36a70d5831b8b5132d6eb1743a7638227e2"
+      }
+    }
+  ]
+}

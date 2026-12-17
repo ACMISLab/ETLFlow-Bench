@@ -1,0 +1,73 @@
+{
+  "task_id": "task_001685",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "__pbf_f6f4278f5d",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 20,
+        "sha256": "333001f3e3cb2f481f3c1e2b2cc13b9fe2e2381a8e54faff6d3a874d99379961"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "csv",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)"
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "native_csv",
+        "has_header": false,
+        "row_count": 20,
+        "sha256": "308126c9028cc9d3fdc4d1c227e8a275334861bce4bacc6403a569e0baa484cc"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "Field_Name",
+          "type": "VARCHAR(22)",
+          "description": "Non-null name of the attribute assessed for missingness. Every missing-value count and completeness summary in the row concerns this attribute."
+        },
+        {
+          "name": "Missing_Count",
+          "type": "INT",
+          "description": "Non-null reported missing-value count for the attribute; repeated observations are retained."
+        },
+        {
+          "name": "Missing_Count_2",
+          "type": "DOUBLE",
+          "description": "Arithmetic mean of non-null missing-value counts for the attribute. The mean is the sum of eligible non-null reported counts divided by the number of those reports."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "c07cd29e498012cc938216c8b0de7ef5c1c85913f4dd782150577a912daf8d95"
+      }
+    }
+  ]
+}

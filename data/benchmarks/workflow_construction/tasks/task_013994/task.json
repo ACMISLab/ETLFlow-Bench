@@ -1,0 +1,93 @@
+{
+  "task_id": "task_013994",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "document type code",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "document type description",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 3,
+        "sha256": "3df437a7ba0825d702ebd932caaf8a1193746bcaf547fad5add6bd31204a2860"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "document id",
+          "type": "INT"
+        },
+        {
+          "name": "document status code",
+          "type": "VARCHAR(7)"
+        },
+        {
+          "name": "document type code",
+          "type": "VARCHAR(10)"
+        },
+        {
+          "name": "shipping agent code",
+          "type": "VARCHAR(2)"
+        },
+        {
+          "name": "receipt date",
+          "type": "VARCHAR(19)"
+        },
+        {
+          "name": "receipt number",
+          "type": "INT"
+        },
+        {
+          "name": "other details",
+          "type": "VARCHAR(1)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 15,
+        "sha256": "5b72ce03443bdf2ea270a61bdf5acaa95ff02d8509ca13c7c71c4c54d042b805"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "SH",
+          "type": "INT",
+          "description": "Number of documents attributed to shipping agent SH, counting documents with non-null identifiers and agent codes; only summaries with a count of 1 qualify."
+        },
+        {
+          "name": "variable",
+          "type": "VARCHAR(19)",
+          "description": "Shipping-agent category or document-measure label; each distinct category-and-value observation is represented once."
+        },
+        {
+          "name": "value",
+          "type": "VARCHAR(11)",
+          "description": "Document count for a shipping-agent category, or the label document id for the document-measure category, represented as text."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "3d7b4af7c6a35b9650ca6ffdb98002a5e8fb08f27e28156abe6bb605b11f0ac7"
+      }
+    }
+  ]
+}

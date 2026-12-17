@@ -1,0 +1,131 @@
+{
+  "task_id": "task_004135",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 103,
+        "sha256": "572b84910b76d22f56e38ba3d870c215886d21de816a4075c39d0b2de4d29fba"
+      }
+    },
+    {
+      "table_id": "source_02",
+      "storage_type": "json",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)"
+        },
+        {
+          "name": "calaccess_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT"
+        },
+        {
+          "name": "prop_name",
+          "type": "VARCHAR(155)"
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "calaccess_committee_id",
+          "type": "INT"
+        },
+        {
+          "name": "committee_name",
+          "type": "VARCHAR(200)"
+        },
+        {
+          "name": "committee_position",
+          "type": "VARCHAR(7)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_02.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 102,
+        "sha256": "a023e1d36708f38c6948dd36070085ef9028208f0113cc6e09f7db68515a4fc8"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "ocd_prop_id",
+          "type": "VARCHAR(48)",
+          "description": "Ballot proposition identifier; one summary is reported for each proposition."
+        },
+        {
+          "name": "ccdc_prop_id",
+          "type": "INT",
+          "description": "Sum of CCDC proposition identifier numbers across distinct complete proposition-committee observations; wholly unspecified observations are excluded."
+        },
+        {
+          "name": "ccdc_committee_id",
+          "type": "INT",
+          "description": "Number of nonmissing CCDC committee identifiers across distinct complete proposition-committee observations, in entries. Each eligible non-null committee-identifier observation contributes one."
+        },
+        {
+          "name": "OPPOSE",
+          "type": "DOUBLE",
+          "description": "Maximum CalAccess committee identifier among observations opposing the proposition; missing when no opposing observation is available. The proposition scope is ocd_prop_id."
+        },
+        {
+          "name": "SUPPORT",
+          "type": "DOUBLE",
+          "description": "Maximum CalAccess committee identifier among observations supporting the proposition; missing when no supporting observation is available. The proposition scope is ocd_prop_id."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "96c565ab71c675d3a8e0769ab911b8bcfc9d294fe4cca5c977f84bc744405e95"
+      }
+    }
+  ]
+}

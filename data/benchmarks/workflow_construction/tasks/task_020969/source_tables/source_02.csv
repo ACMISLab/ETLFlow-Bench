@@ -1,0 +1,1001 @@
+"ï»¿""REF_DATE""",GEO,DGUID,Employment size,North American Industry Classification System (NAICS),UOM,UOM_ID,SCALAR_FACTOR,SCALAR_ID,VECTOR
+2021-01,St. John's,2016S0503001,"Total, with employees","Total, all industries [1]",Number,223,units,0,v1278605339
+2021-01,St. John's,2016S0503001,"Total, with employees",Unclassified [2],Number,223,units,0,v1278605340
+2021-01,St. John's,2016S0503001,"Total, with employees","Sub-total, classified [3]",Number,223,units,0,v1278605341
+2021-01,St. John's,2016S0503001,"Total, with employees","Agriculture, forestry, fishing and hunting [11]",Number,223,units,0,v1278605342
+2021-01,St. John's,2016S0503001,"Total, with employees","Mining, quarrying, and oil and gas extraction [21]",Number,223,units,0,v1278605343
+2021-01,St. John's,2016S0503001,"Total, with employees",Utilities [22],Number,223,units,0,v1278605344
+2021-01,St. John's,2016S0503001,"Total, with employees",Construction [23],Number,223,units,0,v1278605345
+2021-01,St. John's,2016S0503001,"Total, with employees",Manufacturing [31-33],Number,223,units,0,v1278605346
+2021-01,St. John's,2016S0503001,"Total, with employees",Wholesale trade [41],Number,223,units,0,v1278605347
+2021-01,St. John's,2016S0503001,"Total, with employees",Retail trade [44-45],Number,223,units,0,v1278605348
+2021-01,St. John's,2016S0503001,"Total, with employees",Transportation and warehousing [48-49],Number,223,units,0,v1278605349
+2021-01,St. John's,2016S0503001,"Total, with employees",Information and cultural industries [51],Number,223,units,0,v1278605350
+2021-01,St. John's,2016S0503001,"Total, with employees",Finance and insurance [52],Number,223,units,0,v1278605351
+2021-01,St. John's,2016S0503001,"Total, with employees",Real estate and rental and leasing [53],Number,223,units,0,v1278605352
+2021-01,St. John's,2016S0503001,"Total, with employees","Professional, scientific and technical services [54]",Number,223,units,0,v1278605353
+2021-01,St. John's,2016S0503001,"Total, with employees",Management of companies and enterprises [55],Number,223,units,0,v1278605354
+2021-01,St. John's,2016S0503001,"Total, with employees","Administrative and support, waste management and remediation services [56]",Number,223,units,0,v1278605355
+2021-01,St. John's,2016S0503001,"Total, with employees",Educational services [61],Number,223,units,0,v1278605356
+2021-01,St. John's,2016S0503001,"Total, with employees",Health care and social assistance [62],Number,223,units,0,v1278605357
+2021-01,St. John's,2016S0503001,"Total, with employees","Arts, entertainment and recreation [71]",Number,223,units,0,v1278605358
+2021-01,St. John's,2016S0503001,"Total, with employees",Accommodation and food services [72],Number,223,units,0,v1278605359
+2021-01,St. John's,2016S0503001,"Total, with employees",Other services (except public administration) [81],Number,223,units,0,v1278605360
+2021-01,St. John's,2016S0503001,"Total, with employees",Public administration [91],Number,223,units,0,v1278605361
+2021-01,St. John's,2016S0503001,"Total, with employees",Crop production [111],Number,223,units,0,v1278605362
+2021-01,St. John's,2016S0503001,"Total, with employees",Animal production and aquaculture [112],Number,223,units,0,v1278605363
+2021-01,St. John's,2016S0503001,"Total, with employees","Fishing, hunting and trapping [114]",Number,223,units,0,v1278605365
+2021-01,St. John's,2016S0503001,"Total, with employees",Support activities for agriculture and forestry [115],Number,223,units,0,v1278605366
+2021-01,St. John's,2016S0503001,"Total, with employees",Oil and gas extraction [211],Number,223,units,0,v1278605367
+2021-01,St. John's,2016S0503001,"Total, with employees",Mining and quarrying (except oil and gas) [212],Number,223,units,0,v1278605368
+2021-01,St. John's,2016S0503001,"Total, with employees","Support activities for mining, and oil and gas extraction [213]",Number,223,units,0,v1278605369
+2021-01,St. John's,2016S0503001,"Total, with employees",Utilities [221],Number,223,units,0,v1278605370
+2021-01,St. John's,2016S0503001,"Total, with employees",Construction of buildings [236],Number,223,units,0,v1278605371
+2021-01,St. John's,2016S0503001,"Total, with employees",Heavy and civil engineering construction [237],Number,223,units,0,v1278605372
+2021-01,St. John's,2016S0503001,"Total, with employees",Specialty trade contractors [238],Number,223,units,0,v1278605373
+2021-01,St. John's,2016S0503001,"Total, with employees",Food manufacturing [311],Number,223,units,0,v1278605374
+2021-01,St. John's,2016S0503001,"Total, with employees",Beverage and tobacco product manufacturing [312],Number,223,units,0,v1278605375
+2021-01,St. John's,2016S0503001,"Total, with employees",Textile mills [313],Number,223,units,0,v1278605376
+2021-01,St. John's,2016S0503001,"Total, with employees",Textile product mills [314],Number,223,units,0,v1278605377
+2021-01,St. John's,2016S0503001,"Total, with employees",Clothing manufacturing [315],Number,223,units,0,v1278605378
+2021-01,St. John's,2016S0503001,"Total, with employees",Wood product manufacturing [321],Number,223,units,0,v1278605380
+2021-01,St. John's,2016S0503001,"Total, with employees",Paper manufacturing [322],Number,223,units,0,v1278605381
+2021-01,St. John's,2016S0503001,"Total, with employees",Printing and related support activities [323],Number,223,units,0,v1278605382
+2021-01,St. John's,2016S0503001,"Total, with employees",Chemical manufacturing [325],Number,223,units,0,v1278605384
+2021-01,St. John's,2016S0503001,"Total, with employees",Plastics and rubber products manufacturing [326],Number,223,units,0,v1278605385
+2021-01,St. John's,2016S0503001,"Total, with employees",Non-metallic mineral product manufacturing [327],Number,223,units,0,v1278605386
+2021-01,St. John's,2016S0503001,"Total, with employees",Primary metal manufacturing [331],Number,223,units,0,v1278605387
+2021-01,St. John's,2016S0503001,"Total, with employees",Fabricated metal product manufacturing [332],Number,223,units,0,v1278605388
+2021-01,St. John's,2016S0503001,"Total, with employees",Machinery manufacturing [333],Number,223,units,0,v1278605389
+2021-01,St. John's,2016S0503001,"Total, with employees",Computer and electronic product manufacturing [334],Number,223,units,0,v1278605390
+2021-01,St. John's,2016S0503001,"Total, with employees","Electrical equipment, appliance and component manufacturing [335]",Number,223,units,0,v1278605391
+2021-01,St. John's,2016S0503001,"Total, with employees",Transportation equipment manufacturing [336],Number,223,units,0,v1278605392
+2021-01,St. John's,2016S0503001,"Total, with employees",Furniture and related product manufacturing [337],Number,223,units,0,v1278605393
+2021-01,St. John's,2016S0503001,"Total, with employees",Miscellaneous manufacturing [339],Number,223,units,0,v1278605394
+2021-01,St. John's,2016S0503001,"Total, with employees",Farm product merchant wholesalers [411],Number,223,units,0,v1278605395
+2021-01,St. John's,2016S0503001,"Total, with employees",Petroleum and petroleum products merchant wholesalers [412],Number,223,units,0,v1278605396
+2021-01,St. John's,2016S0503001,"Total, with employees","Food, beverage and tobacco merchant wholesalers [413]",Number,223,units,0,v1278605397
+2021-01,St. John's,2016S0503001,"Total, with employees",Personal and household goods merchant wholesalers [414],Number,223,units,0,v1278605398
+2021-01,St. John's,2016S0503001,"Total, with employees",Motor vehicle and motor vehicle parts and accessories merchant wholesalers [415],Number,223,units,0,v1278605399
+2021-01,St. John's,2016S0503001,"Total, with employees",Building material and supplies merchant wholesalers [416],Number,223,units,0,v1278605400
+2021-01,St. John's,2016S0503001,"Total, with employees","Machinery, equipment and supplies merchant wholesalers [417]",Number,223,units,0,v1278605401
+2021-01,St. John's,2016S0503001,"Total, with employees",Miscellaneous merchant wholesalers [418],Number,223,units,0,v1278605402
+2021-01,St. John's,2016S0503001,"Total, with employees","Business-to-business electronic markets, and agents and brokers [419]",Number,223,units,0,v1278605403
+2021-01,St. John's,2016S0503001,"Total, with employees",Motor vehicle and parts dealers [441],Number,223,units,0,v1278605404
+2021-01,St. John's,2016S0503001,"Total, with employees",Furniture and home furnishings stores [442],Number,223,units,0,v1278605405
+2021-01,St. John's,2016S0503001,"Total, with employees",Electronics and appliance stores [443],Number,223,units,0,v1278605406
+2021-01,St. John's,2016S0503001,"Total, with employees",Building material and garden equipment and supplies dealers [444],Number,223,units,0,v1278605407
+2021-01,St. John's,2016S0503001,"Total, with employees",Food and beverage stores [445],Number,223,units,0,v1278605408
+2021-01,St. John's,2016S0503001,"Total, with employees",Health and personal care stores [446],Number,223,units,0,v1278605409
+2021-01,St. John's,2016S0503001,"Total, with employees",Gasoline stations [447],Number,223,units,0,v1278605410
+2021-01,St. John's,2016S0503001,"Total, with employees",Clothing and clothing accessories stores [448],Number,223,units,0,v1278605411
+2021-01,St. John's,2016S0503001,"Total, with employees","Sporting goods, hobby, book and music stores [451]",Number,223,units,0,v1278605412
+2021-01,St. John's,2016S0503001,"Total, with employees",General merchandise stores [452],Number,223,units,0,v1278605413
+2021-01,St. John's,2016S0503001,"Total, with employees",Miscellaneous store retailers [453],Number,223,units,0,v1278605414
+2021-01,St. John's,2016S0503001,"Total, with employees",Non-store retailers [454],Number,223,units,0,v1278605415
+2021-01,St. John's,2016S0503001,"Total, with employees",Air transportation [481],Number,223,units,0,v1278605416
+2021-01,St. John's,2016S0503001,"Total, with employees",Water transportation [483],Number,223,units,0,v1278605418
+2021-01,St. John's,2016S0503001,"Total, with employees",Truck transportation [484],Number,223,units,0,v1278605419
+2021-01,St. John's,2016S0503001,"Total, with employees",Transit and ground passenger transportation [485],Number,223,units,0,v1278605420
+2021-01,St. John's,2016S0503001,"Total, with employees",Scenic and sightseeing transportation [487],Number,223,units,0,v1278605422
+2021-01,St. John's,2016S0503001,"Total, with employees",Support activities for transportation [488],Number,223,units,0,v1278605423
+2021-01,St. John's,2016S0503001,"Total, with employees",Postal service [491],Number,223,units,0,v1278605424
+2021-01,St. John's,2016S0503001,"Total, with employees",Couriers and messengers [492],Number,223,units,0,v1278605425
+2021-01,St. John's,2016S0503001,"Total, with employees",Warehousing and storage [493],Number,223,units,0,v1278605426
+2021-01,St. John's,2016S0503001,"Total, with employees",Publishing industries [511],Number,223,units,0,v1278605427
+2021-01,St. John's,2016S0503001,"Total, with employees",Motion picture and sound recording industries [512],Number,223,units,0,v1278605428
+2021-01,St. John's,2016S0503001,"Total, with employees",Broadcasting (except Internet) [515],Number,223,units,0,v1278605429
+2021-01,St. John's,2016S0503001,"Total, with employees",Telecommunications [517],Number,223,units,0,v1278605430
+2021-01,St. John's,2016S0503001,"Total, with employees","Data processing, hosting, and related services [518]",Number,223,units,0,v1278605431
+2021-01,St. John's,2016S0503001,"Total, with employees",Other information services [519],Number,223,units,0,v1278605432
+2021-01,St. John's,2016S0503001,"Total, with employees",Credit intermediation and related activities [522],Number,223,units,0,v1278605434
+2021-01,St. John's,2016S0503001,"Total, with employees","Securities, commodity contracts, and other financial investment and related activities [523]",Number,223,units,0,v1278605435
+2021-01,St. John's,2016S0503001,"Total, with employees",Insurance carriers and related activities [524],Number,223,units,0,v1278605436
+2021-01,St. John's,2016S0503001,"Total, with employees",Funds and other financial vehicles [526],Number,223,units,0,v1278605437
+2021-01,St. John's,2016S0503001,"Total, with employees",Real estate [531],Number,223,units,0,v1278605438
+2021-01,St. John's,2016S0503001,"Total, with employees",Rental and leasing services [532],Number,223,units,0,v1278605439
+2021-01,St. John's,2016S0503001,"Total, with employees",Lessors of non-financial intangible assets (except copyrighted works) [533],Number,223,units,0,v1278605440
+2021-01,St. John's,2016S0503001,"Total, with employees","Professional, scientific and technical services [541]",Number,223,units,0,v1278605441
+2021-01,St. John's,2016S0503001,"Total, with employees",Management of companies and enterprises [551],Number,223,units,0,v1278605442
+2021-01,St. John's,2016S0503001,"Total, with employees",Administrative and support services [561],Number,223,units,0,v1278605443
+2021-01,St. John's,2016S0503001,"Total, with employees",Waste management and remediation services [562],Number,223,units,0,v1278605444
+2021-01,St. John's,2016S0503001,"Total, with employees",Educational services [611],Number,223,units,0,v1278605445
+2021-01,St. John's,2016S0503001,"Total, with employees",Ambulatory health care services [621],Number,223,units,0,v1278605446
+2021-01,St. John's,2016S0503001,"Total, with employees",Hospitals [622],Number,223,units,0,v1278605447
+2021-01,St. John's,2016S0503001,"Total, with employees",Nursing and residential care facilities [623],Number,223,units,0,v1278605448
+2021-01,St. John's,2016S0503001,"Total, with employees",Social assistance [624],Number,223,units,0,v1278605449
+2021-01,St. John's,2016S0503001,"Total, with employees","Performing arts, spectator sports and related industries [711]",Number,223,units,0,v1278605450
+2021-01,St. John's,2016S0503001,"Total, with employees",Heritage institutions [712],Number,223,units,0,v1278605451
+2021-01,St. John's,2016S0503001,"Total, with employees","Amusement, gambling and recreation industries [713]",Number,223,units,0,v1278605452
+2021-01,St. John's,2016S0503001,"Total, with employees",Accommodation services [721],Number,223,units,0,v1278605453
+2021-01,St. John's,2016S0503001,"Total, with employees",Food services and drinking places [722],Number,223,units,0,v1278605454
+2021-01,St. John's,2016S0503001,"Total, with employees",Repair and maintenance [811],Number,223,units,0,v1278605455
+2021-01,St. John's,2016S0503001,"Total, with employees",Personal and laundry services [812],Number,223,units,0,v1278605456
+2021-01,St. John's,2016S0503001,"Total, with employees","Religious, grant-making, civic, and professional and similar organizations [813]",Number,223,units,0,v1278605457
+2021-01,St. John's,2016S0503001,"Total, with employees",Private households [814],Number,223,units,0,v1278605458
+2021-01,St. John's,2016S0503001,"Total, with employees",Federal government public administration [911],Number,223,units,0,v1278605459
+2021-01,St. John's,2016S0503001,"Total, with employees",Provincial and territorial public administration [912],Number,223,units,0,v1278605460
+2021-01,St. John's,2016S0503001,"Total, with employees","Local, municipal and regional public administration [913]",Number,223,units,0,v1278605461
+2021-01,St. John's,2016S0503001,"Total, with employees",International and other extra-territorial public administration [919],Number,223,units,0,v1278605463
+2021-01,St. John's,2016S0503001,"Total, with employees",Vegetable and melon farming [1112],Number,223,units,0,v1278605465
+2021-01,St. John's,2016S0503001,"Total, with employees","Greenhouse, nursery and floriculture production [1114]",Number,223,units,0,v1278605467
+2021-01,St. John's,2016S0503001,"Total, with employees",Other crop farming [1119],Number,223,units,0,v1278605468
+2021-01,St. John's,2016S0503001,"Total, with employees",Cattle ranching and farming [1121],Number,223,units,0,v1278605469
+2021-01,St. John's,2016S0503001,"Total, with employees",Poultry and egg production [1123],Number,223,units,0,v1278605471
+2021-01,St. John's,2016S0503001,"Total, with employees",Aquaculture [1125],Number,223,units,0,v1278605473
+2021-01,St. John's,2016S0503001,"Total, with employees",Other animal production [1129],Number,223,units,0,v1278605474
+2021-01,St. John's,2016S0503001,"Total, with employees",Fishing [1141],Number,223,units,0,v1278605478
+2021-01,St. John's,2016S0503001,"Total, with employees",Hunting and trapping [1142],Number,223,units,0,v1278605479
+2021-01,St. John's,2016S0503001,"Total, with employees",Support activities for crop production [1151],Number,223,units,0,v1278605480
+2021-01,St. John's,2016S0503001,"Total, with employees",Support activities for animal production [1152],Number,223,units,0,v1278605481
+2021-01,St. John's,2016S0503001,"Total, with employees",Oil and gas extraction [2111],Number,223,units,0,v1278605483
+2021-01,St. John's,2016S0503001,"Total, with employees",Metal ore mining [2122],Number,223,units,0,v1278605485
+2021-01,St. John's,2016S0503001,"Total, with employees",Non-metallic mineral mining and quarrying [2123],Number,223,units,0,v1278605486
+2021-01,St. John's,2016S0503001,"Total, with employees","Support activities for mining, and oil and gas extraction [2131]",Number,223,units,0,v1278605487
+2021-01,St. John's,2016S0503001,"Total, with employees","Electric power generation, transmission and distribution [2211]",Number,223,units,0,v1278605488
+2021-01,St. John's,2016S0503001,"Total, with employees","Water, sewage and other systems [2213]",Number,223,units,0,v1278605490
+2021-01,St. John's,2016S0503001,"Total, with employees",Residential building construction [2361],Number,223,units,0,v1278605491
+2021-01,St. John's,2016S0503001,"Total, with employees",Non-residential building construction [2362],Number,223,units,0,v1278605492
+2021-01,St. John's,2016S0503001,"Total, with employees",Utility system construction [2371],Number,223,units,0,v1278605493
+2021-01,St. John's,2016S0503001,"Total, with employees",Land subdivision [2372],Number,223,units,0,v1278605494
+2021-01,St. John's,2016S0503001,"Total, with employees","Highway, street and bridge construction [2373]",Number,223,units,0,v1278605495
+2021-01,St. John's,2016S0503001,"Total, with employees",Other heavy and civil engineering construction [2379],Number,223,units,0,v1278605496
+2021-01,St. John's,2016S0503001,"Total, with employees","Foundation, structure, and building exterior contractors [2381]",Number,223,units,0,v1278605497
+2021-01,St. John's,2016S0503001,"Total, with employees",Building equipment contractors [2382],Number,223,units,0,v1278605498
+2021-01,St. John's,2016S0503001,"Total, with employees",Building finishing contractors [2383],Number,223,units,0,v1278605499
+2021-01,St. John's,2016S0503001,"Total, with employees",Other specialty trade contractors [2389],Number,223,units,0,v1278605500
+2021-01,St. John's,2016S0503001,"Total, with employees",Animal food manufacturing [3111],Number,223,units,0,v1278605501
+2021-01,St. John's,2016S0503001,"Total, with employees",Sugar and confectionery product manufacturing [3113],Number,223,units,0,v1278605503
+2021-01,St. John's,2016S0503001,"Total, with employees",Dairy product manufacturing [3115],Number,223,units,0,v1278605505
+2021-01,St. John's,2016S0503001,"Total, with employees",Meat product manufacturing [3116],Number,223,units,0,v1278605506
+2021-01,St. John's,2016S0503001,"Total, with employees",Seafood product preparation and packaging [3117],Number,223,units,0,v1278605507
+2021-01,St. John's,2016S0503001,"Total, with employees",Bakeries and tortilla manufacturing [3118],Number,223,units,0,v1278605508
+2021-01,St. John's,2016S0503001,"Total, with employees",Other food manufacturing [3119],Number,223,units,0,v1278605509
+2021-01,St. John's,2016S0503001,"Total, with employees",Beverage manufacturing [3121],Number,223,units,0,v1278605510
+2021-01,St. John's,2016S0503001,"Total, with employees",Textile and fabric finishing and fabric coating [3133],Number,223,units,0,v1278605515
+2021-01,St. John's,2016S0503001,"Total, with employees",Other textile product mills [3149],Number,223,units,0,v1278605517
+2021-01,St. John's,2016S0503001,"Total, with employees",Cut and sew clothing manufacturing [3152],Number,223,units,0,v1278605519
+2021-01,St. John's,2016S0503001,"Total, with employees",Sawmills and wood preservation [3211],Number,223,units,0,v1278605524
+2021-01,St. John's,2016S0503001,"Total, with employees","Veneer, plywood and engineered wood product manufacturing [3212]",Number,223,units,0,v1278605525
+2021-01,St. John's,2016S0503001,"Total, with employees",Other wood product manufacturing [3219],Number,223,units,0,v1278605526
+2021-01,St. John's,2016S0503001,"Total, with employees",Converted paper product manufacturing [3222],Number,223,units,0,v1278605528
+2021-01,St. John's,2016S0503001,"Total, with employees",Printing and related support activities [3231],Number,223,units,0,v1278605529
+2021-01,St. John's,2016S0503001,"Total, with employees",Basic chemical manufacturing [3251],Number,223,units,0,v1278605531
+2021-01,St. John's,2016S0503001,"Total, with employees",Pharmaceutical and medicine manufacturing [3254],Number,223,units,0,v1278605534
+2021-01,St. John's,2016S0503001,"Total, with employees","Soap, cleaning compound and toilet preparation manufacturing [3256]",Number,223,units,0,v1278605536
+2021-01,St. John's,2016S0503001,"Total, with employees",Plastic product manufacturing [3261],Number,223,units,0,v1278605538
+2021-01,St. John's,2016S0503001,"Total, with employees",Glass and glass product manufacturing [3272],Number,223,units,0,v1278605541
+2021-01,St. John's,2016S0503001,"Total, with employees",Cement and concrete product manufacturing [3273],Number,223,units,0,v1278605542
+2021-01,St. John's,2016S0503001,"Total, with employees",Other non-metallic mineral product manufacturing [3279],Number,223,units,0,v1278605544
+2021-01,St. John's,2016S0503001,"Total, with employees",Foundries [3315],Number,223,units,0,v1278605549
+2021-01,St. John's,2016S0503001,"Total, with employees",Forging and stamping [3321],Number,223,units,0,v1278605550
+2021-01,St. John's,2016S0503001,"Total, with employees",Architectural and structural metals manufacturing [3323],Number,223,units,0,v1278605552
+2021-01,St. John's,2016S0503001,"Total, with employees","Machine shops, turned product, and screw, nut and bolt manufacturing [3327]",Number,223,units,0,v1278605556
+2021-01,St. John's,2016S0503001,"Total, with employees",Other fabricated metal product manufacturing [3329],Number,223,units,0,v1278605558
+2021-01,St. John's,2016S0503001,"Total, with employees","Agricultural, construction and mining machinery manufacturing [3331]",Number,223,units,0,v1278605559
+2021-01,St. John's,2016S0503001,"Total, with employees",Industrial machinery manufacturing [3332],Number,223,units,0,v1278605560
+2021-01,St. John's,2016S0503001,"Total, with employees",Commercial and service industry machinery manufacturing [3333],Number,223,units,0,v1278605561
+2021-01,St. John's,2016S0503001,"Total, with employees",Other general-purpose machinery manufacturing [3339],Number,223,units,0,v1278605565
+2021-01,St. John's,2016S0503001,"Total, with employees",Semiconductor and other electronic component manufacturing [3344],Number,223,units,0,v1278605569
+2021-01,St. John's,2016S0503001,"Total, with employees","Navigational, measuring, medical and control instruments manufacturing [3345]",Number,223,units,0,v1278605570
+2021-01,St. John's,2016S0503001,"Total, with employees",Electric lighting equipment manufacturing [3351],Number,223,units,0,v1278605572
+2021-01,St. John's,2016S0503001,"Total, with employees",Motor vehicle parts manufacturing [3363],Number,223,units,0,v1278605578
+2021-01,St. John's,2016S0503001,"Total, with employees",Aerospace product and parts manufacturing [3364],Number,223,units,0,v1278605579
+2021-01,St. John's,2016S0503001,"Total, with employees",Ship and boat building [3366],Number,223,units,0,v1278605581
+2021-01,St. John's,2016S0503001,"Total, with employees",Household and institutional furniture and kitchen cabinet manufacturing [3371],Number,223,units,0,v1278605583
+2021-01,St. John's,2016S0503001,"Total, with employees",Office furniture (including fixtures) manufacturing [3372],Number,223,units,0,v1278605584
+2021-01,St. John's,2016S0503001,"Total, with employees",Medical equipment and supplies manufacturing [3391],Number,223,units,0,v1278605586
+2021-01,St. John's,2016S0503001,"Total, with employees",Other miscellaneous manufacturing [3399],Number,223,units,0,v1278605587
+2021-01,St. John's,2016S0503001,"Total, with employees",Farm product merchant wholesalers [4111],Number,223,units,0,v1278605588
+2021-01,St. John's,2016S0503001,"Total, with employees",Petroleum and petroleum products merchant wholesalers [4121],Number,223,units,0,v1278605589
+2021-01,St. John's,2016S0503001,"Total, with employees",Food merchant wholesalers [4131],Number,223,units,0,v1278605590
+2021-01,St. John's,2016S0503001,"Total, with employees",Beverage merchant wholesalers [4132],Number,223,units,0,v1278605591
+2021-01,St. John's,2016S0503001,"Total, with employees",Cigarette and tobacco product merchant wholesalers [4133],Number,223,units,0,v1278605592
+2021-01,St. John's,2016S0503001,"Total, with employees","Textile, clothing and footwear merchant wholesalers [4141]",Number,223,units,0,v1278605594
+2021-01,St. John's,2016S0503001,"Total, with employees",Home entertainment equipment and household appliance merchant wholesalers [4142],Number,223,units,0,v1278605595
+2021-01,St. John's,2016S0503001,"Total, with employees",Home furnishings merchant wholesalers [4143],Number,223,units,0,v1278605596
+2021-01,St. John's,2016S0503001,"Total, with employees",Personal goods merchant wholesalers [4144],Number,223,units,0,v1278605597
+2021-01,St. John's,2016S0503001,"Total, with employees","Pharmaceuticals, toiletries, cosmetics and sundries merchant wholesalers [4145]",Number,223,units,0,v1278605598
+2021-01,St. John's,2016S0503001,"Total, with employees",Motor vehicle merchant wholesalers [4151],Number,223,units,0,v1278605599
+2021-01,St. John's,2016S0503001,"Total, with employees",New motor vehicle parts and accessories merchant wholesalers [4152],Number,223,units,0,v1278605600
+2021-01,St. John's,2016S0503001,"Total, with employees",Used motor vehicle parts and accessories merchant wholesalers [4153],Number,223,units,0,v1278605601
+2021-01,St. John's,2016S0503001,"Total, with employees","Electrical, plumbing, heating and air-conditioning equipment and supplies merchant wholesalers [4161]",Number,223,units,0,v1278605602
+2021-01,St. John's,2016S0503001,"Total, with employees",Metal service centres [4162],Number,223,units,0,v1278605603
+2021-01,St. John's,2016S0503001,"Total, with employees","Lumber, millwork, hardware and other building supplies merchant wholesalers [4163]",Number,223,units,0,v1278605604
+2021-01,St. John's,2016S0503001,"Total, with employees","Farm, lawn and garden machinery and equipment merchant wholesalers [4171]",Number,223,units,0,v1278605605
+2021-01,St. John's,2016S0503001,"Total, with employees","Construction, forestry, mining, and industrial machinery, equipment and supplies merchant wholesalers [4172]",Number,223,units,0,v1278605606
+2021-01,St. John's,2016S0503001,"Total, with employees",Computer and communications equipment and supplies merchant wholesalers [4173],Number,223,units,0,v1278605607
+2021-01,St. John's,2016S0503001,"Total, with employees","Other machinery, equipment and supplies merchant wholesalers [4179]",Number,223,units,0,v1278605608
+2021-01,St. John's,2016S0503001,"Total, with employees",Recyclable material merchant wholesalers [4181],Number,223,units,0,v1278605609
+2021-01,St. John's,2016S0503001,"Total, with employees","Paper, paper product and disposable plastic product merchant wholesalers [4182]",Number,223,units,0,v1278605610
+2021-01,St. John's,2016S0503001,"Total, with employees",Agricultural supplies merchant wholesalers [4183],Number,223,units,0,v1278605611
+2021-01,St. John's,2016S0503001,"Total, with employees",Chemical (except agricultural) and allied product merchant wholesalers [4184],Number,223,units,0,v1278605612
+2021-01,St. John's,2016S0503001,"Total, with employees",Other miscellaneous merchant wholesalers [4189],Number,223,units,0,v1278605613
+2021-01,St. John's,2016S0503001,"Total, with employees","Business-to-business electronic markets, and agents and brokers [4191]",Number,223,units,0,v1278605614
+2021-01,St. John's,2016S0503001,"Total, with employees",Automobile dealers [4411],Number,223,units,0,v1278605615
+2021-01,St. John's,2016S0503001,"Total, with employees",Other motor vehicle dealers [4412],Number,223,units,0,v1278605616
+2021-01,St. John's,2016S0503001,"Total, with employees","Automotive parts, accessories and tire stores [4413]",Number,223,units,0,v1278605617
+2021-01,St. John's,2016S0503001,"Total, with employees",Furniture stores [4421],Number,223,units,0,v1278605618
+2021-01,St. John's,2016S0503001,"Total, with employees",Home furnishings stores [4422],Number,223,units,0,v1278605619
+2021-01,St. John's,2016S0503001,"Total, with employees",Electronics and appliance stores [4431],Number,223,units,0,v1278605620
+2021-01,St. John's,2016S0503001,"Total, with employees",Building material and supplies dealers [4441],Number,223,units,0,v1278605621
+2021-01,St. John's,2016S0503001,"Total, with employees",Lawn and garden equipment and supplies stores [4442],Number,223,units,0,v1278605622
+2021-01,St. John's,2016S0503001,"Total, with employees",Grocery stores [4451],Number,223,units,0,v1278605623
+2021-01,St. John's,2016S0503001,"Total, with employees",Specialty food stores [4452],Number,223,units,0,v1278605624
+2021-01,St. John's,2016S0503001,"Total, with employees","Beer, wine and liquor stores [4453]",Number,223,units,0,v1278605625
+2021-01,St. John's,2016S0503001,"Total, with employees",Health and personal care stores [4461],Number,223,units,0,v1278605626
+2021-01,St. John's,2016S0503001,"Total, with employees",Gasoline stations [4471],Number,223,units,0,v1278605627
+2021-01,St. John's,2016S0503001,"Total, with employees",Clothing stores [4481],Number,223,units,0,v1278605628
+2021-01,St. John's,2016S0503001,"Total, with employees",Shoe stores [4482],Number,223,units,0,v1278605629
+2021-01,St. John's,2016S0503001,"Total, with employees","Jewellery, luggage and leather goods stores [4483]",Number,223,units,0,v1278605630
+2021-01,St. John's,2016S0503001,"Total, with employees","Sporting goods, hobby and musical instrument stores [4511]",Number,223,units,0,v1278605631
+2021-01,St. John's,2016S0503001,"Total, with employees",Book stores and news dealers [4513],Number,223,units,0,v1278605632
+2021-01,St. John's,2016S0503001,"Total, with employees",Department stores [4521],Number,223,units,0,v1278605633
+2021-01,St. John's,2016S0503001,"Total, with employees",Other general merchandise stores [4529],Number,223,units,0,v1278605634
+2021-01,St. John's,2016S0503001,"Total, with employees",Florists [4531],Number,223,units,0,v1278605635
+2021-01,St. John's,2016S0503001,"Total, with employees","Office supplies, stationery and gift stores [4532]",Number,223,units,0,v1278605636
+2021-01,St. John's,2016S0503001,"Total, with employees",Used merchandise stores [4533],Number,223,units,0,v1278605637
+2021-01,St. John's,2016S0503001,"Total, with employees",Other miscellaneous store retailers [4539],Number,223,units,0,v1278605638
+2021-01,St. John's,2016S0503001,"Total, with employees",Electronic shopping and mail-order houses [4541],Number,223,units,0,v1278605639
+2021-01,St. John's,2016S0503001,"Total, with employees",Vending machine operators [4542],Number,223,units,0,v1278605640
+2021-01,St. John's,2016S0503001,"Total, with employees",Direct selling establishments [4543],Number,223,units,0,v1278605641
+2021-01,St. John's,2016S0503001,"Total, with employees",Scheduled air transportation [4811],Number,223,units,0,v1278605642
+2021-01,St. John's,2016S0503001,"Total, with employees",Non-scheduled air transportation [4812],Number,223,units,0,v1278605643
+2021-01,St. John's,2016S0503001,"Total, with employees","Deep sea, coastal and Great Lakes water transportation [4831]",Number,223,units,0,v1278605645
+2021-01,St. John's,2016S0503001,"Total, with employees",Inland water transportation [4832],Number,223,units,0,v1278605646
+2021-01,St. John's,2016S0503001,"Total, with employees",General freight trucking [4841],Number,223,units,0,v1278605647
+2021-01,St. John's,2016S0503001,"Total, with employees",Specialized freight trucking [4842],Number,223,units,0,v1278605648
+2021-01,St. John's,2016S0503001,"Total, with employees",Urban transit systems [4851],Number,223,units,0,v1278605649
+2021-01,St. John's,2016S0503001,"Total, with employees",Taxi and limousine service [4853],Number,223,units,0,v1278605651
+2021-01,St. John's,2016S0503001,"Total, with employees",School and employee bus transportation [4854],Number,223,units,0,v1278605652
+2021-01,St. John's,2016S0503001,"Total, with employees",Other transit and ground passenger transportation [4859],Number,223,units,0,v1278605654
+2021-01,St. John's,2016S0503001,"Total, with employees","Scenic and sightseeing transportation, land [4871]",Number,223,units,0,v1278605658
+2021-01,St. John's,2016S0503001,"Total, with employees","Scenic and sightseeing transportation, water [4872]",Number,223,units,0,v1278605659
+2021-01,St. John's,2016S0503001,"Total, with employees",Support activities for air transportation [4881],Number,223,units,0,v1278605661
+2021-01,St. John's,2016S0503001,"Total, with employees",Support activities for water transportation [4883],Number,223,units,0,v1278605663
+2021-01,St. John's,2016S0503001,"Total, with employees",Support activities for road transportation [4884],Number,223,units,0,v1278605664
+2021-01,St. John's,2016S0503001,"Total, with employees",Freight transportation arrangement [4885],Number,223,units,0,v1278605665
+2021-01,St. John's,2016S0503001,"Total, with employees",Other support activities for transportation [4889],Number,223,units,0,v1278605666
+2021-01,St. John's,2016S0503001,"Total, with employees",Postal service [4911],Number,223,units,0,v1278605667
+2021-01,St. John's,2016S0503001,"Total, with employees",Couriers [4921],Number,223,units,0,v1278605668
+2021-01,St. John's,2016S0503001,"Total, with employees",Local messengers and local delivery [4922],Number,223,units,0,v1278605669
+2021-01,St. John's,2016S0503001,"Total, with employees",Warehousing and storage [4931],Number,223,units,0,v1278605670
+2021-01,St. John's,2016S0503001,"Total, with employees","Newspaper, periodical, book and directory publishers [5111]",Number,223,units,0,v1278605671
+2021-01,St. John's,2016S0503001,"Total, with employees",Software publishers [5112],Number,223,units,0,v1278605672
+2021-01,St. John's,2016S0503001,"Total, with employees",Motion picture and video industries [5121],Number,223,units,0,v1278605673
+2021-01,St. John's,2016S0503001,"Total, with employees",Sound recording industries [5122],Number,223,units,0,v1278605674
+2021-01,St. John's,2016S0503001,"Total, with employees",Radio and television broadcasting [5151],Number,223,units,0,v1278605675
+2021-01,St. John's,2016S0503001,"Total, with employees",Wired and wireless telecommunications carriers(except satellite) [5173],Number,223,units,0,v1278605677
+2021-01,St. John's,2016S0503001,"Total, with employees",Satellite telecommunications [5174],Number,223,units,0,v1278605678
+2021-01,St. John's,2016S0503001,"Total, with employees",Other telecommunications [5179],Number,223,units,0,v1278605679
+2021-01,St. John's,2016S0503001,"Total, with employees","Data processing, hosting, and related services [5182]",Number,223,units,0,v1278605680
+2021-01,St. John's,2016S0503001,"Total, with employees",Other information services [5191],Number,223,units,0,v1278605681
+2021-01,St. John's,2016S0503001,"Total, with employees",Depository credit intermediation [5221],Number,223,units,0,v1278605683
+2021-01,St. John's,2016S0503001,"Total, with employees",Non-depository credit intermediation [5222],Number,223,units,0,v1278605684
+2021-01,St. John's,2016S0503001,"Total, with employees",Activities related to credit intermediation [5223],Number,223,units,0,v1278605685
+2021-01,St. John's,2016S0503001,"Total, with employees",Securities and commodity contracts intermediation and brokerage [5231],Number,223,units,0,v1278605686
+2021-01,St. John's,2016S0503001,"Total, with employees",Other financial investment activities [5239],Number,223,units,0,v1278605688
+2021-01,St. John's,2016S0503001,"Total, with employees",Insurance carriers [5241],Number,223,units,0,v1278605689
+2021-01,St. John's,2016S0503001,"Total, with employees","Agencies, brokerages and other insurance related activities [5242]",Number,223,units,0,v1278605690
+2021-01,St. John's,2016S0503001,"Total, with employees",Pension funds [5261],Number,223,units,0,v1278605691
+2021-01,St. John's,2016S0503001,"Total, with employees",Other funds and financial vehicles [5269],Number,223,units,0,v1278605692
+2021-01,St. John's,2016S0503001,"Total, with employees",Lessors of real estate [5311],Number,223,units,0,v1278605693
+2021-01,St. John's,2016S0503001,"Total, with employees",Offices of real estate agents and brokers [5312],Number,223,units,0,v1278605694
+2021-01,St. John's,2016S0503001,"Total, with employees",Activities related to real estate [5313],Number,223,units,0,v1278605695
+2021-01,St. John's,2016S0503001,"Total, with employees",Automotive equipment rental and leasing [5321],Number,223,units,0,v1278605696
+2021-01,St. John's,2016S0503001,"Total, with employees",Consumer goods rental [5322],Number,223,units,0,v1278605697
+2021-01,St. John's,2016S0503001,"Total, with employees",General rental centres [5323],Number,223,units,0,v1278605698
+2021-01,St. John's,2016S0503001,"Total, with employees",Commercial and industrial machinery and equipment rental and leasing [5324],Number,223,units,0,v1278605699
+2021-01,St. John's,2016S0503001,"Total, with employees",Lessors of non-financial intangible assets (except copyrighted works) [5331],Number,223,units,0,v1278605700
+2021-01,St. John's,2016S0503001,"Total, with employees",Legal services [5411],Number,223,units,0,v1278605701
+2021-01,St. John's,2016S0503001,"Total, with employees","Accounting, tax preparation, bookkeeping and payroll services [5412]",Number,223,units,0,v1278605702
+2021-01,St. John's,2016S0503001,"Total, with employees","Architectural, engineering and related services [5413]",Number,223,units,0,v1278605703
+2021-01,St. John's,2016S0503001,"Total, with employees",Specialized design services [5414],Number,223,units,0,v1278605704
+2021-01,St. John's,2016S0503001,"Total, with employees",Computer systems design and related services [5415],Number,223,units,0,v1278605705
+2021-01,St. John's,2016S0503001,"Total, with employees","Management, scientific and technical consulting services [5416]",Number,223,units,0,v1278605706
+2021-01,St. John's,2016S0503001,"Total, with employees",Scientific research and development services [5417],Number,223,units,0,v1278605707
+2021-01,St. John's,2016S0503001,"Total, with employees","Advertising, public relations, and related services [5418]",Number,223,units,0,v1278605708
+2021-01,St. John's,2016S0503001,"Total, with employees","Other professional, scientific and technical services [5419]",Number,223,units,0,v1278605709
+2021-01,St. John's,2016S0503001,"Total, with employees",Management of companies and enterprises [5511],Number,223,units,0,v1278605710
+2021-01,St. John's,2016S0503001,"Total, with employees",Office administrative services [5611],Number,223,units,0,v1278605711
+2021-01,St. John's,2016S0503001,"Total, with employees",Facilities support services [5612],Number,223,units,0,v1278605712
+2021-01,St. John's,2016S0503001,"Total, with employees",Employment services [5613],Number,223,units,0,v1278605713
+2021-01,St. John's,2016S0503001,"Total, with employees",Business support services [5614],Number,223,units,0,v1278605714
+2021-01,St. John's,2016S0503001,"Total, with employees",Travel arrangement and reservation services [5615],Number,223,units,0,v1278605715
+2021-01,St. John's,2016S0503001,"Total, with employees",Investigation and security services [5616],Number,223,units,0,v1278605716
+2021-01,St. John's,2016S0503001,"Total, with employees",Services to buildings and dwellings [5617],Number,223,units,0,v1278605717
+2021-01,St. John's,2016S0503001,"Total, with employees",Other support services [5619],Number,223,units,0,v1278605718
+2021-01,St. John's,2016S0503001,"Total, with employees",Waste collection [5621],Number,223,units,0,v1278605719
+2021-01,St. John's,2016S0503001,"Total, with employees",Waste treatment and disposal [5622],Number,223,units,0,v1278605720
+2021-01,St. John's,2016S0503001,"Total, with employees",Remediation and other waste management services [5629],Number,223,units,0,v1278605721
+2021-01,St. John's,2016S0503001,"Total, with employees",Elementary and secondary schools [6111],Number,223,units,0,v1278605722
+2021-01,St. John's,2016S0503001,"Total, with employees",Community colleges and C.E.G.E.P.s [6112],Number,223,units,0,v1278605723
+2021-01,St. John's,2016S0503001,"Total, with employees",Universities [6113],Number,223,units,0,v1278605724
+2021-01,St. John's,2016S0503001,"Total, with employees",Business schools and computer and management training [6114],Number,223,units,0,v1278605725
+2021-01,St. John's,2016S0503001,"Total, with employees",Technical and trade schools [6115],Number,223,units,0,v1278605726
+2021-01,St. John's,2016S0503001,"Total, with employees",Other schools and instruction [6116],Number,223,units,0,v1278605727
+2021-01,St. John's,2016S0503001,"Total, with employees",Educational support services [6117],Number,223,units,0,v1278605728
+2021-01,St. John's,2016S0503001,"Total, with employees",Offices of physicians [6211],Number,223,units,0,v1278605729
+2021-01,St. John's,2016S0503001,"Total, with employees",Offices of dentists [6212],Number,223,units,0,v1278605730
+2021-01,St. John's,2016S0503001,"Total, with employees",Offices of other health practitioners [6213],Number,223,units,0,v1278605731
+2021-01,St. John's,2016S0503001,"Total, with employees",Out-patient care centres [6214],Number,223,units,0,v1278605732
+2021-01,St. John's,2016S0503001,"Total, with employees",Medical and diagnostic laboratories [6215],Number,223,units,0,v1278605733
+2021-01,St. John's,2016S0503001,"Total, with employees",Home health care services [6216],Number,223,units,0,v1278605734
+2021-01,St. John's,2016S0503001,"Total, with employees",Other ambulatory health care services [6219],Number,223,units,0,v1278605735
+2021-01,St. John's,2016S0503001,"Total, with employees",General medical and surgical hospitals [6221],Number,223,units,0,v1278605736
+2021-01,St. John's,2016S0503001,"Total, with employees",Psychiatric and substance abuse hospitals [6222],Number,223,units,0,v1278605737
+2021-01,St. John's,2016S0503001,"Total, with employees",Nursing care facilities [6231],Number,223,units,0,v1278605739
+2021-01,St. John's,2016S0503001,"Total, with employees","Residential developmental handicap, mental health and substance abuse facilities [6232]",Number,223,units,0,v1278605740
+2021-01,St. John's,2016S0503001,"Total, with employees",Community care facilities for the elderly [6233],Number,223,units,0,v1278605741
+2021-01,St. John's,2016S0503001,"Total, with employees",Other residential care facilities [6239],Number,223,units,0,v1278605742
+2021-01,St. John's,2016S0503001,"Total, with employees",Individual and family services [6241],Number,223,units,0,v1278605743
+2021-01,St. John's,2016S0503001,"Total, with employees","Community food and housing, and emergency and other relief services [6242]",Number,223,units,0,v1278605744
+2021-01,St. John's,2016S0503001,"Total, with employees",Vocational rehabilitation services [6243],Number,223,units,0,v1278605745
+2021-01,St. John's,2016S0503001,"Total, with employees",Child day-care services [6244],Number,223,units,0,v1278605746
+2021-01,St. John's,2016S0503001,"Total, with employees",Performing arts companies [7111],Number,223,units,0,v1278605747
+2021-01,St. John's,2016S0503001,"Total, with employees",Spectator sports [7112],Number,223,units,0,v1278605748
+2021-01,St. John's,2016S0503001,"Total, with employees","Promoters (presenters) of performing arts, sports and similar events [7113]",Number,223,units,0,v1278605749
+2021-01,St. John's,2016S0503001,"Total, with employees","Agents and managers for artists, athletes, entertainers and other public figures [7114]",Number,223,units,0,v1278605750
+2021-01,St. John's,2016S0503001,"Total, with employees","Independent artists, writers and performers [7115]",Number,223,units,0,v1278605751
+2021-01,St. John's,2016S0503001,"Total, with employees",Heritage institutions [7121],Number,223,units,0,v1278605752
+2021-01,St. John's,2016S0503001,"Total, with employees",Amusement parks and arcades [7131],Number,223,units,0,v1278605753
+2021-01,St. John's,2016S0503001,"Total, with employees",Gambling industries [7132],Number,223,units,0,v1278605754
+2021-01,St. John's,2016S0503001,"Total, with employees",Other amusement and recreation industries [7139],Number,223,units,0,v1278605755
+2021-01,St. John's,2016S0503001,"Total, with employees",Traveller accommodation [7211],Number,223,units,0,v1278605756
+2021-01,St. John's,2016S0503001,"Total, with employees",Recreational vehicle (RV) parks and recreational camps [7212],Number,223,units,0,v1278605757
+2021-01,St. John's,2016S0503001,"Total, with employees",Rooming and boarding houses [7213],Number,223,units,0,v1278605758
+2021-01,St. John's,2016S0503001,"Total, with employees",Special food services [7223],Number,223,units,0,v1278605759
+2021-01,St. John's,2016S0503001,"Total, with employees",Drinking places (alcoholic beverages) [7224],Number,223,units,0,v1278605760
+2021-01,St. John's,2016S0503001,"Total, with employees",Full-service restaurants and limited-service eating places [7225],Number,223,units,0,v1278605761
+2021-01,St. John's,2016S0503001,"Total, with employees",Automotive repair and maintenance [8111],Number,223,units,0,v1278605762
+2021-01,St. John's,2016S0503001,"Total, with employees",Electronic and precision equipment repair and maintenance [8112],Number,223,units,0,v1278605763
+2021-01,St. John's,2016S0503001,"Total, with employees",Commercial and industrial machinery and equipment (except automotive and electronic) repair and maintenance [8113],Number,223,units,0,v1278605764
+2021-01,St. John's,2016S0503001,"Total, with employees",Personal and household goods repair and maintenance [8114],Number,223,units,0,v1278605765
+2021-01,St. John's,2016S0503001,"Total, with employees",Personal care services [8121],Number,223,units,0,v1278605766
+2021-01,St. John's,2016S0503001,"Total, with employees",Funeral services [8122],Number,223,units,0,v1278605767
+2021-01,St. John's,2016S0503001,"Total, with employees",Dry cleaning and laundry services [8123],Number,223,units,0,v1278605768
+2021-01,St. John's,2016S0503001,"Total, with employees",Other personal services [8129],Number,223,units,0,v1278605769
+2021-01,St. John's,2016S0503001,"Total, with employees",Religious organizations [8131],Number,223,units,0,v1278605770
+2021-01,St. John's,2016S0503001,"Total, with employees",Grant-making and giving services [8132],Number,223,units,0,v1278605771
+2021-01,St. John's,2016S0503001,"Total, with employees",Social advocacy organizations [8133],Number,223,units,0,v1278605772
+2021-01,St. John's,2016S0503001,"Total, with employees",Civic and social organizations [8134],Number,223,units,0,v1278605773
+2021-01,St. John's,2016S0503001,"Total, with employees","Business, professional, labour and other membership organizations [8139]",Number,223,units,0,v1278605774
+2021-01,St. John's,2016S0503001,"Total, with employees",Private households [8141],Number,223,units,0,v1278605775
+2021-01,St. John's,2016S0503001,"Total, with employees",Defence services [9111],Number,223,units,0,v1278605776
+2021-01,St. John's,2016S0503001,"Total, with employees",Federal protective services [9112],Number,223,units,0,v1278605777
+2021-01,St. John's,2016S0503001,"Total, with employees","Federal labour, employment and immigration services [9113]",Number,223,units,0,v1278605778
+2021-01,St. John's,2016S0503001,"Total, with employees",Foreign affairs and international assistance [9114],Number,223,units,0,v1278605779
+2021-01,St. John's,2016S0503001,"Total, with employees",Other federal government public administration [9119],Number,223,units,0,v1278605780
+2021-01,St. John's,2016S0503001,"Total, with employees",Provincial protective services [9121],Number,223,units,0,v1278605781
+2021-01,St. John's,2016S0503001,"Total, with employees",Provincial labour and employment services [9122],Number,223,units,0,v1278605782
+2021-01,St. John's,2016S0503001,"Total, with employees",Other provincial and territorial public administration [9129],Number,223,units,0,v1278605783
+2021-01,St. John's,2016S0503001,"Total, with employees",Municipal protective services [9131],Number,223,units,0,v1278605784
+2021-01,St. John's,2016S0503001,"Total, with employees","Other local, municipal and regional public administration [9139]",Number,223,units,0,v1278605785
+2021-01,St. John's,2016S0503001,"Total, with employees",International and other extra-territorial public administration [9191],Number,223,units,0,v1278605787
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Total, all industries [1]",Number,223,units,0,v1278601747
+2021-01,St. John's,2016S0503001,1 to 4 employees,Unclassified [2],Number,223,units,0,v1278601748
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Sub-total, classified [3]",Number,223,units,0,v1278601749
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Agriculture, forestry, fishing and hunting [11]",Number,223,units,0,v1278601750
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Mining, quarrying, and oil and gas extraction [21]",Number,223,units,0,v1278601751
+2021-01,St. John's,2016S0503001,1 to 4 employees,Utilities [22],Number,223,units,0,v1278601752
+2021-01,St. John's,2016S0503001,1 to 4 employees,Construction [23],Number,223,units,0,v1278601753
+2021-01,St. John's,2016S0503001,1 to 4 employees,Manufacturing [31-33],Number,223,units,0,v1278601754
+2021-01,St. John's,2016S0503001,1 to 4 employees,Wholesale trade [41],Number,223,units,0,v1278601755
+2021-01,St. John's,2016S0503001,1 to 4 employees,Retail trade [44-45],Number,223,units,0,v1278601756
+2021-01,St. John's,2016S0503001,1 to 4 employees,Transportation and warehousing [48-49],Number,223,units,0,v1278601757
+2021-01,St. John's,2016S0503001,1 to 4 employees,Information and cultural industries [51],Number,223,units,0,v1278601758
+2021-01,St. John's,2016S0503001,1 to 4 employees,Finance and insurance [52],Number,223,units,0,v1278601759
+2021-01,St. John's,2016S0503001,1 to 4 employees,Real estate and rental and leasing [53],Number,223,units,0,v1278601760
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Professional, scientific and technical services [54]",Number,223,units,0,v1278601761
+2021-01,St. John's,2016S0503001,1 to 4 employees,Management of companies and enterprises [55],Number,223,units,0,v1278601762
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Administrative and support, waste management and remediation services [56]",Number,223,units,0,v1278601763
+2021-01,St. John's,2016S0503001,1 to 4 employees,Educational services [61],Number,223,units,0,v1278601764
+2021-01,St. John's,2016S0503001,1 to 4 employees,Health care and social assistance [62],Number,223,units,0,v1278601765
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Arts, entertainment and recreation [71]",Number,223,units,0,v1278601766
+2021-01,St. John's,2016S0503001,1 to 4 employees,Accommodation and food services [72],Number,223,units,0,v1278601767
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other services (except public administration) [81],Number,223,units,0,v1278601768
+2021-01,St. John's,2016S0503001,1 to 4 employees,Public administration [91],Number,223,units,0,v1278601769
+2021-01,St. John's,2016S0503001,1 to 4 employees,Crop production [111],Number,223,units,0,v1278601770
+2021-01,St. John's,2016S0503001,1 to 4 employees,Animal production and aquaculture [112],Number,223,units,0,v1278601771
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Fishing, hunting and trapping [114]",Number,223,units,0,v1278601773
+2021-01,St. John's,2016S0503001,1 to 4 employees,Support activities for agriculture and forestry [115],Number,223,units,0,v1278601774
+2021-01,St. John's,2016S0503001,1 to 4 employees,Oil and gas extraction [211],Number,223,units,0,v1278601775
+2021-01,St. John's,2016S0503001,1 to 4 employees,Mining and quarrying (except oil and gas) [212],Number,223,units,0,v1278601776
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Support activities for mining, and oil and gas extraction [213]",Number,223,units,0,v1278601777
+2021-01,St. John's,2016S0503001,1 to 4 employees,Utilities [221],Number,223,units,0,v1278601778
+2021-01,St. John's,2016S0503001,1 to 4 employees,Construction of buildings [236],Number,223,units,0,v1278601779
+2021-01,St. John's,2016S0503001,1 to 4 employees,Heavy and civil engineering construction [237],Number,223,units,0,v1278601780
+2021-01,St. John's,2016S0503001,1 to 4 employees,Specialty trade contractors [238],Number,223,units,0,v1278601781
+2021-01,St. John's,2016S0503001,1 to 4 employees,Food manufacturing [311],Number,223,units,0,v1278601782
+2021-01,St. John's,2016S0503001,1 to 4 employees,Beverage and tobacco product manufacturing [312],Number,223,units,0,v1278601783
+2021-01,St. John's,2016S0503001,1 to 4 employees,Textile mills [313],Number,223,units,0,v1278601784
+2021-01,St. John's,2016S0503001,1 to 4 employees,Clothing manufacturing [315],Number,223,units,0,v1278601786
+2021-01,St. John's,2016S0503001,1 to 4 employees,Wood product manufacturing [321],Number,223,units,0,v1278601788
+2021-01,St. John's,2016S0503001,1 to 4 employees,Paper manufacturing [322],Number,223,units,0,v1278601789
+2021-01,St. John's,2016S0503001,1 to 4 employees,Printing and related support activities [323],Number,223,units,0,v1278601790
+2021-01,St. John's,2016S0503001,1 to 4 employees,Chemical manufacturing [325],Number,223,units,0,v1278601792
+2021-01,St. John's,2016S0503001,1 to 4 employees,Non-metallic mineral product manufacturing [327],Number,223,units,0,v1278601794
+2021-01,St. John's,2016S0503001,1 to 4 employees,Fabricated metal product manufacturing [332],Number,223,units,0,v1278601796
+2021-01,St. John's,2016S0503001,1 to 4 employees,Machinery manufacturing [333],Number,223,units,0,v1278601797
+2021-01,St. John's,2016S0503001,1 to 4 employees,Computer and electronic product manufacturing [334],Number,223,units,0,v1278601798
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Electrical equipment, appliance and component manufacturing [335]",Number,223,units,0,v1278601799
+2021-01,St. John's,2016S0503001,1 to 4 employees,Furniture and related product manufacturing [337],Number,223,units,0,v1278601801
+2021-01,St. John's,2016S0503001,1 to 4 employees,Miscellaneous manufacturing [339],Number,223,units,0,v1278601802
+2021-01,St. John's,2016S0503001,1 to 4 employees,Farm product merchant wholesalers [411],Number,223,units,0,v1278601803
+2021-01,St. John's,2016S0503001,1 to 4 employees,Petroleum and petroleum products merchant wholesalers [412],Number,223,units,0,v1278601804
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Food, beverage and tobacco merchant wholesalers [413]",Number,223,units,0,v1278601805
+2021-01,St. John's,2016S0503001,1 to 4 employees,Personal and household goods merchant wholesalers [414],Number,223,units,0,v1278601806
+2021-01,St. John's,2016S0503001,1 to 4 employees,Motor vehicle and motor vehicle parts and accessories merchant wholesalers [415],Number,223,units,0,v1278601807
+2021-01,St. John's,2016S0503001,1 to 4 employees,Building material and supplies merchant wholesalers [416],Number,223,units,0,v1278601808
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Machinery, equipment and supplies merchant wholesalers [417]",Number,223,units,0,v1278601809
+2021-01,St. John's,2016S0503001,1 to 4 employees,Miscellaneous merchant wholesalers [418],Number,223,units,0,v1278601810
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Business-to-business electronic markets, and agents and brokers [419]",Number,223,units,0,v1278601811
+2021-01,St. John's,2016S0503001,1 to 4 employees,Motor vehicle and parts dealers [441],Number,223,units,0,v1278601812
+2021-01,St. John's,2016S0503001,1 to 4 employees,Furniture and home furnishings stores [442],Number,223,units,0,v1278601813
+2021-01,St. John's,2016S0503001,1 to 4 employees,Electronics and appliance stores [443],Number,223,units,0,v1278601814
+2021-01,St. John's,2016S0503001,1 to 4 employees,Building material and garden equipment and supplies dealers [444],Number,223,units,0,v1278601815
+2021-01,St. John's,2016S0503001,1 to 4 employees,Food and beverage stores [445],Number,223,units,0,v1278601816
+2021-01,St. John's,2016S0503001,1 to 4 employees,Health and personal care stores [446],Number,223,units,0,v1278601817
+2021-01,St. John's,2016S0503001,1 to 4 employees,Gasoline stations [447],Number,223,units,0,v1278601818
+2021-01,St. John's,2016S0503001,1 to 4 employees,Clothing and clothing accessories stores [448],Number,223,units,0,v1278601819
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Sporting goods, hobby, book and music stores [451]",Number,223,units,0,v1278601820
+2021-01,St. John's,2016S0503001,1 to 4 employees,General merchandise stores [452],Number,223,units,0,v1278601821
+2021-01,St. John's,2016S0503001,1 to 4 employees,Miscellaneous store retailers [453],Number,223,units,0,v1278601822
+2021-01,St. John's,2016S0503001,1 to 4 employees,Non-store retailers [454],Number,223,units,0,v1278601823
+2021-01,St. John's,2016S0503001,1 to 4 employees,Air transportation [481],Number,223,units,0,v1278601824
+2021-01,St. John's,2016S0503001,1 to 4 employees,Water transportation [483],Number,223,units,0,v1278601826
+2021-01,St. John's,2016S0503001,1 to 4 employees,Truck transportation [484],Number,223,units,0,v1278601827
+2021-01,St. John's,2016S0503001,1 to 4 employees,Transit and ground passenger transportation [485],Number,223,units,0,v1278601828
+2021-01,St. John's,2016S0503001,1 to 4 employees,Scenic and sightseeing transportation [487],Number,223,units,0,v1278601830
+2021-01,St. John's,2016S0503001,1 to 4 employees,Support activities for transportation [488],Number,223,units,0,v1278601831
+2021-01,St. John's,2016S0503001,1 to 4 employees,Couriers and messengers [492],Number,223,units,0,v1278601833
+2021-01,St. John's,2016S0503001,1 to 4 employees,Warehousing and storage [493],Number,223,units,0,v1278601834
+2021-01,St. John's,2016S0503001,1 to 4 employees,Publishing industries [511],Number,223,units,0,v1278601835
+2021-01,St. John's,2016S0503001,1 to 4 employees,Motion picture and sound recording industries [512],Number,223,units,0,v1278601836
+2021-01,St. John's,2016S0503001,1 to 4 employees,Telecommunications [517],Number,223,units,0,v1278601838
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Data processing, hosting, and related services [518]",Number,223,units,0,v1278601839
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other information services [519],Number,223,units,0,v1278601840
+2021-01,St. John's,2016S0503001,1 to 4 employees,Credit intermediation and related activities [522],Number,223,units,0,v1278601842
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Securities, commodity contracts, and other financial investment and related activities [523]",Number,223,units,0,v1278601843
+2021-01,St. John's,2016S0503001,1 to 4 employees,Insurance carriers and related activities [524],Number,223,units,0,v1278601844
+2021-01,St. John's,2016S0503001,1 to 4 employees,Funds and other financial vehicles [526],Number,223,units,0,v1278601845
+2021-01,St. John's,2016S0503001,1 to 4 employees,Real estate [531],Number,223,units,0,v1278601846
+2021-01,St. John's,2016S0503001,1 to 4 employees,Rental and leasing services [532],Number,223,units,0,v1278601847
+2021-01,St. John's,2016S0503001,1 to 4 employees,Lessors of non-financial intangible assets (except copyrighted works) [533],Number,223,units,0,v1278601848
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Professional, scientific and technical services [541]",Number,223,units,0,v1278601849
+2021-01,St. John's,2016S0503001,1 to 4 employees,Management of companies and enterprises [551],Number,223,units,0,v1278601850
+2021-01,St. John's,2016S0503001,1 to 4 employees,Administrative and support services [561],Number,223,units,0,v1278601851
+2021-01,St. John's,2016S0503001,1 to 4 employees,Waste management and remediation services [562],Number,223,units,0,v1278601852
+2021-01,St. John's,2016S0503001,1 to 4 employees,Educational services [611],Number,223,units,0,v1278601853
+2021-01,St. John's,2016S0503001,1 to 4 employees,Ambulatory health care services [621],Number,223,units,0,v1278601854
+2021-01,St. John's,2016S0503001,1 to 4 employees,Nursing and residential care facilities [623],Number,223,units,0,v1278601856
+2021-01,St. John's,2016S0503001,1 to 4 employees,Social assistance [624],Number,223,units,0,v1278601857
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Performing arts, spectator sports and related industries [711]",Number,223,units,0,v1278601858
+2021-01,St. John's,2016S0503001,1 to 4 employees,Heritage institutions [712],Number,223,units,0,v1278601859
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Amusement, gambling and recreation industries [713]",Number,223,units,0,v1278601860
+2021-01,St. John's,2016S0503001,1 to 4 employees,Accommodation services [721],Number,223,units,0,v1278601861
+2021-01,St. John's,2016S0503001,1 to 4 employees,Food services and drinking places [722],Number,223,units,0,v1278601862
+2021-01,St. John's,2016S0503001,1 to 4 employees,Repair and maintenance [811],Number,223,units,0,v1278601863
+2021-01,St. John's,2016S0503001,1 to 4 employees,Personal and laundry services [812],Number,223,units,0,v1278601864
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Religious, grant-making, civic, and professional and similar organizations [813]",Number,223,units,0,v1278601865
+2021-01,St. John's,2016S0503001,1 to 4 employees,Private households [814],Number,223,units,0,v1278601866
+2021-01,St. John's,2016S0503001,1 to 4 employees,Federal government public administration [911],Number,223,units,0,v1278601867
+2021-01,St. John's,2016S0503001,1 to 4 employees,Provincial and territorial public administration [912],Number,223,units,0,v1278601868
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Local, municipal and regional public administration [913]",Number,223,units,0,v1278601869
+2021-01,St. John's,2016S0503001,1 to 4 employees,Vegetable and melon farming [1112],Number,223,units,0,v1278601873
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Greenhouse, nursery and floriculture production [1114]",Number,223,units,0,v1278601875
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other crop farming [1119],Number,223,units,0,v1278601876
+2021-01,St. John's,2016S0503001,1 to 4 employees,Cattle ranching and farming [1121],Number,223,units,0,v1278601877
+2021-01,St. John's,2016S0503001,1 to 4 employees,Poultry and egg production [1123],Number,223,units,0,v1278601879
+2021-01,St. John's,2016S0503001,1 to 4 employees,Aquaculture [1125],Number,223,units,0,v1278601881
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other animal production [1129],Number,223,units,0,v1278601882
+2021-01,St. John's,2016S0503001,1 to 4 employees,Fishing [1141],Number,223,units,0,v1278601886
+2021-01,St. John's,2016S0503001,1 to 4 employees,Support activities for crop production [1151],Number,223,units,0,v1278601888
+2021-01,St. John's,2016S0503001,1 to 4 employees,Support activities for animal production [1152],Number,223,units,0,v1278601889
+2021-01,St. John's,2016S0503001,1 to 4 employees,Oil and gas extraction [2111],Number,223,units,0,v1278601891
+2021-01,St. John's,2016S0503001,1 to 4 employees,Non-metallic mineral mining and quarrying [2123],Number,223,units,0,v1278601894
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Support activities for mining, and oil and gas extraction [2131]",Number,223,units,0,v1278601895
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Electric power generation, transmission and distribution [2211]",Number,223,units,0,v1278601896
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Water, sewage and other systems [2213]",Number,223,units,0,v1278601898
+2021-01,St. John's,2016S0503001,1 to 4 employees,Residential building construction [2361],Number,223,units,0,v1278601899
+2021-01,St. John's,2016S0503001,1 to 4 employees,Non-residential building construction [2362],Number,223,units,0,v1278601900
+2021-01,St. John's,2016S0503001,1 to 4 employees,Utility system construction [2371],Number,223,units,0,v1278601901
+2021-01,St. John's,2016S0503001,1 to 4 employees,Land subdivision [2372],Number,223,units,0,v1278601902
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Highway, street and bridge construction [2373]",Number,223,units,0,v1278601903
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other heavy and civil engineering construction [2379],Number,223,units,0,v1278601904
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Foundation, structure, and building exterior contractors [2381]",Number,223,units,0,v1278601905
+2021-01,St. John's,2016S0503001,1 to 4 employees,Building equipment contractors [2382],Number,223,units,0,v1278601906
+2021-01,St. John's,2016S0503001,1 to 4 employees,Building finishing contractors [2383],Number,223,units,0,v1278601907
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other specialty trade contractors [2389],Number,223,units,0,v1278601908
+2021-01,St. John's,2016S0503001,1 to 4 employees,Dairy product manufacturing [3115],Number,223,units,0,v1278601913
+2021-01,St. John's,2016S0503001,1 to 4 employees,Meat product manufacturing [3116],Number,223,units,0,v1278601914
+2021-01,St. John's,2016S0503001,1 to 4 employees,Seafood product preparation and packaging [3117],Number,223,units,0,v1278601915
+2021-01,St. John's,2016S0503001,1 to 4 employees,Bakeries and tortilla manufacturing [3118],Number,223,units,0,v1278601916
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other food manufacturing [3119],Number,223,units,0,v1278601917
+2021-01,St. John's,2016S0503001,1 to 4 employees,Beverage manufacturing [3121],Number,223,units,0,v1278601918
+2021-01,St. John's,2016S0503001,1 to 4 employees,Textile and fabric finishing and fabric coating [3133],Number,223,units,0,v1278601923
+2021-01,St. John's,2016S0503001,1 to 4 employees,Cut and sew clothing manufacturing [3152],Number,223,units,0,v1278601927
+2021-01,St. John's,2016S0503001,1 to 4 employees,Sawmills and wood preservation [3211],Number,223,units,0,v1278601932
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other wood product manufacturing [3219],Number,223,units,0,v1278601934
+2021-01,St. John's,2016S0503001,1 to 4 employees,Converted paper product manufacturing [3222],Number,223,units,0,v1278601936
+2021-01,St. John's,2016S0503001,1 to 4 employees,Printing and related support activities [3231],Number,223,units,0,v1278601937
+2021-01,St. John's,2016S0503001,1 to 4 employees,Basic chemical manufacturing [3251],Number,223,units,0,v1278601939
+2021-01,St. John's,2016S0503001,1 to 4 employees,Pharmaceutical and medicine manufacturing [3254],Number,223,units,0,v1278601942
+2021-01,St. John's,2016S0503001,1 to 4 employees,Glass and glass product manufacturing [3272],Number,223,units,0,v1278601949
+2021-01,St. John's,2016S0503001,1 to 4 employees,Cement and concrete product manufacturing [3273],Number,223,units,0,v1278601950
+2021-01,St. John's,2016S0503001,1 to 4 employees,Architectural and structural metals manufacturing [3323],Number,223,units,0,v1278601960
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Machine shops, turned product, and screw, nut and bolt manufacturing [3327]",Number,223,units,0,v1278601964
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other fabricated metal product manufacturing [3329],Number,223,units,0,v1278601966
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Agricultural, construction and mining machinery manufacturing [3331]",Number,223,units,0,v1278601967
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Navigational, measuring, medical and control instruments manufacturing [3345]",Number,223,units,0,v1278601978
+2021-01,St. John's,2016S0503001,1 to 4 employees,Electric lighting equipment manufacturing [3351],Number,223,units,0,v1278601980
+2021-01,St. John's,2016S0503001,1 to 4 employees,Household and institutional furniture and kitchen cabinet manufacturing [3371],Number,223,units,0,v1278601991
+2021-01,St. John's,2016S0503001,1 to 4 employees,Medical equipment and supplies manufacturing [3391],Number,223,units,0,v1278601994
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other miscellaneous manufacturing [3399],Number,223,units,0,v1278601995
+2021-01,St. John's,2016S0503001,1 to 4 employees,Farm product merchant wholesalers [4111],Number,223,units,0,v1278601996
+2021-01,St. John's,2016S0503001,1 to 4 employees,Petroleum and petroleum products merchant wholesalers [4121],Number,223,units,0,v1278601997
+2021-01,St. John's,2016S0503001,1 to 4 employees,Food merchant wholesalers [4131],Number,223,units,0,v1278601998
+2021-01,St. John's,2016S0503001,1 to 4 employees,Beverage merchant wholesalers [4132],Number,223,units,0,v1278601999
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Textile, clothing and footwear merchant wholesalers [4141]",Number,223,units,0,v1278602002
+2021-01,St. John's,2016S0503001,1 to 4 employees,Home furnishings merchant wholesalers [4143],Number,223,units,0,v1278602004
+2021-01,St. John's,2016S0503001,1 to 4 employees,Personal goods merchant wholesalers [4144],Number,223,units,0,v1278602005
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Pharmaceuticals, toiletries, cosmetics and sundries merchant wholesalers [4145]",Number,223,units,0,v1278602006
+2021-01,St. John's,2016S0503001,1 to 4 employees,Motor vehicle merchant wholesalers [4151],Number,223,units,0,v1278602007
+2021-01,St. John's,2016S0503001,1 to 4 employees,New motor vehicle parts and accessories merchant wholesalers [4152],Number,223,units,0,v1278602008
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Electrical, plumbing, heating and air-conditioning equipment and supplies merchant wholesalers [4161]",Number,223,units,0,v1278602010
+2021-01,St. John's,2016S0503001,1 to 4 employees,Metal service centres [4162],Number,223,units,0,v1278602011
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Lumber, millwork, hardware and other building supplies merchant wholesalers [4163]",Number,223,units,0,v1278602012
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Construction, forestry, mining, and industrial machinery, equipment and supplies merchant wholesalers [4172]",Number,223,units,0,v1278602014
+2021-01,St. John's,2016S0503001,1 to 4 employees,Computer and communications equipment and supplies merchant wholesalers [4173],Number,223,units,0,v1278602015
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Other machinery, equipment and supplies merchant wholesalers [4179]",Number,223,units,0,v1278602016
+2021-01,St. John's,2016S0503001,1 to 4 employees,Recyclable material merchant wholesalers [4181],Number,223,units,0,v1278602017
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Paper, paper product and disposable plastic product merchant wholesalers [4182]",Number,223,units,0,v1278602018
+2021-01,St. John's,2016S0503001,1 to 4 employees,Chemical (except agricultural) and allied product merchant wholesalers [4184],Number,223,units,0,v1278602020
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other miscellaneous merchant wholesalers [4189],Number,223,units,0,v1278602021
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Business-to-business electronic markets, and agents and brokers [4191]",Number,223,units,0,v1278602022
+2021-01,St. John's,2016S0503001,1 to 4 employees,Automobile dealers [4411],Number,223,units,0,v1278602023
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other motor vehicle dealers [4412],Number,223,units,0,v1278602024
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Automotive parts, accessories and tire stores [4413]",Number,223,units,0,v1278602025
+2021-01,St. John's,2016S0503001,1 to 4 employees,Furniture stores [4421],Number,223,units,0,v1278602026
+2021-01,St. John's,2016S0503001,1 to 4 employees,Home furnishings stores [4422],Number,223,units,0,v1278602027
+2021-01,St. John's,2016S0503001,1 to 4 employees,Electronics and appliance stores [4431],Number,223,units,0,v1278602028
+2021-01,St. John's,2016S0503001,1 to 4 employees,Building material and supplies dealers [4441],Number,223,units,0,v1278602029
+2021-01,St. John's,2016S0503001,1 to 4 employees,Grocery stores [4451],Number,223,units,0,v1278602031
+2021-01,St. John's,2016S0503001,1 to 4 employees,Specialty food stores [4452],Number,223,units,0,v1278602032
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Beer, wine and liquor stores [4453]",Number,223,units,0,v1278602033
+2021-01,St. John's,2016S0503001,1 to 4 employees,Health and personal care stores [4461],Number,223,units,0,v1278602034
+2021-01,St. John's,2016S0503001,1 to 4 employees,Gasoline stations [4471],Number,223,units,0,v1278602035
+2021-01,St. John's,2016S0503001,1 to 4 employees,Clothing stores [4481],Number,223,units,0,v1278602036
+2021-01,St. John's,2016S0503001,1 to 4 employees,Shoe stores [4482],Number,223,units,0,v1278602037
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Jewellery, luggage and leather goods stores [4483]",Number,223,units,0,v1278602038
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Sporting goods, hobby and musical instrument stores [4511]",Number,223,units,0,v1278602039
+2021-01,St. John's,2016S0503001,1 to 4 employees,Book stores and news dealers [4513],Number,223,units,0,v1278602040
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other general merchandise stores [4529],Number,223,units,0,v1278602042
+2021-01,St. John's,2016S0503001,1 to 4 employees,Florists [4531],Number,223,units,0,v1278602043
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Office supplies, stationery and gift stores [4532]",Number,223,units,0,v1278602044
+2021-01,St. John's,2016S0503001,1 to 4 employees,Used merchandise stores [4533],Number,223,units,0,v1278602045
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other miscellaneous store retailers [4539],Number,223,units,0,v1278602046
+2021-01,St. John's,2016S0503001,1 to 4 employees,Electronic shopping and mail-order houses [4541],Number,223,units,0,v1278602047
+2021-01,St. John's,2016S0503001,1 to 4 employees,Vending machine operators [4542],Number,223,units,0,v1278602048
+2021-01,St. John's,2016S0503001,1 to 4 employees,Direct selling establishments [4543],Number,223,units,0,v1278602049
+2021-01,St. John's,2016S0503001,1 to 4 employees,Non-scheduled air transportation [4812],Number,223,units,0,v1278602051
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Deep sea, coastal and Great Lakes water transportation [4831]",Number,223,units,0,v1278602053
+2021-01,St. John's,2016S0503001,1 to 4 employees,Inland water transportation [4832],Number,223,units,0,v1278602054
+2021-01,St. John's,2016S0503001,1 to 4 employees,General freight trucking [4841],Number,223,units,0,v1278602055
+2021-01,St. John's,2016S0503001,1 to 4 employees,Specialized freight trucking [4842],Number,223,units,0,v1278602056
+2021-01,St. John's,2016S0503001,1 to 4 employees,Taxi and limousine service [4853],Number,223,units,0,v1278602059
+2021-01,St. John's,2016S0503001,1 to 4 employees,School and employee bus transportation [4854],Number,223,units,0,v1278602060
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other transit and ground passenger transportation [4859],Number,223,units,0,v1278602062
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Scenic and sightseeing transportation, land [4871]",Number,223,units,0,v1278602066
+2021-01,St. John's,2016S0503001,1 to 4 employees,Support activities for air transportation [4881],Number,223,units,0,v1278602069
+2021-01,St. John's,2016S0503001,1 to 4 employees,Support activities for water transportation [4883],Number,223,units,0,v1278602071
+2021-01,St. John's,2016S0503001,1 to 4 employees,Support activities for road transportation [4884],Number,223,units,0,v1278602072
+2021-01,St. John's,2016S0503001,1 to 4 employees,Freight transportation arrangement [4885],Number,223,units,0,v1278602073
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other support activities for transportation [4889],Number,223,units,0,v1278602074
+2021-01,St. John's,2016S0503001,1 to 4 employees,Couriers [4921],Number,223,units,0,v1278602076
+2021-01,St. John's,2016S0503001,1 to 4 employees,Local messengers and local delivery [4922],Number,223,units,0,v1278602077
+2021-01,St. John's,2016S0503001,1 to 4 employees,Warehousing and storage [4931],Number,223,units,0,v1278602078
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Newspaper, periodical, book and directory publishers [5111]",Number,223,units,0,v1278602079
+2021-01,St. John's,2016S0503001,1 to 4 employees,Software publishers [5112],Number,223,units,0,v1278602080
+2021-01,St. John's,2016S0503001,1 to 4 employees,Motion picture and video industries [5121],Number,223,units,0,v1278602081
+2021-01,St. John's,2016S0503001,1 to 4 employees,Sound recording industries [5122],Number,223,units,0,v1278602082
+2021-01,St. John's,2016S0503001,1 to 4 employees,Wired and wireless telecommunications carriers(except satellite) [5173],Number,223,units,0,v1278602085
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other telecommunications [5179],Number,223,units,0,v1278602087
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Data processing, hosting, and related services [5182]",Number,223,units,0,v1278602088
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other information services [5191],Number,223,units,0,v1278602089
+2021-01,St. John's,2016S0503001,1 to 4 employees,Non-depository credit intermediation [5222],Number,223,units,0,v1278602092
+2021-01,St. John's,2016S0503001,1 to 4 employees,Activities related to credit intermediation [5223],Number,223,units,0,v1278602093
+2021-01,St. John's,2016S0503001,1 to 4 employees,Securities and commodity contracts intermediation and brokerage [5231],Number,223,units,0,v1278602094
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other financial investment activities [5239],Number,223,units,0,v1278602096
+2021-01,St. John's,2016S0503001,1 to 4 employees,Insurance carriers [5241],Number,223,units,0,v1278602097
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Agencies, brokerages and other insurance related activities [5242]",Number,223,units,0,v1278602098
+2021-01,St. John's,2016S0503001,1 to 4 employees,Pension funds [5261],Number,223,units,0,v1278602099
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other funds and financial vehicles [5269],Number,223,units,0,v1278602100
+2021-01,St. John's,2016S0503001,1 to 4 employees,Lessors of real estate [5311],Number,223,units,0,v1278602101
+2021-01,St. John's,2016S0503001,1 to 4 employees,Offices of real estate agents and brokers [5312],Number,223,units,0,v1278602102
+2021-01,St. John's,2016S0503001,1 to 4 employees,Activities related to real estate [5313],Number,223,units,0,v1278602103
+2021-01,St. John's,2016S0503001,1 to 4 employees,Automotive equipment rental and leasing [5321],Number,223,units,0,v1278602104
+2021-01,St. John's,2016S0503001,1 to 4 employees,Consumer goods rental [5322],Number,223,units,0,v1278602105
+2021-01,St. John's,2016S0503001,1 to 4 employees,General rental centres [5323],Number,223,units,0,v1278602106
+2021-01,St. John's,2016S0503001,1 to 4 employees,Commercial and industrial machinery and equipment rental and leasing [5324],Number,223,units,0,v1278602107
+2021-01,St. John's,2016S0503001,1 to 4 employees,Lessors of non-financial intangible assets (except copyrighted works) [5331],Number,223,units,0,v1278602108
+2021-01,St. John's,2016S0503001,1 to 4 employees,Legal services [5411],Number,223,units,0,v1278602109
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Accounting, tax preparation, bookkeeping and payroll services [5412]",Number,223,units,0,v1278602110
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Architectural, engineering and related services [5413]",Number,223,units,0,v1278602111
+2021-01,St. John's,2016S0503001,1 to 4 employees,Specialized design services [5414],Number,223,units,0,v1278602112
+2021-01,St. John's,2016S0503001,1 to 4 employees,Computer systems design and related services [5415],Number,223,units,0,v1278602113
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Management, scientific and technical consulting services [5416]",Number,223,units,0,v1278602114
+2021-01,St. John's,2016S0503001,1 to 4 employees,Scientific research and development services [5417],Number,223,units,0,v1278602115
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Advertising, public relations, and related services [5418]",Number,223,units,0,v1278602116
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Other professional, scientific and technical services [5419]",Number,223,units,0,v1278602117
+2021-01,St. John's,2016S0503001,1 to 4 employees,Management of companies and enterprises [5511],Number,223,units,0,v1278602118
+2021-01,St. John's,2016S0503001,1 to 4 employees,Office administrative services [5611],Number,223,units,0,v1278602119
+2021-01,St. John's,2016S0503001,1 to 4 employees,Facilities support services [5612],Number,223,units,0,v1278602120
+2021-01,St. John's,2016S0503001,1 to 4 employees,Employment services [5613],Number,223,units,0,v1278602121
+2021-01,St. John's,2016S0503001,1 to 4 employees,Business support services [5614],Number,223,units,0,v1278602122
+2021-01,St. John's,2016S0503001,1 to 4 employees,Travel arrangement and reservation services [5615],Number,223,units,0,v1278602123
+2021-01,St. John's,2016S0503001,1 to 4 employees,Investigation and security services [5616],Number,223,units,0,v1278602124
+2021-01,St. John's,2016S0503001,1 to 4 employees,Services to buildings and dwellings [5617],Number,223,units,0,v1278602125
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other support services [5619],Number,223,units,0,v1278602126
+2021-01,St. John's,2016S0503001,1 to 4 employees,Waste collection [5621],Number,223,units,0,v1278602127
+2021-01,St. John's,2016S0503001,1 to 4 employees,Waste treatment and disposal [5622],Number,223,units,0,v1278602128
+2021-01,St. John's,2016S0503001,1 to 4 employees,Elementary and secondary schools [6111],Number,223,units,0,v1278602130
+2021-01,St. John's,2016S0503001,1 to 4 employees,Business schools and computer and management training [6114],Number,223,units,0,v1278602133
+2021-01,St. John's,2016S0503001,1 to 4 employees,Technical and trade schools [6115],Number,223,units,0,v1278602134
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other schools and instruction [6116],Number,223,units,0,v1278602135
+2021-01,St. John's,2016S0503001,1 to 4 employees,Educational support services [6117],Number,223,units,0,v1278602136
+2021-01,St. John's,2016S0503001,1 to 4 employees,Offices of physicians [6211],Number,223,units,0,v1278602137
+2021-01,St. John's,2016S0503001,1 to 4 employees,Offices of dentists [6212],Number,223,units,0,v1278602138
+2021-01,St. John's,2016S0503001,1 to 4 employees,Offices of other health practitioners [6213],Number,223,units,0,v1278602139
+2021-01,St. John's,2016S0503001,1 to 4 employees,Out-patient care centres [6214],Number,223,units,0,v1278602140
+2021-01,St. John's,2016S0503001,1 to 4 employees,Medical and diagnostic laboratories [6215],Number,223,units,0,v1278602141
+2021-01,St. John's,2016S0503001,1 to 4 employees,Home health care services [6216],Number,223,units,0,v1278602142
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other ambulatory health care services [6219],Number,223,units,0,v1278602143
+2021-01,St. John's,2016S0503001,1 to 4 employees,Nursing care facilities [6231],Number,223,units,0,v1278602147
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Residential developmental handicap, mental health and substance abuse facilities [6232]",Number,223,units,0,v1278602148
+2021-01,St. John's,2016S0503001,1 to 4 employees,Community care facilities for the elderly [6233],Number,223,units,0,v1278602149
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other residential care facilities [6239],Number,223,units,0,v1278602150
+2021-01,St. John's,2016S0503001,1 to 4 employees,Individual and family services [6241],Number,223,units,0,v1278602151
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Community food and housing, and emergency and other relief services [6242]",Number,223,units,0,v1278602152
+2021-01,St. John's,2016S0503001,1 to 4 employees,Vocational rehabilitation services [6243],Number,223,units,0,v1278602153
+2021-01,St. John's,2016S0503001,1 to 4 employees,Child day-care services [6244],Number,223,units,0,v1278602154
+2021-01,St. John's,2016S0503001,1 to 4 employees,Performing arts companies [7111],Number,223,units,0,v1278602155
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Promoters (presenters) of performing arts, sports and similar events [7113]",Number,223,units,0,v1278602157
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Agents and managers for artists, athletes, entertainers and other public figures [7114]",Number,223,units,0,v1278602158
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Independent artists, writers and performers [7115]",Number,223,units,0,v1278602159
+2021-01,St. John's,2016S0503001,1 to 4 employees,Heritage institutions [7121],Number,223,units,0,v1278602160
+2021-01,St. John's,2016S0503001,1 to 4 employees,Gambling industries [7132],Number,223,units,0,v1278602162
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other amusement and recreation industries [7139],Number,223,units,0,v1278602163
+2021-01,St. John's,2016S0503001,1 to 4 employees,Traveller accommodation [7211],Number,223,units,0,v1278602164
+2021-01,St. John's,2016S0503001,1 to 4 employees,Recreational vehicle (RV) parks and recreational camps [7212],Number,223,units,0,v1278602165
+2021-01,St. John's,2016S0503001,1 to 4 employees,Rooming and boarding houses [7213],Number,223,units,0,v1278602166
+2021-01,St. John's,2016S0503001,1 to 4 employees,Special food services [7223],Number,223,units,0,v1278602167
+2021-01,St. John's,2016S0503001,1 to 4 employees,Drinking places (alcoholic beverages) [7224],Number,223,units,0,v1278602168
+2021-01,St. John's,2016S0503001,1 to 4 employees,Full-service restaurants and limited-service eating places [7225],Number,223,units,0,v1278602169
+2021-01,St. John's,2016S0503001,1 to 4 employees,Automotive repair and maintenance [8111],Number,223,units,0,v1278602170
+2021-01,St. John's,2016S0503001,1 to 4 employees,Electronic and precision equipment repair and maintenance [8112],Number,223,units,0,v1278602171
+2021-01,St. John's,2016S0503001,1 to 4 employees,Commercial and industrial machinery and equipment (except automotive and electronic) repair and maintenance [8113],Number,223,units,0,v1278602172
+2021-01,St. John's,2016S0503001,1 to 4 employees,Personal and household goods repair and maintenance [8114],Number,223,units,0,v1278602173
+2021-01,St. John's,2016S0503001,1 to 4 employees,Personal care services [8121],Number,223,units,0,v1278602174
+2021-01,St. John's,2016S0503001,1 to 4 employees,Funeral services [8122],Number,223,units,0,v1278602175
+2021-01,St. John's,2016S0503001,1 to 4 employees,Dry cleaning and laundry services [8123],Number,223,units,0,v1278602176
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other personal services [8129],Number,223,units,0,v1278602177
+2021-01,St. John's,2016S0503001,1 to 4 employees,Religious organizations [8131],Number,223,units,0,v1278602178
+2021-01,St. John's,2016S0503001,1 to 4 employees,Grant-making and giving services [8132],Number,223,units,0,v1278602179
+2021-01,St. John's,2016S0503001,1 to 4 employees,Social advocacy organizations [8133],Number,223,units,0,v1278602180
+2021-01,St. John's,2016S0503001,1 to 4 employees,Civic and social organizations [8134],Number,223,units,0,v1278602181
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Business, professional, labour and other membership organizations [8139]",Number,223,units,0,v1278602182
+2021-01,St. John's,2016S0503001,1 to 4 employees,Private households [8141],Number,223,units,0,v1278602183
+2021-01,St. John's,2016S0503001,1 to 4 employees,Federal protective services [9112],Number,223,units,0,v1278602185
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Federal labour, employment and immigration services [9113]",Number,223,units,0,v1278602186
+2021-01,St. John's,2016S0503001,1 to 4 employees,Foreign affairs and international assistance [9114],Number,223,units,0,v1278602187
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other federal government public administration [9119],Number,223,units,0,v1278602188
+2021-01,St. John's,2016S0503001,1 to 4 employees,Provincial protective services [9121],Number,223,units,0,v1278602189
+2021-01,St. John's,2016S0503001,1 to 4 employees,Provincial labour and employment services [9122],Number,223,units,0,v1278602190
+2021-01,St. John's,2016S0503001,1 to 4 employees,Other provincial and territorial public administration [9129],Number,223,units,0,v1278602191
+2021-01,St. John's,2016S0503001,1 to 4 employees,"Other local, municipal and regional public administration [9139]",Number,223,units,0,v1278602193
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Total, all industries [1]",Number,223,units,0,v1278602196
+2021-01,St. John's,2016S0503001,5 to 9 employees,Unclassified [2],Number,223,units,0,v1278602197
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Sub-total, classified [3]",Number,223,units,0,v1278602198
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Agriculture, forestry, fishing and hunting [11]",Number,223,units,0,v1278602199
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Mining, quarrying, and oil and gas extraction [21]",Number,223,units,0,v1278602200
+2021-01,St. John's,2016S0503001,5 to 9 employees,Construction [23],Number,223,units,0,v1278602202
+2021-01,St. John's,2016S0503001,5 to 9 employees,Manufacturing [31-33],Number,223,units,0,v1278602203
+2021-01,St. John's,2016S0503001,5 to 9 employees,Wholesale trade [41],Number,223,units,0,v1278602204
+2021-01,St. John's,2016S0503001,5 to 9 employees,Retail trade [44-45],Number,223,units,0,v1278602205
+2021-01,St. John's,2016S0503001,5 to 9 employees,Transportation and warehousing [48-49],Number,223,units,0,v1278602206
+2021-01,St. John's,2016S0503001,5 to 9 employees,Information and cultural industries [51],Number,223,units,0,v1278602207
+2021-01,St. John's,2016S0503001,5 to 9 employees,Finance and insurance [52],Number,223,units,0,v1278602208
+2021-01,St. John's,2016S0503001,5 to 9 employees,Real estate and rental and leasing [53],Number,223,units,0,v1278602209
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Professional, scientific and technical services [54]",Number,223,units,0,v1278602210
+2021-01,St. John's,2016S0503001,5 to 9 employees,Management of companies and enterprises [55],Number,223,units,0,v1278602211
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Administrative and support, waste management and remediation services [56]",Number,223,units,0,v1278602212
+2021-01,St. John's,2016S0503001,5 to 9 employees,Educational services [61],Number,223,units,0,v1278602213
+2021-01,St. John's,2016S0503001,5 to 9 employees,Health care and social assistance [62],Number,223,units,0,v1278602214
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Arts, entertainment and recreation [71]",Number,223,units,0,v1278602215
+2021-01,St. John's,2016S0503001,5 to 9 employees,Accommodation and food services [72],Number,223,units,0,v1278602216
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other services (except public administration) [81],Number,223,units,0,v1278602217
+2021-01,St. John's,2016S0503001,5 to 9 employees,Public administration [91],Number,223,units,0,v1278602218
+2021-01,St. John's,2016S0503001,5 to 9 employees,Crop production [111],Number,223,units,0,v1278602219
+2021-01,St. John's,2016S0503001,5 to 9 employees,Animal production and aquaculture [112],Number,223,units,0,v1278602220
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Fishing, hunting and trapping [114]",Number,223,units,0,v1278602222
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Support activities for mining, and oil and gas extraction [213]",Number,223,units,0,v1278602226
+2021-01,St. John's,2016S0503001,5 to 9 employees,Construction of buildings [236],Number,223,units,0,v1278602228
+2021-01,St. John's,2016S0503001,5 to 9 employees,Heavy and civil engineering construction [237],Number,223,units,0,v1278602229
+2021-01,St. John's,2016S0503001,5 to 9 employees,Specialty trade contractors [238],Number,223,units,0,v1278602230
+2021-01,St. John's,2016S0503001,5 to 9 employees,Food manufacturing [311],Number,223,units,0,v1278602231
+2021-01,St. John's,2016S0503001,5 to 9 employees,Beverage and tobacco product manufacturing [312],Number,223,units,0,v1278602232
+2021-01,St. John's,2016S0503001,5 to 9 employees,Textile mills [313],Number,223,units,0,v1278602233
+2021-01,St. John's,2016S0503001,5 to 9 employees,Textile product mills [314],Number,223,units,0,v1278602234
+2021-01,St. John's,2016S0503001,5 to 9 employees,Wood product manufacturing [321],Number,223,units,0,v1278602237
+2021-01,St. John's,2016S0503001,5 to 9 employees,Printing and related support activities [323],Number,223,units,0,v1278602239
+2021-01,St. John's,2016S0503001,5 to 9 employees,Chemical manufacturing [325],Number,223,units,0,v1278602241
+2021-01,St. John's,2016S0503001,5 to 9 employees,Non-metallic mineral product manufacturing [327],Number,223,units,0,v1278602243
+2021-01,St. John's,2016S0503001,5 to 9 employees,Fabricated metal product manufacturing [332],Number,223,units,0,v1278602245
+2021-01,St. John's,2016S0503001,5 to 9 employees,Computer and electronic product manufacturing [334],Number,223,units,0,v1278602247
+2021-01,St. John's,2016S0503001,5 to 9 employees,Transportation equipment manufacturing [336],Number,223,units,0,v1278602249
+2021-01,St. John's,2016S0503001,5 to 9 employees,Furniture and related product manufacturing [337],Number,223,units,0,v1278602250
+2021-01,St. John's,2016S0503001,5 to 9 employees,Miscellaneous manufacturing [339],Number,223,units,0,v1278602251
+2021-01,St. John's,2016S0503001,5 to 9 employees,Petroleum and petroleum products merchant wholesalers [412],Number,223,units,0,v1278602253
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Food, beverage and tobacco merchant wholesalers [413]",Number,223,units,0,v1278602254
+2021-01,St. John's,2016S0503001,5 to 9 employees,Personal and household goods merchant wholesalers [414],Number,223,units,0,v1278602255
+2021-01,St. John's,2016S0503001,5 to 9 employees,Motor vehicle and motor vehicle parts and accessories merchant wholesalers [415],Number,223,units,0,v1278602256
+2021-01,St. John's,2016S0503001,5 to 9 employees,Building material and supplies merchant wholesalers [416],Number,223,units,0,v1278602257
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Machinery, equipment and supplies merchant wholesalers [417]",Number,223,units,0,v1278602258
+2021-01,St. John's,2016S0503001,5 to 9 employees,Miscellaneous merchant wholesalers [418],Number,223,units,0,v1278602259
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Business-to-business electronic markets, and agents and brokers [419]",Number,223,units,0,v1278602260
+2021-01,St. John's,2016S0503001,5 to 9 employees,Motor vehicle and parts dealers [441],Number,223,units,0,v1278602261
+2021-01,St. John's,2016S0503001,5 to 9 employees,Furniture and home furnishings stores [442],Number,223,units,0,v1278602262
+2021-01,St. John's,2016S0503001,5 to 9 employees,Electronics and appliance stores [443],Number,223,units,0,v1278602263
+2021-01,St. John's,2016S0503001,5 to 9 employees,Building material and garden equipment and supplies dealers [444],Number,223,units,0,v1278602264
+2021-01,St. John's,2016S0503001,5 to 9 employees,Food and beverage stores [445],Number,223,units,0,v1278602265
+2021-01,St. John's,2016S0503001,5 to 9 employees,Health and personal care stores [446],Number,223,units,0,v1278602266
+2021-01,St. John's,2016S0503001,5 to 9 employees,Gasoline stations [447],Number,223,units,0,v1278602267
+2021-01,St. John's,2016S0503001,5 to 9 employees,Clothing and clothing accessories stores [448],Number,223,units,0,v1278602268
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Sporting goods, hobby, book and music stores [451]",Number,223,units,0,v1278602269
+2021-01,St. John's,2016S0503001,5 to 9 employees,General merchandise stores [452],Number,223,units,0,v1278602270
+2021-01,St. John's,2016S0503001,5 to 9 employees,Miscellaneous store retailers [453],Number,223,units,0,v1278602271
+2021-01,St. John's,2016S0503001,5 to 9 employees,Non-store retailers [454],Number,223,units,0,v1278602272
+2021-01,St. John's,2016S0503001,5 to 9 employees,Water transportation [483],Number,223,units,0,v1278602275
+2021-01,St. John's,2016S0503001,5 to 9 employees,Truck transportation [484],Number,223,units,0,v1278602276
+2021-01,St. John's,2016S0503001,5 to 9 employees,Transit and ground passenger transportation [485],Number,223,units,0,v1278602277
+2021-01,St. John's,2016S0503001,5 to 9 employees,Support activities for transportation [488],Number,223,units,0,v1278602280
+2021-01,St. John's,2016S0503001,5 to 9 employees,Couriers and messengers [492],Number,223,units,0,v1278602282
+2021-01,St. John's,2016S0503001,5 to 9 employees,Warehousing and storage [493],Number,223,units,0,v1278602283
+2021-01,St. John's,2016S0503001,5 to 9 employees,Publishing industries [511],Number,223,units,0,v1278602284
+2021-01,St. John's,2016S0503001,5 to 9 employees,Motion picture and sound recording industries [512],Number,223,units,0,v1278602285
+2021-01,St. John's,2016S0503001,5 to 9 employees,Telecommunications [517],Number,223,units,0,v1278602287
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other information services [519],Number,223,units,0,v1278602289
+2021-01,St. John's,2016S0503001,5 to 9 employees,Credit intermediation and related activities [522],Number,223,units,0,v1278602291
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Securities, commodity contracts, and other financial investment and related activities [523]",Number,223,units,0,v1278602292
+2021-01,St. John's,2016S0503001,5 to 9 employees,Insurance carriers and related activities [524],Number,223,units,0,v1278602293
+2021-01,St. John's,2016S0503001,5 to 9 employees,Real estate [531],Number,223,units,0,v1278602295
+2021-01,St. John's,2016S0503001,5 to 9 employees,Rental and leasing services [532],Number,223,units,0,v1278602296
+2021-01,St. John's,2016S0503001,5 to 9 employees,Lessors of non-financial intangible assets (except copyrighted works) [533],Number,223,units,0,v1278602297
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Professional, scientific and technical services [541]",Number,223,units,0,v1278602298
+2021-01,St. John's,2016S0503001,5 to 9 employees,Management of companies and enterprises [551],Number,223,units,0,v1278602299
+2021-01,St. John's,2016S0503001,5 to 9 employees,Administrative and support services [561],Number,223,units,0,v1278602300
+2021-01,St. John's,2016S0503001,5 to 9 employees,Waste management and remediation services [562],Number,223,units,0,v1278602301
+2021-01,St. John's,2016S0503001,5 to 9 employees,Educational services [611],Number,223,units,0,v1278602302
+2021-01,St. John's,2016S0503001,5 to 9 employees,Ambulatory health care services [621],Number,223,units,0,v1278602303
+2021-01,St. John's,2016S0503001,5 to 9 employees,Nursing and residential care facilities [623],Number,223,units,0,v1278602305
+2021-01,St. John's,2016S0503001,5 to 9 employees,Social assistance [624],Number,223,units,0,v1278602306
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Performing arts, spectator sports and related industries [711]",Number,223,units,0,v1278602307
+2021-01,St. John's,2016S0503001,5 to 9 employees,Heritage institutions [712],Number,223,units,0,v1278602308
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Amusement, gambling and recreation industries [713]",Number,223,units,0,v1278602309
+2021-01,St. John's,2016S0503001,5 to 9 employees,Accommodation services [721],Number,223,units,0,v1278602310
+2021-01,St. John's,2016S0503001,5 to 9 employees,Food services and drinking places [722],Number,223,units,0,v1278602311
+2021-01,St. John's,2016S0503001,5 to 9 employees,Repair and maintenance [811],Number,223,units,0,v1278602312
+2021-01,St. John's,2016S0503001,5 to 9 employees,Personal and laundry services [812],Number,223,units,0,v1278602313
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Religious, grant-making, civic, and professional and similar organizations [813]",Number,223,units,0,v1278602314
+2021-01,St. John's,2016S0503001,5 to 9 employees,Private households [814],Number,223,units,0,v1278602315
+2021-01,St. John's,2016S0503001,5 to 9 employees,Provincial and territorial public administration [912],Number,223,units,0,v1278602317
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Local, municipal and regional public administration [913]",Number,223,units,0,v1278602318
+2021-01,St. John's,2016S0503001,5 to 9 employees,Vegetable and melon farming [1112],Number,223,units,0,v1278602322
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Greenhouse, nursery and floriculture production [1114]",Number,223,units,0,v1278602324
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other crop farming [1119],Number,223,units,0,v1278602325
+2021-01,St. John's,2016S0503001,5 to 9 employees,Cattle ranching and farming [1121],Number,223,units,0,v1278602326
+2021-01,St. John's,2016S0503001,5 to 9 employees,Aquaculture [1125],Number,223,units,0,v1278602330
+2021-01,St. John's,2016S0503001,5 to 9 employees,Fishing [1141],Number,223,units,0,v1278602335
+2021-01,St. John's,2016S0503001,5 to 9 employees,Hunting and trapping [1142],Number,223,units,0,v1278602336
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Support activities for mining, and oil and gas extraction [2131]",Number,223,units,0,v1278602344
+2021-01,St. John's,2016S0503001,5 to 9 employees,Residential building construction [2361],Number,223,units,0,v1278602348
+2021-01,St. John's,2016S0503001,5 to 9 employees,Non-residential building construction [2362],Number,223,units,0,v1278602349
+2021-01,St. John's,2016S0503001,5 to 9 employees,Utility system construction [2371],Number,223,units,0,v1278602350
+2021-01,St. John's,2016S0503001,5 to 9 employees,Land subdivision [2372],Number,223,units,0,v1278602351
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Highway, street and bridge construction [2373]",Number,223,units,0,v1278602352
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Foundation, structure, and building exterior contractors [2381]",Number,223,units,0,v1278602354
+2021-01,St. John's,2016S0503001,5 to 9 employees,Building equipment contractors [2382],Number,223,units,0,v1278602355
+2021-01,St. John's,2016S0503001,5 to 9 employees,Building finishing contractors [2383],Number,223,units,0,v1278602356
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other specialty trade contractors [2389],Number,223,units,0,v1278602357
+2021-01,St. John's,2016S0503001,5 to 9 employees,Sugar and confectionery product manufacturing [3113],Number,223,units,0,v1278602360
+2021-01,St. John's,2016S0503001,5 to 9 employees,Meat product manufacturing [3116],Number,223,units,0,v1278602363
+2021-01,St. John's,2016S0503001,5 to 9 employees,Seafood product preparation and packaging [3117],Number,223,units,0,v1278602364
+2021-01,St. John's,2016S0503001,5 to 9 employees,Bakeries and tortilla manufacturing [3118],Number,223,units,0,v1278602365
+2021-01,St. John's,2016S0503001,5 to 9 employees,Beverage manufacturing [3121],Number,223,units,0,v1278602367
+2021-01,St. John's,2016S0503001,5 to 9 employees,Textile and fabric finishing and fabric coating [3133],Number,223,units,0,v1278602372
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other textile product mills [3149],Number,223,units,0,v1278602374
+2021-01,St. John's,2016S0503001,5 to 9 employees,Sawmills and wood preservation [3211],Number,223,units,0,v1278602381
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other wood product manufacturing [3219],Number,223,units,0,v1278602383
+2021-01,St. John's,2016S0503001,5 to 9 employees,Printing and related support activities [3231],Number,223,units,0,v1278602386
+2021-01,St. John's,2016S0503001,5 to 9 employees,Pharmaceutical and medicine manufacturing [3254],Number,223,units,0,v1278602391
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Soap, cleaning compound and toilet preparation manufacturing [3256]",Number,223,units,0,v1278602393
+2021-01,St. John's,2016S0503001,5 to 9 employees,Cement and concrete product manufacturing [3273],Number,223,units,0,v1278602399
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other non-metallic mineral product manufacturing [3279],Number,223,units,0,v1278602401
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Machine shops, turned product, and screw, nut and bolt manufacturing [3327]",Number,223,units,0,v1278602413
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other fabricated metal product manufacturing [3329],Number,223,units,0,v1278602415
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Navigational, measuring, medical and control instruments manufacturing [3345]",Number,223,units,0,v1278602427
+2021-01,St. John's,2016S0503001,5 to 9 employees,Motor vehicle parts manufacturing [3363],Number,223,units,0,v1278602435
+2021-01,St. John's,2016S0503001,5 to 9 employees,Aerospace product and parts manufacturing [3364],Number,223,units,0,v1278602436
+2021-01,St. John's,2016S0503001,5 to 9 employees,Household and institutional furniture and kitchen cabinet manufacturing [3371],Number,223,units,0,v1278602440
+2021-01,St. John's,2016S0503001,5 to 9 employees,Medical equipment and supplies manufacturing [3391],Number,223,units,0,v1278602443
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other miscellaneous manufacturing [3399],Number,223,units,0,v1278602444
+2021-01,St. John's,2016S0503001,5 to 9 employees,Petroleum and petroleum products merchant wholesalers [4121],Number,223,units,0,v1278602446
+2021-01,St. John's,2016S0503001,5 to 9 employees,Food merchant wholesalers [4131],Number,223,units,0,v1278602447
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Textile, clothing and footwear merchant wholesalers [4141]",Number,223,units,0,v1278602451
+2021-01,St. John's,2016S0503001,5 to 9 employees,Home entertainment equipment and household appliance merchant wholesalers [4142],Number,223,units,0,v1278602452
+2021-01,St. John's,2016S0503001,5 to 9 employees,Home furnishings merchant wholesalers [4143],Number,223,units,0,v1278602453
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Pharmaceuticals, toiletries, cosmetics and sundries merchant wholesalers [4145]",Number,223,units,0,v1278602455
+2021-01,St. John's,2016S0503001,5 to 9 employees,Motor vehicle merchant wholesalers [4151],Number,223,units,0,v1278602456
+2021-01,St. John's,2016S0503001,5 to 9 employees,New motor vehicle parts and accessories merchant wholesalers [4152],Number,223,units,0,v1278602457
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Electrical, plumbing, heating and air-conditioning equipment and supplies merchant wholesalers [4161]",Number,223,units,0,v1278602459
+2021-01,St. John's,2016S0503001,5 to 9 employees,Metal service centres [4162],Number,223,units,0,v1278602460
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Lumber, millwork, hardware and other building supplies merchant wholesalers [4163]",Number,223,units,0,v1278602461
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Construction, forestry, mining, and industrial machinery, equipment and supplies merchant wholesalers [4172]",Number,223,units,0,v1278602463
+2021-01,St. John's,2016S0503001,5 to 9 employees,Computer and communications equipment and supplies merchant wholesalers [4173],Number,223,units,0,v1278602464
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Other machinery, equipment and supplies merchant wholesalers [4179]",Number,223,units,0,v1278602465
+2021-01,St. John's,2016S0503001,5 to 9 employees,Recyclable material merchant wholesalers [4181],Number,223,units,0,v1278602466
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Paper, paper product and disposable plastic product merchant wholesalers [4182]",Number,223,units,0,v1278602467
+2021-01,St. John's,2016S0503001,5 to 9 employees,Agricultural supplies merchant wholesalers [4183],Number,223,units,0,v1278602468
+2021-01,St. John's,2016S0503001,5 to 9 employees,Chemical (except agricultural) and allied product merchant wholesalers [4184],Number,223,units,0,v1278602469
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other miscellaneous merchant wholesalers [4189],Number,223,units,0,v1278602470
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Business-to-business electronic markets, and agents and brokers [4191]",Number,223,units,0,v1278602471
+2021-01,St. John's,2016S0503001,5 to 9 employees,Automobile dealers [4411],Number,223,units,0,v1278602472
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other motor vehicle dealers [4412],Number,223,units,0,v1278602473
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Automotive parts, accessories and tire stores [4413]",Number,223,units,0,v1278602474
+2021-01,St. John's,2016S0503001,5 to 9 employees,Furniture stores [4421],Number,223,units,0,v1278602475
+2021-01,St. John's,2016S0503001,5 to 9 employees,Home furnishings stores [4422],Number,223,units,0,v1278602476
+2021-01,St. John's,2016S0503001,5 to 9 employees,Electronics and appliance stores [4431],Number,223,units,0,v1278602477
+2021-01,St. John's,2016S0503001,5 to 9 employees,Building material and supplies dealers [4441],Number,223,units,0,v1278602478
+2021-01,St. John's,2016S0503001,5 to 9 employees,Lawn and garden equipment and supplies stores [4442],Number,223,units,0,v1278602479
+2021-01,St. John's,2016S0503001,5 to 9 employees,Grocery stores [4451],Number,223,units,0,v1278602480
+2021-01,St. John's,2016S0503001,5 to 9 employees,Specialty food stores [4452],Number,223,units,0,v1278602481
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Beer, wine and liquor stores [4453]",Number,223,units,0,v1278602482
+2021-01,St. John's,2016S0503001,5 to 9 employees,Health and personal care stores [4461],Number,223,units,0,v1278602483
+2021-01,St. John's,2016S0503001,5 to 9 employees,Gasoline stations [4471],Number,223,units,0,v1278602484
+2021-01,St. John's,2016S0503001,5 to 9 employees,Clothing stores [4481],Number,223,units,0,v1278602485
+2021-01,St. John's,2016S0503001,5 to 9 employees,Shoe stores [4482],Number,223,units,0,v1278602486
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Jewellery, luggage and leather goods stores [4483]",Number,223,units,0,v1278602487
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Sporting goods, hobby and musical instrument stores [4511]",Number,223,units,0,v1278602488
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other general merchandise stores [4529],Number,223,units,0,v1278602491
+2021-01,St. John's,2016S0503001,5 to 9 employees,Florists [4531],Number,223,units,0,v1278602492
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Office supplies, stationery and gift stores [4532]",Number,223,units,0,v1278602493
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other miscellaneous store retailers [4539],Number,223,units,0,v1278602495
+2021-01,St. John's,2016S0503001,5 to 9 employees,Electronic shopping and mail-order houses [4541],Number,223,units,0,v1278602496
+2021-01,St. John's,2016S0503001,5 to 9 employees,Vending machine operators [4542],Number,223,units,0,v1278602497
+2021-01,St. John's,2016S0503001,5 to 9 employees,Direct selling establishments [4543],Number,223,units,0,v1278602498
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Deep sea, coastal and Great Lakes water transportation [4831]",Number,223,units,0,v1278602502
+2021-01,St. John's,2016S0503001,5 to 9 employees,General freight trucking [4841],Number,223,units,0,v1278602504
+2021-01,St. John's,2016S0503001,5 to 9 employees,Specialized freight trucking [4842],Number,223,units,0,v1278602505
+2021-01,St. John's,2016S0503001,5 to 9 employees,Taxi and limousine service [4853],Number,223,units,0,v1278602508
+2021-01,St. John's,2016S0503001,5 to 9 employees,School and employee bus transportation [4854],Number,223,units,0,v1278602509
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other transit and ground passenger transportation [4859],Number,223,units,0,v1278602511
+2021-01,St. John's,2016S0503001,5 to 9 employees,Support activities for water transportation [4883],Number,223,units,0,v1278602520
+2021-01,St. John's,2016S0503001,5 to 9 employees,Support activities for road transportation [4884],Number,223,units,0,v1278602521
+2021-01,St. John's,2016S0503001,5 to 9 employees,Freight transportation arrangement [4885],Number,223,units,0,v1278602522
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other support activities for transportation [4889],Number,223,units,0,v1278602523
+2021-01,St. John's,2016S0503001,5 to 9 employees,Couriers [4921],Number,223,units,0,v1278602525
+2021-01,St. John's,2016S0503001,5 to 9 employees,Local messengers and local delivery [4922],Number,223,units,0,v1278602526
+2021-01,St. John's,2016S0503001,5 to 9 employees,Warehousing and storage [4931],Number,223,units,0,v1278602527
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Newspaper, periodical, book and directory publishers [5111]",Number,223,units,0,v1278602528
+2021-01,St. John's,2016S0503001,5 to 9 employees,Software publishers [5112],Number,223,units,0,v1278602529
+2021-01,St. John's,2016S0503001,5 to 9 employees,Motion picture and video industries [5121],Number,223,units,0,v1278602530
+2021-01,St. John's,2016S0503001,5 to 9 employees,Wired and wireless telecommunications carriers(except satellite) [5173],Number,223,units,0,v1278602534
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other telecommunications [5179],Number,223,units,0,v1278602536
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other information services [5191],Number,223,units,0,v1278602538
+2021-01,St. John's,2016S0503001,5 to 9 employees,Depository credit intermediation [5221],Number,223,units,0,v1278602540
+2021-01,St. John's,2016S0503001,5 to 9 employees,Non-depository credit intermediation [5222],Number,223,units,0,v1278602541
+2021-01,St. John's,2016S0503001,5 to 9 employees,Activities related to credit intermediation [5223],Number,223,units,0,v1278602542
+2021-01,St. John's,2016S0503001,5 to 9 employees,Securities and commodity contracts intermediation and brokerage [5231],Number,223,units,0,v1278602543
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other financial investment activities [5239],Number,223,units,0,v1278602545
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Agencies, brokerages and other insurance related activities [5242]",Number,223,units,0,v1278602547
+2021-01,St. John's,2016S0503001,5 to 9 employees,Lessors of real estate [5311],Number,223,units,0,v1278602550
+2021-01,St. John's,2016S0503001,5 to 9 employees,Offices of real estate agents and brokers [5312],Number,223,units,0,v1278602551
+2021-01,St. John's,2016S0503001,5 to 9 employees,Activities related to real estate [5313],Number,223,units,0,v1278602552
+2021-01,St. John's,2016S0503001,5 to 9 employees,Automotive equipment rental and leasing [5321],Number,223,units,0,v1278602553
+2021-01,St. John's,2016S0503001,5 to 9 employees,Consumer goods rental [5322],Number,223,units,0,v1278602554
+2021-01,St. John's,2016S0503001,5 to 9 employees,General rental centres [5323],Number,223,units,0,v1278602555
+2021-01,St. John's,2016S0503001,5 to 9 employees,Commercial and industrial machinery and equipment rental and leasing [5324],Number,223,units,0,v1278602556
+2021-01,St. John's,2016S0503001,5 to 9 employees,Lessors of non-financial intangible assets (except copyrighted works) [5331],Number,223,units,0,v1278602557
+2021-01,St. John's,2016S0503001,5 to 9 employees,Legal services [5411],Number,223,units,0,v1278602558
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Accounting, tax preparation, bookkeeping and payroll services [5412]",Number,223,units,0,v1278602559
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Architectural, engineering and related services [5413]",Number,223,units,0,v1278602560
+2021-01,St. John's,2016S0503001,5 to 9 employees,Specialized design services [5414],Number,223,units,0,v1278602561
+2021-01,St. John's,2016S0503001,5 to 9 employees,Computer systems design and related services [5415],Number,223,units,0,v1278602562
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Management, scientific and technical consulting services [5416]",Number,223,units,0,v1278602563
+2021-01,St. John's,2016S0503001,5 to 9 employees,Scientific research and development services [5417],Number,223,units,0,v1278602564
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Advertising, public relations, and related services [5418]",Number,223,units,0,v1278602565
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Other professional, scientific and technical services [5419]",Number,223,units,0,v1278602566
+2021-01,St. John's,2016S0503001,5 to 9 employees,Management of companies and enterprises [5511],Number,223,units,0,v1278602567
+2021-01,St. John's,2016S0503001,5 to 9 employees,Office administrative services [5611],Number,223,units,0,v1278602568
+2021-01,St. John's,2016S0503001,5 to 9 employees,Facilities support services [5612],Number,223,units,0,v1278602569
+2021-01,St. John's,2016S0503001,5 to 9 employees,Employment services [5613],Number,223,units,0,v1278602570
+2021-01,St. John's,2016S0503001,5 to 9 employees,Travel arrangement and reservation services [5615],Number,223,units,0,v1278602572
+2021-01,St. John's,2016S0503001,5 to 9 employees,Investigation and security services [5616],Number,223,units,0,v1278602573
+2021-01,St. John's,2016S0503001,5 to 9 employees,Services to buildings and dwellings [5617],Number,223,units,0,v1278602574
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other support services [5619],Number,223,units,0,v1278602575
+2021-01,St. John's,2016S0503001,5 to 9 employees,Waste collection [5621],Number,223,units,0,v1278602576
+2021-01,St. John's,2016S0503001,5 to 9 employees,Remediation and other waste management services [5629],Number,223,units,0,v1278602578
+2021-01,St. John's,2016S0503001,5 to 9 employees,Elementary and secondary schools [6111],Number,223,units,0,v1278602579
+2021-01,St. John's,2016S0503001,5 to 9 employees,Technical and trade schools [6115],Number,223,units,0,v1278602583
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other schools and instruction [6116],Number,223,units,0,v1278602584
+2021-01,St. John's,2016S0503001,5 to 9 employees,Offices of physicians [6211],Number,223,units,0,v1278602586
+2021-01,St. John's,2016S0503001,5 to 9 employees,Offices of dentists [6212],Number,223,units,0,v1278602587
+2021-01,St. John's,2016S0503001,5 to 9 employees,Offices of other health practitioners [6213],Number,223,units,0,v1278602588
+2021-01,St. John's,2016S0503001,5 to 9 employees,Out-patient care centres [6214],Number,223,units,0,v1278602589
+2021-01,St. John's,2016S0503001,5 to 9 employees,Medical and diagnostic laboratories [6215],Number,223,units,0,v1278602590
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other ambulatory health care services [6219],Number,223,units,0,v1278602592
+2021-01,St. John's,2016S0503001,5 to 9 employees,Nursing care facilities [6231],Number,223,units,0,v1278602596
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Residential developmental handicap, mental health and substance abuse facilities [6232]",Number,223,units,0,v1278602597
+2021-01,St. John's,2016S0503001,5 to 9 employees,Community care facilities for the elderly [6233],Number,223,units,0,v1278602598
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other residential care facilities [6239],Number,223,units,0,v1278602599
+2021-01,St. John's,2016S0503001,5 to 9 employees,Individual and family services [6241],Number,223,units,0,v1278602600
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Community food and housing, and emergency and other relief services [6242]",Number,223,units,0,v1278602601
+2021-01,St. John's,2016S0503001,5 to 9 employees,Vocational rehabilitation services [6243],Number,223,units,0,v1278602602
+2021-01,St. John's,2016S0503001,5 to 9 employees,Child day-care services [6244],Number,223,units,0,v1278602603
+2021-01,St. John's,2016S0503001,5 to 9 employees,Performing arts companies [7111],Number,223,units,0,v1278602604
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Independent artists, writers and performers [7115]",Number,223,units,0,v1278602608
+2021-01,St. John's,2016S0503001,5 to 9 employees,Heritage institutions [7121],Number,223,units,0,v1278602609
+2021-01,St. John's,2016S0503001,5 to 9 employees,Amusement parks and arcades [7131],Number,223,units,0,v1278602610
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other amusement and recreation industries [7139],Number,223,units,0,v1278602612
+2021-01,St. John's,2016S0503001,5 to 9 employees,Traveller accommodation [7211],Number,223,units,0,v1278602613
+2021-01,St. John's,2016S0503001,5 to 9 employees,Recreational vehicle (RV) parks and recreational camps [7212],Number,223,units,0,v1278602614
+2021-01,St. John's,2016S0503001,5 to 9 employees,Rooming and boarding houses [7213],Number,223,units,0,v1278602615
+2021-01,St. John's,2016S0503001,5 to 9 employees,Special food services [7223],Number,223,units,0,v1278602616
+2021-01,St. John's,2016S0503001,5 to 9 employees,Drinking places (alcoholic beverages) [7224],Number,223,units,0,v1278602617
+2021-01,St. John's,2016S0503001,5 to 9 employees,Full-service restaurants and limited-service eating places [7225],Number,223,units,0,v1278602618
+2021-01,St. John's,2016S0503001,5 to 9 employees,Automotive repair and maintenance [8111],Number,223,units,0,v1278602619
+2021-01,St. John's,2016S0503001,5 to 9 employees,Commercial and industrial machinery and equipment (except automotive and electronic) repair and maintenance [8113],Number,223,units,0,v1278602621
+2021-01,St. John's,2016S0503001,5 to 9 employees,Personal and household goods repair and maintenance [8114],Number,223,units,0,v1278602622
+2021-01,St. John's,2016S0503001,5 to 9 employees,Personal care services [8121],Number,223,units,0,v1278602623
+2021-01,St. John's,2016S0503001,5 to 9 employees,Funeral services [8122],Number,223,units,0,v1278602624
+2021-01,St. John's,2016S0503001,5 to 9 employees,Dry cleaning and laundry services [8123],Number,223,units,0,v1278602625
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other personal services [8129],Number,223,units,0,v1278602626
+2021-01,St. John's,2016S0503001,5 to 9 employees,Religious organizations [8131],Number,223,units,0,v1278602627
+2021-01,St. John's,2016S0503001,5 to 9 employees,Grant-making and giving services [8132],Number,223,units,0,v1278602628
+2021-01,St. John's,2016S0503001,5 to 9 employees,Social advocacy organizations [8133],Number,223,units,0,v1278602629
+2021-01,St. John's,2016S0503001,5 to 9 employees,Civic and social organizations [8134],Number,223,units,0,v1278602630
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Business, professional, labour and other membership organizations [8139]",Number,223,units,0,v1278602631
+2021-01,St. John's,2016S0503001,5 to 9 employees,Private households [8141],Number,223,units,0,v1278602632
+2021-01,St. John's,2016S0503001,5 to 9 employees,Provincial protective services [9121],Number,223,units,0,v1278602638
+2021-01,St. John's,2016S0503001,5 to 9 employees,Other provincial and territorial public administration [9129],Number,223,units,0,v1278602640
+2021-01,St. John's,2016S0503001,5 to 9 employees,"Other local, municipal and regional public administration [9139]",Number,223,units,0,v1278602642
+2021-01,St. John's,2016S0503001,10 to 19 employees,"Total, all industries [1]",Number,223,units,0,v1278602645
+2021-01,St. John's,2016S0503001,10 to 19 employees,Unclassified [2],Number,223,units,0,v1278602646
+2021-01,St. John's,2016S0503001,10 to 19 employees,"Sub-total, classified [3]",Number,223,units,0,v1278602647
+2021-01,St. John's,2016S0503001,10 to 19 employees,"Agriculture, forestry, fishing and hunting [11]",Number,223,units,0,v1278602648
+2021-01,St. John's,2016S0503001,10 to 19 employees,"Mining, quarrying, and oil and gas extraction [21]",Number,223,units,0,v1278602649
+2021-01,St. John's,2016S0503001,10 to 19 employees,Construction [23],Number,223,units,0,v1278602651
+2021-01,St. John's,2016S0503001,10 to 19 employees,Manufacturing [31-33],Number,223,units,0,v1278602652
+2021-01,St. John's,2016S0503001,10 to 19 employees,Wholesale trade [41],Number,223,units,0,v1278602653
+2021-01,St. John's,2016S0503001,10 to 19 employees,Retail trade [44-45],Number,223,units,0,v1278602654
+2021-01,St. John's,2016S0503001,10 to 19 employees,Transportation and warehousing [48-49],Number,223,units,0,v1278602655
+2021-01,St. John's,2016S0503001,10 to 19 employees,Information and cultural industries [51],Number,223,units,0,v1278602656
+2021-01,St. John's,2016S0503001,10 to 19 employees,Finance and insurance [52],Number,223,units,0,v1278602657
+2021-01,St. John's,2016S0503001,10 to 19 employees,Real estate and rental and leasing [53],Number,223,units,0,v1278602658
+2021-01,St. John's,2016S0503001,10 to 19 employees,"Professional, scientific and technical services [54]",Number,223,units,0,v1278602659
+2021-01,St. John's,2016S0503001,10 to 19 employees,Management of companies and enterprises [55],Number,223,units,0,v1278602660
+2021-01,St. John's,2016S0503001,10 to 19 employees,"Administrative and support, waste management and remediation services [56]",Number,223,units,0,v1278602661
+2021-01,St. John's,2016S0503001,10 to 19 employees,Educational services [61],Number,223,units,0,v1278602662
+2021-01,St. John's,2016S0503001,10 to 19 employees,Health care and social assistance [62],Number,223,units,0,v1278602663
+2021-01,St. John's,2016S0503001,10 to 19 employees,"Arts, entertainment and recreation [71]",Number,223,units,0,v1278602664
+2021-01,St. John's,2016S0503001,10 to 19 employees,Accommodation and food services [72],Number,223,units,0,v1278602665
+2021-01,St. John's,2016S0503001,10 to 19 employees,Other services (except public administration) [81],Number,223,units,0,v1278602666
+2021-01,St. John's,2016S0503001,10 to 19 employees,Public administration [91],Number,223,units,0,v1278602667
+2021-01,St. John's,2016S0503001,10 to 19 employees,Crop production [111],Number,223,units,0,v1278602668
+2021-01,St. John's,2016S0503001,10 to 19 employees,Animal production and aquaculture [112],Number,223,units,0,v1278602669
+2021-01,St. John's,2016S0503001,10 to 19 employees,"Fishing, hunting and trapping [114]",Number,223,units,0,v1278602671
+2021-01,St. John's,2016S0503001,10 to 19 employees,Support activities for agriculture and forestry [115],Number,223,units,0,v1278602672
+2021-01,St. John's,2016S0503001,10 to 19 employees,Oil and gas extraction [211],Number,223,units,0,v1278602673
+2021-01,St. John's,2016S0503001,10 to 19 employees,Mining and quarrying (except oil and gas) [212],Number,223,units,0,v1278602674
+2021-01,St. John's,2016S0503001,10 to 19 employees,"Support activities for mining, and oil and gas extraction [213]",Number,223,units,0,v1278602675

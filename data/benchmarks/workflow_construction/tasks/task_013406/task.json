@@ -1,0 +1,74 @@
+{
+  "task_id": "task_013406",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(52)"
+        },
+        {
+          "name": "year",
+          "type": "INT"
+        },
+        {
+          "name": "NY.GDP.MKTP.KN",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "SI.DST.10TH.10",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "SP.POP.TOTL",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 4092,
+        "sha256": "0b0026b0c0edf17055d7d145b09d96054ef8975cba9f2da6a637bc3711b22e56"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "country",
+          "type": "VARCHAR(52)",
+          "description": "Country or economy represented by an annual indicator observation; each distinct country-and-population pair is represented once."
+        },
+        {
+          "name": "year",
+          "type": "INT",
+          "description": "Calendar year for which the country-level indicators are reported."
+        },
+        {
+          "name": "NY.GDP.MKTP.KN",
+          "type": "DOUBLE",
+          "description": "Gross domestic product measured in constant local currency units; the reference price year may vary by country."
+        },
+        {
+          "name": "SI.DST.10TH.10",
+          "type": "DOUBLE",
+          "description": "Percentage share of income or consumption held by the highest-income tenth of the population."
+        },
+        {
+          "name": "SP.POP.TOTL",
+          "type": "DOUBLE",
+          "description": "Midyear estimate of the de facto total population, including residents regardless of legal status or citizenship."
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "b125d35ce1d41bd0f3738b54688b79d7ee51e4a7d40557f604d4b4618b919621"
+      }
+    }
+  ]
+}

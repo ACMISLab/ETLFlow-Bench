@@ -1,0 +1,46 @@
+{
+  "task_id": "task_014256",
+  "source_schema": [
+    {
+      "table_id": "source_01",
+      "storage_type": "mysql",
+      "columns": [
+        {
+          "name": "customer_id",
+          "type": "INT"
+        },
+        {
+          "name": "amount",
+          "type": "INT"
+        },
+        {
+          "name": "date",
+          "type": "VARCHAR(10)"
+        }
+      ],
+      "csv": {
+        "file_name": "source_01.csv",
+        "encoding": "typed_csv_v1",
+        "has_header": true,
+        "row_count": 25621,
+        "sha256": "e3d4792a564b0f21ed57e8ed972d50ed4a2b169530a7bb62d35b83b5396c591d"
+      }
+    }
+  ],
+  "target_schema": [
+    {
+      "table_id": "target_01",
+      "columns": [
+        {
+          "name": "customer_id",
+          "type": "INT",
+          "description": "每个非空日期内不同客户标识数值的合计；同日同客户仅计一次，缺失客户标识不计入，全部缺失时为0；不同日期的相同合计分别保留。"
+        }
+      ],
+      "csv": {
+        "file_name": "target_01.csv",
+        "sha256": "28fb0f08b74de263e4fdcdae22eb331d2c036e395ccf73746804576277e01762"
+      }
+    }
+  ]
+}
