@@ -59,7 +59,7 @@ ETLFlow-Bench/
 ├── src/
 │   ├── agents/                           # 模型调用与智能体公共组件
 │   │   └── baseline/                     # 直接提示和三种数据准备智能体
-│   ├── benchmark/                        # 读取任务和还原源表
+│   ├── storage.py                        # 读取任务和还原源表
 │   ├── operations_local/                 # 本地执行平台客户端与算子定义
 │   ├── run.py                            # 工作流构建入口
 │   ├── optimize.py                       # 工作流优化和效率感知构建入口

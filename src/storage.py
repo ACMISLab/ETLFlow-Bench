@@ -1,11 +1,14 @@
-"""Prep2ETL source restoration and experiment-owned storage resources."""
-from copy import deepcopy
-import csv, json, re
-from decimal import Decimal
+"""Read benchmark sources and restore their native storage for evaluation."""
 from collections import Counter
+from copy import deepcopy
+import csv
+from decimal import Decimal
+import json
 from pathlib import Path
+import re
+
 from src.results import read_json, save_json as save
-from src.benchmark.prep2etl.native_types import table_sql, quote, mongo_ejson
+
 
 def decode_cell(cell, dtype):
     if cell == r'\N':
@@ -59,6 +62,19 @@ def iter_source_rows(path, source, archive):
                 yield row
 
 
+def source_archive(task, source):
+    archive = source['csv']
+    return Path(task['_directory']) / 'source_tables' / archive['file_name'], archive
+
+
+def read_source(task, source):
+    path, archive = source_archive(task, source)
+    rows = list(iter_source_rows(path, source, archive))
+    if len(rows) != archive.get('row_count', len(rows)):
+        raise ValueError(f'Unexpected row count in {path}')
+    return rows
+
+
 def json_literal(value):
     return str(value) if isinstance(value, Decimal) else json.dumps(value, ensure_ascii=False)
 
@@ -73,6 +89,54 @@ def restore_source(csv_path, native_path, source, archive):
             out.write('{' + ','.join(json.dumps(k, ensure_ascii=False) + ':' + json_literal(v)
                                      for k, v in row.items()) + '}')
         out.write('\n]\n')
+
+
+def etl_type(sql_type):
+    t = sql_type.upper()
+    if t.startswith(("INT", "BIGINT", "SMALLINT", "TINYINT")):
+        return "Integer"
+    if t.startswith(("DOUBLE", "FLOAT", "REAL")):
+        return "Number"
+    if t.startswith(("DECIMAL", "NUMERIC")):
+        return "BigNumber"
+    if t.startswith(("BOOL",)):
+        return "Boolean"
+    return "String"
+
+
+def quote(name, dialect="mysql"):
+    q = "`" if dialect == "mysql" else '"'
+    return q + name.replace(q, q + q) + q
+
+
+def sql_type(value, dialect):
+    if dialect == "postgresql":
+        return re.sub(r"\bDOUBLE\b", "DOUBLE PRECISION", value, flags=re.I)
+    return value
+
+
+def table_sql(name, schema, *, dialect="mysql"):
+    q = lambda v: quote(v, dialect)
+    cols = ",\n  ".join(f"{q(c['name'])} {sql_type(c['type'], dialect)} NULL" for c in schema)
+    inline_bytes = sum(int(m.group(1)) * 4 + 2 if (m := re.match(r"VARCHAR\((\d+)\)", c["type"], re.I)) else 20 for c in schema)
+    # Wide immutable sources may exceed InnoDB's 8 KB inline record limit.
+    # MyISAM preserves the declared column types and supports the wider row.
+    engine = " ENGINE=MyISAM" if dialect == "mysql" and inline_bytes > 7600 else ""
+    suffix = engine + " CHARACTER SET utf8mb4 COLLATE utf8mb4_bin" if dialect == "mysql" else ""
+    return f"CREATE TABLE {q(name)} (\n  {cols}\n){suffix};\n"
+
+
+def mongo_ejson(row, schema, field_mapping=None):
+    out = {}
+    for col in schema:
+        name, value = col["name"], row[col["name"]]
+        t = etl_type(col["type"])
+        if value is not None and t == "Integer":
+            value = {"$numberLong": str(value)}
+        elif value is not None and t == "BigNumber":
+            value = {"$numberDecimal": str(value)}
+        out[(field_mapping or {}).get(name, name)] = value
+    return out
 
 
 class LocalDatabase:
@@ -182,6 +246,7 @@ class LocalDatabase:
         if self.pg: self.pg.close()
         if self.mongo_client: self.mongo_client.close()
 
+
 def compare_source_roundtrip(expected_fields, expected_rows, actual, columns, *, storage_type="mysql"):
     """Lossless source verification, independent of legacy gold normalization."""
     kinds = dict(columns)
@@ -224,11 +289,13 @@ def compare_source_roundtrip(expected_fields, expected_rows, actual, columns, *,
             'unexpected_rows': sum((observed-expected).values()),
             'expected_profile': expected_profile, 'actual_profile': observed_profile}
 
+
 def bindings(table):
     saved = {b['logical_name']: b for b in table.get('column_binding', [])}
     return [deepcopy(saved[c['name']]) if c['name'] in saved else
             {'logical_name': c['name'], 'physical_name': c['name'], 'stream_name': c['name'],
              'logical_type': c['type'], 'physical_type': c['type']} for c in table['columns']]
+
 
 def physical_metadata(table):
     result = deepcopy(table)

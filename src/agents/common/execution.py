@@ -13,13 +13,13 @@ from src.agents.base import column_samples, validate_workflow
 from src.agents.common.access import validate_access, validate_native_io
 from src.agents.common.feedback import error_feedback, execution_details, graph_diagnostics, input_stream_evidence
 from src.agents.common.operators import ContractError, workflow_contract_errors
-from src.benchmark.prep2etl.storage import (
-    LocalDatabase, bindings, compare_source_roundtrip, physical_metadata, restore_source,
-)
-from src.benchmark.prep2etl.tasks import read_source, source_archive
 from src.operations_local.etl_platform import ETLPlatform, ExecutionDeadlineExceeded, _require_success, _UdiApiError
 from src.operations_local.isolation import validate_config
 from src.results import read_json, save_json as save
+from src.storage import (
+    LocalDatabase, bindings, compare_source_roundtrip, physical_metadata,
+    read_source, restore_source, source_archive,
+)
 
 
 class RuntimeUnavailable(RuntimeError):
