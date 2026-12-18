@@ -1,6 +1,6 @@
 # ETLFlowBench
 
-English · [简体中文](README_zh.md) · [Download the dataset](https://drive.google.com/drive/folders/1RbXbKXoWl-fvNSsRpoN-xmAE0Im1Jbhs) · [Run experiments](#run-experiments)
+English · [简体中文](README_zh.md) · [Download datasets](#dataset-and-downloads) · [Run experiments](#run-experiments)
 
 **ETLFlowBench** evaluates how well large language models and agents build and optimize end-to-end extract, transform, and load (ETL) workflows. Its **25,066 construction tasks** and **4,200 optimization tasks** cover five data source types, 45 ETL operators, and eight types of optimization opportunities.
 
@@ -74,7 +74,8 @@ ETLFlow-Bench/
 
 ### Dataset and downloads
 
-**[Download ETLFlowBench from Google Drive](https://drive.google.com/drive/folders/1RbXbKXoWl-fvNSsRpoN-xmAE0Im1Jbhs)**
+- [Workflow construction — full dataset](https://drive.google.com/drive/folders/1CfVFGM_tJSQReCqKn3eGTBNFrOi018VD?usp=sharing) (Google Drive)
+- [Workflow optimization — 420 test tasks](https://drive.google.com/drive/folders/1vpkwfYGACLa0YJyFNteRCEIC036uW6bB?usp=sharing) (Google Drive). Download all 15 parts and follow `EXTRACT.md` in the folder.
 
 The full benchmark in the paper uses the following splits. Within each task family, examples that share an original task or source data stay in the same split to prevent leakage.
 

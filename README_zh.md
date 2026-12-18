@@ -1,6 +1,6 @@
 # ETLFlowBench
 
-[English](README.md) · 简体中文 · [下载数据集](https://drive.google.com/drive/folders/1RbXbKXoWl-fvNSsRpoN-xmAE0Im1Jbhs) · [启动实验](#启动实验)
+[English](README.md) · 简体中文 · [下载数据集](#数据集与下载) · [启动实验](#启动实验)
 
 **ETLFlowBench** 是面向大语言模型和智能体的端到端 ETL（抽取、转换、加载）工作流评测基准。它包含 **25,066 道工作流构建任务**和 **4,200 道工作流优化任务**，覆盖 5 类数据源、45 种 ETL 算子和 8 类优化机会。
 
@@ -74,7 +74,8 @@ ETLFlow-Bench/
 
 ### 数据集与下载
 
-**[下载 ETLFlowBench 数据集（Google Drive）](https://drive.google.com/drive/folders/1RbXbKXoWl-fvNSsRpoN-xmAE0Im1Jbhs)**
+- [工作流构建完整数据集](https://drive.google.com/drive/folders/1CfVFGM_tJSQReCqKn3eGTBNFrOi018VD?usp=sharing)（Google Drive）
+- [工作流优化测试集（420 题）](https://drive.google.com/drive/folders/1vpkwfYGACLa0YJyFNteRCEIC036uW6bB?usp=sharing)（Google Drive）。请下载全部 15 个分卷，按文件夹中的 `EXTRACT.md` 说明合并并解压。
 
 论文中的完整数据集按以下方式划分。同一类任务中，共享原始任务或源数据的样本划入同一集合，避免数据泄漏。
 
