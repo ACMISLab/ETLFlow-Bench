@@ -75,7 +75,9 @@ ETLFlow-Bench/
 ### 数据集与下载
 
 - [工作流构建完整数据集](https://drive.google.com/drive/folders/1CfVFGM_tJSQReCqKn3eGTBNFrOi018VD?usp=sharing)（Google Drive）
-- [工作流优化测试集（420 题）](https://drive.google.com/drive/folders/1vpkwfYGACLa0YJyFNteRCEIC036uW6bB?usp=sharing)（Google Drive）。请下载全部 15 个分卷，按文件夹中的 `EXTRACT.md` 说明合并并解压。
+- [工作流优化完整数据集（4,200 题）](https://drive.google.com/drive/folders/1vpkwfYGACLa0YJyFNteRCEIC036uW6bB?usp=sharing)（Google Drive）。包含训练集 3,360 题、验证集 420 题和测试集 420 题。请下载全部 152 个分卷（12.32 GB），按文件夹中的 `FULL_DATASET.md` 校验并解压。解压后约占 755.84 GB。
+
+如果只运行优化评测，下载 `workflow_optimization.tar.zst.001` 至 `.015` 这 15 个测试集分卷，按 `EXTRACT.md` 操作即可。已有测试集的用户只需补充训练集和验证集。
 
 论文中的完整数据集按以下方式划分。同一类任务中，共享原始任务或源数据的样本划入同一集合，避免数据泄漏。
 
