@@ -74,10 +74,7 @@ ETLFlow-Bench/
 
 ### Dataset and downloads
 
-- [Workflow construction — full dataset](https://drive.google.com/drive/folders/1CfVFGM_tJSQReCqKn3eGTBNFrOi018VD?usp=sharing) (Google Drive)
-- [Workflow optimization — full dataset (4,200 tasks)](https://drive.google.com/drive/folders/1vpkwfYGACLa0YJyFNteRCEIC036uW6bB?usp=sharing) (Google Drive). The dataset includes 3,360 training, 420 validation, and 420 test tasks. Download all 152 parts (12.32 GB) and follow `FULL_DATASET.md` in the folder to verify and extract them (755.84 GB).
-
-For optimization evaluation alone, download the 15 test files named `workflow_optimization.tar.zst.001` through `.015` and follow `EXTRACT.md`. If you already have the test set, you only need the training and validation archives to complete the dataset.
+[Workflow construction (25,066 tasks)](https://drive.google.com/drive/folders/1CfVFGM_tJSQReCqKn3eGTBNFrOi018VD?usp=sharing) · [Workflow optimization (4,200 tasks)](https://drive.google.com/drive/folders/1vpkwfYGACLa0YJyFNteRCEIC036uW6bB?usp=sharing)
 
 The full benchmark in the paper uses the following splits. Within each task family, examples that share an original task or source data stay in the same split to prevent leakage.
 
