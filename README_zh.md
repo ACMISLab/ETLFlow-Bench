@@ -106,7 +106,9 @@ ETLFlow-Bench/
 
 工作流构建和优化评测通过仓库自带的 Python SDK 调用 ETLFlowBench 远程执行服务。你负责提供模型接口，服务端执行工作流，本地评测代码对返回结果评分。
 
-**如需调用执行服务，请发邮件至 [gs.ytxu25@gzu.edu.cn](mailto:gs.ytxu25@gzu.edu.cn) 申请。** 我们会提供服务地址和 API Key。下载和查看数据集无需申请。
+由于涉及 Uniplore Co. Ltd. 和 China Mobile (Suzhou) Software Technology Co. Ltd. 的版权，我们无法公开执行服务的源代码。
+
+**调用执行服务须先申请 API Key。** 请发邮件至 [gs.ytxu25@gzu.edu.cn](mailto:gs.ytxu25@gzu.edu.cn)，我们会提供服务地址和 API Key。下载和查看数据集无需申请。
 
 以下命令在仓库根目录使用 Bash 和 Python 3.11 或更高版本运行。
 

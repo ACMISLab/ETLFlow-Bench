@@ -106,7 +106,9 @@ After downloading, place each task family under `data/benchmarks/` or pass `--da
 
 Both workflow construction and optimization use the bundled Python SDK to call the ETLFlowBench execution service. You provide the model endpoint. The service runs workflows, and the local evaluation code scores the results.
 
-**Request access** by emailing [gs.ytxu25@gzu.edu.cn](mailto:gs.ytxu25@gzu.edu.cn). We will send you the service URL and an API key. You can download and inspect the dataset without a key.
+Copyright restrictions involving Uniplore Co. Ltd. and China Mobile (Suzhou) Software Technology Co. Ltd. prevent us from releasing the source code for the execution service.
+
+**The hosted service requires an API key.** Email [gs.ytxu25@gzu.edu.cn](mailto:gs.ytxu25@gzu.edu.cn) to request your key and the service URL. You can download and inspect the dataset without a key.
 
 Run the following commands in Bash from the repository root with Python 3.11 or later.
 
