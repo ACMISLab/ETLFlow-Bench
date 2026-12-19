@@ -44,7 +44,7 @@ This repository includes benchmark tasks, reference workflows, runnable baseline
 ### Repository structure
 
 ```text
-ETLFlow-Bench/
+ETLFLowBench/
 ├── assets/                              # Framework and dataset figures
 ├── data/
 │   ├── benchmarks/
@@ -59,14 +59,17 @@ ETLFlow-Bench/
 ├── src/
 │   ├── agents/                           # Model client and shared agent components
 │   │   └── baseline/                     # Direct prompting and three data preparation agents
+│   ├── tasks.py                          # Task readers and column bindings
 │   ├── storage.py                        # Task loading and source restoration
-│   ├── operations_local/                 # Local execution client and operator definitions
+│   ├── operations_remote.py              # Authenticated workflow execution client
 │   ├── run.py                            # Construction entry point
 │   ├── optimize.py                       # Optimization and efficiency-aware construction
 │   ├── evaluation.py                     # Output comparison and workflow graph matching
 │   ├── results.py                        # Per-task CSV export
 │   ├── score.py                          # Metric aggregation
 │   └── sft/                              # Joint fine-tuning script and tutorial
+├── API.md
+├── platform.example.json
 ├── requirements.txt
 ├── README.md
 └── README_zh.md
@@ -91,7 +94,7 @@ The repository ships with three kinds of data.
 |---|---|---|
 | Run a model | [Benchmark tasks](data/benchmarks/) | 251 construction and 10 optimization tasks with source tables, expected outputs, and reference workflows |
 | Inspect results | [Per-task results](data/experiments/) | 53 configurations with 2,507 tasks per construction run and 420 per optimization or efficiency-aware construction run |
-| Fine-tune a model | [Supervised fine-tuning data](data/sft/) | 22,655 training examples and 2,725 validation examples in XZ-compressed JSONL files. See the [unpacking instructions](src/sft/README.md). |
+| Fine-tune a model | [Supervised fine-tuning data](data/sft/) | 22,655 training examples and 2,725 validation examples in JSONL format |
 
 After downloading, place each task family under `data/benchmarks/` or pass `--dataset` the directory containing `splits/test.jsonl` and `tasks/`. See the [construction format](data/benchmarks/workflow_construction/README_en.md) and [optimization format](data/benchmarks/workflow_optimization/README.md).
 
@@ -101,6 +104,10 @@ After downloading, place each task family under `data/benchmarks/` or pass `--da
 - [Optimization task `task_00476_1`](data/benchmarks/workflow_optimization/tasks/task_00476_1/) provides an `initial_workflow` in `task.json`. Compare it with the optimized reference in [workflow.json](data/benchmarks/workflow_optimization/tasks/task_00476_1/workflow.json). Both should produce the same 61 rows.
 
 ## Run experiments
+
+Both workflow construction and optimization use the bundled Python SDK to call the ETLFlowBench execution service. You provide the model endpoint. The service runs workflows, and the local evaluation code scores the results.
+
+**Request access** by emailing [gs.ytxu25@gzu.edu.cn](mailto:gs.ytxu25@gzu.edu.cn). We will send you the service URL and an API key. You can download and inspect the dataset without a key.
 
 Run the following commands in Bash from the repository root with Python 3.11 or later.
 
@@ -112,11 +119,24 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-### 2. Configure the model, execution service, and databases
+### 2. Configure the execution service and model
 
-Start an OpenAI-compatible model endpoint, a local UDI / Apache Hop execution service, and the databases. This repository supplies the clients for these services. Create the following three JSON files in the repository root, substitute your deployment settings, and keep credentials local.
+#### Execution service
 
-**`qwen.json`** works for both tasks. Set the `LLM_API_KEY` environment variable. Construction checks input length through `/tokenize`, which must return `count` and a `max_model_len` matching the configuration. Thinking is disabled by default for Qwen.
+Copy the [configuration template](platform.example.json) and enter the execution API key when prompted. This sets the key for the current shell session.
+
+```bash
+cp platform.example.json platform.json
+read -rsp 'ETLFlowBench API Key: ' ETLFLOWBENCH_API_KEY
+echo
+export ETLFLOWBENCH_API_KEY
+```
+
+In `platform.json`, set `base_url` to the HTTPS URL ending in `/v1` that we sent by email. The SDK sends the task ID, metadata digest, and candidate workflow. Use the same task version as the service. See the [execution API](API.md) for a Python example and operator restrictions.
+
+#### Model endpoint
+
+Set `LLM_API_KEY` to your model provider's key and create `qwen.json` for both tasks. Construction checks input length through `/tokenize`, which must return `count` and a `max_model_len` matching the configuration. Thinking is disabled by default for Qwen.
 
 ```json
 {
@@ -130,39 +150,13 @@ Start an OpenAI-compatible model endpoint, a local UDI / Apache Hop execution se
 }
 ```
 
-**`platform.json`** identifies the local project and its registered database connections. Set `ETL_LOCAL_ACCOUNT` and `ETL_LOCAL_PASSWORD` in the environment for platform login.
-
-```json
-{
-  "backend": "local",
-  "connection": {"base_url": "http://127.0.0.1:3100/api-udi"},
-  "context": {"project": "etlflowbench"},
-  "database_connections": {
-    "MySQL": "mysql_local",
-    "PostgreSQL": "postgres_local",
-    "MongoDB": "mongo_local"
-  }
-}
-```
-
-**`database.json`** is used to restore sources and read results. The `database` name must match `context.project`. Prepare dedicated databases with this name and grant the experiment accounts access to create, read, write, and drop tables or collections. Use loopback addresses for the platform and databases.
-
-```json
-{
-  "database": "etlflowbench",
-  "mysql": {"host": "127.0.0.1", "port": 3306, "user": "etl", "password": "REPLACE_ME"},
-  "postgresql": {"host": "127.0.0.1", "port": 5432, "user": "etl", "password": "REPLACE_ME"},
-  "mongodb": {"host": "127.0.0.1", "port": 27017, "username": "etl", "password": "REPLACE_ME", "authSource": "admin"}
-}
-```
-
 ### 3. Evaluate workflow construction
 
 Evaluate one construction task using direct prompting.
 
 ```bash
 python -m src.run --agent direct_prompt --task-id task_001277 \
-  --llm-config qwen.json --platform-config platform.json --database-config database.json
+  --llm-config qwen.json --platform-config platform.json
 ```
 
 Set `--agent` to `pipeline_agent`, `deepprep`, or `flowetl` to run Text-to-Pipeline, DeepPrep (without PAT), or FlowETL, respectively.
@@ -174,8 +168,8 @@ Omit `--task-id task_001277` to evaluate the entire construction test split. Per
 Evaluate one optimization task to check output correctness and compare the runtimes of the initial workflow, the model’s proposal, and the optimized reference.
 
 ```bash
-python -m src.optimize --task-id task_00476_1 \
-  --llm-config qwen.json --platform-config platform.json --database-config database.json
+python -m src.optimize --task-id task_00221_1 \
+  --llm-config qwen.json --platform-config platform.json
 ```
 
-Omit `--task-id task_00476_1` to evaluate the entire optimization test split. Per-task results are saved to `data/experiments/optimization/`.
+Omit `--task-id task_00221_1` to evaluate the entire optimization test split. Per-task results are saved to `data/experiments/optimization/`.

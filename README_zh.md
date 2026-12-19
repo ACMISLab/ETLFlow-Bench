@@ -44,7 +44,7 @@
 ### 目录结构
 
 ```text
-ETLFlow-Bench/
+ETLFLowBench/
 ├── assets/                              # 论文框架图和数据集统计图
 ├── data/
 │   ├── benchmarks/
@@ -59,14 +59,17 @@ ETLFlow-Bench/
 ├── src/
 │   ├── agents/                           # 模型调用与智能体公共组件
 │   │   └── baseline/                     # 直接提示和三种数据准备智能体
+│   ├── tasks.py                          # 任务读取与字段映射
 │   ├── storage.py                        # 读取任务和还原源表
-│   ├── operations_local/                 # 本地执行平台客户端与算子定义
+│   ├── operations_remote.py              # API Key 鉴权、执行会话与工作流反馈
 │   ├── run.py                            # 工作流构建入口
 │   ├── optimize.py                       # 工作流优化和效率感知构建入口
 │   ├── evaluation.py                     # 输出比对和工作流图匹配
 │   ├── results.py                        # 导出逐题结果
 │   ├── score.py                          # 汇总评测指标
 │   └── sft/                              # 联合监督微调脚本与教程
+├── API.md
+├── platform.example.json
 ├── requirements.txt
 ├── README.md
 └── README_zh.md
@@ -91,7 +94,7 @@ ETLFlow-Bench/
 |---|---|---|
 | 运行模型 | [基准任务](data/benchmarks/) | 251 道构建题、10 道优化题，含源表、标准输出和参考工作流 |
 | 查看实验结果 | [逐题实验结果](data/experiments/) | 53 组配置。构建实验每组 2,507 题，优化和面向执行效率的构建实验每组 420 题 |
-| 联合微调 | [监督微调数据](data/sft/) | 22,655 条训练样本和 2,725 条验证样本，采用 XZ 压缩的 JSONL 格式。详见[解压与训练说明](src/sft/README_zh.md)。 |
+| 联合微调 | [监督微调数据](data/sft/) | 22,655 条训练样本和 2,725 条验证样本，格式为 JSONL |
 
 下载后，将对应任务目录放在 `data/benchmarks/` 下，或通过 `--dataset` 指定包含 `splits/test.jsonl` 和 `tasks/` 的目录。数据格式见[构建任务说明](data/benchmarks/workflow_construction/README_zh.md)和[优化任务说明](data/benchmarks/workflow_optimization/README_zh.md)。
 
@@ -101,6 +104,10 @@ ETLFlow-Bench/
 - [优化任务 `task_00476_1`](data/benchmarks/workflow_optimization/tasks/task_00476_1/) 在 `task.json` 中提供 `initial_workflow`。对照 [workflow.json](data/benchmarks/workflow_optimization/tasks/task_00476_1/workflow.json) 中的参考优化方案，两条工作流应输出相同的 61 行数据。
 
 ## 启动实验
+
+工作流构建和优化评测通过仓库自带的 Python SDK 调用 ETLFlowBench 远程执行服务。你负责提供模型接口，服务端执行工作流，本地评测代码对返回结果评分。
+
+**如需调用执行服务，请发邮件至 [gs.ytxu25@gzu.edu.cn](mailto:gs.ytxu25@gzu.edu.cn) 申请。** 我们会提供服务地址和 API Key。下载和查看数据集无需申请。
 
 以下命令在仓库根目录使用 Bash 和 Python 3.11 或更高版本运行。
 
@@ -112,11 +119,24 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-### 2. 配置模型、执行平台和数据库
+### 2. 配置执行服务和模型
 
-先启动兼容 OpenAI 接口的模型服务、本地 UDI / Apache Hop 执行服务及数据库。仓库提供这些服务的客户端。请在仓库根目录创建以下三个 JSON 文件，将示例值换成实际配置，并将凭据保存在本地。
+#### 执行服务
 
-**`qwen.json`**供构建和优化共用。设置环境变量 `LLM_API_KEY`。构建实验通过 `/tokenize` 检查输入长度，接口须返回 `count` 和 `max_model_len`，后者必须与配置一致。Qwen 默认关闭思考模式。
+运行以下命令复制[配置模板](platform.example.json)，按提示输入执行服务的 API Key。密钥在当前终端会话中生效。
+
+```bash
+cp platform.example.json platform.json
+read -rsp 'ETLFlowBench API Key: ' ETLFLOWBENCH_API_KEY
+echo
+export ETLFLOWBENCH_API_KEY
+```
+
+将 `platform.json` 中的 `base_url` 改为邮件提供的 HTTPS 地址（以 `/v1` 结尾）。SDK 会发送任务编号、任务元数据摘要和候选工作流。请确保本地与服务端使用相同版本的任务数据。调用示例和算子限制见[执行 API 文档](API.md)。
+
+#### 模型接口
+
+将模型服务的密钥设为环境变量 `LLM_API_KEY`，并创建构建和优化共用的 `qwen.json`。构建实验通过 `/tokenize` 检查输入长度，接口须返回 `count` 和 `max_model_len`，后者必须与配置一致。Qwen 默认关闭思考模式。
 
 ```json
 {
@@ -130,39 +150,13 @@ python -m pip install -r requirements.txt
 }
 ```
 
-**`platform.json`**指定本地平台项目和已注册的数据库连接名。设置环境变量 `ETL_LOCAL_ACCOUNT` 和 `ETL_LOCAL_PASSWORD` 供平台登录。
-
-```json
-{
-  "backend": "local",
-  "connection": {"base_url": "http://127.0.0.1:3100/api-udi"},
-  "context": {"project": "etlflowbench"},
-  "database_connections": {
-    "MySQL": "mysql_local",
-    "PostgreSQL": "postgres_local",
-    "MongoDB": "mongo_local"
-  }
-}
-```
-
-**`database.json`**用于还原源表和读取执行结果。`database` 必须与平台的 `context.project` 一致。请为实验准备同名的专用数据库，允许实验账户创建、读写和清理表或集合。平台和数据库地址均须使用本机回环地址。
-
-```json
-{
-  "database": "etlflowbench",
-  "mysql": {"host": "127.0.0.1", "port": 3306, "user": "etl", "password": "REPLACE_ME"},
-  "postgresql": {"host": "127.0.0.1", "port": 5432, "user": "etl", "password": "REPLACE_ME"},
-  "mongodb": {"host": "127.0.0.1", "port": 27017, "username": "etl", "password": "REPLACE_ME", "authSource": "admin"}
-}
-```
-
 ### 3. 工作流构建评测
 
 以下命令使用直接提示评测一道构建题。
 
 ```bash
 python -m src.run --agent direct_prompt --task-id task_001277 \
-  --llm-config qwen.json --platform-config platform.json --database-config database.json
+  --llm-config qwen.json --platform-config platform.json
 ```
 
 将 `--agent` 换成 `pipeline_agent`、`deepprep` 或 `flowetl`，即可分别运行 Text-to-Pipeline、DeepPrep（不含 PAT）或 FlowETL。
@@ -174,8 +168,8 @@ python -m src.run --agent direct_prompt --task-id task_001277 \
 以下命令评测一道优化题，检查输出是否正确，并比较初始工作流、模型生成的工作流和参考优化工作流的执行时间。
 
 ```bash
-python -m src.optimize --task-id task_00476_1 \
-  --llm-config qwen.json --platform-config platform.json --database-config database.json
+python -m src.optimize --task-id task_00221_1 \
+  --llm-config qwen.json --platform-config platform.json
 ```
 
-省略 `--task-id task_00476_1` 可评测整个优化测试集。逐题结果写入 `data/experiments/optimization/`。
+省略 `--task-id task_00221_1` 可评测整个优化测试集。逐题结果写入 `data/experiments/optimization/`。
