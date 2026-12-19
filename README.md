@@ -44,7 +44,7 @@ This repository includes benchmark tasks, reference workflows, runnable baseline
 ### Repository structure
 
 ```text
-ETLFLowBench/
+ETLFlow-Bench/
 ├── assets/                              # Framework and dataset figures
 ├── data/
 │   ├── benchmarks/
@@ -60,7 +60,6 @@ ETLFLowBench/
 │   ├── agents/                           # Model client and shared agent components
 │   │   └── baseline/                     # Direct prompting and three data preparation agents
 │   ├── tasks.py                          # Task readers and column bindings
-│   ├── storage.py                        # Task loading and source restoration
 │   ├── operations_remote.py              # Authenticated workflow execution client
 │   ├── run.py                            # Construction entry point
 │   ├── optimize.py                       # Optimization and efficiency-aware construction
@@ -94,7 +93,7 @@ The repository ships with three kinds of data.
 |---|---|---|
 | Run a model | [Benchmark tasks](data/benchmarks/) | 251 construction and 10 optimization tasks with source tables, expected outputs, and reference workflows |
 | Inspect results | [Per-task results](data/experiments/) | 53 configurations with 2,507 tasks per construction run and 420 per optimization or efficiency-aware construction run |
-| Fine-tune a model | [Supervised fine-tuning data](data/sft/) | 22,655 training examples and 2,725 validation examples in JSONL format |
+| Fine-tune a model | [Supervised fine-tuning data](data/sft/) | 22,655 training examples and 2,725 validation examples in XZ-compressed JSONL files. See the [unpacking instructions](src/sft/README.md). |
 
 After downloading, place each task family under `data/benchmarks/` or pass `--dataset` the directory containing `splits/test.jsonl` and `tasks/`. See the [construction format](data/benchmarks/workflow_construction/README_en.md) and [optimization format](data/benchmarks/workflow_optimization/README.md).
 
@@ -136,7 +135,15 @@ In `platform.json`, set `base_url` to the HTTPS URL ending in `/v1` that we sent
 
 #### Model endpoint
 
-Set `LLM_API_KEY` to your model provider's key and create `qwen.json` for both tasks. Construction checks input length through `/tokenize`, which must return `count` and a `max_model_len` matching the configuration. Thinking is disabled by default for Qwen.
+Set the model key in the same Bash session.
+
+```bash
+read -rsp 'Model API Key: ' LLM_API_KEY
+echo
+export LLM_API_KEY
+```
+
+Save the following as `qwen.json` for both tasks. Adjust the model name, endpoint URLs and context length to match your model service. Construction checks input length through `/tokenize`, which must return `count` and a `max_model_len` matching the configuration. Thinking is disabled by default for Qwen.
 
 ```json
 {

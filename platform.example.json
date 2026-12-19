@@ -1,0 +1,5 @@
+{
+  "backend": "remote",
+  "base_url": "http://127.0.0.1:8765/v1",
+  "api_key_env": "ETLFLOWBENCH_API_KEY"
+}

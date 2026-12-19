@@ -13,6 +13,8 @@ import statistics
 import time
 import traceback
 
+from src.tasks import artifact, matches_reader, prepare_task
+from src.operations_remote import ExecutionRuntime, RuntimeUnavailable
 from src.agents.base import dumps, validate_workflow
 from src.agents.baseline.direct_prompt import DirectPromptAgent
 from src.agents.common.operators import catalog_for_prompt, contracts
@@ -52,14 +54,6 @@ Each node has node_id, node_name, operation_id, operation_name and params. Each 
 has edge_id, source_node_id and target_node_id. Include all required parameters in
 the operator contracts. Do not output Markdown, an explanation, or a patch.
 """
-
-
-def artifact(root, relative):
-    root = Path(root).resolve()
-    path = (root / relative).resolve()
-    if not path.is_relative_to(root) or not path.is_file():
-        raise ValueError(f'Invalid task artifact: {relative}')
-    return path
 
 
 def digest(path):
@@ -121,46 +115,6 @@ def parse_proposal(content):
             raise syntax_error
         raise ValueError('LLM returned no JSON object')
     return workflow
-
-
-def matches_reader(node, source):
-    op, params = node['operation_id'], node['params']
-    name, kind = source['table_name'], source['storage_type']
-    if op == 'tableinput' and kind in ('mysql', 'postgresql'):
-        return re.search(r'(?<!\w)' + re.escape(name) + r'(?!\w)', params['sql'])
-    if op == 'mongodbinput' and kind == 'mongodb':
-        return params['collection'] == name
-    if op == 'csvinput' and kind == 'csv':
-        return Path(params['filename']).stem == name
-    if op == 'jsoninput' and kind == 'json':
-        return any(Path(f['name']).stem == name for f in params['file']['fileObject'])
-    return False
-
-
-def prepare_task(package):
-    task = read_json(package / 'task.json')
-    if task['task_id'] != package.name:
-        raise ValueError('Mismatched task ID')
-    task['target_schema'] = [{'table_id': 'target', 'columns': task['target_columns']}]
-    sources = []
-    for index, source in enumerate(task['source_tables']):
-        reader, = [n for n in task['initial_workflow']['node'] if matches_reader(n, source)]
-        params = reader['params']
-        kind = source['storage_type']
-        filename = source['table_name'] + '.csv'
-        artifact(package / 'source_tables', filename)
-        metadata = dict(source, table_id=f'source_{index}',
-                        csv={'file_name': filename, 'encoding': 'native_csv' if kind == 'csv' else 'typed_csv_v1'})
-        if kind == 'csv':
-            metadata['csv_header_present'] = params['header']
-            metadata['csv_field_order'] = [f['name'] for f in params['fields']['field']]
-        if kind == 'mongodb':
-            metadata['mongo_integer_read_policy'] = 'aggregation_string_then_hop_int64'
-            metadata['physical_field_mapping'] = {f['field_name']: f['field_path']
-                                                  for f in params['mongo_fields']['mongo_field']}
-        sources.append(metadata)
-    return task, {'task_id': task['task_id'], '_directory': str(package),
-                  'source_schema': sources, 'target_schema': task['target_schema']}
 
 
 def adapt_workflow(flow):
@@ -254,13 +208,12 @@ def measure(runtime, flow, task, package, directory):
               'stage': observation['stage']}
     if observation.get('error'):
         result['error'] = observation['error']
-    execution_path = runtime.directory / 'executions' / f'{runtime.observation_number:03d}' / 'execution.json'
-    if execution_path.exists():
-        execution = read_json(execution_path)
-        seconds = execution.get('duration_seconds')
-        if isinstance(seconds, (int, float)) and math.isfinite(seconds) and seconds > 0:
-            result['seconds'] = seconds
-        result['execution_id'] = execution.get('execution_id')
+    seconds = observation.get('duration_seconds')
+    if isinstance(seconds, (int, float)) and math.isfinite(seconds) and seconds > 0:
+        result['seconds'] = seconds
+    result['execution_id'] = observation['execution_id']
+    if result['stage'] == 'execution_timeout':
+        result['timeout_seconds'] = observation['timeout_seconds']
     if observation['success']:
         fields, rows = read_csv(artifact(package, 'expected_tables/target_01.csv'))
         actual = observation['output_tables']['target']
@@ -331,35 +284,6 @@ def measure_published(runtime, flow, task, package, directory):
     return adjusted, rematched
 
 
-def confirmed_execution_timeout(directory, error):
-    """Classify an elapsed engine deadline only with a matching terminal stop."""
-    deadline = re.search(r'Workflow execution did not finish within ([0-9.]+) seconds; execution_id=([^,\s]+)', error)
-    if not deadline or not (directory / 'infrastructure_error.json').is_file() or not (directory / 'stop.json').is_file():
-        return None
-    failure = read_json(directory / 'infrastructure_error.json')
-    stop = read_json(directory / 'stop.json')
-    if (failure.get('unresolved') is not False
-            or failure.get('error_type') not in {'ExecutionDeadlineExceeded', 'TimeoutError'}
-            or stop.get('success') is not True or stop.get('terminal_confirmed') is not True
-            or stop.get('stop_confirmed') is not True or stop.get('execution_id') != deadline[2]):
-        return None
-    return {'executable': False, 'correct': False, 'seconds': None, 'stage': 'execution_timeout',
-            'execution_id': deadline[2], 'timeout_seconds': float(deadline[1])}
-
-
-def measure_candidate(runtime, flow, task, package, directory):
-    from src.agents.common.execution import RuntimeUnavailable
-    try:
-        return measure(runtime, flow, task, package, directory)
-    except RuntimeUnavailable as exc:
-        execution = runtime.directory / 'executions' / f'{runtime.observation_number:03d}'
-        timeout = confirmed_execution_timeout(execution, str(exc.__cause__))
-        if runtime.unresolved or timeout is None:
-            raise
-        save(directory / 'measurement.json', timeout)
-        return timeout
-
-
 def structure_signature(flow):
     """Represent the directed workflow graph by node ID, operator type and edges."""
     return (sorted((node['node_id'], node['operation_id']) for node in flow['node']),
@@ -413,8 +337,7 @@ def task_selection(args):
     return ids, split
 
 
-def propose(client, options, public, task, initial, folder, result, eac):
-    operators = list(contracts().values())
+def propose(client, options, public, task, initial, folder, result, eac, operators):
     if eac:
         from src.run import RecordingClient
         agent = DirectPromptOptimizeAgent(RecordingClient(client, folder / 'llm_calls'),
@@ -445,7 +368,6 @@ def propose(client, options, public, task, initial, folder, result, eac):
 
 def run(args):
     from src.agents.llm import LLMClient, default_thinking_options
-    from src.agents.common.execution import ExecutionRuntime, RuntimeUnavailable
 
     dataset = args.dataset.resolve()
     ids, split = task_selection(args)
@@ -470,9 +392,8 @@ def run(args):
         try:
             print(f'{ident}: preparing full native sources', flush=True)
             task, adapted = prepare_task(package)
-            runtime = ExecutionRuntime(args.platform_config, folder / 'runtime', args.database_config)
-            public = runtime._prepare(adapted)
-            runtime.original_targets = {'target': adapted['target_schema'][0]}
+            runtime = ExecutionRuntime(args.platform_config, folder / 'runtime', 'workflow_optimization')
+            public = runtime.prepare(adapted)
             initial = bind_workflow(task['initial_workflow'], task, public)
             print(f'{ident}: measuring initial workflow', flush=True)
             initial, result['baseline'] = measure_published(runtime, initial, task, package, folder / 'baseline')
@@ -482,13 +403,13 @@ def run(args):
             called = time.monotonic()
             offset = len(client.usage_events)
             try:
-                flow = propose(client, options, public, task, initial, folder, result, args.eac)
+                flow = propose(client, options, public, task, initial, folder, result, args.eac, runtime.operators)
             finally:
                 result['model_seconds'] = time.monotonic() - called
                 result['usage'] = client.usage_events[offset:]
             save(folder / 'workflow.json', flow)
             print(f'{ident}: measuring proposed workflow', flush=True)
-            candidate = measure_candidate(runtime, flow, task, package, folder / 'candidate')
+            candidate = measure(runtime, flow, task, package, folder / 'candidate')
             result['candidate'] = candidate
             baseline = result['baseline']
             if candidate['executable']:
@@ -506,7 +427,7 @@ def run(args):
         finally:
             try:
                 if (result['status'] != 'running' and result.get('baseline', {}).get('correct')
-                        and not runtime.unresolved):
+                        and not runtime.unresolved and not runtime.halted):
                     reference_started = time.monotonic()
                     try:
                         reference_flow = bind_workflow(read_json(package / 'workflow.json'), task, public)
@@ -523,14 +444,17 @@ def run(args):
                         result['reference_wall_seconds'] = time.monotonic() - reference_started
             finally:
                 if runtime is not None:
-                    runtime.close()
+                    try:
+                        runtime.close()
+                    except RuntimeUnavailable as exc:
+                        result['cleanup_error'] = str(exc)
             result['total_seconds'] = time.monotonic() - started - result.get('reference_wall_seconds', 0)
             save(folder / 'result.json', result)
             results.append(result)
             save(root / 'summary.json', summarize(results, len(ids)))
             print(f'{ident}: {result["status"]}; speedup={result["speedup"]}; '
                   f'beats_reference={result["beats_reference"]}', flush=True)
-        if runtime is not None and runtime.unresolved:
+        if runtime is not None and (runtime.unresolved or runtime.halted):
             break
     summary = summarize(results, len(ids))
     summary['exported'] = export_results(root, csv_path, columns, results)
@@ -543,7 +467,6 @@ def main():
     parser.add_argument('--dataset', type=Path, default=Path(__file__).resolve().parents[1] / 'data/benchmarks/workflow_optimization')
     parser.add_argument('--llm-config', required=True, type=Path)
     parser.add_argument('--platform-config', required=True, type=Path)
-    parser.add_argument('--database-config', required=True, type=Path)
     parser.add_argument('--output', type=Path, help='New directory for detailed execution records')
     parser.add_argument('--eac', action='store_true', help='Construct with an efficiency objective, hiding the initial workflow')
     selection = parser.add_mutually_exclusive_group()

@@ -44,7 +44,7 @@
 ### 目录结构
 
 ```text
-ETLFLowBench/
+ETLFlow-Bench/
 ├── assets/                              # 论文框架图和数据集统计图
 ├── data/
 │   ├── benchmarks/
@@ -60,7 +60,6 @@ ETLFLowBench/
 │   ├── agents/                           # 模型调用与智能体公共组件
 │   │   └── baseline/                     # 直接提示和三种数据准备智能体
 │   ├── tasks.py                          # 任务读取与字段映射
-│   ├── storage.py                        # 读取任务和还原源表
 │   ├── operations_remote.py              # API Key 鉴权、执行会话与工作流反馈
 │   ├── run.py                            # 工作流构建入口
 │   ├── optimize.py                       # 工作流优化和效率感知构建入口
@@ -94,7 +93,7 @@ ETLFLowBench/
 |---|---|---|
 | 运行模型 | [基准任务](data/benchmarks/) | 251 道构建题、10 道优化题，含源表、标准输出和参考工作流 |
 | 查看实验结果 | [逐题实验结果](data/experiments/) | 53 组配置。构建实验每组 2,507 题，优化和面向执行效率的构建实验每组 420 题 |
-| 联合微调 | [监督微调数据](data/sft/) | 22,655 条训练样本和 2,725 条验证样本，格式为 JSONL |
+| 联合微调 | [监督微调数据](data/sft/) | 22,655 条训练样本和 2,725 条验证样本，采用 XZ 压缩的 JSONL 格式。详见[解压与训练说明](src/sft/README_zh.md)。 |
 
 下载后，将对应任务目录放在 `data/benchmarks/` 下，或通过 `--dataset` 指定包含 `splits/test.jsonl` 和 `tasks/` 的目录。数据格式见[构建任务说明](data/benchmarks/workflow_construction/README_zh.md)和[优化任务说明](data/benchmarks/workflow_optimization/README_zh.md)。
 
@@ -136,7 +135,15 @@ export ETLFLOWBENCH_API_KEY
 
 #### 模型接口
 
-将模型服务的密钥设为环境变量 `LLM_API_KEY`，并创建构建和优化共用的 `qwen.json`。构建实验通过 `/tokenize` 检查输入长度，接口须返回 `count` 和 `max_model_len`，后者必须与配置一致。Qwen 默认关闭思考模式。
+在同一 Bash 会话中输入模型服务的密钥。
+
+```bash
+read -rsp 'Model API Key: ' LLM_API_KEY
+echo
+export LLM_API_KEY
+```
+
+将以下配置保存为构建和优化共用的 `qwen.json`，并按实际模型服务修改模型名称、接口地址和上下文长度。构建实验通过 `/tokenize` 检查输入长度，接口须返回 `count` 和 `max_model_len`，后者必须与配置一致。Qwen 默认关闭思考模式。
 
 ```json
 {

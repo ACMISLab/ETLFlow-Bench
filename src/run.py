@@ -7,9 +7,9 @@ import time
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from src.agents.common.execution import ExecutionRuntime, RuntimeUnavailable
+from src.tasks import construction_task
+from src.operations_remote import ExecutionRuntime, RuntimeUnavailable
 from src.agents.common.budget import BudgetAccountingError
-from src.agents.common.operators import contracts
 from src.agents.llm import LLMClient, default_thinking_options
 from src.agents.baseline.direct_prompt import DirectPromptAgent
 from src.agents.baseline.pipeline_agent import NativePipelineAgent
@@ -152,32 +152,6 @@ or reject an assumption solely because target values are unavailable.
             PLATFORM_CONTRACT + VALIDATOR_PROMPT: PLATFORM_CONTRACT + validator}
 
 
-def construction_task(folder):
-    task = read_json(folder / 'task.json')
-    task['_directory'] = str(folder)
-    if task['task_id'] != folder.name:
-        raise ValueError('Mismatched task ID')
-    map_mysql = not task.get('preserve_mysql_varchar') and all(
-        s['storage_type'] == 'mysql' for s in task['source_schema'])
-    for table in task['source_schema'] + task['target_schema']:
-        columns = table['columns']
-        if map_mysql:
-            unsafe = any(len(c['name']) > 64 or c.get('stream_name', c['name']) != c['name'] for c in columns)
-            table['column_binding'] = [
-                dict(logical_name=c['name'], physical_name=f'parrot_field_{i:04d}' if unsafe else c['name'],
-                     stream_name=c.get('stream_name', c['name']), logical_type=c['type'],
-                     physical_type='LONGTEXT' if c['type'].upper().startswith(('VARCHAR(', 'CHAR(')) else c['type'])
-                for i, c in enumerate(columns, 1)]
-        if table.get('storage_type') == 'mongodb':
-            table['physical_field_mapping'] = {c['name']: f'field_{i:05d}' for i, c in enumerate(columns)}
-            table['mongo_integer_read_policy'] = 'aggregation_string_then_hop_int64'
-        if table.get('storage_type') == 'csv':
-            archive = table['csv']
-            table['csv_header_present'] = archive['has_header']
-            table['csv_field_order'] = archive.get('field_order', [c['name'] for c in columns])
-    return task
-
-
 def run(args):
     dataset = args.dataset.resolve()
     split = dataset / 'splits/test.jsonl'
@@ -198,10 +172,8 @@ def run(args):
         raise ValueError('The original agents run without an output token limit')
     options['extra_body'] = default_thinking_options(config['model'], options.get('extra_body'))
     root, csv_path, columns = output_paths('construction', agent_name, config['model'], args.output)
-    operators = list(contracts().values())
     save(root / 'manifest.json', {'agent': agent_name, 'model': config['model'], 'task_ids': ids,
          'dataset': str(dataset), 'model_options': options, 'context_policy': context, 'csv': str(csv_path)})
-    save(root / 'operator_context.json', operators)
     results = []
     for ident in ids:
         folder = root / ident
@@ -212,10 +184,12 @@ def run(args):
         agent = None
         try:
             task = construction_task(dataset / 'tasks' / ident)
-            runtime = ExecutionRuntime(args.platform_config, folder / 'runtime', args.database_config)
+            runtime = ExecutionRuntime(args.platform_config, folder / 'runtime', 'workflow_construction')
             bound = runtime.prepare(task)
             bound['business_requirements_mode'] = True
-            agent = AGENTS[agent_name](client=recorder, catalog=operators, observe=runtime.observe,
+            if not (root / 'operator_context.json').exists():
+                save(root / 'operator_context.json', runtime.operators)
+            agent = AGENTS[agent_name](client=recorder, catalog=runtime.operators, observe=runtime.observe,
                                        llm_options=options, max_tokens=None, max_total_tokens=None)
             started = time.monotonic()
             answer = agent.build_workflow(bound)
@@ -269,7 +243,7 @@ def run(args):
         results.append(result)
         save(root / 'summary.json', summarize(results, planned=len(ids)))
         print(json.dumps({k: v for k, v in result.items() if k not in ('calls', 'budget', 'error')}, ensure_ascii=False), flush=True)
-        if result.get('unresolved_execution'):
+        if result.get('unresolved_execution') or (runtime and runtime.halted):
             break
     summary = summarize(results, planned=len(ids))
     summary['exported'] = export_results(root, csv_path, columns, results)
@@ -283,7 +257,7 @@ if __name__ == '__main__':
     parser.add_argument('--agent', required=True, choices=AGENTS)
     parser.add_argument('--task-id', action='append')
     parser.add_argument('--output', type=Path, help='New directory for detailed execution records')
-    for name in ('llm-config', 'platform-config', 'database-config'):
+    for name in ('llm-config', 'platform-config'):
         parser.add_argument('--' + name, type=Path, required=True)
     summary = run(parser.parse_args())
     raise SystemExit(int(not summary['is_final'] or summary['infrastructure_failures'] > 0))
